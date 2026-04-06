@@ -7,11 +7,13 @@ describe('NeonDialogService', () => {
   let eventBusSpy: jest.SpyInstance | null = null;
 
   beforeEach(() => {
+    jest.useFakeTimers();
     eventBusSpy = jest.spyOn(NeonEventBus, 'emit');
   });
 
   afterEach(() => {
     jest.resetAllMocks();
+    jest.useRealTimers();
   });
 
   it('emits show dialog', async () => {

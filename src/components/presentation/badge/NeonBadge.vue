@@ -30,7 +30,7 @@
       :title="editButtonTitle"
       class="neon-badge__upload"
       icon="pencil"
-      @update:modelValue="emit('change-image', $event)"
+      @update:model-value="emit('change-image', $event)"
     />
   </div>
 </template>

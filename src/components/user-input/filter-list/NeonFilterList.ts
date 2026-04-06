@@ -20,12 +20,12 @@ export default defineComponent({
     /**
      * The list if items to display
      */
-    items: { type: Array as () => Array<NeonFilterListItem>, required: true },
+    items: { type: Array as () => NeonFilterListItem[], required: true },
     /**
      * Either a single string, indicating the key of the selected item or an array of selected keys in the case
      * multiple = true.
      */
-    modelValue: { type: [String, Array as () => Array<string>], required: true },
+    modelValue: { type: [String, Array as () => string[]], required: true },
     /**
      * Allow multi-select of items.
      */

@@ -43,8 +43,8 @@ export default defineComponent({
     ]);
 
     const apiModel = ref<DocumentationModel | null>(null);
-    const subApiModels = ref<Array<SubDocumentationModel>>([]);
-    const tabs = ref<Array<NeonTabModel>>([]);
+    const subApiModels = ref<SubDocumentationModel[]>([]);
+    const tabs = ref<NeonTabModel[]>([]);
     const selected = ref<string | null>(null);
 
     const path = computed(() => props.model.path);
@@ -62,7 +62,9 @@ export default defineComponent({
             (api) => {
               apiModel.value = api;
             },
-            () => console.info(`no component JSON at ${url}`),
+            () => {
+              console.info(`no component JSON at ${url}`);
+            },
           );
         });
 
@@ -78,8 +80,8 @@ export default defineComponent({
       }
 
       const anchors = (props.model.anchors || []).map((anchor) => anchor.toLowerCase());
-      tabs.value = defaultTabs.value.filter((item) => anchors.indexOf(item.key) >= 0);
-      selected.value = route.hash?.substring(1) || tabs.value[0].key;
+      tabs.value = defaultTabs.value.filter((item) => anchors.includes(item.key));
+      selected.value = route.hash.substring(1) || tabs.value[0].key;
     });
 
     watch(

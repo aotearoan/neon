@@ -1,5 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonBasicLayout from './NeonBasicLayout.vue';
+import { router } from 'test/unit/test-router.ts';
 
 describe('NeonBasicLayout', () => {
   it('renders title', () => {
@@ -8,6 +9,7 @@ describe('NeonBasicLayout', () => {
       props: {
         title,
       },
+      global: { plugins: [router] },
     });
     getByText(title);
   });
@@ -16,6 +18,7 @@ describe('NeonBasicLayout', () => {
     const subtitle = 'test subtitle';
     const { getByText } = render(NeonBasicLayout, {
       props: { title: 'test title', subtitle },
+      global: { plugins: [router] },
     });
     getByText(subtitle);
   });
@@ -26,12 +29,17 @@ describe('NeonBasicLayout', () => {
         title: 'test title',
         stickyButtons: true,
       },
+      global: { plugins: [router] },
     });
     expect(container.querySelector('.neon-basic-layout--with-sticky-buttons')).toBeDefined();
   });
 
   it('renders with a header when the named header slot is used', () => {
     const { container } = render(NeonBasicLayout, {
+      props: {
+        title: 'test title',
+      },
+      global: { plugins: [router] },
       slots: {
         header: '<p>test title</p>',
       },
@@ -41,6 +49,10 @@ describe('NeonBasicLayout', () => {
 
   it('renders with a header when the named actions slot is used', () => {
     const { container } = render(NeonBasicLayout, {
+      props: {
+        title: 'test title',
+      },
+      global: { plugins: [router] },
       slots: {
         actions: '<p>test title</p>',
       },
@@ -53,6 +65,7 @@ describe('NeonBasicLayout', () => {
       props: {
         title: 'test title',
       },
+      global: { plugins: [router] },
       slots: {
         subtitle: '<p>test subtitle</p>',
       },
@@ -66,6 +79,7 @@ describe('NeonBasicLayout', () => {
       props: {
         title: 'test title',
       },
+      global: { plugins: [router] },
       slots: {
         title: 'test title',
         labels: '<p>labels</p>',
@@ -77,6 +91,10 @@ describe('NeonBasicLayout', () => {
 
   it('renders banner slot', () => {
     const { getByText } = render(NeonBasicLayout, {
+      props: {
+        title: 'test title',
+      },
+      global: { plugins: [router] },
       slots: {
         banner: '<p>banner</p>',
       },

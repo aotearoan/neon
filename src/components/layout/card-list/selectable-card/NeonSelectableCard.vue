@@ -22,7 +22,7 @@
         :model-value="modelValue"
         class="neon-selectable-card__checkbox"
         switch-style="checkbox"
-        @update:modelValue="clicked()"
+        @update:model-value="clicked()"
       />
     </neon-card-header>
     <!-- @slot the card sections to add to the card after the checkbox -->

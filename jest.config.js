@@ -3,7 +3,7 @@ module.exports = {
   setupFiles: ['./test/unit/setup.ts'],
   preset: 'ts-jest/presets/default-esm',
   moduleFileExtensions: ['ts', 'js', 'vue'],
-  extensionsToTreatAsEsm: ['.ts'],
+  extensionsToTreatAsEsm: ['.ts', '.vue'],
   testEnvironment: 'jsdom',
   testEnvironmentOptions: {
     url: 'http://localhost/',

@@ -33,7 +33,7 @@ describe('NeonSelectableCard', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const card = container.querySelector('.neon-selectable-card') as HTMLElement;
+    const card = container.querySelector('.neon-selectable-card')!;
     await fireEvent.keyDown(card, { key: 'Enter', code: 'Enter' });
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([true]);
@@ -43,7 +43,7 @@ describe('NeonSelectableCard', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const card = container.querySelector('.neon-selectable-card') as HTMLElement;
+    const card = container.querySelector('.neon-selectable-card')!;
     await fireEvent.keyDown(card, { key: 'Space', code: 'Space' });
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([true]);
@@ -53,7 +53,7 @@ describe('NeonSelectableCard', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const card = container.querySelector('.neon-selectable-card') as HTMLElement;
+    const card = container.querySelector('.neon-selectable-card')!;
     await fireEvent.click(card);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([true]);
@@ -64,7 +64,7 @@ describe('NeonSelectableCard', () => {
     const { container, emitted, rerender } = harness;
     // when
     await rerender({ disabled: true });
-    const card = container.querySelector('.neon-selectable-card--disabled') as HTMLElement;
+    const card = container.querySelector('.neon-selectable-card--disabled')!;
     await fireEvent.click(card);
     // then
     expect(emitted()['update:modelValue']).toBeUndefined();
@@ -83,7 +83,7 @@ describe('NeonSelectableCard', () => {
     const { container, emitted, rerender } = harness;
     // when
     await rerender({ modelValue: true });
-    const card = container.querySelector('.neon-selectable-card') as HTMLElement;
+    const card = container.querySelector('.neon-selectable-card')!;
     await fireEvent.click(card);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([false]);

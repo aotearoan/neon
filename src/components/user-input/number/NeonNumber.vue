@@ -43,7 +43,7 @@
       v-bind="sanitizedAttributes"
       @blur="onBlur()"
       @focus="onFocus()"
-      @update:modelValue="valueChanged"
+      @update:model-value="valueChanged"
       @keydown.up.prevent="increment()"
       @keydown.down.prevent="decrement()"
     />

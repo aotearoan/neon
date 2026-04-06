@@ -6,7 +6,7 @@ import { Menu } from '@/app/Menu';
 import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
 
 export default defineComponent({
-  name: 'ImageDevice',
+  name: 'ImageCarousel',
   components: {
     NeonCard,
     NeonCardBody,

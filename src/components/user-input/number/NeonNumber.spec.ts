@@ -167,7 +167,7 @@ describe('NeonNumber', () => {
     // given
     const { container, emitted } = harness;
     // when
-    await fireEvent.click(container.querySelector('.neon-number__decrement') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-number__decrement')!);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([modelValue - 1]);
   });
@@ -178,7 +178,7 @@ describe('NeonNumber', () => {
     const step = 5;
     await rerender({ step });
     // when
-    await fireEvent.click(container.querySelector('.neon-number__decrement') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-number__decrement')!);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([modelValue - step]);
   });
@@ -188,7 +188,7 @@ describe('NeonNumber', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ disabled: true });
     // when
-    await fireEvent.click(container.querySelector('.neon-number__decrement') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-number__decrement')!);
     // then
     expect(emitted()['update:modelValue']).toBeUndefined();
   });
@@ -197,7 +197,7 @@ describe('NeonNumber', () => {
     // given
     const { container, emitted } = harness;
     // when
-    await fireEvent.click(container.querySelector('.neon-number__increment') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-number__increment')!);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([modelValue + 1]);
   });
@@ -208,7 +208,7 @@ describe('NeonNumber', () => {
     const step = 5;
     await rerender({ step });
     // when
-    await fireEvent.click(container.querySelector('.neon-number__increment') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-number__increment')!);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([modelValue + step]);
   });
@@ -218,7 +218,7 @@ describe('NeonNumber', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ disabled: true });
     // when
-    await fireEvent.click(container.querySelector('.neon-number__increment') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-number__increment')!);
     // then
     expect(emitted()['update:modelValue']).toBeUndefined();
   });
@@ -262,9 +262,9 @@ describe('NeonNumber', () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: 1000 });
     // when / then
-    const input = container.querySelector('.neon-input__textfield') as HTMLInputElement;
-    expect(input?.value).toEqual('1,000');
-    expect(input?.getAttribute('aria-valuenow')).toEqual('1000');
+    const input = container.querySelector('.neon-input__textfield')!;
+    expect(input.value).toEqual('1,000');
+    expect(input.getAttribute('aria-valuenow')).toEqual('1000');
   });
 
   it('renders formatted value with decimals', async () => {
@@ -272,9 +272,9 @@ describe('NeonNumber', () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: 1000, decimals: 2 });
     // when / then
-    const input = container.querySelector('.neon-input__textfield') as HTMLInputElement;
-    expect(input?.value).toEqual('1,000.00');
-    expect(input?.getAttribute('aria-valuenow')).toEqual('1000');
+    const input = container.querySelector('.neon-input__textfield')!;
+    expect(input.value).toEqual('1,000.00');
+    expect(input.getAttribute('aria-valuenow')).toEqual('1000');
   });
 
   it('renders raw value when focussed', async () => {
@@ -283,7 +283,7 @@ describe('NeonNumber', () => {
     const expected = '1000.00';
     const { container, rerender } = harness;
     await rerender({ modelValue: mv, decimals: 2 });
-    const el = container.querySelector('.neon-input__textfield') as HTMLInputElement;
+    const el = container.querySelector('.neon-input__textfield')!;
     // when
     await fireEvent.focus(el);
     // then
@@ -295,7 +295,7 @@ describe('NeonNumber', () => {
     const mv = 1000;
     const { container, rerender } = harness;
     await rerender({ modelValue: mv, decimals: 2 });
-    const el = container.querySelector('.neon-input__textfield') as HTMLInputElement;
+    const el = container.querySelector('.neon-input__textfield')!;
     // when
     await fireEvent.focus(el);
     await fireEvent.blur(el);
@@ -307,9 +307,9 @@ describe('NeonNumber', () => {
     // given
     const { container, rerender } = harness;
     await rerender({ modelValue: 1000 });
-    const el = container.querySelector('.neon-input__textfield') as HTMLInputElement;
+    const el = container.querySelector('.neon-input__textfield')!;
     // when / then
-    expect(el?.getAttribute('inputmode')).toEqual(NeonInputMode.Numeric);
+    expect(el.getAttribute('inputmode')).toEqual(NeonInputMode.Numeric);
   });
 
   it('renders input mode', async () => {
@@ -317,9 +317,9 @@ describe('NeonNumber', () => {
     const inputmode = NeonInputMode.Decimal;
     const { container, rerender } = harness;
     await rerender({ modelValue: 1000, inputmode });
-    const el = container.querySelector('.neon-input__textfield') as HTMLInputElement;
+    const el = container.querySelector('.neon-input__textfield')!;
     // when / then
-    expect(el?.getAttribute('inputmode')).toEqual(NeonInputMode.Decimal);
+    expect(el.getAttribute('inputmode')).toEqual(NeonInputMode.Decimal);
   });
 
   it('renders percentage', async () => {
@@ -328,26 +328,25 @@ describe('NeonNumber', () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: value, percentage: true });
     // when / then
-    const input = container.querySelector('.neon-input__textfield') as HTMLInputElement;
-    expect(input?.value).toEqual('42%');
+    const input = container.querySelector('.neon-input__textfield')!;
+    expect(input.value).toEqual('42%');
   });
 
   it('renders using valueTemplate', async () => {
     // given
     const value = 5.42;
     const { container, rerender } = harness;
-    // eslint-disable-next-line no-template-curly-in-string
     await rerender({ modelValue: value, valueTemplate: '${value}' });
     // when / then
-    const input = container.querySelector('.neon-input__textfield') as HTMLInputElement;
-    expect(input?.value).toEqual('$5.42');
+    const input = container.querySelector('.neon-input__textfield')!;
+    expect(input.value).toEqual('$5.42');
   });
 
   it('emits input when value changed', async () => {
     // given
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-input__textfield') as HTMLInputElement;
+    const el = container.querySelector('.neon-input__textfield')!;
     el.value = '50';
     await fireEvent.input(el);
     // then
@@ -358,7 +357,7 @@ describe('NeonNumber', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-input__textfield') as HTMLInputElement;
+    const el = container.querySelector('.neon-input__textfield')!;
     el.value = '';
     await fireEvent.input(el);
     // then
@@ -369,7 +368,7 @@ describe('NeonNumber', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-input__textfield') as HTMLInputElement;
+    const el = container.querySelector('.neon-input__textfield')!;
     el.value = '' + NaN;
     await fireEvent.input(el);
     // then
@@ -381,7 +380,7 @@ describe('NeonNumber', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ disabled: true });
     // when
-    const el = container.querySelector('.neon-input__textfield') as HTMLInputElement;
+    const el = container.querySelector('.neon-input__textfield')!;
     expect(el.disabled).toEqual(true);
     el.value = '50';
     await fireEvent.input(el);
@@ -393,7 +392,7 @@ describe('NeonNumber', () => {
     // given
     const { container, emitted } = harness;
     // when
-    await fireEvent.keyDown(container.querySelector('.neon-input__textfield') as HTMLInputElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-input__textfield')!, {
       key: 'ArrowDown',
       code: 'ArrowDown',
     });
@@ -406,7 +405,7 @@ describe('NeonNumber', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ min: modelValue });
     // when
-    await fireEvent.keyDown(container.querySelector('.neon-input__textfield') as HTMLInputElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-input__textfield')!, {
       key: 'ArrowDown',
       code: 'ArrowDown',
     });
@@ -420,7 +419,7 @@ describe('NeonNumber', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ min: modelValue - 1, step });
     // when
-    await fireEvent.keyDown(container.querySelector('.neon-input__textfield') as HTMLInputElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-input__textfield')!, {
       key: 'ArrowDown',
       code: 'ArrowDown',
     });
@@ -432,7 +431,7 @@ describe('NeonNumber', () => {
     // given
     const { container, emitted } = harness;
     // when
-    await fireEvent.keyDown(container.querySelector('.neon-input__textfield') as HTMLInputElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-input__textfield')!, {
       key: 'ArrowUp',
       code: 'ArrowUp',
     });
@@ -445,7 +444,7 @@ describe('NeonNumber', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ max: modelValue });
     // when
-    await fireEvent.keyDown(container.querySelector('.neon-input__textfield') as HTMLInputElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-input__textfield')!, {
       key: 'ArrowUp',
       code: 'ArrowUp',
     });
@@ -459,7 +458,7 @@ describe('NeonNumber', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ max: modelValue + 1, step });
     // when
-    await fireEvent.keyDown(container.querySelector('.neon-input__textfield') as HTMLInputElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-input__textfield')!, {
       key: 'ArrowUp',
       code: 'ArrowUp',
     });
@@ -472,8 +471,8 @@ describe('NeonNumber', () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: 1000, locale: 'de-DE' });
     // when / then
-    const input = container.querySelector('.neon-input__textfield') as HTMLInputElement;
-    expect(input?.value).toEqual('1.000');
-    expect(input?.getAttribute('aria-valuenow')).toEqual('1000');
+    const input = container.querySelector('.neon-input__textfield')!;
+    expect(input.value).toEqual('1.000');
+    expect(input.getAttribute('aria-valuenow')).toEqual('1000');
   });
 });

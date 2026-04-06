@@ -159,7 +159,7 @@ export default defineComponent({
         default:
           if (props.icon) {
             return props.icon;
-          } else if (props.modelValue && (props.modelValue?.length || 0) > 0) {
+          } else if (props.modelValue && (props.modelValue.length || 0) > 0) {
             return 'times';
           }
 
@@ -173,7 +173,7 @@ export default defineComponent({
         !props.hideIcon &&
         (props.state !== 'ready' ||
           props.icon ||
-          (props.modelValue && !props.disabled && (props.modelValue?.length || 0) > 0))
+          (props.modelValue && !props.disabled && (props.modelValue.length || 0) > 0))
       );
     });
 
@@ -193,7 +193,7 @@ export default defineComponent({
     const counterLabel = computed<string | null>(() => {
       if (props.maxlength && props.maxlength > 0) {
         const templates = props.maxlengthLabel.split(' | ');
-        const remainingChars = props.maxlength - (props.modelValue?.length || 0);
+        const remainingChars = props.maxlength - (props.modelValue.length || 0);
         switch (remainingChars) {
           case 0:
             return templates[0];
@@ -250,7 +250,7 @@ export default defineComponent({
         event.key !== 'Backspace' &&
         props.maxlength &&
         props.modelValue &&
-        (props.modelValue?.length || 0) >= props.maxlength
+        (props.modelValue.length || 0) >= props.maxlength
       ) {
         event.preventDefault();
       }

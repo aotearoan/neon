@@ -31,7 +31,7 @@ describe('NeonField', () => {
     const labelFor = 'xdd';
     const { container } = render(NeonField, { props: { label, labelFor } });
     // when / then
-    expect((container.querySelector('.neon-field__label') as HTMLLabelElement)?.getAttribute('for')).toEqual(labelFor);
+    expect(container.querySelector('.neon-field__label')!.getAttribute('for')).toEqual(labelFor);
   });
 
   it('renders optional', () => {

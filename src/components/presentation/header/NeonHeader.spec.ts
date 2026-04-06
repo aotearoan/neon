@@ -1,6 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonHeader from './NeonHeader.vue';
-import { router } from '../../../../test/unit/test-router';
+import { router } from '@/../test/unit/test-router';
 import { NeonHeaderLevel } from '@/model/presentation/header/NeonHeaderLevel';
 import { breadcrumbsFixture } from '@/fixtures/navigation/breadcrumbs/BreadcrumbsFixture';
 

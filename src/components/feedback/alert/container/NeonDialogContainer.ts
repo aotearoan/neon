@@ -14,6 +14,13 @@ export default defineComponent({
   props: {
     modelValue: { type: Object as () => NeonDialogMessage },
   },
+  emits: [
+    /**
+     * Emitted when the user closes the dialog.
+     * @type {NeonDialogMessage} the model of the dialog message being closed.
+     */
+    'update:modelValue',
+  ],
   setup(props, { emit }) {
     const onButtonClick = (choice: boolean) => {
       emit('update:modelValue', { ...props.modelValue, open: false });

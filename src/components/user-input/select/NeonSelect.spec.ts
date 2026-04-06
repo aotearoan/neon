@@ -124,7 +124,7 @@ describe('NeonSelect', () => {
     it('renders grouped', async () => {
       // given
       const { container } = render(NeonSelect, { props: { groupedOptions, modelValue, placeholder } });
-      const el = container.querySelector('.neon-dropdown__button') as HTMLDivElement;
+      const el = container.querySelector('.neon-dropdown__button')!;
       await fireEvent.click(el);
       expect(container.querySelector('.neon-dropdown--open')).not.toBeNull();
       await nextTick();
@@ -253,7 +253,7 @@ describe('NeonSelect', () => {
       expect(container.querySelector('.neon-select--multiple')).toBeNull();
       expect(container.querySelector('.neon-select')?.getAttribute('aria-multiselectable')).toEqual('false');
       expect(container.querySelectorAll('.neon-switch--checkbox').length).toEqual(0);
-      expect((container.querySelector('.neon-select__native') as HTMLSelectElement)?.multiple).toEqual(false);
+      expect(container.querySelector('.neon-select__native')!.multiple).toEqual(false);
       expect(container.querySelectorAll('.neon-select__native option[multiple=true]').length).toEqual(0);
     });
 
@@ -264,7 +264,7 @@ describe('NeonSelect', () => {
       expect(container.querySelector('.neon-select--multiple')).toBeDefined();
       expect(container.querySelector('.neon-select')?.getAttribute('aria-multiselectable')).toEqual('true');
       expect(container.querySelectorAll('.neon-switch--checkbox').length).toEqual(options.length);
-      expect((container.querySelector('.neon-select__native') as HTMLSelectElement)?.multiple).toEqual(true);
+      expect(container.querySelector('.neon-select__native')!.multiple).toEqual(true);
       expect(container.querySelectorAll('.neon-select__native option[multiple]').length).toEqual(options.length);
     });
 
@@ -354,7 +354,7 @@ describe('NeonSelect', () => {
       // given
       const { container } = harness;
       // when
-      const el = container.querySelector('.neon-select') as HTMLDivElement;
+      const el = container.querySelector('.neon-select')!;
       await fireEvent.click(el);
       await nextTick();
       await flushPromises();
@@ -368,7 +368,7 @@ describe('NeonSelect', () => {
       const { container } = harness;
 
       // when
-      const el = container.querySelector('.neon-dropdown__button') as HTMLDivElement;
+      const el = container.querySelector('.neon-dropdown__button')!;
       await fireEvent.click(el);
       expect(container.querySelector('.neon-dropdown--open')).not.toBeNull();
       await nextTick();
@@ -388,7 +388,7 @@ describe('NeonSelect', () => {
       });
 
       // when
-      const el = container.querySelector('.neon-dropdown__button') as HTMLDivElement;
+      const el = container.querySelector('.neon-dropdown__button')!;
       await fireEvent.click(el);
       expect(container.querySelector('.neon-dropdown--open')).not.toBeNull();
       await nextTick();

@@ -1,6 +1,6 @@
 import { fireEvent, render } from '@testing-library/vue';
 import { flushPromises } from '@vue/test-utils';
-import { router } from '../../../../test/unit/test-router';
+import { router } from '@/../test/unit/test-router';
 import NeonSearchFilter from './NeonSearchFilter.vue';
 
 describe('NeonSearchFilter', () => {
@@ -30,7 +30,7 @@ describe('NeonSearchFilter', () => {
 
   it('clears search', async () => {
     const { container, emitted } = harness('XDD');
-    await fireEvent.click(container.querySelector('.neon-icon--name-times') as HTMLInputElement);
+    await fireEvent.click(container.querySelector('.neon-icon--name-times')!);
     expect(emitted()['update:modelValue'][0]).toEqual(['']);
   });
 
@@ -48,7 +48,7 @@ describe('NeonSearchFilter', () => {
   it('updates show button label when search change', async () => {
     const { container, getByText } = harness();
     await open(container);
-    const input = container.querySelector('.neon-input__text') as HTMLInputElement;
+    const input = container.querySelector('.neon-input__text')!;
     await fireEvent.update(input, 'XDD');
     await flushPromises();
     getByText(`Show ${searchCount} items`);

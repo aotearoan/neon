@@ -64,17 +64,15 @@ describe('NeonColor', () => {
 
   it('renders value', () => {
     const { container } = harness;
-    const input = container.querySelector('.neon-color__text-input .neon-input__textfield') as HTMLInputElement;
-    expect(input?.value).toEqual(value);
-    const input2 = container.querySelector('.neon-color__input .neon-input__textfield') as HTMLInputElement;
-    expect(input2?.value).toEqual(value);
+    const input = container.querySelector<HTMLInputElement>('.neon-color__text-input .neon-input__textfield')!;
+    expect(input.value).toEqual(value);
+    const input2 = container.querySelector<HTMLInputElement>('.neon-color__input .neon-input__textfield')!;
+    expect(input2.value).toEqual(value);
     expect(
-      (container.querySelector('.neon-color__indicator') as HTMLInputElement).style.getPropertyValue(
-        'background-color',
-      ),
+      container.querySelector<HTMLInputElement>('.neon-color__indicator')!.style.getPropertyValue('background-color'),
     ).toEqual('rgb(186, 218, 85)');
     expect(
-      (container.querySelector('.neon-color__indicator') as HTMLInputElement).style.getPropertyValue('box-shadow'),
+      container.querySelector<HTMLInputElement>('.neon-color__indicator')!.style.getPropertyValue('box-shadow'),
     ).toEqual(`0 0 0 2rem ${value}4D`);
   });
 

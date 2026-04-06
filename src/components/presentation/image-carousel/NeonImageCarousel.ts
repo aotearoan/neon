@@ -27,7 +27,7 @@ export default defineComponent({
     /**
      * The images to be displayed in the carousel.
      */
-    images: { type: Array as () => Array<NeonCarouselImage>, required: true },
+    images: { type: Array as () => NeonCarouselImage[], required: true },
     /**
      * Provide an alternative image count label. This can be useful for translations. The default is e.g.
      * <em>2 images</em>.
@@ -68,8 +68,8 @@ export default defineComponent({
     const initialised = ref<boolean>(false);
     const currentImage = ref<number>(0);
     const carouselItems = ref<HTMLUListElement | null>(null);
-    const carouselItem = ref<Array<HTMLLIElement>>([]);
-    const observers = ref<Array<IntersectionObserver>>([]);
+    const carouselItem = ref<HTMLLIElement[]>([]);
+    const observers = ref<IntersectionObserver[]>([]);
     const isExpanded = ref<boolean>(false);
 
     const changeImage = (index: number) => {
@@ -129,7 +129,9 @@ export default defineComponent({
     });
 
     onUnmounted(() => {
-      observers.value.forEach((observer) => observer.disconnect());
+      observers.value.forEach((observer) => {
+        observer.disconnect();
+      });
     });
 
     const toggleExpanded = () => {

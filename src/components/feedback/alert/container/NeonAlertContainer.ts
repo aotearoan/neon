@@ -15,9 +15,16 @@ export default defineComponent({
     NeonLink,
   },
   props: {
-    modelValue: { type: Array as () => Array<NeonAlertModel>, required: true },
+    modelValue: { type: Array as () => NeonAlertModel[], required: true },
     placement: { type: String as () => NeonAlertPlacement, required: true },
   },
+  emits: [
+    /**
+     * Emitted when the user closes an alert.
+     * @type {NeonAlertModel} the model of the alert message being closed.
+     */
+    'update:modelValue',
+  ],
   setup(props, { emit }) {
     const closeMessage = (id: number) => {
       emit(

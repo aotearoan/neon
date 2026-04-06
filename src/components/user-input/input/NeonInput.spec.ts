@@ -51,7 +51,7 @@ describe('NeonInput', () => {
     const { container, rerender } = harness;
     const modelValue = 'xdd';
     await rerender({ modelValue });
-    expect((container.querySelector('.neon-input__textfield') as HTMLInputElement).value).toEqual(modelValue);
+    expect(container.querySelector('.neon-input__textfield')!.value).toEqual(modelValue);
   });
 
   it('renders as input by default', () => {
@@ -115,14 +115,14 @@ describe('NeonInput', () => {
 
   it('renders default autocomplete mode', () => {
     const { container } = harness;
-    expect((container.querySelector('.neon-input__text') as HTMLInputElement).autocomplete).toEqual('on');
+    expect(container.querySelector('.neon-input__text')!.autocomplete).toEqual('on');
   });
 
   it('renders autocomplete mode', async () => {
     const autocomplete = 'tel';
     const { container, rerender } = harness;
     await rerender({ autocomplete: 'tel' });
-    expect((container.querySelector('.neon-input__text') as HTMLInputElement).autocomplete).toEqual(autocomplete);
+    expect(container.querySelector('.neon-input__text')!.autocomplete).toEqual(autocomplete);
   });
 
   it('renders default state', () => {
@@ -148,7 +148,7 @@ describe('NeonInput', () => {
     const newValue = 'new modelValue';
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-input__textfield') as HTMLInputElement;
+    const el = container.querySelector('.neon-input__textfield')!;
     el.value = newValue;
     await fireEvent.input(el);
     // then
@@ -163,7 +163,7 @@ describe('NeonInput', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ rows, maxlength });
     // when
-    const el = container.querySelector('.neon-input__textarea') as HTMLTextAreaElement;
+    const el = container.querySelector('.neon-input__textarea')!;
     el.value = newValue;
     await fireEvent.input(el);
     expect(emitted()['update:modelValue'][0]).toEqual([newValue.substring(0, maxlength)]);
@@ -177,7 +177,7 @@ describe('NeonInput', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ rows, maxlength, modelValue: 'test' });
     // when
-    const el = container.querySelector('.neon-input__textarea') as HTMLTextAreaElement;
+    const el = container.querySelector('.neon-input__textarea')!;
     el.value = newValue;
     await fireEvent.input(el);
     expect(emitted()['update:modelValue']).toBeUndefined();
@@ -187,8 +187,8 @@ describe('NeonInput', () => {
     // given
     const { container, emitted } = harness;
     // when
-    await fireEvent.blur(container.querySelector('.neon-input__textfield') as HTMLInputElement);
-    await fireEvent.focus(container.querySelector('.neon-input__textfield') as HTMLInputElement);
+    await fireEvent.blur(container.querySelector('.neon-input__textfield')!);
+    await fireEvent.focus(container.querySelector('.neon-input__textfield')!);
     // then
     expect(emitted().blur).toBeDefined();
     expect(emitted().focus).toBeDefined();
@@ -242,7 +242,7 @@ describe('NeonInput', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ icon: 'plus' });
     // when
-    const icon = container.querySelector('.neon-icon') as HTMLElement;
+    const icon = container.querySelector('.neon-icon')!;
     await fireEvent.click(icon);
     // then
     expect(emitted()['icon-click'][0]).toBeDefined();
@@ -253,7 +253,7 @@ describe('NeonInput', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ icon: 'plus', disabled: true });
     // when
-    const icon = container.querySelector('.neon-icon') as HTMLElement;
+    const icon = container.querySelector('.neon-icon')!;
     await fireEvent.click(icon);
     // then
     expect(emitted()['icon-click']).toBeUndefined();
@@ -264,7 +264,7 @@ describe('NeonInput', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: 'xdd' });
     // when
-    const icon = container.querySelector('.neon-icon') as HTMLElement;
+    const icon = container.querySelector('.neon-icon')!;
     await fireEvent.click(icon);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual(['']);

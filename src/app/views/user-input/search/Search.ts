@@ -182,14 +182,14 @@ export default defineComponent({
         const fltr = filter?.toLowerCase() || '';
         return model
           .filter((m) => !(selected as NeonSearchOption[]).find((s) => s.key === m.key))
-          .filter((item) => item.label.toString().toLowerCase().indexOf(fltr) >= 0);
+          .filter((item) => item.label.toString().toLowerCase().includes(fltr));
       } else if (!filter) {
         return model;
       } else {
         const fltr = filter.toLowerCase();
         return model
           .filter((m) => selected === null || m.key !== (selected as NeonSearchOption).key)
-          .filter((item) => item.label.toString().toLowerCase().indexOf(fltr) >= 0);
+          .filter((item) => item.label.toString().toLowerCase().includes(fltr));
       }
     };
 

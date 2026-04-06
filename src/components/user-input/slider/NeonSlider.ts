@@ -98,7 +98,6 @@ export default defineComponent({
     const attrs = useAttrs();
 
     const sanitizedAttributes = computed(() => {
-      // eslint-disable-next-line @typescript-eslint/no-unused-vars
       const { ...sanitized } = attrs;
       return sanitized;
     });

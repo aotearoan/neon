@@ -20,7 +20,7 @@ describe('NeonPassword', () => {
     // given
     const { container, emitted } = harness;
     // when
-    await fireEvent.click(container.querySelector('.neon-icon') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-icon')!);
     // then
     expect(emitted()['icon-click'][0]).toBeDefined();
   });

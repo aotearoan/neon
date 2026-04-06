@@ -58,7 +58,7 @@
             :disabled="disabled"
             :icon="icon"
             :image="image"
-            :imageAlt="imageAlt"
+            :image-alt="imageAlt"
             :label="label"
             :size="size"
           />

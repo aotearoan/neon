@@ -36,7 +36,9 @@ export default defineComponent({
   },
   setup(props) {
     const linksRef = ref<HTMLDivElement | null>(null);
-    const back = async () => history.back();
+    const back = async () => {
+      history.back();
+    };
 
     onMounted(async () => {
       if (props.breadcrumbs.length > 0) {

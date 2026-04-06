@@ -83,7 +83,7 @@ export default defineComponent({
   ],
   setup(props, { emit }) {
     const fileInput = ref<InstanceType<typeof NeonInput> | null>(null);
-    const files = ref<Array<File>>([]);
+    const files = ref<File[]>([]);
     const fileInputModel = ref('');
 
     const fileList = computed(() => {
@@ -116,7 +116,7 @@ export default defineComponent({
     };
 
     const onInput = (event: Event) => {
-      if (event?.target) {
+      if (event.target) {
         const theFiles = (event.target as HTMLInputElement).files;
         const newFiles = theFiles
           ? Array.from(theFiles).filter((file) => !files.value.find((f) => f.name === file.name))

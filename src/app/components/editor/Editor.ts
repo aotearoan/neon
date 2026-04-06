@@ -42,7 +42,9 @@ export default defineComponent({
 
     const highlighter = (code: string) => Prism.highlight(code, Prism.languages[props.language], props.language);
 
-    const onEdit = (newValue: string) => emit('update:modelValue', newValue);
+    const onEdit = (newValue: string) => {
+      emit('update:modelValue', newValue);
+    };
 
     const copyText = () =>
       clipboard.value.copyTo(props.modelValue).then(() => {

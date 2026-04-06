@@ -43,16 +43,16 @@ export default defineComponent({
     /**
      * A list of options to render in the select.
      */
-    options: { type: Array as () => Array<NeonSelectOption>, required: false },
+    options: { type: Array as () => NeonSelectOption[], required: false },
     /**
      * A list of grouped options to render in the select.
      */
-    groupedOptions: { type: Array as () => Array<NeonSelectGroup>, required: false },
+    groupedOptions: { type: Array as () => NeonSelectGroup[], required: false },
     /**
      * Either a single string, indicating the key of the selected option or an array of selected keys in the case
      * multiple = true.
      */
-    modelValue: { type: [String, Array as () => Array<string>], required: true },
+    modelValue: { type: [String, Array as () => string[]], required: true },
     /**
      * Allow multi-select.
      */
@@ -104,7 +104,7 @@ export default defineComponent({
       if (props.options) {
         return props.options;
       } else if (props.groupedOptions) {
-        return props.groupedOptions?.flatMap((group) => group.options);
+        return props.groupedOptions.flatMap((group) => group.options);
       }
       return [];
     });
@@ -193,7 +193,7 @@ export default defineComponent({
       }
     };
 
-    const computedOptions = computed((): Array<NeonSelectGroup> => {
+    const computedOptions = computed((): NeonSelectGroup[] => {
       return (
         props.groupedOptions || [
           {
@@ -205,7 +205,6 @@ export default defineComponent({
     });
 
     const sanitizedAttributes = computed(() => {
-      // eslint-disable-next-line @typescript-eslint/no-unused-vars
       const { ...sanitized } = attrs;
       return sanitized;
     });
@@ -231,7 +230,7 @@ export default defineComponent({
       return props.placeholder;
     });
 
-    const labelIsPlaceholder = computed(() => !props.modelValue || props.modelValue.length === 0);
+    const labelIsPlaceholder = computed(() => props.modelValue.length === 0 || !props.modelValue);
 
     const computedIcon = computed(() => {
       if (props.modelValue) {
@@ -249,7 +248,7 @@ export default defineComponent({
       const selectedKeys = Array.from((event.target as HTMLSelectElement).options)
         .filter((opt) => opt.selected)
         .map((opt) => opt.value);
-      const selectedOptions = flattenedOptions.value.filter((v) => selectedKeys.indexOf(v.key) >= 0);
+      const selectedOptions = flattenedOptions.value.filter((v) => selectedKeys.includes(v.key));
       const value = props.multiple ? selectedOptions.map((value) => value.key) : selectedOptions[0].key;
       emitInputEvent(value);
     };

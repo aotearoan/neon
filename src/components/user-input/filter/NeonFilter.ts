@@ -30,7 +30,7 @@ export default defineComponent({
     /**
      * The list of filter items.
      */
-    modelValue: { type: Array as () => Array<NeonFilterItem>, required: true },
+    modelValue: { type: Array as () => NeonFilterItem[], required: true },
     /**
      * The button label. This should conform to an i18n pluralization format,
      * e.g. 'Artists | {itemLabel} | {count} artists'.
@@ -94,23 +94,21 @@ export default defineComponent({
 
     const calcInternalItems = () => props.modelValue.map((item) => ({ ...item }));
 
-    const internalItems = ref<Array<NeonFilterItem>>(calcInternalItems());
+    const internalItems = ref<NeonFilterItem[]>(calcInternalItems());
 
     const filterString = ref<string>('');
-    const filteredItems = computed<Array<NeonFilterItem>>(() => {
+    const filteredItems = computed<NeonFilterItem[]>(() => {
       if (filterString.value === '') {
         return [...internalItems.value];
       }
 
       const filter = filterString.value.toLowerCase();
-      return [...internalItems.value.filter((item) => item.label.toLowerCase().indexOf(filter) >= 0)];
+      return [...internalItems.value.filter((item) => item.label.toLowerCase().includes(filter))];
     });
 
-    const selected = computed<Array<NeonFilterItem>>(() => props.modelValue.filter((item) => item.selected));
-    const internalSelected = computed<Array<NeonFilterItem>>(() => filteredItems.value.filter((item) => item.selected));
-    const unfilteredSelected = computed<Array<NeonFilterItem>>(() =>
-      internalItems.value.filter((item) => item.selected),
-    );
+    const selected = computed<NeonFilterItem[]>(() => props.modelValue.filter((item) => item.selected));
+    const internalSelected = computed<NeonFilterItem[]>(() => filteredItems.value.filter((item) => item.selected));
+    const unfilteredSelected = computed<NeonFilterItem[]>(() => internalItems.value.filter((item) => item.selected));
 
     const selectedCount = computed<number>(() => {
       const items = unfilteredSelected.value.length > 0 ? unfilteredSelected.value : internalItems.value;
@@ -122,7 +120,7 @@ export default defineComponent({
         selected.value.length === internalSelected.value.length &&
         selected.value
           .map((sv) => sv.label)
-          .every((selectedItem) => unfilteredSelected.value.map((us) => us.label).indexOf(selectedItem) >= 0)
+          .every((selectedItem) => unfilteredSelected.value.map((us) => us.label).includes(selectedItem))
       );
     });
 

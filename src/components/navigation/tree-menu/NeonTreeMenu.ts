@@ -26,7 +26,7 @@ export default defineComponent({
     /**
      * The tree model defining the menu.
      */
-    modelValue: { type: Array as () => Array<NeonTreeMenuSectionModel>, required: true },
+    modelValue: { type: Array as () => NeonTreeMenuSectionModel[], required: true },
     /**
      * The menu highlight color (excludes low-contrast and neutral).
      */

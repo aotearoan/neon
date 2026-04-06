@@ -32,8 +32,8 @@ export default defineComponent({
     componentName: { type: String, required: true },
   },
   setup(props) {
-    const hasProps = computed(() => props.apiModel.props?.length > 0);
-    const hasEvents = computed(() => props.apiModel.events?.length > 0);
+    const hasProps = computed(() => props.apiModel.props.length > 0);
+    const hasEvents = computed(() => props.apiModel.events.length > 0);
     const hasSlots = computed(() => (props.apiModel.slots || []).length > 0);
     const hasDocs = computed(() => hasProps.value || hasEvents || hasSlots);
 
@@ -67,10 +67,10 @@ export default defineComponent({
 
     const lookupLink = (typeName?: string) => {
       if (typeName) {
-        const matches = typeName.match(/.*((Neon)[a-zA-Z]+)/);
+        const matches = /.*((Arcual|Neon)[a-zA-Z]+)/.exec(typeName);
         if (matches && matches[1]) {
           const neonType = matches[1];
-          const model = SupportingClassesDocs.modelList().find((model) => model.indexOf(neonType) >= 0);
+          const model = SupportingClassesDocs.modelList().find((model) => model.includes(neonType));
 
           return model ? `/model/${model}` : undefined;
         }
@@ -84,7 +84,7 @@ export default defineComponent({
 
     const eventTypeLink = (event: EventModel) => lookupLink(eventTypeName(event));
 
-    const cssVariables = ref<Array<NeonCardListModel<CssVariable>> | undefined>(undefined);
+    const cssVariables = ref<NeonCardListModel<CssVariable>[] | undefined>(undefined);
 
     onMounted(async () => {
       const cssVars = await CssVariablesService.getComponentVariables(props.componentName);

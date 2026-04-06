@@ -46,7 +46,7 @@ export default defineComponent({
      * A list of CTA buttons to display in the empty state. These are
      * NeonButtonModel objects.
      */
-    ctas: { type: Array as () => Array<NeonButtonModel>, default: () => [] },
+    ctas: { type: Array as () => NeonButtonModel[], default: () => [] },
   },
   emits: [
     /**

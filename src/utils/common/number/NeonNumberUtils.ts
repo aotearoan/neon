@@ -21,7 +21,7 @@ export class NeonNumberUtils {
    * @returns The formatted number as a string.
    */
   public static formatNumber(value: number, options?: NeonNumberFormatOptions, locale?: string | null) {
-    const formatOptions =
+    const formatOptions = (
       options && (options.decimals || options.minimumFractionDigits || options.style || options.currency)
         ? {
             minimumFractionDigits: options.decimals || options.minimumFractionDigits,
@@ -29,8 +29,9 @@ export class NeonNumberUtils {
             style: options.style,
             currency: options.currency,
           }
-        : {};
-    const formatted = Number(options && options.percentage ? 100 * value : value).toLocaleString(
+        : {}
+    ) as Intl.NumberFormatOptions;
+    const formatted = Number(options?.percentage ? 100 * value : value).toLocaleString(
       locale || navigator.language,
       formatOptions as Intl.NumberFormatOptions,
     );

@@ -50,14 +50,12 @@ export default defineComponent({
   </template>
 </neon-card-list>`;
 
-    const onDemandModel = ref<Array<NeonCardListModel<CardListModel>>>(
-      CardListModelFixture(5, 'http://getskeleton.com'),
-    );
-    const onDemandFilteredModel = computed<Array<NeonCardListModel<CardListModel>>>(() =>
+    const onDemandModel = ref<NeonCardListModel<CardListModel>[]>(CardListModelFixture(5, 'http://getskeleton.com'));
+    const onDemandFilteredModel = computed<NeonCardListModel<CardListModel>[]>(() =>
       onDemandFilter.value === ''
         ? onDemandModel.value
-        : onDemandModel.value.filter(
-            (item) => (item.model.title + item.model.description).indexOf(onDemandFilter.value) >= 0,
+        : onDemandModel.value.filter((item) =>
+            (item.model.title + item.model.description).includes(onDemandFilter.value),
           ),
     );
     const onDemandFilter = ref<string>('');
@@ -97,14 +95,12 @@ export default defineComponent({
   </template>
 </neon-card-list>`;
 
-    const paginationModel = ref<Array<NeonCardListModel<CardListModel>>>(
-      CardListModelFixture(5, 'http://getskeleton.com'),
-    );
-    const paginationFilteredModel = computed<Array<NeonCardListModel<CardListModel>>>(() =>
+    const paginationModel = ref<NeonCardListModel<CardListModel>[]>(CardListModelFixture(5, 'http://getskeleton.com'));
+    const paginationFilteredModel = computed<NeonCardListModel<CardListModel>[]>(() =>
       paginationFilter.value === ''
         ? paginationModel.value
-        : paginationModel.value.filter(
-            (item) => (item.model.title + item.model.description).indexOf(paginationFilter.value) >= 0,
+        : paginationModel.value.filter((item) =>
+            (item.model.title + item.model.description).includes(paginationFilter.value),
           ),
     );
     const paginationFilter = ref<string>('');
@@ -134,9 +130,9 @@ export default defineComponent({
   </template>
 </neon-card-list>`;
 
-    const sortableModel = ref<Array<NeonCardListModel<CardListModel>>>(CardListModelFixture(5, undefined, 0, true));
+    const sortableModel = ref<NeonCardListModel<CardListModel>[]>(CardListModelFixture(5, undefined, 0, true));
 
-    const onSort = (items: Array<NeonCardListModel<CardListModel>>) => {
+    const onSort = (items: NeonCardListModel<CardListModel>[]) => {
       sortableModel.value = items;
     };
 
@@ -158,12 +154,12 @@ export default defineComponent({
   </template>
 </neon-card-list>`;
 
-    const selectableModel = ref<Array<NeonCardListModel<CardListModel>>>(CardListModelFixture(5, undefined, 0, true));
-    const selectableFilteredModel = computed<Array<NeonCardListModel<CardListModel>>>(() =>
+    const selectableModel = ref<NeonCardListModel<CardListModel>[]>(CardListModelFixture(5, undefined, 0, true));
+    const selectableFilteredModel = computed<NeonCardListModel<CardListModel>[]>(() =>
       selectableFilter.value === ''
         ? selectableModel.value
-        : selectableModel.value.filter(
-            (item) => (item.model.title + item.model.description).indexOf(selectableFilter.value) >= 0,
+        : selectableModel.value.filter((item) =>
+            (item.model.title + item.model.description).includes(selectableFilter.value),
           ),
     );
     const selectableFilter = ref<string>('');

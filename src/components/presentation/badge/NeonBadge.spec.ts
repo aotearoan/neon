@@ -64,7 +64,7 @@ describe('NeonBadge', () => {
     const { container, emitted, getByTitle } = render(NeonBadge, { props: { image, editable: true } });
     // when
     await fireEvent.click(getByTitle('Edit'));
-    await user.upload(container.querySelector('input[type=file]') as HTMLInputElement, file);
+    await user.upload(container.querySelector('input[type=file]')!, file);
     // then
     expect(emitted()['change-image'][0]).toEqual([file]);
   });
@@ -92,13 +92,13 @@ describe('NeonBadge', () => {
   it('renders default accept when editable', () => {
     const icon = 'check';
     const { container } = render(NeonBadge, { props: { icon, editable: true } });
-    expect((container.querySelector('input[type=file]') as HTMLInputElement).accept).toEqual('image/*');
+    expect(container.querySelector('input[type=file]')!.accept).toEqual('image/*');
   });
 
   it('renders accept when editable', () => {
     const icon = 'check';
     const { container } = render(NeonBadge, { props: { icon, editable: true, accept: 'image/jpeg' } });
-    expect((container.querySelector('input[type=file]') as HTMLInputElement).accept).toEqual('image/jpeg');
+    expect(container.querySelector('input[type=file]')!.accept).toEqual('image/jpeg');
   });
 
   it('renders default size', () => {

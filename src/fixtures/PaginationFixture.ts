@@ -2,7 +2,7 @@ import type { NeonPaginationModel } from '@/model/navigation/pagination/NeonPagi
 
 export const PaginationFixture = (total: number): NeonPaginationModel => ({
   page: 1,
-  urlTemplate: '/products?page={page}',
+  urlTemplate: '/test?page={page}',
   total,
   pageSize: 10,
   displayFirstAndLast: true,

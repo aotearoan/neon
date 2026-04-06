@@ -101,8 +101,8 @@ describe('NeonFile', () => {
     const accept = 'application/pdf';
     const { container, rerender } = harness;
     await rerender({ accept });
-    const el = container.querySelector('.neon-file__input .neon-input__textfield') as HTMLElement;
-    expect(el?.getAttribute('accept')).toEqual(accept);
+    const el = container.querySelector('.neon-file__input .neon-input__textfield')!;
+    expect(el.getAttribute('accept')).toEqual(accept);
   });
 
   it('renders button state', async () => {

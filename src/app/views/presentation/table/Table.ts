@@ -1,13 +1,11 @@
-import { defineComponent, onMounted, ref } from 'vue';
+import { defineComponent, ref } from 'vue';
 import { NeonCard, NeonCardBody, NeonCardHeader, NeonNote, NeonStack } from '@/neon';
 import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
 import Editor from '@/app/components/editor/Editor.vue';
 import type { MenuModel } from '@/app/Menu';
-import { Menu } from '@/app/Menu';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names,vue/no-reserved-component-names
-  name: 'Table',
+  name: 'AppTable',
   components: {
     NeonCard,
     NeonCardBody,
@@ -19,7 +17,7 @@ export default defineComponent({
   },
   setup() {
     const menuModel = ref<MenuModel | null>(null);
-    const headline = ref('CSS table styles');
+    const headline = ref('CSS HTML table styling');
 
     const template = `<table>
   <thead>
@@ -39,8 +37,6 @@ export default defineComponent({
     </tr>
   </tbody>
 </table>`;
-
-    onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonTable')));
 
     return {
       menuModel,

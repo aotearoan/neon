@@ -15,7 +15,7 @@ export default defineComponent({
     /**
      * The list of action items to display in the menu.
      */
-    model: { type: Array as () => Array<NeonActionMenuModel>, required: true },
+    model: { type: Array as () => NeonActionMenuModel[], required: true },
     /**
      * The key of the selected model action item.
      */

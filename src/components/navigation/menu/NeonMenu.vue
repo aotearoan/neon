@@ -18,7 +18,7 @@
           :icon="item.icon"
           :label="item.label"
           :model="item.children"
-          :openOnHover="!item.disabled"
+          :open-on-hover="!item.disabled"
           :size="size"
           dropdown-style="text"
         />
@@ -51,7 +51,7 @@
       :color="color"
       :indicator="false"
       :model="responsiveMenuItems"
-      :openOnHover="true"
+      :open-on-hover="true"
       :size="size"
       class="neon-menu__responsive-menu"
       dropdown-style="text"

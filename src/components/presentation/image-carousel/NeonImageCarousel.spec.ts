@@ -45,15 +45,15 @@ describe('NeonImageCarousel', () => {
 
   it(`renders previous disabled when first element`, () => {
     const { getByTitle } = harness;
-    expect((getByTitle('Previous') as HTMLButtonElement).disabled).toEqual(true);
-    expect((getByTitle('Next') as HTMLButtonElement).disabled).toEqual(false);
+    expect(getByTitle('Previous').disabled).toEqual(true);
+    expect(getByTitle('Next').disabled).toEqual(false);
   });
 
   it(`renders next disabled when last element`, async () => {
     const { getByTitle } = harness;
     await fireEvent.click(getByTitle('Next'));
-    expect((getByTitle('Previous') as HTMLButtonElement).disabled).toEqual(false);
-    expect((getByTitle('Next') as HTMLButtonElement).disabled).toEqual(true);
+    expect(getByTitle('Previous').disabled).toEqual(false);
+    expect(getByTitle('Next').disabled).toEqual(true);
   });
 
   it(`updates image styles when next is clicked`, async () => {

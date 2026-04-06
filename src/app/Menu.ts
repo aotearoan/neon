@@ -490,7 +490,6 @@ export class Menu {
               {
                 path: 'table',
                 page: 'Table',
-                component: 'NeonTable',
                 anchors: ['Examples'],
               },
               {

@@ -86,7 +86,6 @@ describe('NeonRangeSlider', () => {
     const upperBound = 49000;
     const step = 100;
     const decimals = 2;
-    // eslint-disable-next-line no-template-curly-in-string
     const valueTemplate = '${value}';
     const { html, rerender } = harness;
     await rerender({ modelValue: value, min, max, lowerBound, upperBound, step, decimals, valueTemplate });
@@ -99,7 +98,7 @@ describe('NeonRangeSlider', () => {
     const newValue = 6;
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-range-slider__lower .neon-slider__input') as HTMLInputElement;
+    const el = container.querySelector('.neon-range-slider__lower .neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then
@@ -111,7 +110,7 @@ describe('NeonRangeSlider', () => {
     const newValue = 11;
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-range-slider__lower .neon-slider__input') as HTMLInputElement;
+    const el = container.querySelector('.neon-range-slider__lower .neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then
@@ -123,7 +122,7 @@ describe('NeonRangeSlider', () => {
     const newValue = 4;
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-range-slider__upper .neon-slider__input') as HTMLInputElement;
+    const el = container.querySelector('.neon-range-slider__upper .neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then
@@ -135,7 +134,7 @@ describe('NeonRangeSlider', () => {
     const newValue = 6;
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-range-slider__upper .neon-slider__input') as HTMLInputElement;
+    const el = container.querySelector('.neon-range-slider__upper .neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then

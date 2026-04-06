@@ -68,9 +68,7 @@ describe('NeonMobileMenu', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const item = container.querySelector(
-      '.neon-mobile-menu__item:nth-child(1) .neon-mobile-menu__link-container',
-    ) as HTMLElement;
+    const item = container.querySelector('.neon-mobile-menu__item:nth-child(1) .neon-mobile-menu__link-container')!;
     fireEvent.click(item);
     // then
     expect(emitted().click[0]).toEqual([menu[0].key]);
@@ -80,9 +78,7 @@ describe('NeonMobileMenu', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const item = container.querySelector(
-      '.neon-mobile-menu__item--disabled .neon-mobile-menu__link-container',
-    ) as HTMLElement;
+    const item = container.querySelector('.neon-mobile-menu__item--disabled .neon-mobile-menu__link-container')!;
     fireEvent.click(item);
     // then
     expect(emitted().click).toBeUndefined();

@@ -159,12 +159,12 @@ describe('NeonToggleChip', () => {
   it('renders input unchecked', async () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: false, label });
-    expect((container.querySelector('.neon-toggle-chip__input') as HTMLInputElement)?.checked).toEqual(false);
+    expect(container.querySelector('.neon-toggle-chip__input')!.checked).toEqual(false);
   });
 
   it('renders input checked', () => {
     const { container } = harness;
-    expect((container.querySelector('.neon-toggle-chip__input') as HTMLInputElement)?.checked).toEqual(true);
+    expect(container.querySelector('.neon-toggle-chip__input')!.checked).toEqual(true);
   });
 
   it('renders input not disabled', () => {
@@ -181,28 +181,28 @@ describe('NeonToggleChip', () => {
   it('does not emit event when disabled', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: false, label, disabled: true });
-    await fireEvent.click(container.querySelector('.neon-toggle-chip__input') as HTMLInputElement);
+    await fireEvent.click(container.querySelector('.neon-toggle-chip__input')!);
     expect(emitted()['update:modelValue']).toBeUndefined();
   });
 
   it('emits event when clicked', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: false, label });
-    await fireEvent.click(container.querySelector('.neon-toggle-chip__input') as HTMLInputElement);
+    await fireEvent.click(container.querySelector('.neon-toggle-chip__input')!);
     expect(emitted()['update:modelValue']).toEqual([[true]]);
   });
 
   it('toggles chip off when clicked', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: true, label });
-    await fireEvent.click(container.querySelector('.neon-toggle-chip__input') as HTMLInputElement);
+    await fireEvent.click(container.querySelector('.neon-toggle-chip__input')!);
     expect(emitted()['update:modelValue']).toEqual([[false]]);
   });
 
   it('toggles chip toggle when enter pressed', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: false, label });
-    await fireEvent.keyDown(container.querySelector('.neon-toggle-chip') as HTMLLabelElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-toggle-chip')!, {
       key: 'Enter',
       code: 'Enter',
     });
@@ -212,7 +212,7 @@ describe('NeonToggleChip', () => {
   it('does not toggle chip when enter pressed and disabled', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: false, label, disabled: true });
-    await fireEvent.keyDown(container.querySelector('.neon-toggle-chip') as HTMLLabelElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-toggle-chip')!, {
       key: 'Enter',
       code: 'Enter',
     });
@@ -222,7 +222,7 @@ describe('NeonToggleChip', () => {
   it('toggles chip toggle when space pressed', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: false, label });
-    await fireEvent.keyDown(container.querySelector('.neon-toggle-chip') as HTMLLabelElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-toggle-chip')!, {
       key: 'Space',
       code: 'Space',
     });
@@ -232,7 +232,7 @@ describe('NeonToggleChip', () => {
   it('does not toggle chip when space pressed and disabled', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: false, label, disabled: true });
-    await fireEvent.keyDown(container.querySelector('.neon-toggle-chip') as HTMLLabelElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-toggle-chip')!, {
       key: 'Space',
       code: 'Space',
     });

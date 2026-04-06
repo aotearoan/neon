@@ -2,7 +2,7 @@ import NeonPagination from './NeonPagination.vue';
 import { fireEvent, render } from '@testing-library/vue';
 import type { Mock } from 'jest-mock';
 import { useRoute } from 'vue-router';
-import { router } from '../../../../test/unit/test-router';
+import { router } from '@/../test/unit/test-router';
 
 jest.mock('vue-router', () => ({
   ...jest.requireActual('vue-router'),

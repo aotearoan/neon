@@ -15,15 +15,6 @@ export default defineComponent({
     NeonFile,
     NeonIcon,
   },
-  emits: [
-    /**
-     * emitted when the user selects or clears their image in edit mode.
-     * NOTE: This emit event DOES NOT set the badge image, it is the responsibility of the parent component to pass an
-     * image URL back into the component's image property to set it, e.g. a data URI.
-     * @type {File}
-     */
-    'change-image',
-  ],
   props: {
     /**
      * The two character <em>initials</em> to display on the badge.
@@ -79,6 +70,15 @@ export default defineComponent({
      */
     editButtonTitle: { type: String, default: 'Edit' },
   },
+  emits: [
+    /**
+     * emitted when the user selects or clears their image in edit mode.
+     * NOTE: This emit event DOES NOT set the badge image, it is the responsibility of the parent component to pass an
+     * image URL back into the component's image property to set it, e.g. a data URI.
+     * @type {File}
+     */
+    'change-image',
+  ],
   setup(props, { emit }) {
     const getColor = (key: NeonFunctionalColor) => {
       let colorString = getComputedStyle(document.documentElement).getPropertyValue(`--neon-rgb-${key}-l1`);

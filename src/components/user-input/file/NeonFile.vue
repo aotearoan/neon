@@ -12,7 +12,7 @@
       v-if="!directUpload"
       :color="color"
       :disabled="disabled"
-      :modelValue="fileList"
+      :model-value="fileList"
       :size="size"
       @close="remove"
     />

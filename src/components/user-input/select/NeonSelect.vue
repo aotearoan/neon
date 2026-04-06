@@ -68,7 +68,7 @@
                 <neon-switch
                   v-if="multiple"
                   :color="color"
-                  :modelValue="modelValue.indexOf(option.key) >= 0"
+                  :model-value="modelValue.indexOf(option.key) >= 0"
                   :size="size === 'l' ? 'm' : 's'"
                   switch-style="checkbox"
                 />

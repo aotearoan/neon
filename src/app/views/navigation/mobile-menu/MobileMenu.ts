@@ -43,7 +43,9 @@ export default defineComponent({
 
     const menuWithDisabledItem = menu.value.map((item, index) => ({ ...item, disabled: index === 2 }));
 
-    const onClick = (value: string) => console.log(value);
+    const onClick = (value: string) => {
+      console.log(value);
+    };
 
     const template = `<neon-mobile-menu :menu="menu" color="primary"/>
 <neon-mobile-menu :menu="menuWithDisabledItem" color="high-contrast"/>`;

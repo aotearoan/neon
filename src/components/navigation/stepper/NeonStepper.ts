@@ -12,7 +12,7 @@ export default defineComponent({
     /**
      * An ordered list of the step names, these values are used for display purposes.
      */
-    steps: { type: Array as () => Array<string>, required: true },
+    steps: { type: Array as () => string[], required: true },
     /**
      * The index of the highest completed step (regardless of the current step the user has selected).
      * This is used to display the completed steps to the user.

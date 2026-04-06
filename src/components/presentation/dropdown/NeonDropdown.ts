@@ -153,7 +153,7 @@ export default defineComponent({
       }
     };
 
-    const isButtonStyle = computed<boolean>(() => props.dropdownStyle?.indexOf('badge') === -1);
+    const isButtonStyle = computed<boolean>(() => !props.dropdownStyle.includes('badge'));
 
     const onBlur = () => {
       emit('blur');
@@ -176,7 +176,7 @@ export default defineComponent({
 
     onUnmounted(() => {
       if (!props.openOnHover) {
-        closableUtils.value && closableUtils.value.destroy();
+        closableUtils.value?.destroy();
       }
       window.removeEventListener('resize', recalculatePlacement);
       window.removeEventListener('scroll', recalculatePlacement);

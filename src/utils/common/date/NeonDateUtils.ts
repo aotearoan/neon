@@ -40,7 +40,7 @@ export class NeonDateUtils {
     const loc = locale || navigator.language;
     const now = new Date();
     const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-    const isUTC = !(date.match(/(.*)Z/) || date.match(/(.*)[+-]\d{2}:\d{2}/));
+    const isUTC = !(/(.*)Z/.exec(date) || /(.*)[+-]\d{2}:\d{2}/.exec(date));
     const dateObj = new Date(
       !strict && date.length === 10 ? `${date}T${now.toISOString().split('T')[1]}` : date + (isUTC ? 'Z' : ''),
     );
@@ -114,7 +114,7 @@ export class NeonDateUtils {
    *
    * @returns an array with the days of the week named according to the locale received.
    */
-  public static dowNames(locale?: string, format: 'long' | 'short' | 'narrow' = 'short'): Array<string> {
+  public static dowNames(locale?: string, format: 'long' | 'short' | 'narrow' = 'short'): string[] {
     const loc = locale || navigator.language;
     const date = new Date();
 
@@ -143,7 +143,7 @@ export class NeonDateUtils {
   public static monthNames(
     locale?: string,
     format: 'numeric' | '2-digit' | 'long' | 'short' | 'narrow' = 'short',
-  ): Array<string> {
+  ): string[] {
     const loc = locale || navigator.language;
 
     return Array.from(Array(12).keys()).map((key) => {
@@ -188,7 +188,7 @@ export class NeonDateUtils {
     const offsetDate = new Date(pageYear, (pageMonth + 11) % 12, 1);
     offsetDate.setDate(offsetDate.getDate() - 1);
 
-    const dates: Array<Array<number | null>> = [];
+    const dates: (number | null)[][] = [];
 
     let lastDayOfMonth = 1;
     let done = false;

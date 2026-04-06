@@ -30,7 +30,7 @@ export default defineComponent({
     const filter = ref<string>('');
 
     const selectedPalette = ref<NeonFunctionalColor | string>('text');
-    const paletteOptions: Array<NeonSelectOption> = Object.entries(NeonFunctionalColor).map(([label, key]) => ({
+    const paletteOptions: NeonSelectOption[] = Object.entries(NeonFunctionalColor).map(([label, key]) => ({
       key,
       label: label === 'LowContrast' ? 'Low contrast' : label === 'HighContrast' ? 'High contrast' : label,
     }));

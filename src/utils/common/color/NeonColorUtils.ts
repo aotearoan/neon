@@ -29,7 +29,7 @@ export class NeonColorUtils {
    *
    * @returns The luminance.
    */
-  public static luminance([r, g, b]: Array<number>) {
+  public static luminance([r, g, b]: number[]): number {
     const a = [r, g, b].map((v) => {
       v /= 255;
       return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, NeonColorUtils.gamma);
@@ -44,7 +44,7 @@ export class NeonColorUtils {
    *
    * @returns RGB color array.
    */
-  public static toRgb(hexString: string): Array<number> {
+  public static toRgb(hexString: string): number[] {
     return [
       Number.parseInt(hexString.substring(1, 3), 16),
       Number.parseInt(hexString.substring(3, 5), 16),
@@ -61,8 +61,7 @@ export class NeonColorUtils {
    *
    * @returns xyz color value.
    */
-  public static rgbToXyz(rgb: Array<number>): Array<number> {
-    const [r, g, b] = rgb;
+  public static rgbToXyz([r, g, b]: number[]): number[] {
     const r1 = NeonColorUtils.rgbValueToXyz(r);
     const g1 = NeonColorUtils.rgbValueToXyz(g);
     const b1 = NeonColorUtils.rgbValueToXyz(b);
@@ -83,8 +82,8 @@ export class NeonColorUtils {
    *
    * @returns Lab color value.
    */
-  public static rgbToLab(rgb: Array<number>): Array<number> {
-    const [x, y, z] = NeonColorUtils.rgbToXyz(rgb);
+  public static rgbToLab([r, g, b]: number[]): number[] {
+    const [x, y, z] = NeonColorUtils.rgbToXyz([r, g, b]);
     const l = 116 * y - 16;
     return [Math.max(l, 0), 500 * (x - y), 200 * (y - z)];
   }
@@ -98,16 +97,16 @@ export class NeonColorUtils {
    *
    * @returns Hcl color value.
    */
-  public static rgbToHcl(rgb: Array<number>): Array<number> {
-    const lab = NeonColorUtils.rgbToLab(rgb);
+  public static rgbToHcl([r, g, b]: number[]): number[] {
+    const lab = NeonColorUtils.rgbToLab([r, g, b]);
     return NeonColorUtils.labToHcl(lab);
   }
 
   /**
    * Check two hex colors for their contrast accessibility.
    *
-   * @param hex1 Hex color 1.
-   * @param hex2 Hex color 2.
+   * @param rgb1 Hex color 1.
+   * @param rgb2 Hex color 2.
    *
    * @returns {NeonContrastAccessibility} Accessibility data.
    */
@@ -146,7 +145,7 @@ export class NeonColorUtils {
    *
    * @returns The contrast ratio (x:1).
    */
-  public static contrast(rgb1: Array<number>, rgb2: Array<number>) {
+  public static contrast(rgb1: number[], rgb2: number[]): number {
     const lum1 = NeonColorUtils.luminance(rgb1);
     const lum2 = NeonColorUtils.luminance(rgb2);
     const brightest = Math.max(lum1, lum2);
@@ -163,8 +162,7 @@ export class NeonColorUtils {
    *
    * @returns hex color string.
    */
-  public static rgbToHex(rgb: Array<number>): string {
-    const [r, g, b] = rgb;
+  public static rgbToHex([r, g, b]: number[]): string {
     const rHex = r.toString(16);
     const gHex = g.toString(16);
     const bHex = b.toString(16);
@@ -278,8 +276,7 @@ export class NeonColorUtils {
     return v1 <= 0.04045 ? v1 / 12.92 : Math.pow((v1 + 0.055) / 1.055, 2.4);
   }
 
-  private static labToHcl(lab: Array<number>) {
-    const [l, a, b] = lab;
+  private static labToHcl([l, a, b]: number[]) {
     const c = Math.sqrt(a * a + b * b);
     const h = (Math.atan2(b, a) * NeonColorUtils.radiansToDegrees + 360) % 360;
     return [Math.round(h), c, l];
@@ -289,15 +286,14 @@ export class NeonColorUtils {
     return channel <= 0.03928 ? channel / 12.92 : Math.pow((channel + 0.055) / 1.055, 2.4);
   }
 
-  private static relativeLuminance(rgb: Array<number>) {
-    const [r, g, b] = rgb;
+  private static relativeLuminance([r, g, b]: number[]) {
     const r1 = NeonColorUtils.luminanceByChannel(r / 255);
     const g1 = NeonColorUtils.luminanceByChannel(g / 255);
     const b1 = NeonColorUtils.luminanceByChannel(b / 255);
     return 0.2126 * r1 + 0.7152 * g1 + 0.0722 * b1;
   }
 
-  private static contrastRatio(backgroundColor: Array<number>, textColor: Array<number>) {
+  private static contrastRatio(backgroundColor: number[], textColor: number[]) {
     const lum1 = NeonColorUtils.relativeLuminance(backgroundColor);
     const lum2 = NeonColorUtils.relativeLuminance(textColor);
 
@@ -317,7 +313,7 @@ export class NeonColorUtils {
     return r <= 0.00304 ? 255 * 12.92 * r : 255 * (1.055 * Math.pow(r, 1 / 2.4) - 0.055);
   }
 
-  private static labToRgb(l: number, a: number, b: number): Array<number> {
+  private static labToRgb(l: number, a: number, b: number): number[] {
     const y0 = (l + 16) / 116;
     const x0 = y0 + a / 500;
     const z0 = y0 - b / 200;
@@ -343,12 +339,12 @@ export class NeonColorUtils {
     return [l, Math.cos(hue) * c, Math.sin(hue) * c];
   }
 
-  private static hclToRgb(h: number, c: number, l: number): Array<number> {
+  private static hclToRgb(h: number, c: number, l: number): number[] {
     const [l_, a, b] = NeonColorUtils.hclToLab(h, c, l);
     return NeonColorUtils.labToRgb(l_, a, b);
   }
 
-  private static lightReferenceColor(backgroundRgb: Array<number>, textRgb: Array<number>) {
+  private static lightReferenceColor(backgroundRgb: number[], textRgb: number[]) {
     let referenceRgb = backgroundRgb;
     const [hue, chroma, l] = NeonColorUtils.rgbToHcl(referenceRgb);
     let luminance = l;
@@ -361,7 +357,7 @@ export class NeonColorUtils {
     return [hue, chroma, luminance];
   }
 
-  private static darkReferenceColor(backgroundRgb: Array<number>, textRgb: Array<number>) {
+  private static darkReferenceColor(backgroundRgb: number[], textRgb: number[]) {
     let referenceRgb = backgroundRgb;
     const [hue, chroma, l] = NeonColorUtils.rgbToHcl(referenceRgb);
     let luminance = l;

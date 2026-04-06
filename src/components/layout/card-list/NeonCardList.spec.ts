@@ -1,7 +1,7 @@
 import { fireEvent, render } from '@testing-library/vue';
 import NeonCardList from './NeonCardList.vue';
 import { type CardListModel, CardListModelFixture } from '@/fixtures/CardListModelFixture';
-import { router } from '../../../../test/unit/test-router';
+import { router } from '@/../test/unit/test-router';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { PaginationFixture, PaginationFixtureNoUrl } from '@/fixtures/PaginationFixture';
 import { LoadOnDemandWithLabelsFixture } from '@/fixtures/LoadOnDemandFixture';
@@ -9,9 +9,9 @@ import type { NeonCardListModel } from '@/model/layout/card-list/NeonCardListMod
 import { NeonCardListStyle } from '@/model/layout/card-list/NeonCardListStyle';
 
 describe('NeonCardList', () => {
-  let modelWithLinks: Array<NeonCardListModel<CardListModel>>;
-  let modelNoLinks: Array<NeonCardListModel<CardListModel>>;
-  let modelSelectable: Array<NeonCardListModel<CardListModel>>;
+  let modelWithLinks: NeonCardListModel<CardListModel>[];
+  let modelNoLinks: NeonCardListModel<CardListModel>[];
+  let modelSelectable: NeonCardListModel<CardListModel>[];
 
   beforeEach(() => {
     modelWithLinks = CardListModelFixture(5, 'http://getskeleton.com', 0);
@@ -265,7 +265,7 @@ describe('NeonCardList', () => {
       global: { plugins: [router] },
     });
     // when
-    await fireEvent.click(container.querySelector('.neon-card-list__show-more') as HTMLButtonElement);
+    await fireEvent.click(container.querySelector('.neon-card-list__show-more')!);
     // then
     expect(emitted()['show-more'].length).toEqual(1);
   });

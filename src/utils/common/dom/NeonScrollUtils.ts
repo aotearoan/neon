@@ -8,7 +8,7 @@ export class NeonScrollUtils {
    * @param element Element to scroll into view.
    */
   public static scrollIntoView(element: HTMLElement) {
-    const parent = element.parentElement as HTMLElement;
+    const parent = element.parentElement!;
     if (element.offsetTop - parent.scrollTop > element.offsetHeight * 4) {
       parent.scrollTop = element.offsetTop - element.offsetHeight * 4;
     }

@@ -14,13 +14,14 @@
     "src/app/**/*"
   ],
   "compilerOptions": {
+    "rootDir": ".",
+    "ignoreDeprecations": "6.0",
     "target": "es2020",
     "module": "es2020",
     "lib": [
       "dom",
       "es2020"
     ],
-    "baseUrl": ".",
     "paths": {
       "@/*": [
         "./src/*"
@@ -34,8 +35,12 @@
     "jsx": "react-jsx",
     "importHelpers": true,
     "isolatedModules": true,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
+    // workaround for https://github.com/vuejs/tsconfig/issues/6
+    "preserveValueImports": false,
+    "importsNotUsedAsValues": "remove",
     "verbatimModuleSyntax": true,
+    // end workaround
     "experimentalDecorators": true,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,

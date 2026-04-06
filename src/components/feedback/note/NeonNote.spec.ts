@@ -77,7 +77,7 @@ describe('NeonNote', () => {
   it('clicking close emits close event', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ closable: true, color: NeonFunctionalColor.Error });
-    await fireEvent.click(container.querySelector('.neon-note__close') as HTMLButtonElement);
+    await fireEvent.click(container.querySelector('.neon-note__close')!);
     // when / then
     expect(emitted()['close-note']).toBeDefined();
   });
@@ -85,7 +85,7 @@ describe('NeonNote', () => {
   it('space keydown on close emits close event', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ closable: true, color: NeonFunctionalColor.Error });
-    await fireEvent.keyDown(container.querySelector('.neon-note__close') as HTMLButtonElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-note__close')!, {
       key: 'Space',
       code: 'Space',
     });
@@ -96,7 +96,7 @@ describe('NeonNote', () => {
   it('enter keydown on close emits close event', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ closable: true, color: NeonFunctionalColor.Error });
-    await fireEvent.keyDown(container.querySelector('.neon-note__close') as HTMLButtonElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-note__close')!, {
       key: 'Enter',
       code: 'Enter',
     });

@@ -1,3 +1,4 @@
+import { jest } from '@jest/globals';
 import { RegisterIcons } from '@/utils/common/icons/RegisterIcons';
 
 console.error = () => {};

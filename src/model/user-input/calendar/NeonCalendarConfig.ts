@@ -24,12 +24,12 @@ export interface NeonCalendarConfig {
    * Short names for the days of the week from Mon-Sun. These values are in the provided locale, if no locale is
    * provided the browser default is used.
    */
-  dowNames: Array<string>;
+  dowNames: string[];
   /**
    * Long names for the days of the week from Monday-Sunday. These values are in the provided locale, if no locale is
    * provided the browser default is used.
    */
-  dowLongNames: Array<string>;
+  dowLongNames: string[];
   /**
    * A two-dimensional array of calendar dates for the currently selected month. These are offset to match the days of
    * the week with Monday representing the first column. Nulls are placed in any empty positions.
@@ -45,17 +45,17 @@ export interface NeonCalendarConfig {
    * ]
    * </pre>
    * */
-  dates: Array<Array<number | null>>;
+  dates: (number | null)[][];
   /** The date of the last day of the currently selected month. */
   lastDayOfMonth: number;
   /**
    * Short names for the months. These values are in the provided locale, if no locale is provided the browser default
    * is used.
    */
-  months: Array<string>;
+  months: string[];
   /**
    * Long names for the months. These values are in the provided locale, if no locale is provided the browser default
    * is used.
    */
-  monthLongNames: Array<string>;
+  monthLongNames: string[];
 }

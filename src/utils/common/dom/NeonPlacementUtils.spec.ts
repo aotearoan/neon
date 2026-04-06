@@ -3,7 +3,6 @@ import { NeonPlacementUtils } from './NeonPlacementUtils';
 describe('NeonPlacementUtils', () => {
   it('calculatesBounds without placementContainer', () => {
     // given
-    // eslint-disable-next-line no-global-assign
     document = {
       // eslint-disable-next-line @typescript-eslint/ban-ts-comment
       // @ts-ignore

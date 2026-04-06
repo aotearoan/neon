@@ -7,16 +7,21 @@
   "compilerOptions": {
     "target": "es2020",
     "module": "es2020",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
+    // workaround for https://github.com/vuejs/tsconfig/issues/6
+    "preserveValueImports": false,
+    "importsNotUsedAsValues": "remove",
+    "verbatimModuleSyntax": true,
+    // end workaround
     "lib": [
       "dom",
       "es2020"
     ],
     "composite": true,
+    "noEmit": false,
     "types": [
       "node",
       "vite/client"
-    ],
-    "baseUrl": "."
+    ]
   }
 }

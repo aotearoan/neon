@@ -95,14 +95,14 @@ describe('NeonLink', () => {
   it('emits click event', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ href: 'http://getskeleton.com' });
-    await fireEvent.click(container.querySelector('.neon-link') as HTMLAnchorElement);
+    await fireEvent.click(container.querySelector('.neon-link')!);
     expect(emitted().click).toEqual([[]]);
   });
 
   it('emits click event on enter keydown', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ href: '/test' });
-    await fireEvent.keyDown(container.querySelector('.neon-link') as HTMLAnchorElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-link')!, {
       key: 'Enter',
       code: 'Enter',
     });
@@ -113,7 +113,7 @@ describe('NeonLink', () => {
     const { container, rerender } = harness;
     const href = 'http://getskeleton.com';
     await rerender({ href });
-    await fireEvent.keyDown(container.querySelector('.neon-link') as HTMLAnchorElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-link')!, {
       key: 'Space',
       code: 'Space',
     });
@@ -125,7 +125,7 @@ describe('NeonLink', () => {
     const { container, rerender } = harness;
     const href = '/test';
     await rerender({ href });
-    await fireEvent.keyDown(container.querySelector('.neon-link') as HTMLAnchorElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-link')!, {
       key: 'Space',
       code: 'Space',
     });

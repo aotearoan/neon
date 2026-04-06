@@ -4,6 +4,7 @@ import { NeonAlertLevel } from '@/model/feedback/alert/NeonAlertLevel';
 import { NeonAlertPlacement } from '@/model/feedback/alert/NeonAlertPlacement';
 import { NeonAlertService } from '@/utils/feedback/alert/NeonAlertService';
 import { nextTick } from 'vue';
+import { router } from 'test/unit/test-router.ts';
 
 describe('NeonAlertContainer', () => {
   it('removes alert on close info', async () => {
@@ -11,6 +12,7 @@ describe('NeonAlertContainer', () => {
     const msg = { id: 42, level: NeonAlertLevel.Info, title: 'test', dismissible: true, showIcon: true };
     const { emitted, getByText } = render(NeonAlertContainer, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
+      global: { plugins: [router] },
     });
     // when
     await fireEvent.click(getByText(msg.title));
@@ -23,6 +25,7 @@ describe('NeonAlertContainer', () => {
     const msg = { id: 42, level: NeonAlertLevel.Success, title: 'test', dismissible: true, showIcon: true };
     const { emitted, getByText } = render(NeonAlertContainer, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
+      global: { plugins: [router] },
     });
     // when
     await fireEvent.click(getByText(msg.title));
@@ -35,6 +38,7 @@ describe('NeonAlertContainer', () => {
     const msg = { id: 42, level: NeonAlertLevel.Warn, title: 'test', dismissible: true, showIcon: true };
     const { emitted, getByText } = render(NeonAlertContainer, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
+      global: { plugins: [router] },
     });
     // when
     await fireEvent.click(getByText(msg.title));
@@ -47,6 +51,7 @@ describe('NeonAlertContainer', () => {
     const msg = { id: 42, level: NeonAlertLevel.Error, title: 'test', dismissible: true, showIcon: true };
     const { emitted, getByText } = render(NeonAlertContainer, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
+      global: { plugins: [router] },
     });
     // when
     await fireEvent.click(getByText(msg.title));
@@ -64,6 +69,7 @@ describe('NeonAlertContainer', () => {
     };
     const { container } = render(NeonAlertContainer, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
+      global: { plugins: [router] },
     });
     // when / then
     expect(container.querySelector('.neon-alert__message--with-icon')).toBeNull();
@@ -81,6 +87,7 @@ describe('NeonAlertContainer', () => {
     };
     const { container } = render(NeonAlertContainer, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
+      global: { plugins: [router] },
     });
     // when / then
     expect(container.querySelector('.neon-alert__message--with-icon')).toBeDefined();
@@ -96,6 +103,7 @@ describe('NeonAlertContainer', () => {
 
     const { html } = render(NeonAlertContainer, {
       props: { modelValue: [], placement: NeonAlertPlacement.TopLeft },
+      global: { plugins: [router] },
     });
     // then
     expect(html()).toMatchSnapshot();

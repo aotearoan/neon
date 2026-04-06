@@ -26,7 +26,7 @@ export class NeonDebounceUtils {
    */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   public static debounce(fn: (...args: any[]) => void, timeout = NeonDebounceUtils.debounceTimeout) {
-    let timer: number;
+    let timer: NodeJS.Timeout;
 
     if (timeout > 0) {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -34,7 +34,9 @@ export class NeonDebounceUtils {
         if (timer) {
           clearTimeout(timer);
         }
-        timer = window.setTimeout(() => fn(...args), timeout);
+        timer = setTimeout(() => {
+          fn(...args);
+        }, timeout);
       };
     }
 

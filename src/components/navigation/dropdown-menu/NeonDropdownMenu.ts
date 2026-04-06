@@ -26,7 +26,7 @@ export default defineComponent({
     /**
      * A list of menu items to render in the dropdown menu.
      */
-    model: { type: Array as () => Array<NeonDropdownMenuItem>, required: true },
+    model: { type: Array as () => NeonDropdownMenuItem[], required: true },
     /**
      * The size of the dropdown - Small, Medium or Large.
      */
@@ -59,7 +59,7 @@ export default defineComponent({
     const attrs = useAttrs();
     const dropdown = ref<InstanceType<typeof NeonDropdown> | null>(null);
     const dropdownPlacement = ref<NeonDropdownPlacement | null>(null);
-    const items = ref<Array<HTMLLIElement>>([]);
+    const items = ref<HTMLLIElement[]>([]);
     const open = ref(false);
     const highlightedKey = ref<string | null>(null);
     const highlightedIndex = ref(-1);
@@ -145,7 +145,7 @@ export default defineComponent({
       if (!item.disabled) {
         if (item.href) {
           const anchor = items.value[highlightedIndex.value]?.firstElementChild as HTMLAnchorElement;
-          anchor && anchor.click();
+          anchor.click();
         } else {
           emit('click', item);
         }

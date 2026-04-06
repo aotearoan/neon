@@ -109,7 +109,7 @@ describe('NeonFilterList', () => {
         plugins: [router],
       },
     });
-    const el = container.querySelector('.neon-filter-list__show-toggle') as HTMLInputElement;
+    const el = container.querySelector('.neon-filter-list__show-toggle')!;
     await fireEvent.click(el);
     expect(container.querySelectorAll('.neon-filter-list__item').length).toEqual(longItemList.length);
   });
@@ -236,7 +236,7 @@ describe('NeonFilterList', () => {
         plugins: [router],
       },
     });
-    const el = container.querySelector('.neon-filter-list__show-toggle') as HTMLElement;
+    const el = container.querySelector('.neon-filter-list__show-toggle')!;
     await fireEvent.click(el);
     expect(container.querySelector('.neon-filter-list__show-toggle')?.textContent).toEqual(showLessLabel);
   });
@@ -244,7 +244,7 @@ describe('NeonFilterList', () => {
   it('emits input on click multiple', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ items, modelValue: [items[1].key] });
-    const el = container.querySelector('.neon-filter-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-filter-list__item:first-child')!;
     await fireEvent.click(el);
     expect(emitted()['update:modelValue'][0]).toEqual([[items[1].key, items[0].key]]);
   });
@@ -252,7 +252,7 @@ describe('NeonFilterList', () => {
   it('emits input on keydown enter', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ items, modelValue: [items[1].key] });
-    const el = container.querySelector('.neon-filter-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-filter-list__item:first-child')!;
     await fireEvent.keyDown(el, { key: 'Enter', code: 'Enter' });
     expect(emitted()['update:modelValue'][0]).toEqual([[items[1].key, items[0].key]]);
   });
@@ -260,7 +260,7 @@ describe('NeonFilterList', () => {
   it('emits input on keydown space', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ items, modelValue: [items[1].key] });
-    const el = container.querySelector('.neon-filter-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-filter-list__item:first-child')!;
     await fireEvent.keyDown(el, { key: 'Space', code: 'Space' });
     expect(emitted()['update:modelValue'][0]).toEqual([[items[1].key, items[0].key]]);
   });
@@ -268,7 +268,7 @@ describe('NeonFilterList', () => {
   it('emits input on click multiple deselect', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ items, modelValue: [items[0].key] });
-    const el = container.querySelector('.neon-filter-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-filter-list__item:first-child')!;
     await fireEvent.click(el);
     expect(emitted()['update:modelValue'][0]).toEqual([[]]);
   });
@@ -276,7 +276,7 @@ describe('NeonFilterList', () => {
   it('emits input on click single', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ items, multiple: false, modelValue: items[1].key });
-    const el = container.querySelector('.neon-filter-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-filter-list__item:first-child')!;
     await fireEvent.click(el);
     expect(emitted()['update:modelValue'][0]).toEqual([items[0].key]);
   });
@@ -284,7 +284,7 @@ describe('NeonFilterList', () => {
   it('emits input on click single unselect', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ items, multiple: false, modelValue: items[0].key });
-    const el = container.querySelector('.neon-filter-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-filter-list__item:first-child')!;
     await fireEvent.click(el);
     expect(emitted()['update:modelValue'][0]).toEqual(['']);
   });
@@ -292,7 +292,7 @@ describe('NeonFilterList', () => {
   it('does not emit input on click when disabled', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ items, modelValue: [items[1].key] });
-    const el = container.querySelector('.neon-filter-list__item:last-child') as HTMLElement;
+    const el = container.querySelector('.neon-filter-list__item:last-child')!;
     await fireEvent.click(el);
     expect(emitted()['update:modelValue']).toBeUndefined();
   });

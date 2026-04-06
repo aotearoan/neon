@@ -69,7 +69,7 @@ describe('NeonList', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: [...value] });
     // when
-    const el = container.querySelector('.neon-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-list__item:first-child')!;
     await fireEvent.click(el);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([[value[1]]]);
@@ -81,7 +81,7 @@ describe('NeonList', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: [...value] });
     // when
-    const el = container.querySelector('.neon-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-list__item:first-child')!;
     await fireEvent.keyDown(el, { key: 'Enter', code: 'Enter' });
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([[value[1]]]);
@@ -93,7 +93,7 @@ describe('NeonList', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: [...value] });
     // when
-    const el = container.querySelector('.neon-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-list__item:first-child')!;
     await fireEvent.keyDown(el, { key: 'Space', code: 'Space' });
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([[value[1]]]);
@@ -105,7 +105,7 @@ describe('NeonList', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: [...value], disabled: true });
     // when
-    const el = container.querySelector('.neon-list__item:first-child') as HTMLElement;
+    const el = container.querySelector('.neon-list__item:first-child')!;
     await fireEvent.click(el);
     // then
     expect(emitted()['update:modelValue']).toBeUndefined();

@@ -32,7 +32,7 @@ export default defineComponent({
      * In the case of multiple selection (multiple=true) pass an Array of selected NeonSearchOptions or an empty array
      * if nothing is selected.
      */
-    modelValue: { type: [Object as () => NeonSearchOption, Array as () => Array<NeonSearchOption>] },
+    modelValue: { type: [Object as () => NeonSearchOption, Array as () => NeonSearchOption[]], default: null },
     /**
      * Placeholder to display in search input when there is no search string entered.
      */
@@ -40,7 +40,7 @@ export default defineComponent({
     /**
      * The list of search results.
      */
-    options: { type: Array as () => Array<NeonSearchOption>, required: true },
+    options: { type: Array as () => NeonSearchOption[], required: true },
     /**
      * Allow multi-select.
      */
@@ -110,7 +110,7 @@ export default defineComponent({
 
     watch(
       () => props.modelValue,
-      (modelValue) => {
+      (modelValue: NeonSearchOption | NeonSearchOption[] | null) => {
         if (!props.multiple) {
           filter.value = (modelValue as NeonSearchOption | null)?.label || '';
         }
@@ -240,8 +240,9 @@ export default defineComponent({
 
     const showOptions = () => (open.value = true);
 
-    const removeSelected = (removed: NeonSearchOption) =>
+    const removeSelected = (removed: NeonSearchOption) => {
       emitInputEvent((props.modelValue as NeonSearchOption[]).filter((v) => v.key !== removed.key));
+    };
 
     const computedOptions = computed(() => {
       return props.multiple ? props.options : props.options.filter((opt) => opt.label !== filter.value);

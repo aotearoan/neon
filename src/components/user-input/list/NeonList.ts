@@ -17,7 +17,7 @@ export default defineComponent({
     /**
      * The list items.
      */
-    modelValue: { type: Array as () => Array<NeonListItem>, required: true },
+    modelValue: { type: Array as () => NeonListItem[], required: true },
     /**
      * The file component size
      */

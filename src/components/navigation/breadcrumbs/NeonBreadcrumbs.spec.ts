@@ -1,6 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonBreadcrumbs from './NeonBreadcrumbs.vue';
-import { router } from '../../../../test/unit/test-router';
+import { router } from '@/../test/unit/test-router';
 import { breadcrumbsFixture, breadcrumbsTextOnlyFixture } from '@/fixtures/navigation/breadcrumbs/BreadcrumbsFixture';
 import { NeonBreadcrumbResponsiveStyle } from '@/model/navigation/breadcrumbs/NeonBreadcrumbResponsiveStyle';
 

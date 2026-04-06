@@ -152,6 +152,22 @@ describe('NeonListLayout', () => {
     expect(container.querySelector('.neon-card-list--list')).toBeDefined();
   });
 
+  it('renders active when activeIndex provided', () => {
+    // given
+    const loadOnDemand = LoadOnDemandWithLabelsFixture(1000);
+    const { container } = render(NeonListLayout, {
+      props: {
+        activeIndex: 1,
+        title: 'test',
+        items,
+        loadOnDemand,
+      },
+      global: { plugins: [router] },
+    });
+    // when / then
+    expect(container.querySelector('.neon-draggable-card--active')).toBeDefined();
+  });
+
   it('renders grid card list style', () => {
     // given
     const loadOnDemand = LoadOnDemandWithLabelsFixture(1000);
@@ -190,6 +206,7 @@ describe('NeonListLayout', () => {
     // given
     const { container, emitted } = render(NeonListLayout, {
       props: {
+        title,
         items,
         loadOnDemand: { total: items.length + 1 },
       },
@@ -197,7 +214,7 @@ describe('NeonListLayout', () => {
       global: { plugins: [router] },
     });
     // when
-    await fireEvent.click(container.querySelector('.neon-card-list__show-more') as HTMLButtonElement);
+    await fireEvent.click(container.querySelector('.neon-card-list__show-more')!);
     // then
     expect(emitted()['show-more'].length).toEqual(1);
   });

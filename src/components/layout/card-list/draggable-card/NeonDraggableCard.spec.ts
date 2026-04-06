@@ -26,31 +26,31 @@ describe('NeonDraggableCard', () => {
 
   it('emits on-drag start', async () => {
     const { container, emitted } = factory();
-    await fireEvent.dragStart(container.querySelector<HTMLDivElement>('.neon-draggable-card') as HTMLDivElement);
+    await fireEvent.dragStart(container.querySelector<HTMLDivElement>('.neon-draggable-card')!);
     expect(emitted()['on-drag']).toEqual([[0]]);
   });
 
   it('emits on-drag end', async () => {
     const { container, emitted } = factory();
-    await fireEvent.dragEnd(container.querySelector<HTMLDivElement>('.neon-draggable-card') as HTMLDivElement);
+    await fireEvent.dragEnd(container.querySelector<HTMLDivElement>('.neon-draggable-card')!);
     expect(emitted()['on-drag']).toEqual([[undefined]]);
   });
 
   it('emits drop event', async () => {
     const { container, emitted } = factory(2, 5);
-    await fireEvent.drop(container.querySelector<HTMLDivElement>('.neon-draggable-card') as HTMLDivElement);
+    await fireEvent.drop(container.querySelector<HTMLDivElement>('.neon-draggable-card')!);
     expect(emitted().drop).toEqual([[5, 2]]);
   });
 
   it('sets active state', async () => {
     const { container } = factory(2, 5);
-    await fireEvent.dragOver(container.querySelector<HTMLDivElement>('.neon-draggable-card') as HTMLDivElement);
+    await fireEvent.dragOver(container.querySelector<HTMLDivElement>('.neon-draggable-card')!);
     expect(container.querySelector('.neon-draggable-card--active')).toBeDefined();
   });
 
   it('removes active state', async () => {
     const { container } = factory(2, 5);
-    const cardElement = container.querySelector<HTMLDivElement>('.neon-draggable-card') as HTMLDivElement;
+    const cardElement = container.querySelector<HTMLDivElement>('.neon-draggable-card')!;
     await fireEvent.dragOver(cardElement);
     await fireEvent.dragLeave(cardElement);
     expect(container.querySelector('.neon-draggable-card--active')).toBeNull();

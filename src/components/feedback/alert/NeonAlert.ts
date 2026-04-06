@@ -39,13 +39,13 @@ export default defineComponent({
   },
   setup(props) {
     // alerts
-    const topLeft = ref<Array<NeonAlertModel>>([]);
-    const topRight = ref<Array<NeonAlertModel>>([]);
-    const bottomLeft = ref<Array<NeonAlertModel>>([]);
-    const bottomRight = ref<Array<NeonAlertModel>>([]);
+    const topLeft = ref<NeonAlertModel[]>([]);
+    const topRight = ref<NeonAlertModel[]>([]);
+    const bottomLeft = ref<NeonAlertModel[]>([]);
+    const bottomRight = ref<NeonAlertModel[]>([]);
     // toasts
-    const top = ref<Array<NeonToastModel>>([]);
-    const bottom = ref<Array<NeonToastModel>>([]);
+    const top = ref<NeonToastModel[]>([]);
+    const bottom = ref<NeonToastModel[]>([]);
 
     // dialogs
     const dialog = ref<NeonDialogMessage>({
@@ -100,7 +100,9 @@ export default defineComponent({
 
       const duration = alert.duration === undefined ? props.duration : alert.duration;
       if (duration > 0 && !alert.primaryAction) {
-        setTimeout(() => removeAlert(message), duration);
+        setTimeout(() => {
+          removeAlert(message);
+        }, duration);
       }
     };
 
@@ -136,7 +138,9 @@ export default defineComponent({
 
       const duration = toast.duration === undefined ? props.duration : toast.duration;
       if (duration > 0) {
-        setTimeout(() => removeToast(message), duration);
+        setTimeout(() => {
+          removeToast(message);
+        }, duration);
       }
     };
 

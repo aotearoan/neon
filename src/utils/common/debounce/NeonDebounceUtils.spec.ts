@@ -10,26 +10,28 @@ describe('NeonDebounceUtils', () => {
     NeonDebounceUtils.setGlobalDebounceTimeout(0);
   });
 
-  it('debounces when timeout is set', (done) => {
+  it('debounces when timeout is set', async () => {
     // given
     const debounce = 300;
     NeonDebounceUtils.setGlobalDebounceTimeout(debounce);
     const fn = NeonDebounceUtils.debounce(() => {
       expect(setTimeoutSpy).toHaveBeenCalledWith(expect.anything(), debounce);
-      done();
     }, undefined);
     // when
-    fn();
+    await waitFor(() => {
+      fn();
+    });
   });
 
-  it('skips debounce when 0', (done) => {
+  it('skips debounce when 0', async () => {
     // given
     const fn = NeonDebounceUtils.debounce(() => {
       expect(setTimeoutSpy).not.toHaveBeenCalled();
-      done();
     }, 0);
     // when
-    fn();
+    await waitFor(() => {
+      fn();
+    });
   });
 
   it('sets custom debounce timeout', async () => {

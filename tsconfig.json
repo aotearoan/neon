@@ -22,7 +22,6 @@
       "dom",
       "es2020"
     ],
-    "baseUrl": ".",
     "paths": {
       "@/*": [
         "./src/*"
@@ -37,7 +36,12 @@
     "jsx": "react-jsx",
     "isolatedModules": true,
     "importHelpers": true,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
+    // workaround for https://github.com/vuejs/tsconfig/issues/6
+    "preserveValueImports": false,
+    "importsNotUsedAsValues": "remove",
+    "verbatimModuleSyntax": true,
+    // end workaround
     "experimentalDecorators": true,
     "esModuleInterop": true,
     "composite": true,
