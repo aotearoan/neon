@@ -2,6 +2,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import { flushPromises } from '@vue/test-utils';
 import { router } from '@/../test/unit/test-router';
 import NeonSearchFilter from './NeonSearchFilter.vue';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonSearchFilter', () => {
   const searchCount = 123;

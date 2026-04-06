@@ -1,5 +1,6 @@
 import NeonLabelledContent from './NeonLabelledContent.vue';
 import { render, type RenderResult } from '@testing-library/vue';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonLabelledContent', () => {
   let harness: RenderResult;

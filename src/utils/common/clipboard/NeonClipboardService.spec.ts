@@ -1,19 +1,16 @@
 import { NeonClipboardSupport } from './NeonClipboardService';
+import { describe, expect, it, vi } from 'vitest';
 
 describe('NeonClipboardService', () => {
-  it('copies to clipboard', (done) => {
+  it('copies to clipboard', async () => {
     Object.defineProperty(navigator, 'clipboard', {
-      value: { writeText: jest.fn() },
+      value: { writeText: vi.fn() },
       writable: true,
     });
 
     const toCopy = 'xdd';
     const clippy = new NeonClipboardSupport();
-
-    setTimeout(async () => {
-      await clippy.copyTo(toCopy);
-      expect(navigator.clipboard.writeText).toHaveBeenCalledWith(toCopy);
-      done();
-    });
+    await clippy.copyTo(toCopy);
+    expect(navigator.clipboard.writeText).toHaveBeenCalledWith(toCopy);
   });
 });

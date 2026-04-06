@@ -1,4 +1,5 @@
 import { NeonHttpUtils } from './NeonHttpUtils';
+import { describe, expect, it } from 'vitest';
 
 enum TestStatus {
   PENDING = 'PENDING',

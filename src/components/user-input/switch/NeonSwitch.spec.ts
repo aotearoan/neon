@@ -4,6 +4,7 @@ import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonSwitchStyle } from '@/model/user-input/switch/NeonSwitchStyle';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import NeonSwitch from './NeonSwitch.vue';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonSwitch', () => {
   const modelValue = true;
@@ -85,7 +86,7 @@ describe('NeonSwitch', () => {
     // given
     const { container, html } = harness;
     // when / then
-    const checkbox = container.querySelector('.neon-switch__input')!;
+    const checkbox = container.querySelector<HTMLInputElement>('.neon-switch__input')!;
     expect(checkbox.checked).toEqual(true);
     const result = html();
     expect(result).toMatch('neon-switch--checked');

@@ -2,6 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonExpansionIndicator from './NeonExpansionIndicator.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonExpansionIndicator', () => {
   const props = {};

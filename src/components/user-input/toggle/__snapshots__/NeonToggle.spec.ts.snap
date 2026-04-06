@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NeonToggle renders radio buttons with label override 1`] = `
-<div class="neon-toggle--radio-buttons neon-toggle--primary neon-toggle--vertical neon-toggle--m neon-toggle" role="radiogroup"><label aria-checked="true" class="neon-toggle__label--checked neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input checked="" name="xd" tabindex="-1" class="neon-toggle__input" type="radio" value="option-1">
+exports[`NeonToggle > renders radio buttons with label override 1`] = `
+"<div class="neon-toggle--radio-buttons neon-toggle--primary neon-toggle--vertical neon-toggle--m neon-toggle" role="radiogroup"><label aria-checked="true" class="neon-toggle__label--checked neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input checked="" name="xd" tabindex="-1" class="neon-toggle__input" type="radio" value="option-1">
     <div class="neon-toggle__radio-button">
       <div class="neon-toggle__radio-button-indicator"></div>
     </div>
@@ -35,5 +35,5 @@ exports[`NeonToggle renders radio buttons with label override 1`] = `
   @binding {NeonToggleModel} option - the option for which to render additional content.
   @binding {number} index - the index of the option in the list. -->
   <!--v-if-->
-</div>
+</div>"
 `;

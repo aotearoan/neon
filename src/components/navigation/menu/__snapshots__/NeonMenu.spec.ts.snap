@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NeonMenu renders menu 1`] = `
-<nav class="neon-menu__wrapper">
+exports[`NeonMenu > renders menu 1`] = `
+"<nav class="neon-menu__wrapper">
   <ul class="neon-menu--brand neon-menu--l neon-menu no-style" role="menubar">
     <li class="neon-menu__item" role="menuitem"><a href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0">
         <!-- @slot the content of the link -->
@@ -90,5 +90,5 @@ exports[`NeonMenu renders menu 1`] = `
       <ul class="no-style neon-dropdown-menu__items" role="menu"></ul>
     </div>
   </div>
-</nav>
+</nav>"
 `;

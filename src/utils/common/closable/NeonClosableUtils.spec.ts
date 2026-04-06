@@ -1,9 +1,10 @@
 import { NeonClosableUtils } from './NeonClosableUtils';
+import { describe, expect, it, vi } from 'vitest';
 
 describe('NeonClosableUtils', () => {
   it('open adds document body class', () => {
     // given
-    const close = jest.fn();
+    const close = vi.fn();
     const closableUtils = new NeonClosableUtils(document.documentElement, close);
     // when
     closableUtils.open();
@@ -13,7 +14,7 @@ describe('NeonClosableUtils', () => {
 
   it('close removes document body class', () => {
     // given
-    const close = jest.fn();
+    const close = vi.fn();
     const closableUtils = new NeonClosableUtils(document.documentElement, close);
     // when
     closableUtils.open();
@@ -26,7 +27,7 @@ describe('NeonClosableUtils', () => {
     // given
     const closableUtils = new NeonClosableUtils(document.documentElement, close);
     const closeFn = closableUtils.close;
-    closableUtils.close = jest.fn();
+    closableUtils.close = vi.fn();
     // when
     // eslint-disable-next-line @typescript-eslint/ban-ts-comment
     // @ts-ignore
@@ -40,7 +41,7 @@ describe('NeonClosableUtils', () => {
     // given
     const closableUtils = new NeonClosableUtils(document.documentElement, close);
     const closeFn = closableUtils.close;
-    closableUtils.close = jest.fn();
+    closableUtils.close = vi.fn();
     // when
     // eslint-disable-next-line @typescript-eslint/ban-ts-comment
     // @ts-ignore
@@ -54,9 +55,9 @@ describe('NeonClosableUtils', () => {
     // given
     const addListenerFn = document.addEventListener;
     const removeListenerFn = document.removeEventListener;
-    document.addEventListener = jest.fn();
-    document.removeEventListener = jest.fn();
-    const closableUtils = new NeonClosableUtils(document.documentElement, jest.fn());
+    document.addEventListener = vi.fn();
+    document.removeEventListener = vi.fn();
+    const closableUtils = new NeonClosableUtils(document.documentElement, vi.fn());
     // when
     expect(document.addEventListener).toHaveBeenCalledTimes(3);
     closableUtils.destroy();

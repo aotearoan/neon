@@ -2,6 +2,8 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonImageCarousel from './NeonImageCarousel.vue';
 import { router } from '@/../test/unit/test-router';
+import type { MockInstance } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonImageCarousel', () => {
   const images = [
@@ -18,11 +20,11 @@ describe('NeonImageCarousel', () => {
   ];
 
   let harness: RenderResult;
-  let scrollToMock: jest.Mock;
+  let scrollToMock: MockInstance;
 
   beforeEach(() => {
-    scrollToMock = jest.fn();
-    HTMLUListElement.prototype.scrollTo = scrollToMock;
+    scrollToMock = vi.fn();
+    HTMLUListElement.prototype.scrollTo = scrollToMock as unknown as typeof HTMLUListElement.prototype.scrollTo;
 
     harness = render(NeonImageCarousel, {
       props: { images },
@@ -45,15 +47,15 @@ describe('NeonImageCarousel', () => {
 
   it(`renders previous disabled when first element`, () => {
     const { getByTitle } = harness;
-    expect(getByTitle('Previous').disabled).toEqual(true);
-    expect(getByTitle('Next').disabled).toEqual(false);
+    expect(getByTitle<HTMLButtonElement>('Previous').disabled).toEqual(true);
+    expect(getByTitle<HTMLButtonElement>('Next').disabled).toEqual(false);
   });
 
   it(`renders next disabled when last element`, async () => {
     const { getByTitle } = harness;
     await fireEvent.click(getByTitle('Next'));
-    expect(getByTitle('Previous').disabled).toEqual(false);
-    expect(getByTitle('Next').disabled).toEqual(true);
+    expect(getByTitle<HTMLButtonElement>('Previous').disabled).toEqual(false);
+    expect(getByTitle<HTMLButtonElement>('Next').disabled).toEqual(true);
   });
 
   it(`updates image styles when next is clicked`, async () => {

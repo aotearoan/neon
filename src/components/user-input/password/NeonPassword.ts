@@ -21,7 +21,7 @@ export default defineComponent({
      */
     'icon-click',
   ],
-  setup(props, { emit }) {
+  setup(_props, { emit }) {
     const attrs = useAttrs();
 
     const show = ref(false);

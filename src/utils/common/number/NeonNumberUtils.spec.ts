@@ -1,4 +1,5 @@
 import { NeonNumberUtils } from './NeonNumberUtils';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonNumberUtils', () => {
   describe('parseNumber', () => {

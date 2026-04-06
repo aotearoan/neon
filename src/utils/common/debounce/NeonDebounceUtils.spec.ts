@@ -1,12 +1,13 @@
 import { NeonDebounceUtils } from './NeonDebounceUtils';
 import { waitFor } from '@testing-library/vue';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonDebounceUtils', () => {
-  const setTimeoutSpy = jest.spyOn(global, 'setTimeout');
-  const clearTimeoutSpy = jest.spyOn(global, 'clearTimeout');
+  const setTimeoutSpy = vi.spyOn(global, 'setTimeout');
+  const clearTimeoutSpy = vi.spyOn(global, 'clearTimeout');
 
   afterEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
     NeonDebounceUtils.setGlobalDebounceTimeout(0);
   });
 
@@ -23,15 +24,15 @@ describe('NeonDebounceUtils', () => {
     });
   });
 
-  it('skips debounce when 0', async () => {
+  it('skips debounce when 0', () => {
     // given
-    const fn = NeonDebounceUtils.debounce(() => {
-      expect(setTimeoutSpy).not.toHaveBeenCalled();
-    }, 0);
+    const callback = vi.fn();
+    const fn = NeonDebounceUtils.debounce(callback, 0);
     // when
-    await waitFor(() => {
-      fn();
-    });
+    fn();
+    // then
+    expect(callback).toHaveBeenCalledTimes(1);
+    expect(setTimeoutSpy).not.toHaveBeenCalled();
   });
 
   it('sets custom debounce timeout', async () => {
@@ -62,18 +63,21 @@ describe('NeonDebounceUtils', () => {
   });
 
   it('calls debounced function once without existing timer', () => {
-    jest.useFakeTimers();
+    vi.useFakeTimers();
+    clearTimeoutSpy.mockClear();
+    setTimeoutSpy.mockClear();
     const debounce = 300;
     NeonDebounceUtils.setGlobalDebounceTimeout(debounce);
 
-    const fn = jest.fn();
+    const fn = vi.fn();
     const debouncedFn = NeonDebounceUtils.debounce(fn, debounce);
 
     debouncedFn();
 
-    jest.advanceTimersByTime(debounce);
+    expect(clearTimeoutSpy).not.toHaveBeenCalled();
+
+    vi.advanceTimersByTime(debounce);
 
     expect(fn).toHaveBeenCalledTimes(1);
-    expect(clearTimeoutSpy).not.toHaveBeenCalled();
   });
 });

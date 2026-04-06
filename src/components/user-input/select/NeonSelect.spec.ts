@@ -7,6 +7,7 @@ import { nextTick } from 'vue';
 import { NeonDropdownPlacement } from '@/model/presentation/dropdown/NeonDropdownPlacement';
 import { NeonDropdownStyle } from '@/model/presentation/dropdown/NeonDropdownStyle';
 import { flushPromises } from '@vue/test-utils';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonSelect', () => {
   const placeholder = '';
@@ -253,7 +254,7 @@ describe('NeonSelect', () => {
       expect(container.querySelector('.neon-select--multiple')).toBeNull();
       expect(container.querySelector('.neon-select')?.getAttribute('aria-multiselectable')).toEqual('false');
       expect(container.querySelectorAll('.neon-switch--checkbox').length).toEqual(0);
-      expect(container.querySelector('.neon-select__native')!.multiple).toEqual(false);
+      expect(container.querySelector<HTMLSelectElement>('.neon-select__native')!.multiple).toEqual(false);
       expect(container.querySelectorAll('.neon-select__native option[multiple=true]').length).toEqual(0);
     });
 
@@ -264,7 +265,7 @@ describe('NeonSelect', () => {
       expect(container.querySelector('.neon-select--multiple')).toBeDefined();
       expect(container.querySelector('.neon-select')?.getAttribute('aria-multiselectable')).toEqual('true');
       expect(container.querySelectorAll('.neon-switch--checkbox').length).toEqual(options.length);
-      expect(container.querySelector('.neon-select__native')!.multiple).toEqual(true);
+      expect(container.querySelector<HTMLSelectElement>('.neon-select__native')!.multiple).toEqual(true);
       expect(container.querySelectorAll('.neon-select__native option[multiple]').length).toEqual(options.length);
     });
 

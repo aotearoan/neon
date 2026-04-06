@@ -3,6 +3,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonColor from './NeonColor.vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonColor', () => {
   const value = '#bada55';
@@ -10,7 +11,7 @@ describe('NeonColor', () => {
 
   beforeEach(() => {
     harness = render(NeonColor, {
-      props: { modelValue: value, debounce: 0 },
+      props: { modelValue: value },
     });
   });
 

@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NeonRangeSlider matches snapshot 1`] = `
-<div class="neon-range-slider" lowerbound="2000" upperbound="49000"><output class="neon-slider__output"><span class="neon-range-slider__output-range"><span>$5,000.00</span><span class="neon-range-slider__output-range-separator"> : </span><span>$10,000.00</span></span></output>
+exports[`NeonRangeSlider > matches snapshot 1`] = `
+"<div class="neon-range-slider" lowerbound="2000" upperbound="49000"><output class="neon-slider__output"><span class="neon-range-slider__output-range"><span>$5,000.00</span><span class="neon-range-slider__output-range-separator"> : </span><span>$10,000.00</span></span></output>
   <div class="neon-slider neon-slider--primary neon-range-slider__lower" style="--min: 1000; --max: 50000; --val: 5000;" aria-label="Lower bound">
     <!--v-if--><input type="range" step="100" min="1000" max="50000" aria-valuemin="1000" aria-valuemax="50000" aria-valuenow="5000" class="neon-slider__input neon-range-slider__lower" aria-label="Lower bound" value="5000">
     <div class="neon-slider__legend"><span class="neon-slider__legend-item">$1,000.00</span><span class="neon-slider__legend-item">$50,000.00</span></div><output class="neon-slider__tooltip">
@@ -14,5 +14,5 @@ exports[`NeonRangeSlider matches snapshot 1`] = `
       <div class="neon-slider__tooltip-content"><span class="neon-slider__tooltip-value">$10,000.00</span></div>
     </output>
   </div>
-</div>
+</div>"
 `;

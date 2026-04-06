@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NeonHeader renders breadcrumb 1`] = `
-<div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+exports[`NeonHeader > renders breadcrumb 1`] = `
+"<div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
   <!-- @slot stack contents -->
   <div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
     <div class="neon-swiper__container">
@@ -44,11 +44,11 @@ exports[`NeonHeader renders breadcrumb 1`] = `
     </div>
     <!--v-if-->
   </div>
-</div>
+</div>"
 `;
 
-exports[`NeonHeader renders page header 1`] = `
-<div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+exports[`NeonHeader > renders page header 1`] = `
+"<div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
   <!-- @slot stack contents -->
   <!--v-if-->
   <div class="neon-inline--gap-l neon-inline neon-header__content">
@@ -63,11 +63,11 @@ exports[`NeonHeader renders page header 1`] = `
     </div>
     <!--v-if-->
   </div>
-</div>
+</div>"
 `;
 
-exports[`NeonHeader renders page header by default 1`] = `
-<div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+exports[`NeonHeader > renders page header by default 1`] = `
+"<div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
   <!-- @slot stack contents -->
   <!--v-if-->
   <div class="neon-inline--gap-l neon-inline neon-header__content">
@@ -82,11 +82,11 @@ exports[`NeonHeader renders page header by default 1`] = `
     </div>
     <!--v-if-->
   </div>
-</div>
+</div>"
 `;
 
-exports[`NeonHeader renders section header 1`] = `
-<div class="neon-stack--gap-l neon-stack neon-header--section neon-header">
+exports[`NeonHeader > renders section header 1`] = `
+"<div class="neon-stack--gap-l neon-stack neon-header--section neon-header">
   <!-- @slot stack contents -->
   <!--v-if-->
   <div class="neon-inline--gap-l neon-inline neon-header__content">
@@ -101,11 +101,11 @@ exports[`NeonHeader renders section header 1`] = `
     </div>
     <!--v-if-->
   </div>
-</div>
+</div>"
 `;
 
-exports[`NeonHeader renders sub section header 1`] = `
-<div class="neon-stack--gap-l neon-stack neon-header--sub-section neon-header">
+exports[`NeonHeader > renders sub section header 1`] = `
+"<div class="neon-stack--gap-l neon-stack neon-header--sub-section neon-header">
   <!-- @slot stack contents -->
   <!--v-if-->
   <div class="neon-inline--gap-l neon-inline neon-header__content">
@@ -120,5 +120,5 @@ exports[`NeonHeader renders sub section header 1`] = `
     </div>
     <!--v-if-->
   </div>
-</div>
+</div>"
 `;

@@ -7,6 +7,7 @@ import { nextTick } from 'vue';
 import { NeonDropdownPlacementUtils } from '@/utils/presentation/dropdown/NeonDropdownPlacementUtils';
 import { NeonDropdownPlacement } from '@/model/presentation/dropdown/NeonDropdownPlacement';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonDropdownMenu', () => {
   const model = [
@@ -60,7 +61,7 @@ describe('NeonDropdownMenu', () => {
   ];
 
   afterEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it('renders default color', () => {
@@ -176,7 +177,7 @@ describe('NeonDropdownMenu', () => {
       writable: true,
     });
 
-    jest.spyOn(NeonDropdownPlacementUtils, 'calculatePlacement').mockReturnValue(NeonDropdownPlacement.TopLeft);
+    vi.spyOn(NeonDropdownPlacementUtils, 'calculatePlacement').mockReturnValue(NeonDropdownPlacement.TopLeft);
 
     global.dispatchEvent(new Event('resize'));
     await nextTick();
@@ -347,7 +348,7 @@ describe('NeonDropdownMenu', () => {
     // when
     const dd = container.querySelector('.neon-dropdown__button')!;
     await fireEvent.click(dd);
-    const el = container.querySelector('.neon-dropdown-menu__item:nth-child(2) .neon-link')!;
+    const el = container.querySelector<HTMLAnchorElement>('.neon-dropdown-menu__item:nth-child(2) .neon-link')!;
     el.focus();
     await fireEvent.keyDown(el, { key: 'ArrowUp', code: 'ArrowUp' });
     expect(

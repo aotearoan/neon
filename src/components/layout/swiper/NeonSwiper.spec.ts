@@ -2,6 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonSwiper from './NeonSwiper.vue';
 import { NeonOrientation } from '@/model/common/layout/NeonOrientation';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonSwiper', () => {
   let harness: RenderResult;

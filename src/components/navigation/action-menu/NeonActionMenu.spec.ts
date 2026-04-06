@@ -1,6 +1,7 @@
 import { fireEvent, render } from '@testing-library/vue';
 import NeonActionMenu from './NeonActionMenu.vue';
 import { router } from '@/../test/unit/test-router';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonActionMenu', () => {
   const global = { plugins: [router] };

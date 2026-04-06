@@ -1,5 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonFilterBar from './NeonFilterBar.vue';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonFilterBar', () => {
   it('renders filters slot contents', () => {

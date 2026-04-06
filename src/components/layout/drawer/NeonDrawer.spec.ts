@@ -2,6 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonDrawer from './NeonDrawer.vue';
 import { NeonPosition } from '@/model/common/position/NeonPosition';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonDrawer', () => {
   let harness: RenderResult;

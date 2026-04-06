@@ -3,8 +3,9 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonTabs from './NeonTabs.vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
-import { NeonTabModel } from '@/model/presentation/tabs/NeonTabModel';
+import type { NeonTabModel } from '@/model/presentation/tabs/NeonTabModel';
 import { router } from '@/../test/unit/test-router';
+import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonTabs', () => {
   const tabs: Array<NeonTabModel> = [

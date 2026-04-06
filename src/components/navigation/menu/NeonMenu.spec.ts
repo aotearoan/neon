@@ -4,6 +4,7 @@ import NeonMenu from './NeonMenu.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { router } from '@/../test/unit/test-router';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonMenu', () => {
   const menu = [
@@ -68,7 +69,7 @@ describe('NeonMenu', () => {
       },
     });
 
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it('renders menu', () => {

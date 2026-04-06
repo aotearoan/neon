@@ -1,19 +1,21 @@
+import type { MockInstance } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { NeonDialogMessage } from '@/model/feedback/dialog/NeonDialogMessage';
 import { NeonEventBus } from '@/utils/common/event/NeonEventBus';
 import { nextTick } from 'vue';
 import { NeonDialogService } from './NeonDialogService';
 
 describe('NeonDialogService', () => {
-  let eventBusSpy: jest.SpyInstance | null = null;
+  let eventBusSpy: MockInstance | null = null;
 
   beforeEach(() => {
-    jest.useFakeTimers();
-    eventBusSpy = jest.spyOn(NeonEventBus, 'emit');
+    vi.useFakeTimers();
+    eventBusSpy = vi.spyOn(NeonEventBus, 'emit');
   });
 
   afterEach(() => {
-    jest.resetAllMocks();
-    jest.useRealTimers();
+    vi.resetAllMocks();
+    vi.useRealTimers();
   });
 
   it('emits show dialog', async () => {
@@ -22,8 +24,8 @@ describe('NeonDialogService', () => {
       question: 'Dialog question',
     };
     NeonDialogService.show(dialogMessage);
-    jest.runAllTicks();
-    jest.runAllTimers();
+    vi.runAllTicks();
+    vi.runAllTimers();
     await nextTick();
 
     expect(eventBusSpy).toHaveBeenNthCalledWith(1, NeonDialogService.resolveEventKey, false);

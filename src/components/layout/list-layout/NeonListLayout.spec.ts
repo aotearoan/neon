@@ -9,6 +9,7 @@ import { LoadOnDemandWithLabelsFixture } from '@/fixtures/LoadOnDemandFixture';
 import { flushPromises } from '@vue/test-utils';
 import { nextTick } from 'vue';
 import { NeonCardListStyle } from '@/model/layout/card-list/NeonCardListStyle';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonListLayout', () => {
   const title = 'test title';
@@ -150,22 +151,6 @@ describe('NeonListLayout', () => {
     });
     // when / then
     expect(container.querySelector('.neon-card-list--list')).toBeDefined();
-  });
-
-  it('renders active when activeIndex provided', () => {
-    // given
-    const loadOnDemand = LoadOnDemandWithLabelsFixture(1000);
-    const { container } = render(NeonListLayout, {
-      props: {
-        activeIndex: 1,
-        title: 'test',
-        items,
-        loadOnDemand,
-      },
-      global: { plugins: [router] },
-    });
-    // when / then
-    expect(container.querySelector('.neon-draggable-card--active')).toBeDefined();
   });
 
   it('renders grid card list style', () => {

@@ -1,86 +1,55 @@
 import NeonSplashLoader from './NeonSplashLoader.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
-import { NeonSize } from '@/model/common/size/NeonSize';
 import { render } from '@testing-library/vue';
+import { describe, expect, it } from 'vitest';
+import { NeonSplashLoaderSize } from '@/model/feedback/splash-loader/NeonSplashLoaderSize';
 
 describe('NeonSplashLoader', () => {
-  it('renders default color', (done) => {
-    // given
+  it('renders default color', async () => {
     const { html } = render(NeonSplashLoader, { props: {} });
-    // when / then
-    setTimeout(() => {
-      expect(html()).toMatch('neon-icon--brand');
-      done();
-    });
+    await new Promise((resolve) => setTimeout(resolve));
+    expect(html()).toMatch('neon-icon--brand');
   });
 
-  it('renders color', (done) => {
-    // given
+  it('renders color', async () => {
     const { html } = render(NeonSplashLoader, { props: { color: NeonFunctionalColor.Primary } });
-    // when / then
-    setTimeout(() => {
-      expect(html()).toMatch('neon-icon--primary');
-      done();
-    });
+    await new Promise((resolve) => setTimeout(resolve));
+    expect(html()).toMatch('neon-icon--primary');
   });
 
-  it('renders default size', (done) => {
-    // given
+  it('renders default size', async () => {
     const { html } = render(NeonSplashLoader, { props: {} });
-    // when / then
-    setTimeout(() => {
-      expect(html()).toMatch('neon-splash-loader--l');
-      done();
-    });
+    await new Promise((resolve) => setTimeout(resolve));
+    expect(html()).toMatch('neon-splash-loader--l');
   });
 
-  it('renders size', (done) => {
-    // given
-    const { html } = render(NeonSplashLoader, { props: { size: NeonSize.Medium } });
-    // when / then
-    setTimeout(() => {
-      expect(html()).toMatch('neon-splash-loader--m');
-      done();
-    });
+  it('renders size', async () => {
+    const { html } = render(NeonSplashLoader, { props: { size: NeonSplashLoaderSize.Medium } });
+    await new Promise((resolve) => setTimeout(resolve));
+    expect(html()).toMatch('neon-splash-loader--m');
   });
 
-  it('renders overlay', (done) => {
-    // given
+  it('renders overlay', async () => {
     const { html } = render(NeonSplashLoader, { props: {} });
-    // when / then
-    setTimeout(() => {
-      expect(html()).toMatch('neon-splash-loader--with-overlay');
-      done();
-    });
+    await new Promise((resolve) => setTimeout(resolve));
+    expect(html()).toMatch('neon-splash-loader--with-overlay');
   });
 
-  it('renders without overlay', (done) => {
-    // given
+  it('renders without overlay', async () => {
     const { html } = render(NeonSplashLoader, { props: { overlay: false } });
-    // when / then
-    setTimeout(() => {
-      expect(html()).not.toMatch('neon-splash-loader--with-overlay');
-      done();
-    });
+    await new Promise((resolve) => setTimeout(resolve));
+    expect(html()).not.toMatch('neon-splash-loader--with-overlay');
   });
 
-  it('renders fullscreen', (done) => {
-    // given
+  it('renders fullscreen', async () => {
     const { html } = render(NeonSplashLoader, { props: { fullscreen: true } });
-    // when / then
-    setTimeout(() => {
-      expect(html()).toMatch('neon-splash-loader--fullscreen');
-      done();
-    });
+    await new Promise((resolve) => setTimeout(resolve));
+    expect(html()).toMatch('neon-splash-loader--fullscreen');
   });
 
-  it('renders without fullscreen', (done) => {
-    // given
+  it('renders without fullscreen', async () => {
     const { html } = render(NeonSplashLoader, { props: {} });
-    // when / then
-    setTimeout(() => {
-      expect(html()).not.toMatch('neon-splash-loader--fullscreen');
-      done();
-    });
+    await new Promise((resolve) => setTimeout(resolve));
+    expect(html()).not.toMatch('neon-splash-loader--fullscreen');
   });
 });

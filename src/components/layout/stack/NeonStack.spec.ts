@@ -2,6 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonStack from './NeonStack.vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonStack', () => {
   let harness: RenderResult;

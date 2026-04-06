@@ -4,6 +4,7 @@ import NeonLabel from './NeonLabel.vue';
 import { NeonLabelSize } from '@/model/presentation/label/NeonLabelSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonLabel', () => {
   const label = 'test label';

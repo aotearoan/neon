@@ -1,4 +1,5 @@
 import { moveItem } from './NeonArrayUtils';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonArrayUtils', () => {
   describe('moveItem', () => {

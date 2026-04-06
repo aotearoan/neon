@@ -1,16 +1,17 @@
 import { NeonDateUtils } from './NeonDateUtils';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonDateUtils', () => {
   beforeEach(() => {
-    jest.useFakeTimers().setSystemTime(new Date('2023-03-16T12:13:14Z'));
+    vi.useFakeTimers().setSystemTime(new Date('2023-03-16T12:13:14Z'));
   });
 
   afterEach(() => {
-    jest.useFakeTimers().clearAllTimers();
+    vi.useFakeTimers().clearAllTimers();
   });
 
   it('formats a date', () => {
-    jest.spyOn(NeonDateUtils, 'stringToNeonDate');
+    vi.spyOn(NeonDateUtils, 'stringToNeonDate');
     const inputDate = new Date('2023-08-05T00:00:00.000Z');
     const result = NeonDateUtils.formatDate(inputDate);
     expect(result).toBe('Aug 05');
@@ -18,7 +19,7 @@ describe('NeonDateUtils', () => {
   });
 
   it('formats a date with the time', () => {
-    jest.spyOn(NeonDateUtils, 'stringToNeonDate');
+    vi.spyOn(NeonDateUtils, 'stringToNeonDate');
     const inputDate = '2023-08-05T14:05:00.000Z';
     const result = NeonDateUtils.formatISOStringToDateAndTime(inputDate);
     expect(result).toBe('05 Aug 2023, 14:05');
@@ -26,7 +27,7 @@ describe('NeonDateUtils', () => {
   });
 
   it('formats a date with the time including seconds', () => {
-    jest.spyOn(NeonDateUtils, 'stringToNeonDate');
+    vi.spyOn(NeonDateUtils, 'stringToNeonDate');
     const inputDate = '2023-08-05T14:05:00.000Z';
     const result = NeonDateUtils.formatISOStringToDateAndTime(inputDate, true);
     expect(result).toBe('05 Aug 2023, 14:05:00');

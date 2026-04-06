@@ -6,6 +6,7 @@ import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonState } from '@/model/common/state/NeonState';
 import { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonInput', () => {
   const modelValue = '';
@@ -51,7 +52,7 @@ describe('NeonInput', () => {
     const { container, rerender } = harness;
     const modelValue = 'xdd';
     await rerender({ modelValue });
-    expect(container.querySelector('.neon-input__textfield')!.value).toEqual(modelValue);
+    expect(container.querySelector<HTMLInputElement>('.neon-input__textfield')!.value).toEqual(modelValue);
   });
 
   it('renders as input by default', () => {
@@ -115,14 +116,14 @@ describe('NeonInput', () => {
 
   it('renders default autocomplete mode', () => {
     const { container } = harness;
-    expect(container.querySelector('.neon-input__text')!.autocomplete).toEqual('on');
+    expect(container.querySelector<HTMLInputElement>('.neon-input__text')!.autocomplete).toEqual('on');
   });
 
   it('renders autocomplete mode', async () => {
     const autocomplete = 'tel';
     const { container, rerender } = harness;
     await rerender({ autocomplete: 'tel' });
-    expect(container.querySelector('.neon-input__text')!.autocomplete).toEqual(autocomplete);
+    expect(container.querySelector<HTMLInputElement>('.neon-input__text')!.autocomplete).toEqual(autocomplete);
   });
 
   it('renders default state', () => {
@@ -148,7 +149,7 @@ describe('NeonInput', () => {
     const newValue = 'new modelValue';
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-input__textfield')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     el.value = newValue;
     await fireEvent.input(el);
     // then
@@ -163,7 +164,7 @@ describe('NeonInput', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ rows, maxlength });
     // when
-    const el = container.querySelector('.neon-input__textarea')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-input__textarea')!;
     el.value = newValue;
     await fireEvent.input(el);
     expect(emitted()['update:modelValue'][0]).toEqual([newValue.substring(0, maxlength)]);
@@ -177,7 +178,7 @@ describe('NeonInput', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ rows, maxlength, modelValue: 'test' });
     // when
-    const el = container.querySelector('.neon-input__textarea')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-input__textarea')!;
     el.value = newValue;
     await fireEvent.input(el);
     expect(emitted()['update:modelValue']).toBeUndefined();

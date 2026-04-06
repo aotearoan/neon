@@ -1,6 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonRangeSlider from './NeonRangeSlider.vue';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonRangeSlider', () => {
   const modelValue = [5, 10];
@@ -98,7 +99,7 @@ describe('NeonRangeSlider', () => {
     const newValue = 6;
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-range-slider__lower .neon-slider__input')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-range-slider__lower .neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then
@@ -110,7 +111,7 @@ describe('NeonRangeSlider', () => {
     const newValue = 11;
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-range-slider__lower .neon-slider__input')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-range-slider__lower .neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then
@@ -122,7 +123,7 @@ describe('NeonRangeSlider', () => {
     const newValue = 4;
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-range-slider__upper .neon-slider__input')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-range-slider__upper .neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then
@@ -134,7 +135,7 @@ describe('NeonRangeSlider', () => {
     const newValue = 6;
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-range-slider__upper .neon-slider__input')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-range-slider__upper .neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then

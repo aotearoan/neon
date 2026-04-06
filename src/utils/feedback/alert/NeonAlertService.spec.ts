@@ -3,24 +3,25 @@ import { NeonAlertService } from '@/utils/feedback/alert/NeonAlertService';
 import { NeonAlertPlacement } from '@/model/feedback/alert/NeonAlertPlacement';
 import type { NeonAlertAction } from '@/model/feedback/alert/NeonAlertAction';
 import { NeonAlertLevel } from '@/model/feedback/alert/NeonAlertLevel';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonAlertService', () => {
   let eventBusSpy: NeonEventBus | null = null;
   const primaryAction: NeonAlertAction = {
     label: 'action 1',
-    callback: jest.fn(),
+    callback: vi.fn(),
   };
   const secondaryAction: NeonAlertAction = {
     label: 'action 2',
-    callback: jest.fn(),
+    callback: vi.fn(),
   };
 
   beforeEach(() => {
-    eventBusSpy = jest.spyOn(NeonEventBus, 'emit');
+    eventBusSpy = vi.spyOn(NeonEventBus, 'emit');
   });
 
   afterEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it('emits info alert', () => {

@@ -1,6 +1,7 @@
 import { render } from '@testing-library/vue';
 import NeonBasicLayout from './NeonBasicLayout.vue';
-import { router } from 'test/unit/test-router.ts';
+import { router } from '@/../test/unit/test-router';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonBasicLayout', () => {
   it('renders title', () => {

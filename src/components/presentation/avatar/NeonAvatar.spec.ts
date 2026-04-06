@@ -2,6 +2,7 @@ import { render } from '@testing-library/vue';
 import NeonAvatar from './NeonAvatar.vue';
 import { NeonBadgeSize } from '@/model/presentation/badge/NeonBadgeSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonAvatar', () => {
   it('renders with image', () => {

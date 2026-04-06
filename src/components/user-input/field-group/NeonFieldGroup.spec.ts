@@ -2,6 +2,7 @@ import { render } from '@testing-library/vue';
 import NeonFieldGroup from './NeonFieldGroup.vue';
 import { NeonInputIndicatorStyle } from '@/model/user-input/input-indicator/NeonInputIndicatorStyle';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonFieldGroup', () => {
   it('renders default slot', () => {

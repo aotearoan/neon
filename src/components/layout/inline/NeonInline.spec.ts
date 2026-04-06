@@ -3,6 +3,7 @@ import { render } from '@testing-library/vue';
 import NeonInline from './NeonInline.vue';
 import { NeonResponsive } from '@/model/common/responsive/NeonResponsive';
 import { NeonSize } from '@/model/common/size/NeonSize';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonInline', () => {
   let harness: RenderResult;

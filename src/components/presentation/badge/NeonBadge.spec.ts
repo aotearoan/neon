@@ -3,6 +3,7 @@ import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { fireEvent, render } from '@testing-library/vue';
 import { NeonBadgeSize } from '@/model/presentation/badge/NeonBadgeSize';
 import user from '@testing-library/user-event';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonBadge', () => {
   it('renders label', () => {
@@ -92,13 +93,13 @@ describe('NeonBadge', () => {
   it('renders default accept when editable', () => {
     const icon = 'check';
     const { container } = render(NeonBadge, { props: { icon, editable: true } });
-    expect(container.querySelector('input[type=file]')!.accept).toEqual('image/*');
+    expect(container.querySelector<HTMLInputElement>('input[type=file]')!.accept).toEqual('image/*');
   });
 
   it('renders accept when editable', () => {
     const icon = 'check';
     const { container } = render(NeonBadge, { props: { icon, editable: true, accept: 'image/jpeg' } });
-    expect(container.querySelector('input[type=file]')!.accept).toEqual('image/jpeg');
+    expect(container.querySelector<HTMLInputElement>('input[type=file]')!.accept).toEqual('image/jpeg');
   });
 
   it('renders default size', () => {

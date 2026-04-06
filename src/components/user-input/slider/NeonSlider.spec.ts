@@ -2,6 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonSlider from './NeonSlider.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonSlider', () => {
   const modelValue = 5;
@@ -82,7 +83,7 @@ describe('NeonSlider', () => {
     const { container } = harness;
     // when / then
     expect(container.querySelector('.neon-slider--disabled')).toBeNull();
-    expect(container.querySelector('.neon-slider__input')!.disabled).toEqual(false);
+    expect(container.querySelector<HTMLInputElement>('.neon-slider__input')!.disabled).toEqual(false);
   });
 
   it('renders disabled', async () => {
@@ -91,7 +92,7 @@ describe('NeonSlider', () => {
     await rerender({ disabled: true });
     // when / then
     expect(container.querySelector('.neon-slider--disabled')).toBeDefined();
-    expect(container.querySelector('.neon-slider__input')!.disabled).toEqual(true);
+    expect(container.querySelector<HTMLInputElement>('.neon-slider__input')!.disabled).toEqual(true);
   });
 
   it('renders id', async () => {
@@ -213,7 +214,7 @@ describe('NeonSlider', () => {
     const newValue = 6;
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-slider__input')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then
@@ -227,7 +228,7 @@ describe('NeonSlider', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ lowerBound });
     // when
-    const el = container.querySelector('.neon-slider__input')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then
@@ -241,7 +242,7 @@ describe('NeonSlider', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ upperBound });
     // when
-    const el = container.querySelector('.neon-slider__input')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-slider__input')!;
     el.value = `${newValue}`;
     await fireEvent.input(el);
     // then

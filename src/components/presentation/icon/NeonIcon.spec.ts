@@ -2,6 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonIcon from './NeonIcon.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonIcon', () => {
   const name = 'check';
@@ -45,7 +46,7 @@ describe('NeonIcon', () => {
   it('does not render missing icon', async () => {
     const { rerender } = harness;
     const errorFn = global.console.error;
-    global.console.error = jest.fn();
+    global.console.error = vi.fn();
 
     await rerender({ name: 'xdd' });
     expect(global.console.error).toHaveBeenCalled();

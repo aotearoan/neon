@@ -5,6 +5,7 @@ import { NeonVerticalPosition } from '@/model/common/position/NeonVerticalPositi
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonExpansionPanel from './NeonExpansionPanel.vue';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonExpansionPanel', () => {
   const content = 'lol';
@@ -13,7 +14,7 @@ describe('NeonExpansionPanel', () => {
 
   describe('invalid cases', () => {
     it('should log an error when label or header is not provided', () => {
-      const spy = jest.spyOn(console, 'error');
+      const spy = vi.spyOn(console, 'error');
       harness = render(NeonExpansionPanel, {
         props: { modelValue: false },
         slots: { default: `<p>${content}</p>` },

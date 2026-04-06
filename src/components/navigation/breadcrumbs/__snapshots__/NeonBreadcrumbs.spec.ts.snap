@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NeonBreadcrumbs renders a breadcrumb with text only, no link 1`] = `
-<div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
+exports[`NeonBreadcrumbs > renders a breadcrumb with text only, no link 1`] = `
+"<div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
   <div class="neon-swiper__container">
     <!-- @slot contents of swiper with which to apply overflow scrolling. -->
     <div class="neon-breadcrumbs__container"><a class="neon-link--no-style neon-link--outline-none neon-link neon-breadcrumbs__back neon-breadcrumbs__back" tabindex="0">
@@ -26,11 +26,11 @@ exports[`NeonBreadcrumbs renders a breadcrumb with text only, no link 1`] = `
     </div>
   </div>
   <div class="neon-swiper__fade-out"></div>
-</div>
+</div>"
 `;
 
-exports[`NeonBreadcrumbs renders breadcrumbs and back button 1`] = `
-<div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
+exports[`NeonBreadcrumbs > renders breadcrumbs and back button 1`] = `
+"<div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
   <div class="neon-swiper__container">
     <!-- @slot contents of swiper with which to apply overflow scrolling. -->
     <div class="neon-breadcrumbs__container"><a class="neon-link--no-style neon-link--outline-none neon-link neon-breadcrumbs__back neon-breadcrumbs__back" tabindex="0">
@@ -57,11 +57,11 @@ exports[`NeonBreadcrumbs renders breadcrumbs and back button 1`] = `
     </div>
   </div>
   <div class="neon-swiper__fade-out"></div>
-</div>
+</div>"
 `;
 
-exports[`NeonBreadcrumbs renders breadcrumbs only 1`] = `
-<div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--breadcrumbs-only neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
+exports[`NeonBreadcrumbs > renders breadcrumbs only 1`] = `
+"<div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--breadcrumbs-only neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
   <div class="neon-swiper__container">
     <!-- @slot contents of swiper with which to apply overflow scrolling. -->
     <div class="neon-breadcrumbs__container">
@@ -86,5 +86,5 @@ exports[`NeonBreadcrumbs renders breadcrumbs only 1`] = `
     </div>
   </div>
   <div class="neon-swiper__fade-out"></div>
-</div>
+</div>"
 `;

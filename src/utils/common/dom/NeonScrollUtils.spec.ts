@@ -1,4 +1,5 @@
 import { NeonScrollUtils } from './NeonScrollUtils';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonScrollUtils', () => {
   it('scrolls into view no offset', () => {

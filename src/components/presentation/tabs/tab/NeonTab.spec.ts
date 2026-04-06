@@ -1,6 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonTab from './NeonTab.vue';
+import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonTab', () => {
   const selected = true;

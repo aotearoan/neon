@@ -1,13 +1,17 @@
 import NeonPagination from './NeonPagination.vue';
 import { fireEvent, render } from '@testing-library/vue';
-import type { Mock } from 'jest-mock';
+import type { Mock } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { useRoute } from 'vue-router';
 import { router } from '@/../test/unit/test-router';
 
-jest.mock('vue-router', () => ({
-  ...jest.requireActual('vue-router'),
-  useRoute: jest.fn(),
-}));
+vi.mock('vue-router', async () => {
+  const actual = await vi.importActual('vue-router');
+  return {
+    ...(actual as object),
+    useRoute: vi.fn(),
+  };
+});
 
 describe('NeonPagination', () => {
   const urlTemplate = 'https://example.com/?pageSize=20&page={page}';

@@ -2,6 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonSelectableCard from './NeonSelectableCard.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonSelectableCard', () => {
   let harness: RenderResult;

@@ -4,6 +4,7 @@ import { NeonSize } from '@/model/common/size/NeonSize';
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import { router } from '@/../test/unit/test-router';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonFilterList', () => {
   const items = [

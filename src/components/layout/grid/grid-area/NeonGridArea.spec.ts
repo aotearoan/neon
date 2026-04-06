@@ -1,6 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonGridArea from './NeonGridArea.vue';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonGridArea', () => {
   const id = 'test';

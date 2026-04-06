@@ -1,4 +1,5 @@
 import { NeonRandomUtils } from './NeonRandomUtils';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonRandomUtils', () => {
   it('gets random number', () => {

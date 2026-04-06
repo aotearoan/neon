@@ -4,7 +4,8 @@ import { NeonAlertLevel } from '@/model/feedback/alert/NeonAlertLevel';
 import { NeonAlertPlacement } from '@/model/feedback/alert/NeonAlertPlacement';
 import { NeonAlertService } from '@/utils/feedback/alert/NeonAlertService';
 import { nextTick } from 'vue';
-import { router } from 'test/unit/test-router.ts';
+import { router } from '@/../test/unit/test-router';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonAlertContainer', () => {
   it('removes alert on close info', async () => {

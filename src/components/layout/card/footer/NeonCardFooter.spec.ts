@@ -1,5 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonCardFooter from './NeonCardFooter.vue';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonCardFooter', () => {
   it('renders default slot contents', () => {

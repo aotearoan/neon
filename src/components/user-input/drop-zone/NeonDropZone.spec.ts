@@ -1,8 +1,8 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
-
 import { NeonState } from '@/model/common/state/NeonState';
 import NeonDropZone from './NeonDropZone.vue';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonDropZone', () => {
   const slot = 'test';

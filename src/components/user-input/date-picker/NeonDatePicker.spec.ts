@@ -4,13 +4,14 @@ import NeonDatePicker from './NeonDatePicker.vue';
 import { NeonDateUtils } from '@/utils/common/date/NeonDateUtils';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonDatePicker', () => {
   const date = new Date(2023, 3, 16);
   let harness: RenderResult;
 
   beforeEach(() => {
-    jest.useFakeTimers().setSystemTime(new Date('2023-03-16'));
+    vi.useFakeTimers().setSystemTime(new Date('2023-03-16'));
 
     harness = render(NeonDatePicker, {
       props: { modelValue: NeonDateUtils.dateToIso(date) },
@@ -18,7 +19,7 @@ describe('NeonDatePicker', () => {
   });
 
   afterEach(() => {
-    jest.useFakeTimers().clearAllTimers();
+    vi.useFakeTimers().clearAllTimers();
   });
 
   it('renders closed', () => {
@@ -247,7 +248,7 @@ describe('NeonDatePicker', () => {
 
   it('navigates to previous month - start of year', async () => {
     // given
-    jest.useFakeTimers().setSystemTime(new Date('2023-01-16'));
+    vi.useFakeTimers().setSystemTime(new Date('2023-01-16'));
     const { container } = render(NeonDatePicker, {
       props: { modelValue: undefined },
     });
@@ -280,7 +281,7 @@ describe('NeonDatePicker', () => {
 
   it('navigates to next month - end of year', async () => {
     // given
-    jest.useFakeTimers().setSystemTime(new Date('2023-12-16'));
+    vi.useFakeTimers().setSystemTime(new Date('2023-12-16'));
     const { container } = render(NeonDatePicker, {
       props: { modelValue: undefined },
     });

@@ -3,6 +3,7 @@ import NeonBreadcrumbs from './NeonBreadcrumbs.vue';
 import { router } from '@/../test/unit/test-router';
 import { breadcrumbsFixture, breadcrumbsTextOnlyFixture } from '@/fixtures/navigation/breadcrumbs/BreadcrumbsFixture';
 import { NeonBreadcrumbResponsiveStyle } from '@/model/navigation/breadcrumbs/NeonBreadcrumbResponsiveStyle';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonBreadcrumbs', () => {
   it('does not render without back button or breadcrumbs', () => {

@@ -7,6 +7,7 @@ import { PaginationFixture, PaginationFixtureNoUrl } from '@/fixtures/Pagination
 import { LoadOnDemandWithLabelsFixture } from '@/fixtures/LoadOnDemandFixture';
 import type { NeonCardListModel } from '@/model/layout/card-list/NeonCardListModel';
 import { NeonCardListStyle } from '@/model/layout/card-list/NeonCardListStyle';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonCardList', () => {
   let modelWithLinks: NeonCardListModel<CardListModel>[];
@@ -211,8 +212,6 @@ describe('NeonCardList', () => {
     const { container } = render(NeonCardList, {
       props: {
         items: modelNoLinks,
-        total: modelNoLinks.length,
-        clickable: true,
       },
       slots: { card: '<p>test</p>' },
       global: { plugins: [router] },

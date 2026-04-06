@@ -1,4 +1,5 @@
 import { fileToDataURL } from './NeonFileUtils';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonFileUtils', () => {
   describe('fileToDataURL', () => {

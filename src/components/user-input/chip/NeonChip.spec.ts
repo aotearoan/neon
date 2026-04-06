@@ -4,6 +4,7 @@ import NeonChip from './NeonChip.vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonChipAction } from '@/model/user-input/chip/NeonChipAction';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonChip', () => {
   const label = 'xdd';

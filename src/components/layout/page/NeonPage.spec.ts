@@ -1,13 +1,13 @@
 import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonPage from './NeonPage.vue';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonPage', () => {
   let harness: RenderResult;
 
   beforeEach(() => {
     harness = render(NeonPage, {
-      props: { open: false },
       slots: {
         'top-nav': '<p>top nav</p>',
         'side-nav': '<p>side nav</p>',

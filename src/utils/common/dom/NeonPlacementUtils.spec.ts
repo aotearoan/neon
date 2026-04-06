@@ -1,22 +1,39 @@
 import { NeonPlacementUtils } from './NeonPlacementUtils';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonPlacementUtils', () => {
   it('calculatesBounds without placementContainer', () => {
     // given
-    document = {
-      // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-      // @ts-ignore
-      documentElement: {
-        clientWidth: 450,
-        clientHeight: 900,
-      },
-    };
+    Object.defineProperty(global.document.body, 'getBoundingClientRect', {
+      value: () => ({
+        bottom: 900,
+        height: 900,
+        left: 0,
+        right: 450,
+        top: 0,
+        width: 450,
+        x: 0,
+        y: 0,
+      }),
+      writable: true,
+    });
+
+    Object.defineProperty(global.document.documentElement, 'clientWidth', {
+      value: 450,
+      writable: true,
+    });
+
+    Object.defineProperty(global.document.documentElement, 'clientHeight', {
+      value: 900,
+      writable: true,
+    });
+
     // when
     const result = NeonPlacementUtils.calculateBounds();
     // then
     expect(result).toEqual({
-      maxWidth: document.documentElement.clientWidth,
-      maxHeight: document.documentElement.clientHeight,
+      maxWidth: 450,
+      maxHeight: 900,
     });
   });
 

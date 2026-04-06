@@ -43,20 +43,17 @@
     // end workaround
     "experimentalDecorators": true,
     "esModuleInterop": true,
+    "composite": true,
+    "noEmit": false,
     "allowSyntheticDefaultImports": true,
     "sourceMap": true,
     "declaration": true,
     "declarationDir": "./dist/",
     "types": [
-      "jest",
+      "vitest/globals",
       "node",
       "vue",
       "jsdom-global"
     ]
-  },
-  "references": [
-    {
-      "path": "./tsconfig.json"
-    }
-  ]
+  }
 }

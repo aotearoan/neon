@@ -2,16 +2,17 @@ import { NeonEventBus } from '@/utils/common/event/NeonEventBus';
 import { NeonToastService } from '@/utils/feedback/toast/NeonToastService';
 import { NeonVerticalPosition } from '@/model/common/position/NeonVerticalPosition';
 import { NeonAlertLevel } from '@/model/feedback/alert/NeonAlertLevel';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonToastService', () => {
   let eventBusSpy: NeonEventBus | null = null;
 
   beforeEach(() => {
-    eventBusSpy = jest.spyOn(NeonEventBus, 'emit');
+    eventBusSpy = vi.spyOn(NeonEventBus, 'emit');
   });
 
   afterEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it('emits info alert', () => {

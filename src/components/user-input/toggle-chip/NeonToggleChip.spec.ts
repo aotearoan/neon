@@ -3,6 +3,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonToggleChip from './NeonToggleChip.vue';
 import { NeonToggleChipSize } from '@/model/user-input/toggle/NeonToggleChipSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonToggleChip', () => {
   const label = 'xd';
@@ -159,12 +160,12 @@ describe('NeonToggleChip', () => {
   it('renders input unchecked', async () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: false, label });
-    expect(container.querySelector('.neon-toggle-chip__input')!.checked).toEqual(false);
+    expect(container.querySelector<HTMLInputElement>('.neon-toggle-chip__input')!.checked).toEqual(false);
   });
 
   it('renders input checked', () => {
     const { container } = harness;
-    expect(container.querySelector('.neon-toggle-chip__input')!.checked).toEqual(true);
+    expect(container.querySelector<HTMLInputElement>('.neon-toggle-chip__input')!.checked).toEqual(true);
   });
 
   it('renders input not disabled', () => {

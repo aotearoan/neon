@@ -4,6 +4,7 @@ import NeonTreeMenu from './NeonTreeMenu.vue';
 import { router } from '@/../test/unit/test-router';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import type { NeonTreeMenuSectionModel } from '@/model/navigation/tree-menu/NeonTreeMenuSectionModel';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonTreeMenu', () => {
   const id = 'testTreeManu';

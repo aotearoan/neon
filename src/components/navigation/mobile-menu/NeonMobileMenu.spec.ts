@@ -3,6 +3,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonMobileMenu from './NeonMobileMenu.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { router } from '@/../test/unit/test-router';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonMobileMenu', () => {
   const menu = [
@@ -30,7 +31,7 @@ describe('NeonMobileMenu', () => {
   let harness: RenderResult;
 
   beforeEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
 
     harness = render(NeonMobileMenu, {
       props: {

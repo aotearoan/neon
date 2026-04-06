@@ -3,6 +3,7 @@ import { flushPromises } from '@vue/test-utils';
 import type { NeonFilterItem } from '@/model/user-input/filter/NeonFilterItem';
 import { router } from '@/../test/unit/test-router';
 import NeonFilter from './NeonFilter.vue';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonFilter', () => {
   const modelValue: NeonFilterItem[] = [

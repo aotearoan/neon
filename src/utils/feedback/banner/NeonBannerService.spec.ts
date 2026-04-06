@@ -2,20 +2,21 @@ import { NeonEventBus } from '@/utils/common/event/NeonEventBus';
 import { NeonBannerService } from './NeonBannerService';
 import type { NeonAlertAction } from '@/model/feedback/alert/NeonAlertAction';
 import { NeonAlertLevel } from '@/model/feedback/alert/NeonAlertLevel';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonBannerService', () => {
   let eventBusSpy: NeonEventBus | null = null;
   const action: NeonAlertAction = {
     label: 'action 1',
-    callback: jest.fn(),
+    callback: vi.fn(),
   };
 
   beforeEach(() => {
-    eventBusSpy = jest.spyOn(NeonEventBus, 'emit');
+    eventBusSpy = vi.spyOn(NeonEventBus, 'emit');
   });
 
   afterEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it('emits info banner', () => {

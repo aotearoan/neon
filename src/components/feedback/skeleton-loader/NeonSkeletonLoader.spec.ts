@@ -1,5 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonSkeletonLoader from './NeonSkeletonLoader.vue';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonNotificationCounter', () => {
   const count = 5;

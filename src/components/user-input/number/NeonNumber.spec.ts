@@ -4,6 +4,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonNumber', () => {
   const modelValue = 42;
@@ -11,7 +12,7 @@ describe('NeonNumber', () => {
 
   beforeEach(() => {
     harness = render(NeonNumber, {
-      props: { modelValue, debounce: 0, spinButtons: true },
+      props: { modelValue, spinButtons: true },
     });
   });
 
@@ -262,7 +263,7 @@ describe('NeonNumber', () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: 1000 });
     // when / then
-    const input = container.querySelector('.neon-input__textfield')!;
+    const input = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     expect(input.value).toEqual('1,000');
     expect(input.getAttribute('aria-valuenow')).toEqual('1000');
   });
@@ -272,7 +273,7 @@ describe('NeonNumber', () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: 1000, decimals: 2 });
     // when / then
-    const input = container.querySelector('.neon-input__textfield')!;
+    const input = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     expect(input.value).toEqual('1,000.00');
     expect(input.getAttribute('aria-valuenow')).toEqual('1000');
   });
@@ -283,7 +284,7 @@ describe('NeonNumber', () => {
     const expected = '1000.00';
     const { container, rerender } = harness;
     await rerender({ modelValue: mv, decimals: 2 });
-    const el = container.querySelector('.neon-input__textfield')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     // when
     await fireEvent.focus(el);
     // then
@@ -295,7 +296,7 @@ describe('NeonNumber', () => {
     const mv = 1000;
     const { container, rerender } = harness;
     await rerender({ modelValue: mv, decimals: 2 });
-    const el = container.querySelector('.neon-input__textfield')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     // when
     await fireEvent.focus(el);
     await fireEvent.blur(el);
@@ -328,7 +329,7 @@ describe('NeonNumber', () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: value, percentage: true });
     // when / then
-    const input = container.querySelector('.neon-input__textfield')!;
+    const input = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     expect(input.value).toEqual('42%');
   });
 
@@ -338,7 +339,7 @@ describe('NeonNumber', () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: value, valueTemplate: '${value}' });
     // when / then
-    const input = container.querySelector('.neon-input__textfield')!;
+    const input = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     expect(input.value).toEqual('$5.42');
   });
 
@@ -346,7 +347,7 @@ describe('NeonNumber', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-input__textfield')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     el.value = '50';
     await fireEvent.input(el);
     // then
@@ -357,7 +358,7 @@ describe('NeonNumber', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-input__textfield')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     el.value = '';
     await fireEvent.input(el);
     // then
@@ -368,7 +369,7 @@ describe('NeonNumber', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-input__textfield')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     el.value = '' + NaN;
     await fireEvent.input(el);
     // then
@@ -380,7 +381,7 @@ describe('NeonNumber', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ disabled: true });
     // when
-    const el = container.querySelector('.neon-input__textfield')!;
+    const el = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     expect(el.disabled).toEqual(true);
     el.value = '50';
     await fireEvent.input(el);
@@ -471,7 +472,7 @@ describe('NeonNumber', () => {
     const { container, rerender } = harness;
     await rerender({ modelValue: 1000, locale: 'de-DE' });
     // when / then
-    const input = container.querySelector('.neon-input__textfield')!;
+    const input = container.querySelector<HTMLInputElement>('.neon-input__textfield')!;
     expect(input.value).toEqual('1.000');
     expect(input.getAttribute('aria-valuenow')).toEqual('1000');
   });

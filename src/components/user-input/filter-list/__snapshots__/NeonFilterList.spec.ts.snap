@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NeonFilterList renders long list, show all 1`] = `
-<div aria-multiselectable="true" class="neon-filter-list--low-contrast neon-list--m neon-filter-list--m neon-filter-list--multiple neon-filter-list" role="listbox">
+exports[`NeonFilterList > renders long list, show all 1`] = `
+"<div aria-multiselectable="true" class="neon-filter-list--low-contrast neon-list--m neon-filter-list--m neon-filter-list--multiple neon-filter-list" role="listbox">
   <div class="neon-filter-list__item--enabled neon-list__item neon-filter-list__item" tabindex="0" role="option"><span class="neon-filter-list__item-label">Item 1</span><span class="neon-filter-list__item-count">5,837</span>
     <!--v-if-->
   </div>
@@ -27,11 +27,11 @@ exports[`NeonFilterList renders long list, show all 1`] = `
     <!--v-if-->
   </div>
   <!--v-if-->
-</div>
+</div>"
 `;
 
-exports[`NeonFilterList renders multiselect short list 1`] = `
-<div aria-multiselectable="true" class="neon-filter-list--low-contrast neon-list--m neon-filter-list--m neon-filter-list--multiple neon-filter-list" role="listbox">
+exports[`NeonFilterList > renders multiselect short list 1`] = `
+"<div aria-multiselectable="true" class="neon-filter-list--low-contrast neon-list--m neon-filter-list--m neon-filter-list--multiple neon-filter-list" role="listbox">
   <div class="neon-filter-list__item--enabled neon-list__item neon-filter-list__item" tabindex="0" role="option"><span class="neon-filter-list__item-label">Item 1</span><span class="neon-filter-list__item-count">5,837</span>
     <!--v-if-->
   </div>
@@ -45,11 +45,11 @@ exports[`NeonFilterList renders multiselect short list 1`] = `
     <!--v-if-->
   </div>
   <!--v-if-->
-</div>
+</div>"
 `;
 
-exports[`NeonFilterList renders single select long list 1`] = `
-<div aria-multiselectable="false" class="neon-filter-list--low-contrast neon-list--m neon-filter-list--m neon-filter-list" role="listbox">
+exports[`NeonFilterList > renders single select long list 1`] = `
+"<div aria-multiselectable="false" class="neon-filter-list--low-contrast neon-list--m neon-filter-list--m neon-filter-list" role="listbox">
   <div class="neon-filter-list__item--enabled neon-list__item neon-filter-list__item" tabindex="0" role="option"><span class="neon-filter-list__item-label">Item 1</span><span class="neon-filter-list__item-count">5,837</span>
     <!--v-if-->
   </div>
@@ -75,5 +75,5 @@ exports[`NeonFilterList renders single select long list 1`] = `
     <!--v-if-->
   </div>
   <!--v-if-->
-</div>
+</div>"
 `;

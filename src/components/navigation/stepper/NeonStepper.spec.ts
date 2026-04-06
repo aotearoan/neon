@@ -2,6 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonStepper from './NeonStepper.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonStepper.vue', () => {
   let harness: RenderResult;
@@ -16,19 +17,19 @@ describe('NeonStepper.vue', () => {
     });
   });
 
-  test('matches snapshot', () => {
+  it('matches snapshot', () => {
     const { html } = harness;
     expect(html()).toMatchSnapshot();
   });
 
-  test('emits update when clicking on previous step', async () => {
+  it('emits update when clicking on previous step', async () => {
     const { emitted, getByText } = harness;
 
     await fireEvent.click(getByText('Artwork'));
     expect(emitted()['update:modelValue']).toEqual([[1]]);
   });
 
-  test('emits update when keydown on previous step', async () => {
+  it('emits update when keydown on previous step', async () => {
     const { emitted, container } = harness;
 
     await fireEvent.keyDown(container.querySelectorAll<HTMLDivElement>('.neon-stepper__step-indicator')[1], {
@@ -38,25 +39,25 @@ describe('NeonStepper.vue', () => {
     expect(emitted()['update:modelValue']).toEqual([[1]]);
   });
 
-  test('renders in default color', () => {
+  it('renders in default color', () => {
     const { container } = harness;
     expect(container.querySelector('.neon-stepper--primary')).toBeDefined();
   });
 
-  test('renders alternative color', async () => {
+  it('renders alternative color', async () => {
     const { container, rerender } = harness;
     await rerender({ color: NeonFunctionalColor.Error });
     expect(container.querySelector('.neon-stepper--error')).toBeDefined();
   });
 
-  test('does not emit input when clicking on active step', async () => {
+  it('does not emit input when clicking on active step', async () => {
     const { emitted, getByText } = harness;
 
     await fireEvent.click(getByText('Additional Terms'));
     expect(emitted()['update:modelValue']).toBeUndefined();
   });
 
-  test('does not emit input when clicking on future step', async () => {
+  it('does not emit input when clicking on future step', async () => {
     const { emitted, getByText } = harness;
 
     await fireEvent.click(getByText('Review'));

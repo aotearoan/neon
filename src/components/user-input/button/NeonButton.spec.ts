@@ -8,6 +8,7 @@ import { NeonButtonStyle } from '@/model/user-input/button/NeonButtonStyle';
 import { NeonState } from '@/model/common/state/NeonState';
 import { router } from '@/../test/unit/test-router';
 import { NeonButtonType } from '@/model/user-input/button/NeonButtonType';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonButton', () => {
   const label = 'test label';
@@ -211,7 +212,7 @@ describe('NeonButton', () => {
     const { getByText } = harness;
     const button = getByText(label).parentElement as HTMLButtonElement;
     expect(button).toBeDefined();
-    button.blur = jest.fn();
+    button.blur = vi.fn();
     await fireEvent.click(getByText(label));
     expect(button.blur).toHaveBeenCalled();
   });

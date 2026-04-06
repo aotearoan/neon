@@ -3,12 +3,13 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonLink from './NeonLink.vue';
 import { NeonOutlineStyle } from '@/model/common/accessibility/NeonOutlineStyle';
 import { router } from '@/../test/unit/test-router';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonLink', () => {
   const href = 'http://www.getskeleton.com';
   const props = { href };
   let harness: RenderResult;
-  const replace = jest.fn();
+  const replace = vi.fn();
 
   beforeEach(async () => {
     // eslint-disable-next-line @typescript-eslint/ban-ts-comment
@@ -121,7 +122,7 @@ describe('NeonLink', () => {
   });
 
   it('clicks router link on space keydown', async () => {
-    const spy = jest.spyOn(router, 'push');
+    const spy = vi.spyOn(router, 'push');
     const { container, rerender } = harness;
     const href = '/test';
     await rerender({ href });

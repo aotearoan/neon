@@ -1,6 +1,7 @@
 import { render } from '@testing-library/vue';
 import NeonField from './NeonField.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonField', () => {
   const label = 'test label';

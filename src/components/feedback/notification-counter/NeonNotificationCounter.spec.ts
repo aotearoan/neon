@@ -1,5 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonNotificationCounter from './NeonNotificationCounter.vue';
+import { describe, it } from 'vitest';
 
 describe('NeonNotificationCounter', () => {
   it('renders count', () => {
