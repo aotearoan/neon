@@ -6,6 +6,14 @@ import EnvironmentPlugin from 'vite-plugin-environment';
 
 export default defineConfig({
   plugins: [vue(), svgLoader({ defaultImport: 'raw' }), EnvironmentPlugin('all')],
+  css: {
+    preprocessorMaxWorkers: 0,
+    preprocessorOptions: {
+      scss: {
+        api: 'modern-compiler',
+      },
+    },
+  },
   base: '/neon/',
   server: {
     host: '0.0.0.0',
