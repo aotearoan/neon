@@ -47,7 +47,7 @@ export default typescriptEslint.config(
       parserOptions: {
         parser: typescriptEslint.parser,
         extraFileExtensions: ['.vue'],
-        project: './tsconfig.json',
+        projectService: true,
       },
     },
     rules: {
