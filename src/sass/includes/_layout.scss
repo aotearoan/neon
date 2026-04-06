@@ -1,3 +1,4 @@
+@use 'sass:list';
 @use 'sass:map';
 @use 'responsive';
 
@@ -30,28 +31,28 @@ $spacings: (
 
 @mixin spacing-horizontal($paddingOrMargin, $breakpoint, $multiplier) {
   @include responsive.responsive($breakpoint) {
-    #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 2)}));
+    #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 2)}));
   }
 }
 
 @mixin spacing-vertical($paddingOrMargin, $breakpoint, $multiplier) {
   @include responsive.responsive($breakpoint) {
-    #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 1)}));
+    #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 1)}));
   }
 }
 
 @mixin spacing-top($paddingOrMargin, $breakpoint) {
   @include responsive.responsive($breakpoint) {
-    #{$paddingOrMargin}-top: var(--#{nth(map.get($spacings, $breakpoint), 1)});
+    #{$paddingOrMargin}-top: var(--#{list.nth(map.get($spacings, $breakpoint), 1)});
   }
 }
 
 @mixin spacing($paddingOrMargin, $breakpoint, $multiplier: 1, $square: false) {
   @include responsive.responsive($breakpoint) {
     @if ($square) {
-      #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 1)}));
+      #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 1)}));
     } @else {
-      #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 1)})) calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 2)}));
+      #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 1)})) calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 2)}));
     }
   }
 }

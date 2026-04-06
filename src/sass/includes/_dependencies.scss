@@ -1,3 +1,6 @@
+@use 'sass:list';
+@use 'sass:map';
+
 /******************
 * COMPONENT INIT
 ******************/
@@ -148,18 +151,18 @@
   );
 
   $neon-flattened-components: [];
-  $neon-components-local: map-keys($neon-component-dependencies);
+  $neon-components-local: map.keys($neon-component-dependencies);
   @if ($neon-components != null) {
     $neon-components-local: $neon-components;
   }
   @each $neon-component-key in $neon-components-local {
-    @if not index($neon-flattened-components, $neon-component-key) {
-      $neon-flattened-components: append($neon-flattened-components, $neon-component-key);
+    @if not list.index($neon-flattened-components, $neon-component-key) {
+      $neon-flattened-components: list.append($neon-flattened-components, $neon-component-key);
     }
 
-    @each $neon-component-dependency in map-get($neon-component-dependencies, $neon-component-key) {
-      @if not index($neon-flattened-components, $neon-component-dependency) {
-        $neon-flattened-components: append($neon-flattened-components, $neon-component-dependency);
+    @each $neon-component-dependency in map.get($neon-component-dependencies, $neon-component-key) {
+      @if not list.index($neon-flattened-components, $neon-component-dependency) {
+        $neon-flattened-components: list.append($neon-flattened-components, $neon-component-dependency);
       }
     }
   }

@@ -1,5 +1,5 @@
-@import './palette';
-@import './color-variables';
-@import './variables-global';
-@import './variables-dark';
-@import './variables-light';
+@forward './palette';
+@forward './color-variables';
+@forward './variables-global';
+@forward './variables-dark';
+@forward './variables-light';

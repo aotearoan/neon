@@ -1,3 +1,4 @@
+@use 'sass:list';
 @use './includes/color-mixins';
 @use './includes/dependencies';
 @use './includes/layout';
@@ -6,7 +7,7 @@
 @use './global/base-html';
 @use './components/components';
 
-@import './variables';
+@use './variables';
 
 /*********************
 * Global Variables
@@ -41,291 +42,291 @@ $neon-components: null !default;
   ************************/
   $neon-flattened-components: dependencies.flatten-dependencies($neon-components);
 
-  @if index($neon-flattened-components, NeonToggle) {
+  @if list.index($neon-flattened-components, NeonToggle) {
     @include components.toggle;
   }
 
-  @if index($neon-flattened-components, NeonTopNav) {
+  @if list.index($neon-flattened-components, NeonTopNav) {
     @include components.top-nav;
   }
 
-  @if index($neon-flattened-components, NeonPage) {
+  @if list.index($neon-flattened-components, NeonPage) {
     @include components.page;
   }
 
-  @if index($neon-flattened-components, NeonFooter) {
+  @if list.index($neon-flattened-components, NeonFooter) {
     @include components.footer;
   }
 
-  @if index($neon-flattened-components, NeonGrid) {
+  @if list.index($neon-flattened-components, NeonGrid) {
     @include components.grid;
   }
 
-  @if index($neon-flattened-components, NeonCard) {
+  @if list.index($neon-flattened-components, NeonCard) {
     @include components.card;
   }
 
-  @if index($neon-flattened-components, NeonSwitch) {
+  @if list.index($neon-flattened-components, NeonSwitch) {
     @include components.switch;
   }
 
-  @if index($neon-flattened-components, NeonSideNav) {
+  @if list.index($neon-flattened-components, NeonSideNav) {
     @include components.side-nav;
   }
 
-  @if index($neon-flattened-components, NeonButton) {
+  @if list.index($neon-flattened-components, NeonButton) {
     @include components.button;
   }
 
-  @if index($neon-flattened-components, NeonLabel) {
+  @if list.index($neon-flattened-components, NeonLabel) {
     @include components.label;
   }
 
-  @if index($neon-flattened-components, NeonBadge) {
+  @if list.index($neon-flattened-components, NeonBadge) {
     @include components.badge;
   }
 
-  @if index($neon-flattened-components, NeonNote) {
+  @if list.index($neon-flattened-components, NeonNote) {
     @include components.note;
   }
 
-  @if index($neon-flattened-components, NeonLink) {
+  @if list.index($neon-flattened-components, NeonLink) {
     @include components.link;
   }
 
-  @if index($neon-flattened-components, NeonIcon) {
+  @if list.index($neon-flattened-components, NeonIcon) {
     @include components.icon;
   }
 
-  @if index($neon-flattened-components, NeonTreeMenu) {
+  @if list.index($neon-flattened-components, NeonTreeMenu) {
     @include components.tree-menu;
   }
 
-  @if index($neon-flattened-components, NeonActionMenu) {
+  @if list.index($neon-flattened-components, NeonActionMenu) {
     @include components.action-menu;
   }
 
-  @if index($neon-flattened-components, NeonFieldGroup) {
+  @if list.index($neon-flattened-components, NeonFieldGroup) {
     @include components.field-group;
   }
 
-  @if index($neon-flattened-components, NeonDrawer) {
+  @if list.index($neon-flattened-components, NeonDrawer) {
     @include components.drawer;
   }
 
-  @if index($neon-flattened-components, NeonModal) {
+  @if list.index($neon-flattened-components, NeonModal) {
     @include components.modal;
   }
 
-  @if index($neon-flattened-components, NeonInput) {
+  @if list.index($neon-flattened-components, NeonInput) {
     @include components.input;
   }
 
-  @if index($neon-flattened-components, NeonDropZone) {
+  @if list.index($neon-flattened-components, NeonDropZone) {
     @include components.drop-zone;
   }
 
-  @if index($neon-flattened-components, NeonFile) {
+  @if list.index($neon-flattened-components, NeonFile) {
     @include components.file;
   }
 
-  @if index($neon-flattened-components, NeonAlert) {
+  @if list.index($neon-flattened-components, NeonAlert) {
     @include components.alert-container;
   }
 
-  @if index($neon-flattened-components, NeonNotificationCounter) {
+  @if list.index($neon-flattened-components, NeonNotificationCounter) {
     @include components.notification-counter;
   }
 
-  @if index($neon-flattened-components, NeonExpansionIndicator) {
+  @if list.index($neon-flattened-components, NeonExpansionIndicator) {
     @include components.expansion-indicator;
   }
 
-  @if index($neon-flattened-components, NeonDropdown) {
+  @if list.index($neon-flattened-components, NeonDropdown) {
     @include components.dropdown;
   }
 
-  @if index($neon-flattened-components, NeonDropdownMenu) {
+  @if list.index($neon-flattened-components, NeonDropdownMenu) {
     @include components.dropdown-menu;
   }
 
-  @if index($neon-flattened-components, NeonAnchor) {
+  @if list.index($neon-flattened-components, NeonAnchor) {
     @include components.anchor;
   }
 
-  @if index($neon-flattened-components, NeonTabs) {
+  @if list.index($neon-flattened-components, NeonTabs) {
     @include components.tabs;
   }
 
-  @if index($neon-flattened-components, NeonExpansionPanel) {
+  @if list.index($neon-flattened-components, NeonExpansionPanel) {
     @include components.expansion-panel;
   }
 
-  @if index($neon-flattened-components, NeonInputIndicator) {
+  @if list.index($neon-flattened-components, NeonInputIndicator) {
     @include components.input-indicator;
   }
 
-  @if index($neon-flattened-components, NeonSkeletonLoader) {
+  @if list.index($neon-flattened-components, NeonSkeletonLoader) {
     @include components.skeleton-loader;
   }
 
-  @if index($neon-flattened-components, NeonChip) {
+  @if list.index($neon-flattened-components, NeonChip) {
     @include components.chip;
   }
 
-  @if index($neon-flattened-components, NeonAlert) {
+  @if list.index($neon-flattened-components, NeonAlert) {
     @include components.toast-container;
   }
 
-  @if index($neon-flattened-components, NeonSplashLoader) {
+  @if list.index($neon-flattened-components, NeonSplashLoader) {
     @include components.splash-loader;
   }
 
-  @if index($neon-flattened-components, NeonSelect) {
+  @if list.index($neon-flattened-components, NeonSelect) {
     @include components.select;
   }
 
-  @if index($neon-flattened-components, NeonToggleChip) {
+  @if list.index($neon-flattened-components, NeonToggleChip) {
     @include components.toggle-chip;
   }
 
-  @if index($neon-flattened-components, NeonTooltip) {
+  @if list.index($neon-flattened-components, NeonTooltip) {
     @include components.tooltip;
   }
 
-  @if index($neon-flattened-components, NeonMenu) {
+  @if list.index($neon-flattened-components, NeonMenu) {
     @include components.menu;
   }
 
-  @if index($neon-flattened-components, NeonList) {
+  @if list.index($neon-flattened-components, NeonList) {
     @include components.list;
   }
 
-  @if index($neon-flattened-components, NeonFilterList) {
+  @if list.index($neon-flattened-components, NeonFilterList) {
     @include components.filter-list;
   }
 
-  @if index($neon-flattened-components, NeonSearch) {
+  @if list.index($neon-flattened-components, NeonSearch) {
     @include components.search;
   }
 
-  @if index($neon-flattened-components, NeonColor) {
+  @if list.index($neon-flattened-components, NeonColor) {
     @include components.color;
   }
 
-  @if index($neon-flattened-components, NeonNumber) {
+  @if list.index($neon-flattened-components, NeonNumber) {
     @include components.number;
   }
 
-  @if index($neon-flattened-components, NeonSlider) {
+  @if list.index($neon-flattened-components, NeonSlider) {
     @include components.slider;
   }
 
-  @if index($neon-flattened-components, NeonRangeSlider) {
+  @if list.index($neon-flattened-components, NeonRangeSlider) {
     @include components.range-slider;
   }
 
-  @if index($neon-flattened-components, NeonDialog) {
+  @if list.index($neon-flattened-components, NeonDialog) {
     @include components.dialog;
   }
 
-  @if index($neon-flattened-components, NeonLinearProgress) {
+  @if list.index($neon-flattened-components, NeonLinearProgress) {
     @include components.linear-progress;
   }
 
-  @if index($neon-flattened-components, NeonStepper) {
+  @if list.index($neon-flattened-components, NeonStepper) {
     @include components.stepper;
   }
 
-  @if index($neon-flattened-components, NeonSelectableCard) {
+  @if list.index($neon-flattened-components, NeonSelectableCard) {
     @include components.selectable-card;
   }
 
-  @if index($neon-flattened-components, NeonDatePicker) {
+  @if list.index($neon-flattened-components, NeonDatePicker) {
     @include components.date-picker;
   }
 
-  @if index($neon-flattened-components, NeonField) {
+  @if list.index($neon-flattened-components, NeonField) {
     @include components.field;
   }
 
-  @if index($neon-flattened-components, NeonStack) {
+  @if list.index($neon-flattened-components, NeonStack) {
     @include components.stack;
   }
 
-  @if index($neon-flattened-components, NeonInline) {
+  @if list.index($neon-flattened-components, NeonInline) {
     @include components.inline;
   }
 
-  @if index($neon-flattened-components, NeonCardList) {
+  @if list.index($neon-flattened-components, NeonCardList) {
     @include components.card-list;
   }
 
-  @if index($neon-flattened-components, NeonImageCarousel) {
+  @if list.index($neon-flattened-components, NeonImageCarousel) {
     @include components.image-carousel;
   }
 
-  @if index($neon-flattened-components, NeonSwiper) {
+  @if list.index($neon-flattened-components, NeonSwiper) {
     @include components.swiper;
   }
 
-  @if index($neon-flattened-components, NeonMobileMenu) {
+  @if list.index($neon-flattened-components, NeonMobileMenu) {
     @include components.mobile-menu;
   }
 
-  @if index($neon-flattened-components, NeonBanner) {
+  @if list.index($neon-flattened-components, NeonBanner) {
     @include components.banner;
   }
 
-  @if index($neon-flattened-components, NeonPagination) {
+  @if list.index($neon-flattened-components, NeonPagination) {
     @include components.pagination;
   }
 
-  @if index($neon-flattened-components, NeonLabelledContent) {
+  @if list.index($neon-flattened-components, NeonLabelledContent) {
     @include components.labelled-content;
   }
 
-  @if index($neon-flattened-components, NeonStickyButtons) {
+  @if list.index($neon-flattened-components, NeonStickyButtons) {
     @include components.sticky-buttons;
   }
 
-  @if index($neon-flattened-components, NeonBreadcrumbs) {
+  @if list.index($neon-flattened-components, NeonBreadcrumbs) {
     @include components.breadcrumbs;
   }
 
-  @if index($neon-flattened-components, NeonHeader) {
+  @if list.index($neon-flattened-components, NeonHeader) {
     @include components.header;
   }
 
-  @if index($neon-flattened-components, NeonFilter) {
+  @if list.index($neon-flattened-components, NeonFilter) {
     @include components.filter;
   }
 
-  @if index($neon-flattened-components, NeonSearchFilter) {
+  @if list.index($neon-flattened-components, NeonSearchFilter) {
     @include components.search-filter;
   }
 
-  @if index($neon-flattened-components, NeonFilterBar) {
+  @if list.index($neon-flattened-components, NeonFilterBar) {
     @include components.filter-bar;
   }
 
-  @if index($neon-flattened-components, NeonEmptyState) {
+  @if list.index($neon-flattened-components, NeonEmptyState) {
     @include components.empty-state;
   }
 
-  @if index($neon-flattened-components, NeonListLayout) {
+  @if list.index($neon-flattened-components, NeonListLayout) {
     @include components.list-layout;
   }
 
-  @if index($neon-flattened-components, NeonLoadingStateCard) {
+  @if list.index($neon-flattened-components, NeonLoadingStateCard) {
     @include components.loading-state-card;
   }
 
-  @if index($neon-flattened-components, NeonBasicLayout) {
+  @if list.index($neon-flattened-components, NeonBasicLayout) {
     @include components.basic-layout;
   }
 
-  @if index($neon-flattened-components, NeonDraggableCard) {
+  @if list.index($neon-flattened-components, NeonDraggableCard) {
     @include components.draggable-card;
   }
 }
