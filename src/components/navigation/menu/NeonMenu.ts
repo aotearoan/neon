@@ -80,8 +80,8 @@ export default defineComponent({
       menuItems.value = results.filter((item) => item !== null);
     };
 
-    const routeMatches = (path: string) => {
-      return route.path.includes(path);
+    const routeMatches = (path?: string) => {
+      return !!path && route.path.includes(path);
     };
 
     const onClick = (key: string) => {

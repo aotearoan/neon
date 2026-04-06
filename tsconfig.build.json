@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "exclude": [
+    "dist",
+    "node_modules",
+    "**/*.spec.ts",
+    "src/app/**/*"
+  ],
+  "compilerOptions": {
+    "noEmit": false
+  },
+  "references": []
+}

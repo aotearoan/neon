@@ -1,7 +1,7 @@
 const { parse, stringify } = require('scss-parser');
 const path = require('path');
 const fs = require('fs');
-const glob = require('glob');
+const { globSync } = require('glob');
 const extractSelector = (context, rule) => {
   const selectorNode = rule.value.find((child) => child.type === 'selector');
 
@@ -125,12 +125,9 @@ const docGenSass = async (filePath, fileName) => {
 };
 
 const prefix = path.join(__dirname, 'src', 'sass');
-// eslint-disable-next-line n/handle-callback-err
-glob(prefix + path.sep + 'variables-*.scss', {}, (err, files) => {
-   
-  files.map((f) => {
-    const parts = path.normalize(f).replace(prefix, '').split(path.sep);
-    const fileName = parts.pop();
-    docGenSass(f, fileName).then(() => console.log(`parsed SASS ${f.replace('scss', 'json')}`));
-  });
+const files = globSync(prefix + path.sep + 'variables-*.scss', {});
+files.map((f) => {
+  const parts = path.normalize(f).replace(prefix, '').split(path.sep);
+  const fileName = parts.pop();
+  docGenSass(f, fileName).then(() => console.log(`parsed SASS ${f.replace('scss', 'json')}`));
 });

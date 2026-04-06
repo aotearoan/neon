@@ -44,13 +44,11 @@
     // end workaround
     "experimentalDecorators": true,
     "esModuleInterop": true,
-    "composite": true,
     "allowSyntheticDefaultImports": true,
     "sourceMap": true,
     "declaration": true,
     "declarationDir": "./dist/",
     "types": [
-      "jest",
       "node",
       "vue",
       "jsdom-global",
