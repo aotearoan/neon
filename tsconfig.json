@@ -3,6 +3,7 @@
   "include": [
     "env.d.ts",
     "**/*.d.ts",
+    "main.ts",
     "src/**/*",
     "src/*.ts",
     "src/**/*.vue",

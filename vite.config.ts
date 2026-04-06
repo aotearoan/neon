@@ -5,7 +5,8 @@ import vue from '@vitejs/plugin-vue';
 import svgLoader from 'vite-svg-loader';
 
 export default defineConfig({
-  plugins: [vue(), svgLoader({ defaultImport: 'raw' })],
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  plugins: [vue() as any, svgLoader({ defaultImport: 'raw' }) as any],
   base: '/neon/',
   server: {
     host: '0.0.0.0',
