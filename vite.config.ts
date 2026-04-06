@@ -19,9 +19,9 @@ export default defineConfig({
   },
   test: {
     globals: true,
-    environment: 'jsdom',
+    environment: 'happy-dom',
     environmentOptions: {
-      jsdom: {
+      happyDOM: {
         url: 'http://localhost/',
       },
     },

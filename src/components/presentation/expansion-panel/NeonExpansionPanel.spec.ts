@@ -71,7 +71,7 @@ describe('NeonExpansionPanel', () => {
       // when / then
       expect(container.querySelector('.neon-expansion-panel--expanded')).toBeDefined();
       expect(container.querySelector('.neon-expansion-panel--expanded')?.getAttribute('aria-expanded')).toEqual('true');
-      expect(container.querySelector('.neon-expansion-panel__content')?.getAttribute('style')).toEqual('');
+      expect(container.querySelector('.neon-expansion-panel__content')?.getAttribute('style')).toBeFalsy();
       expect(container.querySelector('.neon-expansion-indicator--expanded')).toBeDefined();
     });
 

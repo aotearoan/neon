@@ -14,7 +14,7 @@ exports[`NeonDatePicker > renders change decade replacement strings 1`] = `
         </button></div>
     </div>
     <div class="neon-dropdown__click-blocker"></div>
-    <div class="neon-dropdown__content--bottom-left neon-dropdown__content" style="">
+    <div class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
       <div class="neon-date-picker__calendar">
         <div class="neon-date-picker__calendar-header"><span class="neon-date-picker__calendar-title-readonly">2020–2029</span>
@@ -257,7 +257,7 @@ exports[`NeonDatePicker > renders change year replacement strings 1`] = `
         </button></div>
     </div>
     <div class="neon-dropdown__click-blocker"></div>
-    <div class="neon-dropdown__content--bottom-left neon-dropdown__content" style="">
+    <div class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
       <div class="neon-date-picker__calendar">
         <div class="neon-date-picker__calendar-header"><button class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="string 7">
@@ -506,7 +506,7 @@ exports[`NeonDatePicker > renders open 1`] = `
         </button></div>
     </div>
     <div class="neon-dropdown__click-blocker"></div>
-    <div class="neon-dropdown__content--bottom-left neon-dropdown__content" style="">
+    <div class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
       <div class="neon-date-picker__calendar">
         <div class="neon-date-picker__calendar-header"><button class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
@@ -663,7 +663,7 @@ exports[`NeonDatePicker > renders with defaults of today 1`] = `
         </button></div>
     </div>
     <div class="neon-dropdown__click-blocker"></div>
-    <div class="neon-dropdown__content--bottom-left neon-dropdown__content" style="">
+    <div class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
       <div class="neon-date-picker__calendar">
         <div class="neon-date-picker__calendar-header"><button class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
@@ -823,7 +823,7 @@ exports[`NeonDatePicker > renders with locale 1`] = `
         </button></div>
     </div>
     <div class="neon-dropdown__click-blocker"></div>
-    <div class="neon-dropdown__content--bottom-left neon-dropdown__content" style="">
+    <div class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
       <div class="neon-date-picker__calendar">
         <div class="neon-date-picker__calendar-header"><button class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">

@@ -16,7 +16,7 @@ exports[`NeonFilter > filters list 1`] = `
     </div>
   </div>
   <div class="neon-dropdown__click-blocker"></div>
-  <div class="neon-dropdown__content--bottom-left neon-dropdown__content" style="">
+  <div class="neon-dropdown__content--bottom-left neon-dropdown__content">
     <!-- @slot The content of the open dropdown -->
     <div class="neon-stack--gap-l neon-stack neon-filter__content">
       <!-- @slot stack contents -->

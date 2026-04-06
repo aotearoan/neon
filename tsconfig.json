@@ -51,7 +51,6 @@
     "types": [
       "node",
       "vue",
-      "jsdom-global",
       "vite/client"
     ]
   },

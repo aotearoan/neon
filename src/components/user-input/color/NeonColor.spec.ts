@@ -69,9 +69,10 @@ describe('NeonColor', () => {
     expect(input.value).toEqual(value);
     const input2 = container.querySelector<HTMLInputElement>('.neon-color__input .neon-input__textfield')!;
     expect(input2.value).toEqual(value);
-    expect(
-      container.querySelector<HTMLInputElement>('.neon-color__indicator')!.style.getPropertyValue('background-color'),
-    ).toEqual('rgb(186, 218, 85)');
+    const bgColor = container
+      .querySelector<HTMLInputElement>('.neon-color__indicator')!
+      .style.getPropertyValue('background-color');
+    expect(bgColor === 'rgb(186, 218, 85)' || bgColor === '#bada55').toBe(true);
     expect(
       container.querySelector<HTMLInputElement>('.neon-color__indicator')!.style.getPropertyValue('box-shadow'),
     ).toEqual(`0 0 0 2rem ${value}4D`);

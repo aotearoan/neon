@@ -52,8 +52,7 @@
     "types": [
       "vitest/globals",
       "node",
-      "vue",
-      "jsdom-global"
+      "vue"
     ]
   }
 }
