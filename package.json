@@ -18,14 +18,14 @@
     "gen:util-docs": "npx typedoc --tsconfig tsconfig.typedoc.json --entryPointStrategy expand --exclude '**/*.spec.ts' --validation.notDocumented false --validation.notExported false --json public/docs/utils.json src/utils/*",
     "gen:component-docs": "node doc-gen.js",
     "gen:sass-docs": "node doc-gen-sass.js",
-    "gen:docs": "npm run gen:model-docs && npm run gen:util-docs && npm run gen:component-docs && npm run gen:sass-docs",
+    "gen:docs": "pnpm run gen:model-docs && pnpm run gen:util-docs && pnpm run gen:component-docs && pnpm run gen:sass-docs",
     "gen:version": "genversion --es6 --semi ./version.ts",
-    "gen:all": "npm run gen:version && npm run gen:docs",
-    "dev": "npm run gen:all && vite --config vite.config.app.ts --mode dev",
-    "build": "npm run gen:all && vite build && vue-tsc -p tsconfig.build.json --emitDeclarationOnly",
-    "build:app": "npm run gen:all && vite --config vite.config.app.ts build",
-    "test": "npm run gen:version && vitest run --coverage",
-    "preview": "npm run gen:all && npm run build:app && vite preview --port 4173",
+    "gen:all": "pnpm run gen:version && pnpm run gen:docs",
+    "dev": "pnpm run gen:all && vite --config vite.config.app.ts --mode dev",
+    "build": "pnpm run gen:all && vite build && vue-tsc -p tsconfig.build.json --emitDeclarationOnly",
+    "build:app": "pnpm run gen:all && vite --config vite.config.app.ts build",
+    "test": "pnpm run gen:version && vitest run --coverage",
+    "preview": "pnpm run gen:all && pnpm run build:app && vite preview --port 4173",
     "build-only": "vite build",
     "type-check": "vue-tsc --noEmit",
     "lint": "eslint . --fix",
@@ -132,10 +132,11 @@
     "url": "https://github.com/aotearoan/neon/issues"
   },
   "engines": {
-    "npm": "~11.11.0",
+    "pnpm": "~12.28.0",
     "node": "~24.14.1"
   },
   "optionalDependencies": {
     "@rollup/rollup-linux-x64-gnu": "^4.60.1"
-  }
+  },
+  "packageManager": "pnpm@12.28.0"
 }
