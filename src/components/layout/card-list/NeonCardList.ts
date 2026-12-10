@@ -19,6 +19,13 @@ import { NeonState } from '@/model/common/state/NeonState';
 import { NeonCardListStyle } from '@/model/layout/card-list/NeonCardListStyle';
 import { moveItem } from '@/utils/common/array/NeonArrayUtils';
 import NeonDraggableCard from '@/components/layout/card-list/draggable-card/NeonDraggableCard.vue';
+import NeonSkeletonLoader from '@/components/feedback/skeleton-loader/NeonSkeletonLoader.vue';
+
+type NeonCardListItem = NeonCardListModel<
+  (NeonIdentifiable | (NeonIdentifiable & NeonSelectable)) & {
+    children?: NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>[];
+  }
+>[];
 
 /**
  * TODO: consider refactoring since it's no longer just a layout component when selectable.
@@ -38,13 +45,14 @@ export default defineComponent({
     NeonDraggableCard,
     NeonLoadingStateCard,
     NeonSplashLoader,
+    NeonSkeletonLoader,
   },
   props: {
     /**
      * Items to display as cards. Each item should be a NeonCardListModel.
      */
     items: {
-      type: Array as () => NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>[],
+      type: Array as () => NeonCardListItem[],
       required: true,
     },
     /**
@@ -130,6 +138,7 @@ export default defineComponent({
     });
 
     const total = computed(() => props.loadOnDemand?.total ?? props.pagination?.total ?? 0);
+    const isTreeList = computed(() => props.listStyle === NeonCardListStyle.Tree);
 
     const onPageChange = (newPage: number) => {
       if (cards.value?.scrollTo) {
@@ -167,6 +176,7 @@ export default defineComponent({
       onDrag,
       onDrop,
       dragIndex,
+      isTreeList,
     };
   },
 });

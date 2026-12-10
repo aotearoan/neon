@@ -10,4 +10,8 @@ export enum NeonCardListStyle {
    * Render the card list as a grid of items with a number of responsive columns.
    */
   Grid = 'grid',
+  /**
+   * Render the card list as a list of tree items.
+   */
+  Tree = 'tree',
 }

@@ -8,6 +8,7 @@ import { LoadOnDemandWithLabelsFixture } from '@/fixtures/LoadOnDemandFixture';
 import type { NeonCardListModel } from '@/model/layout/card-list/NeonCardListModel';
 import { NeonCardListStyle } from '@/model/layout/card-list/NeonCardListStyle';
 import { beforeEach, describe, expect, it } from 'vitest';
+import { mount } from '@vue/test-utils';
 
 describe('NeonCardList', () => {
   let modelWithLinks: NeonCardListModel<CardListModel>[];
@@ -86,6 +87,135 @@ describe('NeonCardList', () => {
     });
     // when / then
     expect(container.querySelector('.neon-card-list--grid')).toBeDefined();
+  });
+
+  it('renders tree layout with parent and children cards', () => {
+    const modelWithChildren: NeonCardListModel<
+      CardListModel & {
+        children?: NeonCardListModel<CardListModel>[];
+      }
+    >[] = [
+      {
+        model: {
+          ...CardListModelFixture(1)[0].model,
+          id: 'parent-1',
+          children: [
+            { model: { ...CardListModelFixture(1)[0].model, id: 'child-1' } },
+            { model: { ...CardListModelFixture(1)[0].model, id: 'child-2' } },
+          ],
+        },
+      },
+    ];
+
+    const { html } = render(NeonCardList, {
+      props: {
+        items: modelWithChildren,
+        listStyle: NeonCardListStyle.Tree,
+      },
+      slots: {
+        'tree-card': `<div data-testid="tree-card">Tree Card: {{ model.id }}</div>`,
+      },
+      global: { plugins: [router] },
+    });
+
+    expect(html()).toContain('Tree Card: parent-1');
+    expect(html()).toContain('Tree Card: child-1');
+    expect(html()).toContain('Tree Card: child-2');
+  });
+
+  it('renders tree layout with parent card and no children', () => {
+    const modelWithoutChildren: NeonCardListModel<CardListModel>[] = [
+      {
+        model: {
+          ...CardListModelFixture(1)[0].model,
+          id: 'parent-no-children',
+          children: [],
+        },
+      },
+    ];
+
+    const { html } = render(NeonCardList, {
+      props: {
+        items: modelWithoutChildren,
+        listStyle: NeonCardListStyle.Tree,
+      },
+      slots: {
+        'tree-card': `<div data-testid="tree-card">Tree Card: {{ model.id }}</div>`,
+      },
+      global: { plugins: [router] },
+    });
+
+    expect(html()).toContain('Tree Card: parent-no-children');
+  });
+
+  it('emits show-more event in tree layout', async () => {
+    const modelWithChildren: NeonCardListModel<CardListModel>[] = [
+      {
+        model: {
+          id: 'parent-1',
+          children: [],
+        },
+        hasMoreChildren: true,
+      },
+    ];
+
+    const { getByText, emitted } = render(NeonCardList, {
+      props: {
+        items: modelWithChildren,
+        listStyle: NeonCardListStyle.Tree,
+      },
+      slots: {
+        'tree-card': `<div>Tree Card</div>`,
+      },
+      global: { plugins: [router] },
+    });
+
+    const btn = getByText('Load more');
+    await fireEvent.click(btn);
+    expect(emitted()['show-more']).toEqual([['parent-1']]);
+  });
+
+  it('renders correct label and state for show-more button in tree layout', () => {
+    const modelWithMoreChildren: NeonCardListModel<CardListModel>[] = [
+      {
+        model: {
+          id: 'parent-1',
+          children: [],
+        },
+        hasMoreChildren: true,
+      },
+    ];
+
+    const { getByRole } = render(NeonCardList, {
+      props: {
+        items: modelWithMoreChildren,
+        listStyle: NeonCardListStyle.Tree,
+        loading: true,
+      },
+      slots: {
+        'tree-card': `<div>Tree Card</div>`,
+      },
+      global: { plugins: [router] },
+    });
+
+    const button = getByRole('button', { name: 'Load more' });
+    expect(button).toBeTruthy();
+    expect(button.classList.contains('neon-button--state-loading')).toBe(true);
+  });
+
+  it('renders fallback card when not clickable or selectable', () => {
+    const model = CardListModelFixture(1, undefined, 0);
+    const { container } = render(NeonCardList, {
+      props: {
+        items: model,
+      },
+      slots: {
+        card: '<p>Basic Card</p>',
+      },
+      global: { plugins: [router] },
+    });
+
+    expect(container.querySelector('.neon-card-list__card')).toBeTruthy();
   });
 
   it('renders selectable cards', () => {
@@ -267,5 +397,43 @@ describe('NeonCardList', () => {
     await fireEvent.click(container.querySelector('.neon-card-list__show-more')!);
     // then
     expect(emitted()['show-more'].length).toEqual(1);
+  });
+
+  it('sets dragIndex when onDrag is called', async () => {
+    const items = [
+      { model: { id: '1' }, href: '/', selected: false },
+      { model: { id: '2' }, href: '/', selected: false },
+    ];
+    const wrapper = mount(NeonCardList, {
+      props: { items },
+      global: { plugins: [router] },
+    });
+
+    await router.isReady();
+
+    wrapper.vm.onDrag(1);
+
+    expect(wrapper.vm.dragIndex).toBe(1);
+  });
+
+  it('emits sort with correct parameters when onDrop is called', async () => {
+    const items = [
+      { model: { id: '1' }, href: '/', selected: false },
+      { model: { id: '2' }, href: '/', selected: false },
+    ];
+    const wrapper = mount(NeonCardList, {
+      props: { items },
+      global: { plugins: [router] },
+    });
+
+    await router.isReady();
+
+    wrapper.vm.onDrop(0, 1);
+
+    expect(wrapper.emitted('sort')).toBeTruthy();
+    const sortEvent = wrapper.emitted('sort')?.[0];
+    expect(sortEvent).toHaveLength(3);
+    expect(sortEvent?.[1]).toBe(0);
+    expect(sortEvent?.[2]).toBe(1);
   });
 });

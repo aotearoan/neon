@@ -80,15 +80,67 @@
           <template v-else>
             <transition mode="out-in" name="neon-fade-transition">
               <!-- @slot slot for rendering card contents, two parameters are available:
-      @binding {T} model - the model item to be rendered
-      @binding {number} index - the index of the item in the list -->
-              <slot name="card" v-bind="{ model: item.model, index: index }"></slot>
+@binding {T} model - the model item to be rendered
+                @binding {number} index - the index of the item in the list -->
+              <div v-if="isTreeList && $slots['tree-card']" class="neon-card-list__tree">
+                <div class="neon-card-list__tree-parent">
+                  <slot name="tree-card" v-bind="{ model: item.model, index }" />
+                </div>
+
+                <div class="neon-card-list__tree-children">
+                  <div v-if="item.model?.children?.length > 0" class="tree-line-column">
+                    <div class="tree-vertical-line"></div>
+                  </div>
+
+                  <div class="tree-children-content">
+                    <div
+                      v-for="(child, cIndex) in item.model?.children || []"
+                      :key="`${child.id ?? cIndex}-child`"
+                      class="tree-child-item"
+                    >
+                      <div class="neon-card-list__card tree-child">
+                        <neon-link
+                          v-if="child.href"
+                          :href="child.href"
+                          class="neon-card-list__link"
+                          no-style
+                          outline-style="background"
+                        >
+                          <slot
+                            name="tree-card"
+                            v-bind="{ model: child.model ?? child, index: `${index}.${cIndex}` }"
+                          />
+                        </neon-link>
+                        <template v-else>
+                          <slot
+                            name="tree-card"
+                            v-bind="{ model: child.model ?? child, index: `${index}.${cIndex}` }"
+                          />
+                        </template>
+                      </div>
+                    </div>
+                    <neon-skeleton-loader v-if="loading" :count="2" />
+
+                    <div v-if="item.hasMoreChildren" class="neon-card-list__show-more-button">
+                      <neon-button
+                        :label="showMoreLabel || 'Load more'"
+                        :size="NeonSize.Small"
+                        :state="loading ? NeonState.Loading : NeonState.Ready"
+                        button-style="outline"
+                        color="high-contrast"
+                        @click="emit('show-more', item.model.id)"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <slot v-else name="card" v-bind="{ model: item.model, index }" />
             </transition>
           </template>
         </div>
       </template>
     </transition-group>
-    <template v-if="loadOnDemand">
+    <template v-if="loadOnDemand && !isTreeList">
       <span v-if="resultCountLabel" class="neon-card-list__result-count-label">{{ resultCountLabel }}</span>
       <neon-button
         v-if="items.length < total"
