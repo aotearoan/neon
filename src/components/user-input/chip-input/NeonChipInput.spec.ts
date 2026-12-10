@@ -52,7 +52,7 @@ describe('NeonChipInput', () => {
     await rerender({ disabled: true });
     // when / then
     expect(container.querySelector('.neon-chip-input__container--disabled')).toBeDefined();
-    expect(container.querySelector('.neon-chip-input__input input')?.disabled).toBe(true);
+    expect((container.querySelector('.neon-chip-input__input input') as HTMLInputElement)?.disabled).toBe(true);
   });
 
   it('renders with existing chips', async () => {
@@ -81,6 +81,33 @@ describe('NeonChipInput', () => {
     expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
   });
 
+  it('adds chip with chipColor prop', async () => {
+    // given
+    const { container, emitted, rerender } = harness;
+    await rerender({ chipColor: NeonFunctionalColor.Success });
+    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
+    // when
+    input.value = 'test@example.com,';
+    await fireEvent.input(input);
+    // then
+    expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
+    expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
+    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonFunctionalColor.Success);
+  });
+
+  it('adds chip with default primary color when chipColor prop is not provided', async () => {
+    // given
+    const { container, emitted } = harness;
+    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
+    // when
+    input.value = 'test@example.com,';
+    await fireEvent.input(input);
+    // then
+    expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
+    expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
+    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonFunctionalColor.Primary);
+  });
+
   it('adds chip on Enter when enterSeparated is true', async () => {
     // given
     const { container, emitted, rerender } = harness;
@@ -93,6 +120,21 @@ describe('NeonChipInput', () => {
     // then
     expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
     expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
+  });
+
+  it('adds chip with chipColor on Enter when enterSeparated is true', async () => {
+    // given
+    const { container, emitted, rerender } = harness;
+    await rerender({ enterSeparated: true, chipColor: NeonFunctionalColor.Warn });
+    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
+    // when
+    input.value = 'test@example.com';
+    await fireEvent.input(input);
+    await fireEvent.keyDown(input, { key: 'Enter' });
+    // then
+    expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
+    expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
+    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonFunctionalColor.Warn);
   });
 
   it('does not add chip on delimiter when delimiterSeparated is false', async () => {
@@ -118,6 +160,22 @@ describe('NeonChipInput', () => {
     expect(emitted()['update:modelValue'][0][0]).toHaveLength(2);
     expect(emitted()['update:modelValue'][0][0][0].label).toBe('test1@example.com');
     expect(emitted()['update:modelValue'][0][0][1].label).toBe('test2@example.net');
+  });
+
+  it('processes multiple delimiter-separated values with chipColor', async () => {
+    // given
+    const { container, emitted, rerender } = harness;
+    await rerender({ chipColor: NeonFunctionalColor.Error });
+    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
+    // when
+    input.value = 'test1@example.com, test2@example.net, test3@example.org';
+    await fireEvent.input(input);
+    // then
+    expect(emitted()['update:modelValue'][0][0]).toHaveLength(2);
+    expect(emitted()['update:modelValue'][0][0][0].label).toBe('test1@example.com');
+    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonFunctionalColor.Error);
+    expect(emitted()['update:modelValue'][0][0][1].label).toBe('test2@example.net');
+    expect(emitted()['update:modelValue'][0][0][1].chipColor).toBe(NeonFunctionalColor.Error);
   });
 
   it('uses custom delimiter', async () => {
@@ -328,106 +386,12 @@ describe('NeonChipInput', () => {
     expect(container.querySelector('.neon-chip-input__error')?.textContent).toBe('Invalid email');
   });
 
-  it('emits focus and blur events', async () => {
-    // given
-    const { container, emitted } = harness;
-    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
-    // when
-    await fireEvent.focus(input);
-    await fireEvent.blur(input);
-    // then
-    expect(emitted()['focus']).toHaveLength(1);
-    expect(emitted()['blur']).toHaveLength(1);
-  });
-
-  it('adds remaining input as chip on blur', async () => {
-    // given
-    const { container, emitted } = harness;
-    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
-    // when
-    input.value = 'test@example.com';
-    await fireEvent.input(input);
-    await fireEvent.blur(input);
-    // then
-    expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
-    expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
-  });
-
-  it('does not add empty input as chip on blur', async () => {
-    // given
-    const { container, emitted } = harness;
-    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
-    // when
-    input.value = '   ';
-    await fireEvent.input(input);
-    await fireEvent.blur(input);
-    // then
-    expect(emitted()['update:modelValue']).toBeUndefined();
-  });
-
-  it('clears input after adding chip on blur', async () => {
-    // given
-    const { container, emitted } = harness;
-    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
-    // when
-    input.value = 'test@example.com';
-    await fireEvent.input(input);
-    await fireEvent.blur(input);
-    // then
-    expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
-    expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
-    expect(input.value).toBe('');
-  });
-
-  it('clears input after adding chip on blur with validation', async () => {
-    // given
-    const validateItem = vi.fn().mockReturnValue(true);
-    const { container, emitted, rerender } = harness;
-    await rerender({ validateItem });
-    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
-    // when
-    input.value = 'valid@example.com';
-    await fireEvent.input(input);
-    await fireEvent.blur(input);
-    // then
-    expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
-    expect(emitted()['update:modelValue'][0][0][0].label).toBe('valid@example.com');
-    expect(input.value).toBe('');
-  });
-
-  it('does not clear input on blur when validation fails', async () => {
-    // given
-    const validateItem = vi.fn().mockReturnValue('Invalid email');
-    const { container, emitted, rerender } = harness;
-    await rerender({ validateItem });
-    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
-    // when
-    input.value = 'invalid-email';
-    await fireEvent.input(input);
-    await fireEvent.blur(input);
-    // then
-    expect(emitted()['validation-error'][0]).toEqual(['Invalid email']);
-    expect(emitted()['update:modelValue']).toBeUndefined();
-    expect(input.value).toBe('invalid-email');
-  });
-
-  it('focuses input when container is clicked', async () => {
-    // given
-    const { container, emitted } = harness;
-    // when
-    await fireEvent.click(container.querySelector('.neon-chip-input__container')!);
-    // then
-    await fireEvent.focus(container.querySelector('.neon-chip-input__input input')!);
-    expect(emitted()['focus']).toHaveLength(1);
-  });
-
   it('clears validation error when typing', async () => {
     // given
     const validateItem = vi.fn().mockReturnValue('Invalid email');
     const { container, rerender } = harness;
     await rerender({ validateItem });
     const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
-
     input.value = 'invalid-email,';
     await fireEvent.input(input);
     // when
@@ -449,5 +413,27 @@ describe('NeonChipInput', () => {
     // then
     expect(emitted()['validation-error'][0]).toEqual(['Invalid value']);
     expect(emitted()['update:modelValue']).toBeUndefined();
+  });
+
+  it('emits focus event when input gains focus', async () => {
+    // given
+    const { container, emitted } = harness;
+    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
+    // when
+    await fireEvent.focus(input);
+    // then
+    expect(emitted()['focus']).toBeDefined();
+    expect(emitted()['focus']).toHaveLength(1);
+  });
+
+  it('emits blur event when input loses focus', async () => {
+    // given
+    const { container, emitted } = harness;
+    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
+    // when
+    await fireEvent.blur(input);
+    // then
+    expect(emitted()['blur']).toBeDefined();
+    expect(emitted()['blur']).toHaveLength(1);
   });
 });

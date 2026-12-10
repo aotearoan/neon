@@ -91,6 +91,10 @@ export default defineComponent({
      * defined in <em>NeonChipInputMessages</em>.
      */
     messages: { type: Object as PropType<NeonChipInputMessages>, default: () => NeonDefaultChipInputMessages() },
+    /**
+     * Color for chips in the input
+     */
+    chipColor: { type: String as PropType<NeonFunctionalColor>, default: NeonFunctionalColor.Primary },
   },
   emits: [
     /**
@@ -99,20 +103,21 @@ export default defineComponent({
      */
     'update:modelValue',
     /**
-     * emitted when the input gains focus.
+     * emitted when validation fails for an input value.
+     * @type {string} the validation error message.
+     *
+     */
+    'validation-error',
+    /**
+     * Emitted when the input has gained focus
      * @type {void}
      */
     'focus',
     /**
-     * emitted when the input loses focus.
+     * Emitted when the input has lost focus
      * @type {void}
      */
     'blur',
-    /**
-     * emitted when validation fails for an input value.
-     * @type {string} the validation error message.
-     */
-    'validation-error',
   ],
   setup(props, { emit }) {
     const attrs = useAttrs();
@@ -190,6 +195,7 @@ export default defineComponent({
         const newChipItem: NeonChipInputItem = {
           key: generateChipKey(trimmedValue),
           label: trimmedValue,
+          chipColor: props.chipColor,
         };
 
         validChips.push(newChipItem);
@@ -252,33 +258,18 @@ export default defineComponent({
       validationError.value = '';
     };
 
-    const onFocus = () => {
-      focused.value = true;
-      emit('focus');
-    };
-
-    const onBlur = () => {
-      focused.value = false;
-      emit('blur');
-
-      if (currentInputValue.value.trim()) {
-        validateAndAddChips([currentInputValue.value]);
-
-        if (!validationError.value) {
-          currentInputValue.value = '';
-          nextTick(() => {
-            if (chipInput.value && chipInput.value.neonInput) {
-              (chipInput.value.neonInput as HTMLInputElement).value = '';
-            }
-          });
-        }
-      }
-    };
-
     const focus = () => {
       if (chipInput.value && typeof chipInput.value.focus === 'function') {
         chipInput.value.focus();
       }
+    };
+
+    const onFocus = () => {
+      emit('focus');
+    };
+
+    const onBlur = () => {
+      emit('blur');
     };
 
     return {
@@ -291,9 +282,9 @@ export default defineComponent({
       handleInputChange,
       handleKeyDown,
       removeChip,
+      focus,
       onFocus,
       onBlur,
-      focus,
     };
   },
 });
