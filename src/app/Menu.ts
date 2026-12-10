@@ -527,6 +527,13 @@ export class Menu {
                 component: 'NeonChip',
               },
               {
+                path: 'chip-input',
+                page: 'ChipInput',
+                name: 'Chip Input',
+                keywords: 'input multi-value chips tags validation delimiter separated',
+                component: 'NeonChipInput',
+              },
+              {
                 path: 'color',
                 page: 'Color',
                 keywords: 'colour picker',

@@ -15,6 +15,7 @@ export { default as NeonCardFooter } from './components/layout/card/footer/NeonC
 export { default as NeonCardHeader } from './components/layout/card/header/NeonCardHeader.vue';
 export { default as NeonCardList } from './components/layout/card-list/NeonCardList.vue';
 export { default as NeonChip } from './components/user-input/chip/NeonChip.vue';
+export { default as NeonChipInput } from './components/user-input/chip-input/NeonChipInput.vue';
 export { default as NeonColor } from './components/user-input/color/NeonColor.vue';
 export { default as NeonDatePicker } from './components/user-input/date-picker/NeonDatePicker.vue';
 export { default as NeonDialog } from './components/feedback/dialog/NeonDialog.vue';
@@ -102,6 +103,9 @@ export type { NeonCardListModel } from '@/model/layout/card-list/NeonCardListMod
 export { NeonCardListStyle } from './model/layout/card-list/NeonCardListStyle';
 export type { NeonCarouselImage } from '@/model/presentation/image-carousel/NeonCarouselImage';
 export { NeonChipAction } from '@/model/user-input/chip/NeonChipAction';
+export type { NeonChipInputItem } from './model/user-input/chip-input/NeonChipInputItem';
+export type { NeonChipInputMessages } from './model/user-input/chip-input/NeonChipInputMessages';
+export { NeonDefaultChipInputMessages } from './model/user-input/chip-input/NeonDefaultChipInputMessages';
 export type { NeonContrastAccessibility } from '@/model/common/color/NeonContrastAccessibility';
 export type { NeonDate } from '@/model/common/date/NeonDate';
 export type { NeonDialogMessage } from './model/feedback/dialog/NeonDialogMessage';

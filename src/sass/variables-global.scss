@@ -987,6 +987,13 @@
    */
   --neon-width-drawer: var(--neon-side-nav-width);
 
+  /* chip input */
+  /**
+   * @component NeonChipInput
+   * Minimum width of the chip input field.
+   */
+  --neon-min-width-chip-input: 10ch;
+
   /* toggle */
   /**
    * @component NeonToggle

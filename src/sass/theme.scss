@@ -72,6 +72,7 @@ $neon-components: null !default;
   @include components.input-indicator;
   @include components.skeleton-loader;
   @include components.chip;
+  @include components.chip-input;
   @include components.toast-container;
   @include components.splash-loader;
   @include components.select;
