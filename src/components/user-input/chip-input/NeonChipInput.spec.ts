@@ -365,6 +365,52 @@ describe('NeonChipInput', () => {
     expect(emitted()['update:modelValue']).toBeUndefined();
   });
 
+  it('clears input after adding chip on blur', async () => {
+    // given
+    const { container, emitted } = harness;
+    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
+    // when
+    input.value = 'test@example.com';
+    await fireEvent.input(input);
+    await fireEvent.blur(input);
+    // then
+    expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
+    expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
+    expect(input.value).toBe('');
+  });
+
+  it('clears input after adding chip on blur with validation', async () => {
+    // given
+    const validateItem = vi.fn().mockReturnValue(true);
+    const { container, emitted, rerender } = harness;
+    await rerender({ validateItem });
+    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
+    // when
+    input.value = 'valid@example.com';
+    await fireEvent.input(input);
+    await fireEvent.blur(input);
+    // then
+    expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
+    expect(emitted()['update:modelValue'][0][0][0].label).toBe('valid@example.com');
+    expect(input.value).toBe('');
+  });
+
+  it('does not clear input on blur when validation fails', async () => {
+    // given
+    const validateItem = vi.fn().mockReturnValue('Invalid email');
+    const { container, emitted, rerender } = harness;
+    await rerender({ validateItem });
+    const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
+    // when
+    input.value = 'invalid-email';
+    await fireEvent.input(input);
+    await fireEvent.blur(input);
+    // then
+    expect(emitted()['validation-error'][0]).toEqual(['Invalid email']);
+    expect(emitted()['update:modelValue']).toBeUndefined();
+    expect(input.value).toBe('invalid-email');
+  });
+
   it('focuses input when container is clicked', async () => {
     // given
     const { container, emitted } = harness;

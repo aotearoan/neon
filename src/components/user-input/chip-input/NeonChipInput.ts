@@ -1,4 +1,4 @@
-import { computed, defineComponent, ref, useAttrs, nextTick, type PropType } from 'vue';
+import { computed, defineComponent, nextTick, type PropType, ref, useAttrs } from 'vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonState } from '@/model/common/state/NeonState';
@@ -263,6 +263,15 @@ export default defineComponent({
 
       if (currentInputValue.value.trim()) {
         validateAndAddChips([currentInputValue.value]);
+
+        if (!validationError.value) {
+          currentInputValue.value = '';
+          nextTick(() => {
+            if (chipInput.value && chipInput.value.neonInput) {
+              (chipInput.value.neonInput as HTMLInputElement).value = '';
+            }
+          });
+        }
       }
     };
 
