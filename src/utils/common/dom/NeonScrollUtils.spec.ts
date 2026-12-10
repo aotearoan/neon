@@ -45,4 +45,18 @@ describe('NeonScrollUtils', () => {
     NeonScrollUtils.scrollIntoView(element);
     expect(element.parentElement.scrollTop).toEqual(200);
   });
+
+  it('does not scroll when element is already in view and no adjustment is needed', () => {
+    const element = {
+      parentElement: {
+        scrollTop: 100,
+      },
+      offsetTop: 150,
+      offsetHeight: 20,
+    };
+    // eslint-disable-next-line @typescript-eslint/ban-ts-comment
+    // @ts-ignore
+    NeonScrollUtils.scrollIntoView(element);
+    expect(element.parentElement.scrollTop).toEqual(100); // No scroll needed
+  });
 });
