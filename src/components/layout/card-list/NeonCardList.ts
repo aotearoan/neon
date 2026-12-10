@@ -101,6 +101,8 @@ export default defineComponent({
     /**
      * Emitted when the sort order of cards changes.
      * @type {Array<NeonCardListModel<T>>} - the new order of the items.
+     * @type {number} - the original index of the moved item.
+     * @type {number} - the new index of the moved item.
      */
     'sort',
   ],
@@ -146,7 +148,7 @@ export default defineComponent({
     };
 
     const onDrop = (startIndex: number, endIndex: number) => {
-      emit('sort', moveItem(props.items, startIndex, endIndex));
+      emit('sort', moveItem(props.items, startIndex, endIndex), startIndex, endIndex);
     };
 
     return {
