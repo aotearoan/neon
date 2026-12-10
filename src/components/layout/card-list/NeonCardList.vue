@@ -79,12 +79,26 @@
           </slot>
           <template v-else>
             <transition mode="out-in" name="neon-fade-transition">
-              <!-- @slot slot for rendering card contents, two parameters are available:
-@binding {T} model - the model item to be rendered
-                @binding {number} index - the index of the item in the list -->
               <div v-if="isTreeList && $slots['tree-card']" class="neon-card-list__tree">
                 <div class="neon-card-list__tree-parent">
-                  <slot name="tree-card" v-bind="{ model: item.model, index }" />
+                  <neon-link
+                    v-if="item.model?.href"
+                    :href="item.model.href"
+                    class="neon-card-list__link"
+                    no-style
+                    outline-style="background"
+                  >
+                    <!-- @slot slot for rendering child tree items, two parameters are available:
+@binding {T} model - the model item to be rendered
+                @binding {number} index - the index of the item in the list -->
+                    <slot name="tree-card" v-bind="{ model: item.model, index }" />
+                  </neon-link>
+                  <template v-else>
+                    <!-- @slot slot for rendering child tree items, two parameters are available:
+@binding {T} model - the model item to be rendered
+                @binding {number} index - the index of the item in the list -->
+                    <slot name="tree-card" v-bind="{ model: item.model, index }" />
+                  </template>
                 </div>
 
                 <div class="neon-card-list__tree-children">
@@ -106,6 +120,9 @@
                           no-style
                           outline-style="background"
                         >
+                          <!-- @slot slot for rendering child tree items, two parameters are available:
+@binding {T} model - the model item to be rendered
+                @binding {number} index - the index of the item in the list -->
                           <slot
                             name="tree-card"
                             v-bind="{ model: child.model ?? child, index: `${index}.${cIndex}` }"
