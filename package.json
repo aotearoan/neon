@@ -29,6 +29,7 @@
     "build-only": "vite build",
     "type-check": "vue-tsc --noEmit",
     "lint": "eslint . --fix",
+    "lint-ci": "eslint . --fix --max-warnings=0",
     "lint:scss": "stylelint ./src/**/*.scss",
     "build:local": "./deploy-local.sh",
     "gh-pages-deploy": "node gh-pages-deploy.js"

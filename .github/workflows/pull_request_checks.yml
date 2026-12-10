@@ -34,7 +34,7 @@ jobs:
         run: npm run build
 
       - name: Lint code
-        run: npm run lint
+        run: npm run lint-ci
 
       - name: Run unit test and collect coverage
         run: npm run test
