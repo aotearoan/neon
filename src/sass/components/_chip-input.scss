@@ -68,7 +68,6 @@
 
       &--error {
         border-color: var(--neon-color-error);
-        background-color: rgba(var(--neon-rgb-error), 0.125);
       }
 
       .neon-chip {
@@ -120,6 +119,18 @@
       margin-top: calc(0.5 * var(--neon-base-space));
       font-size: var(--neon-font-size-xs);
       min-height: calc(var(--neon-font-size-xs) + var(--neon-base-space));
+    }
+
+    &__container .neon-chip-input__input.neon-input--state-error {
+      .neon-input__text,
+      .neon-input__textarea {
+        background-color: transparent;
+      }
+
+      &.neon-input--focused .neon-input__text,
+      &.neon-input--focused .neon-input__textarea {
+        background-color: transparent;
+      }
     }
   }
 }
