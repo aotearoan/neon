@@ -67,7 +67,7 @@ export default defineComponent({
 
     const lookupLink = (typeName?: string) => {
       if (typeName) {
-        const matches = /.*((Arcual|Neon)[a-zA-Z]+)/.exec(typeName);
+        const matches = /.*((Neon)[a-zA-Z]+)/.exec(typeName);
         if (matches && matches[1]) {
           const neonType = matches[1];
           const model = SupportingClassesDocs.modelList().find((model) => model.includes(neonType));
