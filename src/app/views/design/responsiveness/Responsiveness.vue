@@ -28,6 +28,13 @@
             </ul>
           </neon-stack>
         </neon-stack>
+        <h2 class="neon-h4">Minimum width</h2>
+        <neon-stack>
+          <p>
+            The minimum content width supported on mobile is 360px AKA 360rem. This <em>includes</em> the 16px
+            horizontal gutter. All components support this minimum size.
+          </p>
+        </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <neon-anchor id="sass-mixins" />
@@ -53,24 +60,6 @@
             </p>
             <editor v-model="typescriptExample" language="typescript" />
           </neon-stack>
-        </neon-stack>
-      </neon-card-body>
-      <neon-card-body>
-        <neon-anchor id="page-content" />
-        <h2 class="neon-h4">Page content</h2>
-        <neon-stack>
-          <p>
-            Neon's approach to page content layout is to use CSS Grid via the
-            <neon-link href="/layout/grid">NeonGrid</neon-link>
-            component.
-            <neon-link href="/layout/grid">NeonGrid</neon-link>
-            is a CSS Grid based container designed to help simplify page application layout and responsiveness by
-            abstracting CSS Grid and allowing applications to define this programmatically in Typescript.
-          </p>
-          <p>
-            This provides developers with the benefits of using CSS Grid without dealing with the steep learning curve
-            and complexities of using it directly.
-          </p>
         </neon-stack>
       </neon-card-body>
     </neon-card>
