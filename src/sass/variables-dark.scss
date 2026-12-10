@@ -198,7 +198,11 @@
    * HTML label element color
    */
   --neon-color-label: var(--neon-color-text-secondary);
-
+  /**
+   * Label component high-contrast background color
+   * @component NeonLabel
+   */
+  --neon-background-color-high-contrast-label: var(--neon-color-high-contrast-d4);
 
   /**
    * Disabled text RGB values

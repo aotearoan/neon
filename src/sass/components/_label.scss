@@ -21,8 +21,13 @@
   .neon-label {
     @each $color in palettes.$neon-functional-colors {
       &--#{$color} {
-        @include svg.color-with-svg(var(--neon-color-#{$color}));
-        background: var(--neon-background-color-#{$color});
+        @if ($color == 'high-contrast') {
+          @include svg.color-with-svg(var(--neon-text-primary));
+          background: var(--neon-background-color-high-contrast-label);
+        } @else {
+          @include svg.color-with-svg(var(--neon-color-#{$color}));
+          background: var(--neon-background-color-#{$color});
+        }
 
         @each $alternateColor in palettes.$neon-functional-colors {
           &.neon-label--alternate-color-#{$alternateColor} {

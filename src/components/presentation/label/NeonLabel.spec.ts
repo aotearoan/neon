@@ -52,7 +52,7 @@ describe('NeonLabel', () => {
 
   it('renders default color', () => {
     const { html } = harness;
-    expect(html()).toMatch('neon-label--neutral');
+    expect(html()).toMatch('neon-label--high-contrast');
   });
 
   it('renders color', async () => {

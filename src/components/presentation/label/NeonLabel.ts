@@ -36,7 +36,7 @@ export default defineComponent({
     /**
      * The label color
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Neutral },
+    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.HighContrast },
     /**
      * Alternate color for creating gradient labels. NOTE: can also be the same color as 'color'.
      */
