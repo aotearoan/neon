@@ -349,7 +349,11 @@
   /** The line height ratio for headings */
   --neon-line-height-headings-ratio: 1.25;
   /** The standard line height ratio */
-  --neon-line-height-ratio: 1.4;
+  --neon-line-height-ratio: 1.333;
+  /** The large line height ratio */
+  --neon-line-height-ratio-large: 1.42;
+  /** The extra large line height ratio */
+  --neon-line-height-ratio-extra-large: 1.6;
   /**
    * The <em>1</em> line height ratio - depending on the font, a strict line-height: 1 can result in cropping of content
    * below the baseline e.g. 'g'
