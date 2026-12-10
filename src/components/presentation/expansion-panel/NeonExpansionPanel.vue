@@ -29,6 +29,8 @@
         @keydown.enter="toggleExpanded"
         @keydown.space.prevent="toggleExpanded"
       >
+        <!-- @slot The expansion panel header slot
+         @binding {boolean} expanded - the expanded state of the expansion panel -->
         <slot :expanded="modelValue" name="header">
           <neon-icon v-if="icon" :color="color" :disabled="disabled" :name="icon" />
           <span class="neon-expansion-panel__label">{{ label }}</span>

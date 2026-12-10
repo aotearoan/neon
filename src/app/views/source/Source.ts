@@ -118,7 +118,7 @@ export default defineComponent({
     const modelSummaries = (modelValue: DeclarationReflection) => {
       if (modelValue.comment?.summary) {
         return modelValue.comment.summary;
-      } else if (modelValue.type?.declaration.signatures?.[0]?.comment.summary) {
+      } else if (modelValue.type?.declaration?.signatures?.[0]?.comment?.summary) {
         return modelValue.type.declaration.signatures[0].comment.summary;
       }
 

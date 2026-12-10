@@ -49,6 +49,24 @@
     color: var(--neon-color-high-contrast);
   }
 
+  .api-docs__bindings-title {
+    color: var(--neon-color-neutral);
+    font-size: var(--neon-font-size-xs);
+    margin-top: var(--neon-space-16);
+    text-transform: uppercase;
+  }
+
+  .api-docs__bindings-binding {
+    display: inline-flex;
+    gap: var(--neon-space-4);
+  }
+
+  .api-docs__bindings-name {
+    font-family: var(--neon-font-family-monospaced);
+    font-weight: var(--neon-font-weight-medium);
+    color: var(--neon-color-neutral);
+  }
+
   table {
     border-bottom: none;
     width: 100%;

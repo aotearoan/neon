@@ -9,7 +9,7 @@ export interface NeonTabModel {
    * <br />
    * <br />
    * TIP: use this key as the id of the <strong>tab content</strong> to support aria-controls. See
-   * <a href="http://localhost:8083/presentation/tabs#api">NeonTab API</a>.
+   * <a href="/presentation/tabs#api">NeonTab API</a>.
    */
   key: string;
   /** URL of the tab. */

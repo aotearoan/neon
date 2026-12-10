@@ -32,8 +32,8 @@ export default defineComponent({
     componentName: { type: String, required: true },
   },
   setup(props) {
-    const hasProps = computed(() => props.apiModel.props.length > 0);
-    const hasEvents = computed(() => props.apiModel.events.length > 0);
+    const hasProps = computed(() => (props.apiModel.props || []).length > 0);
+    const hasEvents = computed(() => (props.apiModel.events || []).length > 0);
     const hasSlots = computed(() => (props.apiModel.slots || []).length > 0);
     const hasDocs = computed(() => hasProps.value || hasEvents || hasSlots);
 

@@ -36,6 +36,12 @@ export interface BindingModel {
   type: BindingTypeModel;
 }
 
+export interface SlotBindingModel {
+  name: string;
+  type?: PropTypeModel;
+  description?: string;
+}
+
 export interface SlotModel {
   name: string;
   description: string;
