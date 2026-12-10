@@ -61,5 +61,20 @@
         }
       }
     }
+
+    .neon-switch--checkbox {
+      height: auto;
+      margin-top: 0;
+      margin-bottom: calc(2 * var(--checkbox-margin));
+
+      &:last-child {
+        margin-bottom: var(--checkbox-margin);
+      }
+
+      .neon-switch__checkbox {
+        align-self: flex-start;
+        min-width: var(--neon-space-20);
+      }
+    }
   }
 }
