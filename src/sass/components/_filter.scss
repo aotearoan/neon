@@ -13,6 +13,7 @@
       }
 
       .neon-filter__items {
+        max-height: 200rem;
         overflow-y: auto;
         @include scrollbars.scrollbars;
       }
@@ -27,7 +28,18 @@
         user-select: none;
         flex-direction: row;
         justify-content: space-between;
-        align-items: center;
+        align-items: flex-start;
+        gap: var(--neon-space-4);
+      }
+
+      .neon-switch__label {
+        white-space: normal;
+        word-break: break-word;
+      }
+
+      .neon-filter__item-count {
+        white-space: nowrap;
+        flex-shrink: 0;
       }
 
       .neon-filter__item-count--disabled {
