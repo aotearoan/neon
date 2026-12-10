@@ -5,7 +5,8 @@
     position: relative;
     padding-bottom: calc(var(--neon-space-20) + var(--neon-height-mobile-menu) + var(--neon-border-width));
     width: 100%;
-    max-width: 100%;
+    max-width: var(--neon-max-width-page);
+    margin: 0 auto;
     flex: 1 0 auto;
 
     .neon-basic-layout__container {
@@ -29,25 +30,9 @@
     }
   }
 
-  @include responsive.responsive(tablet) {
-    .neon-basic-layout {
-      max-width: 100%;
-    }
-  }
-
   @include responsive.responsive(mobile-large) {
-    .neon-basic-layout {
+    .neon-basic-layout__container {
       min-height: 100%;
-    }
-  }
-
-  .neon-page--left.neon-page--with-side-nav {
-    @include responsive.responsive(larger-than-tablet) {
-      .neon-basic-layout {
-        max-width: calc(100% - 2 * var(--neon-gutter));
-        margin-left: var(--neon-gutter);
-        margin-right: var(--neon-gutter);
-      }
     }
   }
 }

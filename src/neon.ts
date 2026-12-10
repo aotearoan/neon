@@ -32,6 +32,7 @@ export { default as NeonFile } from './components/user-input/file/NeonFile.vue';
 export { default as NeonFilter } from './components/user-input/filter/NeonFilter.vue';
 export { default as NeonFilterBar } from './components/layout/filter-bar/NeonFilterBar.vue';
 export { default as NeonFilterList } from './components/user-input/filter-list/NeonFilterList.vue';
+export { default as NeonFocusLayout } from './components/layout/focus-layout/NeonFocusLayout.vue';
 export { default as NeonFooter } from './components/layout/footer/NeonFooter.vue';
 export { default as NeonGrid } from './components/layout/grid/NeonGrid.vue';
 export { default as NeonGridArea } from './components/layout/grid/grid-area/NeonGridArea.vue';

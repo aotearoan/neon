@@ -257,6 +257,12 @@ export class Menu {
                 component: 'NeonFilterBar',
               },
               {
+                path: 'focus-layout',
+                page: 'FocusLayout',
+                name: 'Focus Layout',
+                component: 'NeonFocusLayout',
+              },
+              {
                 path: 'footer',
                 page: 'Footer',
                 component: 'NeonFooter',

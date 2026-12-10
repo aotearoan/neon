@@ -147,7 +147,7 @@
       @include layout.height(100);
       max-width: 100%;
       max-height: 100%;
-      background-color: var(--neon-background-color-overlay);
+      background-color: var(--neon-background-color-overlay-opaque);
       z-index: var(--neon-z-index-top);
       -webkit-backdrop-filter: blur(var(--neon-blur-radius-image-carousel));
       backdrop-filter: blur(var(--neon-blur-radius-image-carousel));

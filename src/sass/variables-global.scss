@@ -13,11 +13,17 @@
 
   /** page **/
   /**
-   * @component NeonPage,NeonTopNav,NeonFooter
+   * @component NeonPage,NeonTopNav,NeonFooter,NeonBasicLayout,NeonListLayout
    * The maximum page width - topnav, footer and page content will be limited to this width for better layout and
    * usability (does not include side nav).
    */
-  --neon-max-width-page: 1536rem;
+  --neon-max-width-page: 1600rem;
+  /**
+   * @component NeonFocusLayout
+   * The maximum page width for the NeonFocusLayout component. This can be used for login/registration forms and other
+   * places where user focus is required.
+   */
+  --neon-max-width-page-narrow: 382rem;
 
   /** standardized spacings 1rem = 1px **/
   /** 1rem spacing **/

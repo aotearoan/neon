@@ -1,6 +1,5 @@
 @use 'sass:list';
 @use './includes/color-mixins';
-@use './includes/dependencies';
 @use './includes/layout';
 @use './includes/typography';
 @use './core/core-neon';
@@ -40,293 +39,77 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  $neon-flattened-components: dependencies.flatten-dependencies($neon-components);
-
-  @if list.index($neon-flattened-components, NeonToggle) {
-    @include components.toggle;
-  }
-
-  @if list.index($neon-flattened-components, NeonTopNav) {
-    @include components.top-nav;
-  }
-
-  @if list.index($neon-flattened-components, NeonPage) {
-    @include components.page;
-  }
-
-  @if list.index($neon-flattened-components, NeonFooter) {
-    @include components.footer;
-  }
-
-  @if list.index($neon-flattened-components, NeonGrid) {
-    @include components.grid;
-  }
-
-  @if list.index($neon-flattened-components, NeonCard) {
-    @include components.card;
-  }
-
-  @if list.index($neon-flattened-components, NeonSwitch) {
-    @include components.switch;
-  }
-
-  @if list.index($neon-flattened-components, NeonSideNav) {
-    @include components.side-nav;
-  }
-
-  @if list.index($neon-flattened-components, NeonButton) {
-    @include components.button;
-  }
-
-  @if list.index($neon-flattened-components, NeonLabel) {
-    @include components.label;
-  }
-
-  @if list.index($neon-flattened-components, NeonBadge) {
-    @include components.badge;
-  }
-
-  @if list.index($neon-flattened-components, NeonNote) {
-    @include components.note;
-  }
-
-  @if list.index($neon-flattened-components, NeonLink) {
-    @include components.link;
-  }
-
-  @if list.index($neon-flattened-components, NeonIcon) {
-    @include components.icon;
-  }
-
-  @if list.index($neon-flattened-components, NeonTreeMenu) {
-    @include components.tree-menu;
-  }
-
-  @if list.index($neon-flattened-components, NeonActionMenu) {
-    @include components.action-menu;
-  }
-
-  @if list.index($neon-flattened-components, NeonFieldGroup) {
-    @include components.field-group;
-  }
-
-  @if list.index($neon-flattened-components, NeonDrawer) {
-    @include components.drawer;
-  }
-
-  @if list.index($neon-flattened-components, NeonModal) {
-    @include components.modal;
-  }
-
-  @if list.index($neon-flattened-components, NeonInput) {
-    @include components.input;
-  }
-
-  @if list.index($neon-flattened-components, NeonDropZone) {
-    @include components.drop-zone;
-  }
-
-  @if list.index($neon-flattened-components, NeonFile) {
-    @include components.file;
-  }
-
-  @if list.index($neon-flattened-components, NeonAlert) {
-    @include components.alert-container;
-  }
-
-  @if list.index($neon-flattened-components, NeonNotificationCounter) {
-    @include components.notification-counter;
-  }
-
-  @if list.index($neon-flattened-components, NeonExpansionIndicator) {
-    @include components.expansion-indicator;
-  }
-
-  @if list.index($neon-flattened-components, NeonDropdown) {
-    @include components.dropdown;
-  }
-
-  @if list.index($neon-flattened-components, NeonDropdownMenu) {
-    @include components.dropdown-menu;
-  }
-
-  @if list.index($neon-flattened-components, NeonAnchor) {
-    @include components.anchor;
-  }
-
-  @if list.index($neon-flattened-components, NeonTabs) {
-    @include components.tabs;
-  }
-
-  @if list.index($neon-flattened-components, NeonExpansionPanel) {
-    @include components.expansion-panel;
-  }
-
-  @if list.index($neon-flattened-components, NeonInputIndicator) {
-    @include components.input-indicator;
-  }
-
-  @if list.index($neon-flattened-components, NeonSkeletonLoader) {
-    @include components.skeleton-loader;
-  }
-
-  @if list.index($neon-flattened-components, NeonChip) {
-    @include components.chip;
-  }
-
-  @if list.index($neon-flattened-components, NeonAlert) {
-    @include components.toast-container;
-  }
-
-  @if list.index($neon-flattened-components, NeonSplashLoader) {
-    @include components.splash-loader;
-  }
-
-  @if list.index($neon-flattened-components, NeonSelect) {
-    @include components.select;
-  }
-
-  @if list.index($neon-flattened-components, NeonToggleChip) {
-    @include components.toggle-chip;
-  }
-
-  @if list.index($neon-flattened-components, NeonTooltip) {
-    @include components.tooltip;
-  }
-
-  @if list.index($neon-flattened-components, NeonMenu) {
-    @include components.menu;
-  }
-
-  @if list.index($neon-flattened-components, NeonList) {
-    @include components.list;
-  }
-
-  @if list.index($neon-flattened-components, NeonFilterList) {
-    @include components.filter-list;
-  }
-
-  @if list.index($neon-flattened-components, NeonSearch) {
-    @include components.search;
-  }
-
-  @if list.index($neon-flattened-components, NeonColor) {
-    @include components.color;
-  }
-
-  @if list.index($neon-flattened-components, NeonNumber) {
-    @include components.number;
-  }
-
-  @if list.index($neon-flattened-components, NeonSlider) {
-    @include components.slider;
-  }
-
-  @if list.index($neon-flattened-components, NeonRangeSlider) {
-    @include components.range-slider;
-  }
-
-  @if list.index($neon-flattened-components, NeonDialog) {
-    @include components.dialog;
-  }
-
-  @if list.index($neon-flattened-components, NeonLinearProgress) {
-    @include components.linear-progress;
-  }
-
-  @if list.index($neon-flattened-components, NeonStepper) {
-    @include components.stepper;
-  }
-
-  @if list.index($neon-flattened-components, NeonSelectableCard) {
-    @include components.selectable-card;
-  }
-
-  @if list.index($neon-flattened-components, NeonDatePicker) {
-    @include components.date-picker;
-  }
-
-  @if list.index($neon-flattened-components, NeonField) {
-    @include components.field;
-  }
-
-  @if list.index($neon-flattened-components, NeonStack) {
-    @include components.stack;
-  }
-
-  @if list.index($neon-flattened-components, NeonInline) {
-    @include components.inline;
-  }
-
-  @if list.index($neon-flattened-components, NeonCardList) {
-    @include components.card-list;
-  }
-
-  @if list.index($neon-flattened-components, NeonImageCarousel) {
-    @include components.image-carousel;
-  }
-
-  @if list.index($neon-flattened-components, NeonSwiper) {
-    @include components.swiper;
-  }
-
-  @if list.index($neon-flattened-components, NeonMobileMenu) {
-    @include components.mobile-menu;
-  }
-
-  @if list.index($neon-flattened-components, NeonBanner) {
-    @include components.banner;
-  }
-
-  @if list.index($neon-flattened-components, NeonPagination) {
-    @include components.pagination;
-  }
-
-  @if list.index($neon-flattened-components, NeonLabelledContent) {
-    @include components.labelled-content;
-  }
-
-  @if list.index($neon-flattened-components, NeonStickyButtons) {
-    @include components.sticky-buttons;
-  }
-
-  @if list.index($neon-flattened-components, NeonBreadcrumbs) {
-    @include components.breadcrumbs;
-  }
-
-  @if list.index($neon-flattened-components, NeonHeader) {
-    @include components.header;
-  }
-
-  @if list.index($neon-flattened-components, NeonFilter) {
-    @include components.filter;
-  }
-
-  @if list.index($neon-flattened-components, NeonSearchFilter) {
-    @include components.search-filter;
-  }
-
-  @if list.index($neon-flattened-components, NeonFilterBar) {
-    @include components.filter-bar;
-  }
-
-  @if list.index($neon-flattened-components, NeonEmptyState) {
-    @include components.empty-state;
-  }
-
-  @if list.index($neon-flattened-components, NeonListLayout) {
-    @include components.list-layout;
-  }
-
-  @if list.index($neon-flattened-components, NeonLoadingStateCard) {
-    @include components.loading-state-card;
-  }
-
-  @if list.index($neon-flattened-components, NeonBasicLayout) {
-    @include components.basic-layout;
-  }
-
-  @if list.index($neon-flattened-components, NeonDraggableCard) {
-    @include components.draggable-card;
-  }
+  @include components.toggle;
+  @include components.top-nav;
+  @include components.page;
+  @include components.footer;
+  @include components.grid;
+  @include components.card;
+  @include components.switch;
+  @include components.side-nav;
+  @include components.button;
+  @include components.label;
+  @include components.badge;
+  @include components.note;
+  @include components.link;
+  @include components.icon;
+  @include components.tree-menu;
+  @include components.action-menu;
+  @include components.field-group;
+  @include components.drawer;
+  @include components.modal;
+  @include components.input;
+  @include components.drop-zone;
+  @include components.file;
+  @include components.alert-container;
+  @include components.notification-counter;
+  @include components.expansion-indicator;
+  @include components.dropdown;
+  @include components.dropdown-menu;
+  @include components.anchor;
+  @include components.tabs;
+  @include components.expansion-panel;
+  @include components.input-indicator;
+  @include components.skeleton-loader;
+  @include components.chip;
+  @include components.toast-container;
+  @include components.splash-loader;
+  @include components.select;
+  @include components.toggle-chip;
+  @include components.tooltip;
+  @include components.menu;
+  @include components.list;
+  @include components.filter-list;
+  @include components.search;
+  @include components.color;
+  @include components.number;
+  @include components.slider;
+  @include components.range-slider;
+  @include components.dialog;
+  @include components.linear-progress;
+  @include components.stepper;
+  @include components.selectable-card;
+  @include components.date-picker;
+  @include components.field;
+  @include components.stack;
+  @include components.inline;
+  @include components.card-list;
+  @include components.image-carousel;
+  @include components.swiper;
+  @include components.mobile-menu;
+  @include components.banner;
+  @include components.pagination;
+  @include components.labelled-content;
+  @include components.sticky-buttons;
+  @include components.breadcrumbs;
+  @include components.header;
+  @include components.filter;
+  @include components.search-filter;
+  @include components.filter-bar;
+  @include components.empty-state;
+  @include components.list-layout;
+  @include components.loading-state-card;
+  @include components.basic-layout;
+  @include components.draggable-card;
+  @include components.focus-layout;
 }
