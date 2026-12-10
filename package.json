@@ -24,7 +24,7 @@
     "dev": "pnpm run gen:all && vite --config vite.config.app.ts --mode dev",
     "build": "pnpm run gen:all && vite build && vue-tsc -p tsconfig.build.json --emitDeclarationOnly",
     "build:app": "pnpm run gen:all && vite --config vite.config.app.ts build",
-    "test": "pnpm run gen:version && vitest run --coverage",
+    "test": "npm run gen:version && jest --no-cache --maxWorkers=2 --coverage",
     "preview": "pnpm run gen:all && pnpm run build:app && vite preview --port 4173",
     "build-only": "vite build",
     "type-check": "vue-tsc --noEmit",
