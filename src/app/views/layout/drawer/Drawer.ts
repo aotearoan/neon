@@ -6,7 +6,7 @@ import { Menu } from '@/app/Menu';
 import { NeonButton, NeonCard, NeonCardBody, NeonDrawer, NeonInline, NeonStack } from '@/neon';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
+   
   name: 'Drawer',
   components: {
     NeonButton,

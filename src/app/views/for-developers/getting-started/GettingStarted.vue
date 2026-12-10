@@ -12,11 +12,11 @@
         <neon-stack>
           <neon-stack gap="s">
             <p>Install with NPM:</p>
-            <editor language="bash" modelValue="npm install @aotearoan/neon" />
+            <editor language="bash" model-value="npm install @aotearoan/neon" />
           </neon-stack>
           <neon-stack gap="s">
             <p>or yarn:</p>
-            <editor language="bash" modelValue="yarn add @aotearoan/neon" />
+            <editor language="bash" model-value="yarn add @aotearoan/neon" />
           </neon-stack>
         </neon-stack>
       </neon-card-body>
@@ -34,7 +34,7 @@
         <neon-stack>
           <neon-stack gap="s">
             <p>Import the theme:</p>
-            <editor language="scss" modelValue="@use '@aotearoan/neon/theme';" />
+            <editor language="scss" model-value="@use '@aotearoan/neon/theme';" />
           </neon-stack>
           <neon-stack gap="s">
             <p>

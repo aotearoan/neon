@@ -93,7 +93,7 @@
                 <strong>NeonAlert</strong> component is included inside <strong>NeonPage</strong> by default. To use
                 outside of this include the <strong>NeonAlert</strong> component in an application template.
               </p>
-              <editor language="html" modelValue="&lt;neon-alert&gt;&lt;/neon-alert&gt;" />
+              <editor language="html" model-value="&lt;neon-alert&gt;&lt;/neon-alert&gt;" />
             </neon-stack>
             <neon-stack gap="s">
               <h2 class="neon-h3">Displaying alerts</h2>

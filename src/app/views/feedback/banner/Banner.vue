@@ -30,7 +30,7 @@
                 To use outside of this include the <strong>NeonBanner</strong> component at the top level of an
                 application template.
               </p>
-              <editor language="html" modelValue="&lt;neon-banner&gt;&lt;/neon-banner&gt;" />
+              <editor language="html" model-value="&lt;neon-banner&gt;&lt;/neon-banner&gt;" />
             </neon-stack>
             <neon-stack gap="s">
               <h2 class="neon-h3">Displaying banner messages</h2>

@@ -8,7 +8,6 @@ export default typescriptEslint.config(
   {
     ignores: [
       '.*',
-      '**/*.spec.ts',
       '**/*.snap',
       '*.d.ts',
       '**/*.d.ts',
@@ -16,7 +15,6 @@ export default typescriptEslint.config(
       'coverage/**',
       'node_modules',
       'node_modules/**',
-      '**/app/**',
       'dist',
       'dist/**',
       'public',

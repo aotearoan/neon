@@ -1,3 +1,4 @@
+@use 'sass:list';
 @use '../includes/palettes';
 @use '../includes/svg';
 
@@ -29,7 +30,7 @@
           background-color: rgba($number-component-rgb, 0.125);
           transition: all ease-in-out var(--neon-animation-speed-fast);
 
-          @if (not index(palettes.$neon-neutral-colors, $color)) {
+          @if (not list.index(palettes.$neon-neutral-colors, $color)) {
             @include svg.color-with-svg(rgb($number-component-rgb));
           } @else {
             @include svg.color-with-svg(var(--neon-color-text-secondary));
@@ -40,7 +41,7 @@
             box-shadow: none;
             background-color: rgba($number-component-rgb, 0.25);
 
-            @if (not index(palettes.$neon-neutral-colors, $color)) {
+            @if (not list.index(palettes.$neon-neutral-colors, $color)) {
               @include svg.color-with-svg(rgb($number-component-rgb));
             } @else {
               @include svg.color-with-svg(var(--neon-color-text-secondary));

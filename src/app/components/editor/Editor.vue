@@ -3,10 +3,10 @@
     <div class="editor__container">
       <prism-editor
         :highlight="highlighter"
-        :modelValue="modelValue"
+        :model-value="modelValue"
         :readonly="true"
         class="editor"
-        @update:modelValue="onEdit"
+        @update:model-value="onEdit"
       />
     </div>
     <div class="editor__actions">

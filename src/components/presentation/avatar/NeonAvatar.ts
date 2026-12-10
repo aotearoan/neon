@@ -1,5 +1,5 @@
 import { computed, defineComponent } from 'vue';
-import { NeonBadge } from '@/neon';
+import NeonBadge from '@/components/presentation/badge/NeonBadge.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonBadgeSize } from '@/model/presentation/badge/NeonBadgeSize';
 

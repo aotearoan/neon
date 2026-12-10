@@ -17,7 +17,7 @@
             :options="paletteOptions"
             placeholder="Select palette"
             size="m"
-            @update:modelValue="onPalette"
+            @update:model-value="onPalette"
           />
           <neon-switch v-model="disabled" label="Disabled" />
         </div>

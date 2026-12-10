@@ -13,25 +13,25 @@
         <h2 class="neon-h3">File examples</h2>
         <neon-stack>
           <neon-stack>
-            <neon-file label="Select file" @update:modelValue="files = $event" />
+            <neon-file label="Select file" @update:model-value="files = $event" />
             <neon-file
               :multiple="true"
               color="brand"
               icon="plus"
               label="Add files"
-              @update:modelValue="files = $event"
+              @update:model-value="files = $event"
             />
             <neon-file
               :multiple="true"
               accept="image/svg+xml"
               label="Add SVG files"
-              @update:modelValue="files = $event"
+              @update:model-value="files = $event"
             />
             <neon-file
               :direct-upload="true"
               :multiple="true"
               label="Direct upload"
-              @update:modelValue="files = $event"
+              @update:model-value="files = $event"
             />
           </neon-stack>
           <editor v-model="fileExamples" />

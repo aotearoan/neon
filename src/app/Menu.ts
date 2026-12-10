@@ -612,7 +612,7 @@ export class Menu {
               },
               {
                 path: 'search',
-                page: 'Search',
+                page: 'AppSearch',
                 keywords: 'select autocomplete',
                 component: 'NeonSearch',
               },
@@ -700,7 +700,6 @@ export class Menu {
       return null;
     }
 
-    // eslint-disable-next-line @typescript-eslint/no-unused-vars
     const [head, ..._tail] = Menu.menu().flatMap((group) =>
       group.children.flatMap((item) => findComponent(item)).filter((item) => item !== null),
     );

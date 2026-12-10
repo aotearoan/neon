@@ -13,7 +13,6 @@ import {
 } from '@/neon';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
   name: 'Icons',
   components: {
     NeonCard,
@@ -37,7 +36,7 @@ export default defineComponent({
     paletteOptions.unshift({ key: 'text', label: 'Text color (default)' });
 
     const filteredIcons = computed(() => {
-      const colorFilterIndex = icons.findIndex((icon) => icon === 'astrology-moon');
+      const colorFilterIndex = icons.findIndex((icon) => icon === 'moon');
       return icons
         .filter((icon, index) => {
           return index < colorFilterIndex && icon.toLowerCase().includes(filter.value.toLowerCase());

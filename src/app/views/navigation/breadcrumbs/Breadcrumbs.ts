@@ -7,7 +7,7 @@ import { defineComponent, onMounted, ref } from 'vue';
 import { breadcrumbsFixture, breadcrumbsTextOnlyFixture } from '@/fixtures/navigation/breadcrumbs/BreadcrumbsFixture';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
+   
   name: 'Breadcrumbs',
   components: {
     NeonCard,

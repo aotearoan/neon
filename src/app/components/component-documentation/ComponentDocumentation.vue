@@ -11,7 +11,7 @@
       v-if="examplesIndex >= 0"
       :selected="selected === tabs[examplesIndex].key"
       :tab="tabs[examplesIndex]"
-      :toggleOnIf="true"
+      :toggle-on-if="true"
     >
       <h2 v-if="descriptionIndex === -1" class="neon-h3 component-documentation__description-heading">Description</h2>
       <slot name="default"></slot>
@@ -20,12 +20,12 @@
       v-if="descriptionIndex >= 0"
       :selected="selected === tabs[descriptionIndex].key"
       :tab="tabs[descriptionIndex]"
-      :toggleOnIf="true"
+      :toggle-on-if="true"
     >
       <h2 v-if="slots.default" class="neon-h3">Description</h2>
       <slot name="description"></slot>
     </neon-tab>
-    <neon-tab v-if="apiIndex >= 0" :selected="selected === tabs[apiIndex].key" :tab="tabs[apiIndex]" :toggleOnIf="true">
+    <neon-tab v-if="apiIndex >= 0" :selected="selected === tabs[apiIndex].key" :tab="tabs[apiIndex]" :toggle-on-if="true">
       <h3 class="component-documentation__tab-title">API</h3>
       <api-docs v-if="apiModel" :api-model="apiModel" :component-name="componentName" />
       <api-docs

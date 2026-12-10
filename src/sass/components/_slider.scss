@@ -1,3 +1,4 @@
+@use 'sass:math';
 @use '../includes/palettes';
 
 /* from https://css-tricks.com/sliding-nightmare-understanding-range-input/ */
@@ -96,7 +97,7 @@ $neon-width-slider-tooltip: 201rem;
       display: flex;
       width: $neon-width-slider-tooltip;
       bottom: 52rem;
-      left: calc(var(--sx) - #{floor(0.5 * $neon-width-slider-tooltip)});
+      left: calc(var(--sx) - #{math.floor(0.5 * $neon-width-slider-tooltip)});
       justify-content: center;
       transition: opacity var(--neon-animation-speed-slow) ease-in-out;
       transition-delay: 1.5s;

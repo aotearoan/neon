@@ -58,7 +58,7 @@ export default defineComponent({
     const route = useRoute();
 
     const modes = Object.values(NeonMode);
-    const modeIcons = ['light-mode-sunny', 'astrology-moon', 'contrast'];
+    const modeIcons = ['light-mode-sunny', 'moon', 'contrast'];
     const selectedModeIndex = ref(2);
     const indexModel = ref<AppMenuGroup[]>([]);
     const indexFilter = ref('');

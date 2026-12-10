@@ -6,7 +6,7 @@ import { SupportingClassesDocs } from '@/app/SupportingClassesDocs';
 import type { BlockTag, DeclarationReflection, SomeType } from 'typedoc';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names,vue/no-reserved-component-names
+  // eslint-disable-next-line vue/no-reserved-component-names
   name: 'Source',
   components: {
     NeonButton,

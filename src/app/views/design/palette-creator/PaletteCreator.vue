@@ -56,7 +56,7 @@
               id="textPrimaryLight"
               :model-value="palette['--neon-rgb-text-primary-light']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-text-primary-light', $event)"
+              @update:model-value="setStyle('--neon-rgb-text-primary-light', $event)"
             />
           </neon-field>
           <neon-field for="textSecondaryLight" label="Text secondary light">
@@ -64,7 +64,7 @@
               id="textSecondaryLight"
               :model-value="palette['--neon-rgb-text-secondary-light']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-text-secondary-light', $event)"
+              @update:model-value="setStyle('--neon-rgb-text-secondary-light', $event)"
             />
           </neon-field>
           <neon-field for="textTertiaryLight" label="Text tertiary light">
@@ -72,7 +72,7 @@
               id="textTertiaryLight"
               :model-value="palette['--neon-rgb-text-tertiary-light']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-text-tertiary-light', $event)"
+              @update:model-value="setStyle('--neon-rgb-text-tertiary-light', $event)"
             />
           </neon-field>
         </neon-inline>
@@ -84,7 +84,7 @@
               id="textPrimaryDark"
               :model-value="palette['--neon-rgb-text-primary-dark']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-text-primary-dark', $event)"
+              @update:model-value="setStyle('--neon-rgb-text-primary-dark', $event)"
             />
           </neon-field>
           <neon-field for="textSecondaryDark" label="Text secondary dark">
@@ -92,7 +92,7 @@
               id="textSecondaryDark"
               :model-value="palette['--neon-rgb-text-secondary-dark']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-text-secondary-dark', $event)"
+              @update:model-value="setStyle('--neon-rgb-text-secondary-dark', $event)"
             />
           </neon-field>
           <neon-field for="textTertiaryDark" label="Text tertiary dark">
@@ -100,7 +100,7 @@
               id="textTertiaryDark"
               :model-value="palette['--neon-rgb-text-tertiary-dark']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-text-tertiary-dark', $event)"
+              @update:model-value="setStyle('--neon-rgb-text-tertiary-dark', $event)"
             />
           </neon-field>
         </neon-inline>
@@ -113,7 +113,7 @@
               id="disabledBackgroundLight"
               :model-value="palette['--neon-rgb-disabled-background-light']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-disabled-background-light', $event)"
+              @update:model-value="setStyle('--neon-rgb-disabled-background-light', $event)"
             />
           </neon-field>
           <neon-field for="disabledBorderLight" label="Disabled border light">
@@ -121,7 +121,7 @@
               id="disabledBorderLight"
               :model-value="palette['--neon-rgb-disabled-border-light']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-disabled-border-light', $event)"
+              @update:model-value="setStyle('--neon-rgb-disabled-border-light', $event)"
             />
           </neon-field>
           <neon-field for="disabledTextLight" label="Disabled text light">
@@ -129,7 +129,7 @@
               id="disabledTextLight"
               :model-value="palette['--neon-rgb-disabled-text-light']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-disabled-text-light', $event)"
+              @update:model-value="setStyle('--neon-rgb-disabled-text-light', $event)"
             />
           </neon-field>
         </neon-inline>
@@ -141,7 +141,7 @@
               id="disabledBackgroundDark"
               :model-value="palette['--neon-rgb-disabled-background-dark']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-disabled-background-dark', $event)"
+              @update:model-value="setStyle('--neon-rgb-disabled-background-dark', $event)"
             />
           </neon-field>
           <neon-field for="disabledBorderDark" label="Disabled border dark">
@@ -149,7 +149,7 @@
               id="disabledBorderDark"
               :model-value="palette['--neon-rgb-disabled-border-dark']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-disabled-border-dark', $event)"
+              @update:model-value="setStyle('--neon-rgb-disabled-border-dark', $event)"
             />
           </neon-field>
           <neon-field for="disabledTextDark" label="Disabled text dark">
@@ -157,7 +157,7 @@
               id="disabledTextDark"
               :model-value="palette['--neon-rgb-disabled-text-dark']"
               color="low-contrast"
-              @update:modelValue="setStyle('--neon-rgb-disabled-text-dark', $event)"
+              @update:model-value="setStyle('--neon-rgb-disabled-text-dark', $event)"
             />
           </neon-field>
         </neon-inline>
@@ -186,7 +186,7 @@
                   <neon-color
                     :model-value="palette[`--neon-rgb-${neutralPalette}-${step}`]"
                     color="low-contrast"
-                    @update:modelValue="setStyle(`--neon-rgb-${neutralPalette}-${step}`, $event)"
+                    @update:model-value="setStyle(`--neon-rgb-${neutralPalette}-${step}`, $event)"
                   />
                   <span class="palette-creator__color-level">{{ step }}</span>
                   <span
@@ -222,7 +222,7 @@
                   <neon-color
                     :model-value="palette[`--neon-rgb-${neutralPalette}-${step}`]"
                     color="low-contrast"
-                    @update:modelValue="setStyle(`--neon-rgb-${neutralPalette}-${step}`, $event)"
+                    @update:model-value="setStyle(`--neon-rgb-${neutralPalette}-${step}`, $event)"
                   />
                   <span class="palette-creator__color-level">{{ step }}</span>
                   <span
@@ -277,7 +277,7 @@
                 class="palette-creator__select-reference"
                 color="low-contrast"
                 size="s"
-                @update:modelValue="generatePalette(brandPalette, $event)"
+                @update:model-value="generatePalette(brandPalette, $event)"
               />
             </neon-field>
             <div>
@@ -286,7 +286,7 @@
                   <neon-color
                     :model-value="palette[`--neon-rgb-${brandPalette}-${step}`]"
                     color="low-contrast"
-                    @update:modelValue="setStyle(`--neon-rgb-${brandPalette}-${step}`, $event)"
+                    @update:model-value="setStyle(`--neon-rgb-${brandPalette}-${step}`, $event)"
                   />
                   <span class="palette-creator__color-level">{{ step }}</span>
                   <span
@@ -322,7 +322,7 @@
                   <neon-color
                     :model-value="palette[`--neon-rgb-${brandPalette}-${step}`]"
                     color="low-contrast"
-                    @update:modelValue="setStyle(`--neon-rgb-${brandPalette}-${step}`, $event)"
+                    @update:model-value="setStyle(`--neon-rgb-${brandPalette}-${step}`, $event)"
                   />
                   <span class="palette-creator__color-level">{{ step }}</span>
                   <span
@@ -381,7 +381,7 @@
                 class="palette-creator__select-reference"
                 color="low-contrast"
                 size="s"
-                @update:modelValue="generatePalette(functionalPalette, $event)"
+                @update:model-value="generatePalette(functionalPalette, $event)"
               />
             </neon-field>
             <div>
@@ -390,7 +390,7 @@
                   <neon-color
                     :model-value="palette[`--neon-rgb-${functionalPalette}-${step}`]"
                     color="low-contrast"
-                    @update:modelValue="setStyle(`--neon-rgb-${functionalPalette}-${step}`, $event)"
+                    @update:model-value="setStyle(`--neon-rgb-${functionalPalette}-${step}`, $event)"
                   />
                   <span class="palette-creator__color-level">{{ step }}</span>
                   <span
@@ -426,7 +426,7 @@
                   <neon-color
                     :model-value="palette[`--neon-rgb-${functionalPalette}-${step}`]"
                     color="low-contrast"
-                    @update:modelValue="setStyle(`--neon-rgb-${functionalPalette}-${step}`, $event)"
+                    @update:model-value="setStyle(`--neon-rgb-${functionalPalette}-${step}`, $event)"
                   />
                   <span class="palette-creator__color-level">{{ step }}</span>
                   <span

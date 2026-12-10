@@ -8,9 +8,9 @@
   --neon-gradient-button-c2: var(--neon-color-#{$to-color});
 
   background: linear-gradient(
-                  var(--neon-background-gradient-angle),
-                  var(--neon-gradient-button-c1) var(--neon-background-gradient-offset),
-                  var(--neon-gradient-button-c2) 100%
+          var(--neon-background-gradient-angle),
+          var(--neon-gradient-button-c1) var(--neon-background-gradient-offset),
+          var(--neon-gradient-button-c2) 100%
   );
   transition: all ease-in-out var(--neon-animation-speed-fast);
   transition: background ease-in-out 0ms;
@@ -18,9 +18,9 @@
   &:active:not(.neon-button--disabled),
   &:hover:not(.neon-button--disabled) {
     background: linear-gradient(
-                    var(--neon-background-gradient-angle),
-                    var(--neon-gradient-button-c1) var(--neon-background-gradient-offset-hover),
-                    var(--neon-gradient-button-c2) 100%
+            var(--neon-background-gradient-angle),
+            var(--neon-gradient-button-c1) var(--neon-background-gradient-offset-hover),
+            var(--neon-gradient-button-c2) 100%
     );
   }
 
@@ -33,14 +33,14 @@
   transition: all ease-in-out var(--neon-animation-speed-fast);
   transition: background ease-in-out 0ms;
   background: linear-gradient(
-                  var(--neon-background-solid-button-light-#{$color}),
-                  var(--neon-background-solid-button-dark-#{$color})
+          var(--neon-background-solid-button-light-#{$color}),
+          var(--neon-background-solid-button-dark-#{$color})
   );
 
   &:hover:not(.neon-button--disabled) {
     background: linear-gradient(
-                    var(--neon-background-solid-button-light-#{$color}),
-                    var(--neon-background-solid-button-light-#{$color})
+            var(--neon-background-solid-button-light-#{$color}),
+            var(--neon-background-solid-button-light-#{$color})
     );
   }
 
@@ -195,7 +195,12 @@
 }
 
 @mixin neon-full-width-button {
-  @include neon-full-width-button;
+  width: 100%;
+  justify-content: center;
+
+  .neon-button__label {
+    text-align: center;
+  }
 }
 
 @mixin button {

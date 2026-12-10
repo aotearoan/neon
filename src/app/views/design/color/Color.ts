@@ -3,7 +3,7 @@ import { NeonAnchor, NeonCard, NeonCardBody, NeonCardHeader, NeonNote, NeonStack
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
+   
   name: 'Color',
   components: {
     NeonAnchor,

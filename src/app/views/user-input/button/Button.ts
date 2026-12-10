@@ -6,7 +6,7 @@ import type { MenuModel } from '@/app/Menu';
 import { Menu } from '@/app/Menu';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names,vue/no-reserved-component-names
+  // eslint-disable-next-line vue/no-reserved-component-names
   name: 'Button',
   components: {
     NeonCard,
