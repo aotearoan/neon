@@ -458,7 +458,7 @@
    * @component NeonButton
    * Outline button background color. Generally this is transparent so it works on all backgrounds. But this variable is here if an override is ever needed.
    */
-  --neon-background-color-outline-button: transparent;
+  --neon-background-color-outline-button: var(--neon-background-color);
 
 
   /**
