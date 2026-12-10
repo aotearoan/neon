@@ -1364,6 +1364,13 @@
    */
   --neon-blur-radius-image-carousel: 0;
 
+  /* focus layout */
+  /**
+   * @component NeonFocusLayout
+   * Focus layout container fixed height for sticky buttons
+   */
+  --neon-height-focus-layout-sticky-buttons: 72rem;
+
   /* tree menu */
   /**
    * @component NeonTreeMenu
