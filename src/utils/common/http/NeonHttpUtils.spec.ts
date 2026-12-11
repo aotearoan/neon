@@ -39,6 +39,29 @@ describe('HttpUtils', () => {
         `${url}&searchOn=some%20text%20%26%20more%20text&status=${TestStatus.IN_PROGRESS.toString().toLowerCase()}`,
       );
     });
+
+    it('should include empty values in URL when allowEmptyValues is true', () => {
+      const searchParams = {
+        emptyParam: '',
+        nullParam: null,
+        validParam: 'test',
+      };
+      const url = '/test/';
+      expect(NeonHttpUtils.urlWithQueryParams(url, searchParams, true)).toEqual(
+        `${url}?emptyParam=&nullParam=null&validParam=test`,
+      );
+    });
+
+    it('should exclude empty values from URL when allowEmptyValues is false (default)', () => {
+      const searchParams = {
+        emptyParam: '',
+        nullParam: null,
+        validParam: 'test',
+      };
+      const url = '/test/';
+      expect(NeonHttpUtils.urlWithQueryParams(url, searchParams)).toEqual(`${url}?validParam=test`);
+      expect(NeonHttpUtils.urlWithQueryParams(url, searchParams, false)).toEqual(`${url}?validParam=test`);
+    });
   });
 
   describe('encodeObjectToHttpQueryParams', () => {
@@ -70,6 +93,27 @@ describe('HttpUtils', () => {
         filterOnType: [],
       };
       expect(NeonHttpUtils.encodeObjectToHttpQueryParams(searchParams)).toEqual('');
+    });
+
+    it('should include empty values when allowEmptyValues is true', () => {
+      const searchParams = {
+        emptyString: '',
+        nullValue: null,
+        normalValue: 'test',
+      };
+      expect(NeonHttpUtils.encodeObjectToHttpQueryParams(searchParams, true)).toEqual(
+        'emptyString=&nullValue=null&normalValue=test',
+      );
+    });
+
+    it('should exclude empty values when allowEmptyValues is false (default)', () => {
+      const searchParams = {
+        emptyString: '',
+        nullValue: null,
+        normalValue: 'test',
+      };
+      expect(NeonHttpUtils.encodeObjectToHttpQueryParams(searchParams)).toEqual('normalValue=test');
+      expect(NeonHttpUtils.encodeObjectToHttpQueryParams(searchParams, false)).toEqual('normalValue=test');
     });
   });
 });

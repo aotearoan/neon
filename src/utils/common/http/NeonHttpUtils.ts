@@ -8,10 +8,11 @@ export class NeonHttpUtils {
    * @param baseUrl The base URL to which query parameters will be appended.
    * @param params Object containing key-value pairs to be encoded as query parameters.
    * Values can be primitives or arrays of primitives which will be joined by commas.
+   * @param allowEmptyValues If true, allows empty strings and null values to be included in the query string.
    *
    * @returns A URL with encoded query parameters appended. If there are no parameters, returns the base URL.
    */
-  public static urlWithQueryParams(baseUrl: string, params: object = {}) {
+  public static urlWithQueryParams(baseUrl: string, params: object = {}, allowEmptyValues: boolean = false) {
     // Check if baseUrl already contains query parameters
     const urlParts = baseUrl.split('?');
     const url = urlParts[0];
@@ -39,7 +40,7 @@ export class NeonHttpUtils {
       baseUrl = url;
     }
 
-    const queryString = NeonHttpUtils.encodeObjectToHttpQueryParams(params);
+    const queryString = NeonHttpUtils.encodeObjectToHttpQueryParams(params, allowEmptyValues);
     return queryString.length > 0 ? `${baseUrl}?${queryString}` : baseUrl;
   }
 
@@ -47,15 +48,21 @@ export class NeonHttpUtils {
    * Encodes an object of key value pairs to a query string
    * @param params - object of key value pairs where the values must either be primitives or a list of primitives which
    * will be joined by commas
+   * @param allowEmptyValues - if true, allows empty strings and null values to be included in the query string
    *
    * @returns An encoded query string without the leading '?'
    */
-  public static encodeObjectToHttpQueryParams(params: object = {}) {
+  public static encodeObjectToHttpQueryParams(params: object = {}, allowEmptyValues: boolean = false) {
     return Object.entries(params)
-      .filter(
-        ([, value]) =>
-          value !== undefined && value !== null && value !== '' && !(Array.isArray(value) && value.length === 0),
-      )
+      .filter(([, value]) => {
+        if (value === undefined || (Array.isArray(value) && value.length === 0)) {
+          return false;
+        }
+        if (allowEmptyValues) {
+          return true;
+        }
+        return value !== null && value !== '';
+      })
       .map(([key, value]) => {
         if (Array.isArray(value)) {
           return `${encodeURIComponent(key)}=${value.map((v) => encodeURIComponent(v)).join(',')}`;
