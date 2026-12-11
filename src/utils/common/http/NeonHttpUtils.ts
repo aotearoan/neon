@@ -12,6 +12,33 @@ export class NeonHttpUtils {
    * @returns A URL with encoded query parameters appended. If there are no parameters, returns the base URL.
    */
   public static urlWithQueryParams(baseUrl: string, params: object = {}) {
+    // Check if baseUrl already contains query parameters
+    const urlParts = baseUrl.split('?');
+    const url = urlParts[0];
+    const existingQuery = urlParts[1];
+
+    // If there's an existing query, parse it and merge with params
+    if (existingQuery) {
+      // split it into key-value pairs
+      const existingParams = existingQuery.split('&').reduce(
+        (acc, pair) => {
+          // split each pair into key and value
+          const [key, value] = pair.split('=');
+          if (key && value) {
+            // decodeURIComponent to handle any encoded characters
+            acc[decodeURIComponent(key)] = decodeURIComponent(value);
+          }
+          return acc;
+        },
+        {} as Record<string, string>,
+      );
+
+      // Merge existing parameters with new parameters
+      params = { ...existingParams, ...params };
+      // Reconstruct the base URL without the existing query
+      baseUrl = url;
+    }
+
     const queryString = NeonHttpUtils.encodeObjectToHttpQueryParams(params);
     return queryString.length > 0 ? `${baseUrl}?${queryString}` : baseUrl;
   }

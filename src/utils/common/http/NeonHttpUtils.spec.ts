@@ -28,6 +28,17 @@ describe('HttpUtils', () => {
       const url = '/test/';
       expect(NeonHttpUtils.urlWithQueryParams(url, searchParams)).toEqual(url);
     });
+
+    it('should generate a valid url when the base url has query params', () => {
+      const searchParams = {
+        searchOn: 'some text & more text',
+        status: TestStatus.IN_PROGRESS.toString().toLowerCase(),
+      };
+      const url = '/test/?existingParam=123';
+      expect(NeonHttpUtils.urlWithQueryParams(url, searchParams)).toEqual(
+        `${url}&searchOn=some%20text%20%26%20more%20text&status=${TestStatus.IN_PROGRESS.toString().toLowerCase()}`,
+      );
+    });
   });
 
   describe('encodeObjectToHttpQueryParams', () => {
