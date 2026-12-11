@@ -266,5 +266,29 @@ describe('NeonListLayout', () => {
     });
 
     getByText('empty state');
+    getByText(title);
+  });
+
+  it('renders empty state with breadcrumbs', () => {
+    const breadcrumbs = breadcrumbsFixture();
+    const backLabel = 'Back to list';
+    const { queryByText, getByText } = render(NeonListLayout, {
+      props: {
+        title,
+        items: [],
+        breadcrumbs,
+        backLabel,
+      },
+      global: {
+        plugins: [router],
+      },
+      slots: {
+        emptyState: '<p>empty state</p>',
+      },
+    });
+
+    getByText('empty state');
+    getByText(title);
+    expect(queryByText(backLabel)).not.toBeNull();
   });
 });

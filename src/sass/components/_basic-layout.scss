@@ -9,10 +9,6 @@
     margin: 0 auto;
     flex: 1 0 auto;
 
-    .neon-basic-layout__container {
-      gap: var(--neon-gutter);
-    }
-
     &.neon-basic-layout--with-sticky-buttons {
       padding-bottom: calc(
               var(--neon-height-basic-layout-sticky-buttons) + var(--neon-space-20) + var(--neon-height-mobile-menu) +

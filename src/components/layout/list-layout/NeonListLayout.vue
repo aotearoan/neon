@@ -1,7 +1,7 @@
 <template>
   <div class="neon-list-layout">
     <neon-splash-loader v-if="initializing" color="brand" />
-    <div v-else-if="!initializing && items.length > 0">
+    <template v-else-if="!initializing">
       <neon-header
         :back-button="backButton"
         :back-label="backLabel"
@@ -21,37 +21,39 @@
       </neon-header>
       <!-- @slot the insert a note into the page -->
       <slot name="note"></slot>
-      <neon-card-list
-        :color="color"
-        :items="items"
-        :list-style="listStyle"
-        :load-on-demand="loadOnDemand"
-        :loading="loading"
-        :pagination="pagination"
-        :selectable="selectable"
-        @page-change="(page: number) => emit('page-change', page)"
-        @show-more="showMore"
-        @toggle-selected="toggleSelected"
-      >
-        <template #filters>
-          <!-- @slot the insert a filter bar above the list -->
-          <slot name="filters"></slot>
-        </template>
-        <template #header>
-          <!-- @slot the list header -->
-          <slot name="header"></slot>
-        </template>
-        <template #card="{ model, index }">
-          <!-- @slot slot for rendering card contents, two parameters are available:
-    @binding {T} model - the model item to be rendered
-    @binding {number} index - the index of the item in the list -->
-          <slot name="card" v-bind="{ model, index }"></slot>
-        </template>
-      </neon-card-list>
-    </div>
-    <template v-else-if="!initializing && !loading && slots.emptyState && items.length === 0">
-      <!-- @slot page empty state rendered when there are no list items -->
-      <slot name="emptyState"></slot>
+      <template v-if="items.length > 0">
+        <neon-card-list
+          :color="color"
+          :items="items"
+          :list-style="listStyle"
+          :load-on-demand="loadOnDemand"
+          :loading="loading"
+          :pagination="pagination"
+          :selectable="selectable"
+          @page-change="(page: number) => emit('page-change', page)"
+          @show-more="showMore"
+          @toggle-selected="toggleSelected"
+        >
+          <template #filters>
+            <!-- @slot the insert a filter bar above the list -->
+            <slot name="filters"></slot>
+          </template>
+          <template #header>
+            <!-- @slot the list header -->
+            <slot name="header"></slot>
+          </template>
+          <template #card="{ model, index }">
+            <!-- @slot slot for rendering card contents, two parameters are available:
+      @binding {T} model - the model item to be rendered
+      @binding {number} index - the index of the item in the list -->
+            <slot name="card" v-bind="{ model, index }"></slot>
+          </template>
+        </neon-card-list>
+      </template>
+      <template v-else-if="!loading && slots.emptyState">
+        <!-- @slot page empty state rendered when there are no list items -->
+        <slot name="emptyState"></slot>
+      </template>
     </template>
   </div>
 </template>
