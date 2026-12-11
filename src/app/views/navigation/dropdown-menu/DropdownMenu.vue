@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             The <strong>NeonDropdownMenu</strong> is designed to display a list of clickable options which can either
             trigger a callback or open a URL.
@@ -20,8 +20,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdown sizes</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-dropdown-menu :model="model" label="Small menu" size="s" />
             <neon-dropdown-menu :model="model" label="Medium menu" size="m" />
             <neon-dropdown-menu :model="model" label="Large menu" size="l" />
@@ -31,8 +31,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdowns with colors and icons</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-dropdown-menu :model="modelWithIcons" color="brand" label="Brand" />
             <neon-dropdown-menu :model="modelWithIcons" color="primary" label="Primary" />
             <neon-dropdown-menu :model="modelWithIcons" color="info" label="Info" />

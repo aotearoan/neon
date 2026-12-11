@@ -10,7 +10,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-tree-menu v-model="modelValue" class="tree-menu__example" />
           <editor v-model="template" />
         </neon-stack>

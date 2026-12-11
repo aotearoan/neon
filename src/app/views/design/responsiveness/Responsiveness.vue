@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Responsiveness</h1>
@@ -9,7 +9,7 @@
       <neon-card-body>
         <neon-anchor id="breakpoints" />
         <h2 class="neon-h4">Breakpoints</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon comes with a predefined set of breakpoints both in SASS and Typescript. Breakpoints are defined in both
             directions e.g. <em>tablet</em> and <em>larger-than-tablet</em>.
@@ -29,7 +29,7 @@
           </neon-stack>
         </neon-stack>
         <h2 class="neon-h4">Minimum width</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             The minimum content width supported on mobile is 360px AKA 360rem. This <em>includes</em> the 16px
             horizontal gutter. All components support this minimum size.
@@ -47,7 +47,7 @@
       <neon-card-body>
         <neon-anchor id="typescript" />
         <h2 class="neon-h4">Typescript</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             <neon-link href="/utils/common/responsive/NeonResponsiveUtils">NeonResponsiveUtils</neon-link>
             also defines the same breakpoints for use in Typescript/Javascript.

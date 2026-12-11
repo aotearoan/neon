@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             A side navigation component. This is displayed at the <em>larger-than-tablet</em> breakpoint and hidden at
             <em>tablet</em> and below. Use this to display menus, navigation or other items related to the main page

@@ -11,7 +11,7 @@
         <h2 class="neon-h3">Example</h2>
       </neon-card-header>
       <neon-card-body>
-        <neon-inline class="basic-layout__example-images">
+        <neon-inline class="basic-layout__example-images" gap="l">
           <img alt="basic layout example" src="/images/page-container.jpg" />
           <img alt="basic layout example desktop" src="/images/page-container-desktop.jpg" />
         </neon-inline>

@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel" class="select-examples">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             The <strong>NeonSelect</strong> is the equivalent of an HTML &lt;select&gt; form control. On touch devices
             NeonSelect will use the native select for input. <strong>NeonSelect</strong> supports grouping, multiselect
@@ -21,8 +21,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Select sizes</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-select v-model="selectSmall" :options="model" placeholder="Select item" size="s" />
             <neon-select v-model="selectMedium" :options="model" placeholder="Select item" size="m" />
             <neon-select v-model="selectLarge" :options="model" placeholder="Select item" size="l" />
@@ -32,8 +32,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Selects with colors and icons</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-select v-model="selectBrand" :options="modelWithIcons" color="brand" placeholder="Select item(s)" />
             <neon-select v-model="selectInfo" :options="modelWithIcons" color="info" placeholder="Select item(s)" />
             <neon-select
@@ -56,7 +56,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Select solid style</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-select
               v-model="selectSolid"
@@ -77,8 +77,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Multiple selection</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-select
               v-model="selectMulti"
               :multiple="true"
@@ -91,8 +91,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Grouped options</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-select v-model="selectGrouped" :grouped-options="groupedModel" placeholder="Select item" />
             <neon-select
               v-model="selectGroupedMulti"

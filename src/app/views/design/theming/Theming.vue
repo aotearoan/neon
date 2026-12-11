@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Theming</h1>
@@ -18,7 +18,7 @@
       <neon-card-body>
         <neon-anchor id="dark-mode" />
         <h2 class="neon-h4">Dark mode</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon supports both light and dark modes. These are supported by changing the mode class attached to the HTML
             root element of the page. The classes are <em>neon-mode--light</em> and <em>neon-mode--dark</em>.

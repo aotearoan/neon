@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Use <strong>NeonTooltip</strong> to display tooltips or popovers. It is recommended that tooltip content
             should be kept to a single line. Use the popover style for larger content.
@@ -12,7 +12,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Tooltip styles</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <div>
             <p>
               Hover over
@@ -63,7 +63,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Tooltip placement</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <div>
             <!-- top -->
             <p>

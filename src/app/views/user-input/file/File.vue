@@ -11,7 +11,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">File examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack>
             <neon-file label="Select file" @update:model-value="files = $event" />
             <neon-file

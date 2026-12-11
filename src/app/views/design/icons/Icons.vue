@@ -10,7 +10,7 @@
           intentionally kept small so that it is easier to replace this set with custom icons.
         </p>
         <br />
-        <neon-inline>
+        <neon-inline gap="l">
           <neon-input v-model="filter" placeholder="Filter..." />
 
           <neon-select

@@ -12,7 +12,7 @@
       </neon-card-header>
       <neon-card-body>
         <h3 class="neon-h4">Default example</h3>
-        <neon-inline>
+        <neon-inline gap="l">
           <div>Spicy jalapeno bacon ipsum dolor</div>
           <div>Flank turkey cupim chuck pastrami</div>
           <div>Kielbasa salami flank cow, beef sausage biltong</div>

@@ -10,8 +10,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Color input sizes</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-color v-model="colorSmall" placeholder="Choose a color" size="s" />
             <neon-color v-model="colorMedium" placeholder="Choose a color" size="m" />
             <neon-color v-model="colorLarge" placeholder="Choose a color" size="l" />

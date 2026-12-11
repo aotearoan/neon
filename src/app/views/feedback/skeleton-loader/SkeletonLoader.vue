@@ -9,8 +9,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Skeleton loader with 5 rows</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="l">
             <neon-skeleton-loader :count="5" />
           </neon-stack>
           <editor v-model="template" />

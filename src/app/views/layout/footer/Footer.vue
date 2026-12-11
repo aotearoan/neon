@@ -10,7 +10,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Footer example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-footer>
             <span>Footer content</span>
           </neon-footer>

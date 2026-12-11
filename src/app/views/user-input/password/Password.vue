@@ -9,8 +9,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Example</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-password v-model="value" />
           </neon-stack>
           <editor v-model="passwordExample" />

@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             A pagination component that displays a list of page numbers and allows the user to navigate between pages.
             Typically, the component displays the first and last page numbers and 3 pages before and after the current
@@ -12,7 +12,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Layout Examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-pagination :page="1" :page-size="20" :total="77" url-template="https://aotearoan.com?page={page}" />
           <neon-pagination :page="1" :page-size="20" :total="100" url-template="https://aotearoan.com?page={page}" />
           <neon-pagination :page="1" :page-size="20" :total="120" url-template="https://aotearoan.com?page={page}" />
@@ -37,7 +37,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Click handler examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-pagination :page="page" :page-size="20" :total="77" @page-change="changePage" />
           <editor v-model="templateClickable" />
         </neon-stack>

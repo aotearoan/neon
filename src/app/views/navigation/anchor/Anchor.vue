@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             An HTML anchor component. This component compensates for the <strong>NeonTopNav</strong> (at all responsive
             breakpoints) which means fragments will scroll to the correct position offset by the top nav. Just place

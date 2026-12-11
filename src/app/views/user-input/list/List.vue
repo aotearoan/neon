@@ -9,8 +9,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">List sizes</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <h4>Small</h4>
             <neon-list v-model="smallItems" size="s" @close="onClose" />
             <h4>Medium</h4>
@@ -23,8 +23,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">List colors</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <h4>High contrast</h4>
             <neon-list v-model="hcItems" color="high-contrast" @close="onClose" />
             <h4>Brand</h4>
@@ -37,8 +37,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">List states</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <h4>Disabled</h4>
             <neon-list v-model="disabledItems" :disabled="true" />
           </neon-stack>

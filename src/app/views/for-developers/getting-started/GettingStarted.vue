@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Getting Started</h1>
@@ -9,7 +9,7 @@
       <neon-card-body>
         <neon-anchor id="installation" />
         <h2 class="neon-h4">Installation</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="s">
             <p>Install with NPM:</p>
             <editor language="bash" model-value="npm install @aotearoan/neon" />
@@ -31,7 +31,7 @@
       <neon-card-body>
         <neon-anchor id="sass" />
         <h2 class="neon-h4">SASS</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="s">
             <p>Import the theme:</p>
             <editor language="scss" model-value="@use '@aotearoan/neon/theme';" />
@@ -46,7 +46,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h4">HTML</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="s">
             <neon-anchor id="html" />
             <p>

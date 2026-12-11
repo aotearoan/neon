@@ -11,7 +11,7 @@
         </p>
       </neon-card-body>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <h2 class="neon-h3">Pagination example</h2>
           <neon-card-list :items="paginationFilteredModel" :pagination="paginationConfig" color="brand">
             <template #header>
@@ -28,7 +28,7 @@
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <h2 class="neon-h3">Pagination with click handler example</h2>
           <neon-card-list
             :items="paginationFilteredModel"
@@ -50,7 +50,7 @@
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <h2 class="neon-h3">On demand loading example</h2>
           <neon-card-list
             :items="onDemandFilteredModel"
@@ -72,7 +72,7 @@
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <h2 class="neon-h3">Sortable cards example</h2>
           <neon-card-list :items="sortableModel" :sortable="true" color="brand" @sort="onSort">
             <template #card="{ model }">
@@ -86,7 +86,7 @@
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <h2 class="neon-h3">Grid style example</h2>
           <neon-card-list
             :items="onDemandFilteredModel"
@@ -109,7 +109,7 @@
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <h2 class="neon-h3">Selectable card list example</h2>
           <neon-card-list
             :items="selectableFilteredModel"

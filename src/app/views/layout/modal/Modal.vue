@@ -9,8 +9,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Modal example</h2>
-        <neon-stack>
-          <neon-inline>
+        <neon-stack gap="l">
+          <neon-inline gap="l">
             <neon-button color="low-contrast" label="Open modal" @click="toggleOpen(true)"></neon-button>
             <neon-modal :open="open" @close="toggleOpen(false)">
               <neon-card size="m">

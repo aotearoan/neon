@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             The <strong>NeonInputIndicator</strong> component can be used to display non selectable information with
             input fields. This may be text or an icon denoting what the input is for, i.e. acting as a label. Or it may
@@ -17,7 +17,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Internal input indicator examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-field-group>
               <neon-input v-model="field1" placeholder="Rate" size="s" type="text" />
@@ -38,7 +38,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">External input indicator examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-field-group indicator-style="external">
               <neon-input v-model="field1" placeholder="Rate" size="s" type="text" />

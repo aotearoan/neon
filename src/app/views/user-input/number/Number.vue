@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             The <strong>NeonNumber</strong> component is the equivalent of an
             <strong>&lt;input type="number" /&gt;</strong>
@@ -14,8 +14,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Number sizes</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-number v-model="smallNumber" placeholder="Value" size="s" />
             <neon-number v-model="mediumNumber" placeholder="Value" size="m" />
             <neon-number v-model="largeNumber" placeholder="Value" size="l" />
@@ -25,8 +25,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Various number options</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <h3 class="neon-h6">spinButtons = true</h3>
             <neon-number v-model="noButtonsNumber" :spin-buttons="true" placeholder="Value" />
             <h3 class="neon-h6">Editable = false</h3>
@@ -75,8 +75,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Number colors</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-number v-model="hcNumber" color="high-contrast" placeholder="Value" />
             <neon-number v-model="primaryNumber" color="primary" placeholder="Value" />
             <neon-number v-model="brandNumber" :spin-buttons="true" color="brand" placeholder="Value" />

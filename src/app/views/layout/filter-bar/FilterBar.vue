@@ -6,7 +6,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Filter bar example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-filter-bar>
             <template #filters>
               <neon-search-filter v-model="searchValue" :search-count="count" />

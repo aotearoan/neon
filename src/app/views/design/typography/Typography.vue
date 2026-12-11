@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Typography</h1>
@@ -9,7 +9,7 @@
       <neon-card-body>
         <neon-anchor id="headings" />
         <h2 class="neon-h4">Headings</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             By default, Neon uses the system font stack. This is customizable by overriding the values in the
             <em>theme.scss</em> file. As well as the standard H1 - H6 sizes there is also an H0 text size defined for
@@ -30,7 +30,7 @@
           <h6 role="presentation">H6 heading</h6>
         </div>
         <h2 class="neon-h4 typography-scale">SASS Mixins and classes</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             One of the issues with headings in HTML is handling a mismatch between the page structure and the styles.
             E.g. In a card component the title might semantically be an H1 but in the design it needs to look like an
@@ -49,7 +49,7 @@
       </neon-card-header>
       <neon-card-body>
         <neon-anchor id="body-text" />
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="s">
             <h2 class="neon-h4">Paragraph text</h2>
             <neon-note color="info">

@@ -4,7 +4,7 @@
       <neon-card>
         <neon-card-body>
           <h2 class="neon-h3">Icon colors</h2>
-          <neon-stack>
+          <neon-stack gap="l">
             <div class="icons-wrapper">
               <neon-icon name="contrast" />
               <neon-icon color="primary" name="contrast" />
@@ -16,10 +16,10 @@
       </neon-card>
     </template>
     <template #description>
-      <neon-stack>
+      <neon-stack gap="l">
         <neon-card>
           <neon-card-body>
-            <neon-stack>
+            <neon-stack gap="l">
               <p>
                 A component for rendering SVG images. These images are generally, but not limited to, <em>icons</em>.
                 This component can render any SVG of any size. Size is not restricted in the NeonIcon component but
@@ -65,7 +65,7 @@
             <h2 class="neon-h3">Steps to add a new icon</h2>
           </neon-card-header>
           <neon-card-body>
-            <neon-stack>
+            <neon-stack gap="l">
               <ul>
                 <li>
                   <p>

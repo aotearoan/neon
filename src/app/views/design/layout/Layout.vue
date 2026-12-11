@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Layout</h1>
@@ -9,7 +9,7 @@
       <neon-card-body>
         <neon-anchor id="units-&-spacing" />
         <h2 class="neon-h4">Units & Spacing</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon uses <strong>rems</strong> as the units of measurement across the entire component library. By default,
             Neon will set the rems:px ratio to 1:1 in the document HTML element. This means 24px = 24rems which makes
@@ -24,7 +24,7 @@
       <neon-card-body>
         <neon-anchor id="desktop-layout" />
         <h2 class="neon-h4">Desktop layout</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon provides a default page layout. Adhering to this structure ensures the provided responsive behaviour is
             preserved. Most of the layout is structured using component slots with the exception of the NeonPage
@@ -90,7 +90,7 @@
       <neon-card-body>
         <neon-anchor id="responsive-layout" />
         <h2 class="neon-h4">Responsive layout</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             The <em>responsive</em> layout is the same as the desktop layout with the exception of the Side Nav being
             removed due to the narrower width. Instead of displaying the Side Nav at smaller screen sizes it is
@@ -141,7 +141,7 @@
       <neon-card-body>
         <neon-anchor id="page-content" />
         <h2 class="neon-h4">Page content</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon's approach to page <strong>content</strong> layout is to use CSS Grid to create the top level layout
             and use flexbox for the layout at lower levels. CSS Grid layout is achieved via the

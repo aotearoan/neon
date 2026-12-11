@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             A general purpose dropdown component. This component consists of a button, to trigger the dropdown to open,
             and the dropdown content which is displayed above the page when the user clicks the button.
@@ -20,8 +20,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdown sizes</h2>
-        <neon-stack>
-          <neon-inline>
+        <neon-stack gap="l">
+          <neon-inline gap="l">
             <neon-dropdown v-model="sOpen" label="Small" size="s">
               <neon-card-body>
                 <p>Dropdown contents</p>
@@ -43,8 +43,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdown colors</h2>
-        <neon-stack>
-          <neon-inline>
+        <neon-stack gap="l">
+          <neon-inline gap="l">
             <neon-dropdown v-model="primaryOpen" color="primary" label="Primary">
               <neon-card-body>
                 <p>Dropdown contents</p>
@@ -61,8 +61,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdown with icons</h2>
-        <neon-stack>
-          <neon-inline>
+        <neon-stack gap="l">
+          <neon-inline gap="l">
             <neon-dropdown v-model="withIconOpen" icon="plus" label="With icon">
               <neon-card-body>
                 <p>Dropdown contents</p>
@@ -89,8 +89,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdown button styles</h2>
-        <neon-stack>
-          <neon-inline>
+        <neon-stack gap="l">
+          <neon-inline gap="l">
             <neon-dropdown v-model="solidButtonOpen" dropdown-style="solid" label="Solid">
               <neon-card-body>
                 <p>Dropdown contents</p>
@@ -107,8 +107,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdown badge styles</h2>
-        <neon-stack>
-          <neon-inline>
+        <neon-stack gap="l">
+          <neon-inline gap="l">
             <neon-dropdown v-model="badgeSquareOpen" dropdown-style="square-badge" label="XD">
               <neon-card-body>
                 <p>Dropdown contents</p>
@@ -125,8 +125,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdown positions</h2>
-        <neon-stack>
-          <neon-inline>
+        <neon-stack gap="l">
+          <neon-inline gap="l">
             <neon-dropdown v-model="blOpen" label="Bottom left aligned">
               <neon-card-body>
                 <p>Bacon ipsum dolor amet t-bone ribeye</p>
@@ -143,8 +143,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdown open on hover</h2>
-        <neon-stack>
-          <neon-inline>
+        <neon-stack gap="l">
+          <neon-inline gap="l">
             <neon-dropdown v-model="hoverOpen" :open-on-hover="true" dropdown-style="text" label="Open on hover">
               <neon-card-body>
                 <p>Bacon ipsum dolor amet t-bone ribeye</p>

@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Colors</h1>
@@ -9,7 +9,7 @@
       <neon-card-body>
         <neon-anchor id="introduction" />
         <h2 class="neon-h4">Introduction</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon uses the concept of <strong>Functional colors</strong> where colors have semantic meaning, e.g. a brand
             color or a warning color.
@@ -301,7 +301,7 @@
       <neon-card-body>
         <neon-anchor id="color-classes" />
         <h2 class="neon-h4">Color classes</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon provides convenience classes for text colors as well as the full complement of background colors for
             each palette

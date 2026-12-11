@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <h1 class="neon-h3">Table</h1>
     <neon-note color="warn">
       <span>
@@ -10,7 +10,7 @@
     <neon-card>
       <neon-card-body>
         <h2 class="neon-h3">HTML Table style example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <table>
             <thead>
               <tr>

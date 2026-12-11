@@ -6,7 +6,7 @@
           <h2 class="neon-h3">Different types of alert</h2>
         </neon-card-header>
         <neon-card-body>
-          <neon-inline>
+          <neon-inline gap="l">
             <neon-button color="info" label="Info" @click="infoAlert()" />
             <neon-button color="success" label="Success" @click="successAlert()" />
             <neon-button color="warn" label="Warning" @click="warnAlert()" />
@@ -21,7 +21,7 @@
           <h2 class="neon-h3">Alert placement</h2>
         </neon-card-header>
         <neon-card-body>
-          <neon-inline>
+          <neon-inline gap="l">
             <neon-button color="low-contrast" label="Top left" @click="infoAlert(NeonAlertPlacement.TopLeft)" />
             <neon-button color="low-contrast" label="Top right" @click="infoAlert(NeonAlertPlacement.TopRight)" />
             <neon-button color="low-contrast" label="Bottom left" @click="infoAlert(NeonAlertPlacement.BottomLeft)" />
@@ -35,7 +35,7 @@
           <h2 class="neon-h3">Alerts with actions</h2>
         </neon-card-header>
         <neon-card-body>
-          <neon-inline>
+          <neon-inline gap="l">
             <neon-button color="low-contrast" label="Single action" @click="alertSingleAction()" />
             <neon-button color="low-contrast" label="Both actions" @click="alertBothActions()" />
           </neon-inline>
@@ -48,12 +48,12 @@
           <h2 class="neon-h3">Toast alerts</h2>
         </neon-card-header>
         <neon-card-body>
-          <neon-stack>
-            <neon-inline>
+          <neon-stack gap="l">
+            <neon-inline gap="l">
               <neon-button color="low-contrast" label="Toast top" @click="toastInfo()" />
               <neon-button color="low-contrast" label="Toast bottom" @click="toastInfo(NeonVerticalPosition.Bottom)" />
             </neon-inline>
-            <neon-inline breakpoint="tablet">
+            <neon-inline breakpoint="tablet" gap="l">
               <neon-button color="info" label="Toast info" @click="toastInfo()" />
               <neon-button color="success" label="Toast success" @click="toastSuccess()" />
               <neon-button color="warn" label="Toast warning" @click="toastWarn()" />
@@ -70,8 +70,8 @@
           <h2 class="neon-h3">Dialog alerts</h2>
         </neon-card-header>
         <neon-card-body>
-          <neon-stack>
-            <neon-inline>
+          <neon-stack gap="l">
+            <neon-inline gap="l">
               <neon-button color="low-contrast" label="Show Dialog" @click="showDialog" />
               <neon-button color="low-contrast" label="Show Dialog (Opaque)" @click="showDialog(true)" />
             </neon-inline>
@@ -85,7 +85,7 @@
     <template #description>
       <neon-card>
         <neon-card-body>
-          <neon-stack>
+          <neon-stack gap="l">
             <!-- alerts -->
             <neon-stack gap="s">
               <p>

@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Adding a new component</h1>
@@ -9,7 +9,7 @@
       <neon-card-body>
         <neon-anchor id="installation" />
         <h2 class="neon-h4">Checklists</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             It is recommended to refer to existing similar components when creating new components for Neon. This will
             help with understanding what is required in terms of documentation, examples & testing. Below are checklists

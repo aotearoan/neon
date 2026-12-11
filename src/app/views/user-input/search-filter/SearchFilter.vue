@@ -9,7 +9,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Search filter sizes</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <h4>Small</h4>
             <neon-search-filter v-model="searchValue" :search-count="count" size="s" @on-search="updateSearchCount" />
@@ -23,7 +23,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Search filter colors</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <h4>Default (High contrast)</h4>
             <neon-search-filter v-model="searchValue" :search-count="count" @on-search="updateSearchCount" />

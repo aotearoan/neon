@@ -11,7 +11,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Drawer examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-inline gap="m">
             <!-- Left -->
             <neon-button color="low-contrast" label="Open left" @click="onOpenLeft(true)"></neon-button>

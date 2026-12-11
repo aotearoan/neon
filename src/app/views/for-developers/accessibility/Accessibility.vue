@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Accessibility</h1>
@@ -7,7 +7,7 @@
     </neon-card>
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             As much as possible Neon tries to use semantic HTML for creating components. This means most interactive
             components are implicitly accessible. Where semantic HTML is either not possible or unavailable Neon

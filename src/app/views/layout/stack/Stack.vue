@@ -12,7 +12,7 @@
         <h2 class="neon-h3">Stack example</h2>
       </neon-card-header>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <div>Spicy jalapeno bacon ipsum dolor</div>
           <div>Flank turkey cupim chuck pastrami</div>
           <div>Kielbasa salami flank cow, beef sausage biltong</div>

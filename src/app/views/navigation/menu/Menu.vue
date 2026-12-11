@@ -11,7 +11,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Menu sizes - small, medium, large</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack>
             <div class="menu__sample-wrapper">
               <neon-menu :menu="menu" size="s" @click="onClick" />
@@ -28,8 +28,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Menu colors</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-menu :menu="menu" color="primary" />
             <neon-menu :menu="menu" color="info" />
           </neon-stack>

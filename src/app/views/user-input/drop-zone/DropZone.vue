@@ -9,8 +9,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Drop zone example</h2>
-        <neon-stack>
-          <neon-inline class="drop-zone-examples">
+        <neon-stack gap="l">
+          <neon-inline class="drop-zone-examples" gap="l">
             <neon-drop-zone>
               <span>Drop files here to upload</span>
             </neon-drop-zone>

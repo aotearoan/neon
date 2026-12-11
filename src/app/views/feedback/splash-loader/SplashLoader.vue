@@ -9,8 +9,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Splash loader example</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="l">
             <neon-button color="low-contrast" label="Show loader" @click="openLoader()" />
             <neon-splash-loader v-if="open" :fullscreen="true" :overlay="true" size="xl" />
           </neon-stack>

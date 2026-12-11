@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel" class="chip-input-examples">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             The <strong>NeonChipInput</strong> component is a multi-value input field where entered values are displayed
             as chips inside the input. Values are separated by a delimiter (comma by default) and can optionally support
@@ -16,7 +16,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Basic Example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-chip-input v-model="basicExample" placeholder="Enter values separated by comma" />
           </neon-stack>
@@ -25,7 +25,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Email Validation Example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-chip-input
               v-model="emailExample"
@@ -38,7 +38,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Enter Key Support with Validation</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-chip-input
               v-model="validationExample"

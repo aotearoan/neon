@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Use the <strong>NeonLink</strong> component to display links to the user. These links can be internal router
             links (relative href), external links (absolute href) or click handlers (not href and an @click event
@@ -13,7 +13,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Link examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <div>
             <p>
               This is some text with a

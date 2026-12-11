@@ -1,5 +1,5 @@
 <template>
-  <neon-stack v-if="ready" class="palette-creator">
+  <neon-stack v-if="ready" class="palette-creator" gap="l">
     <neon-card>
       <neon-card-header>
         <div>
@@ -50,7 +50,7 @@
     <neon-card>
       <neon-card-body class="palette-creator__text-vars">
         <h2 class="neon-h4">Light mode text</h2>
-        <neon-inline>
+        <neon-inline gap="l">
           <neon-field for="textPrimaryLight" label="Text primary light">
             <neon-color
               id="textPrimaryLight"
@@ -78,7 +78,7 @@
         </neon-inline>
         <br />
         <h2 class="neon-h4">Dark mode text</h2>
-        <neon-inline>
+        <neon-inline gap="l">
           <neon-field for="textPrimaryDark" label="Text primary dark">
             <neon-color
               id="textPrimaryDark"
@@ -107,7 +107,7 @@
       </neon-card-body>
       <neon-card-body class="palette-creator__text-vars">
         <h2 class="neon-h4">Light mode disabled variables</h2>
-        <neon-inline breakpoint="tablet">
+        <neon-inline breakpoint="tablet" gap="l">
           <neon-field for="disabledBackgroundLight" label="Disabled bg light">
             <neon-color
               id="disabledBackgroundLight"
@@ -135,7 +135,7 @@
         </neon-inline>
         <br />
         <h2 class="neon-h4">Dark mode disabled variables</h2>
-        <neon-inline breakpoint="tablet">
+        <neon-inline breakpoint="tablet" gap="l">
           <neon-field for="disabledBackgroundDark" label="Disabled bg dark">
             <neon-color
               id="disabledBackgroundDark"
@@ -163,7 +163,7 @@
         </neon-inline>
       </neon-card-body>
       <neon-card-body>
-        <neon-inline>
+        <neon-inline gap="l">
           <h2 class="neon-h4">Neutral palettes</h2>
           <neon-tooltip>
             <template #target>
@@ -173,11 +173,12 @@
           </neon-tooltip>
         </neon-inline>
         <br />
-        <neon-inline :class="{ 'palette-creator__palette-group--hide': !toggleNeutral }" breakpoint="desktop">
+        <neon-inline :class="{ 'palette-creator__palette-group--hide': !toggleNeutral }" breakpoint="desktop" gap="l">
           <neon-stack
             v-for="neutralPalette in neutralPalettes"
             :key="neutralPalette"
             class="palette-creator__palette-group"
+            gap="l"
           >
             <h3 class="neon-h5">{{ neutralPalette }}</h3>
             <div>
@@ -258,7 +259,7 @@
         </neon-inline>
       </neon-card-body>
       <neon-card-body>
-        <neon-inline>
+        <neon-inline gap="l">
           <h2 class="neon-h4">Brand palettes</h2>
           <neon-tooltip>
             <template #target>
@@ -268,8 +269,13 @@
           </neon-tooltip>
         </neon-inline>
         <br />
-        <neon-inline :class="{ 'palette-creator__palette-group--hide': !toggleBrand }" breakpoint="desktop">
-          <neon-stack v-for="brandPalette in brandPalettes" :key="brandPalette" class="palette-creator__palette-group">
+        <neon-inline :class="{ 'palette-creator__palette-group--hide': !toggleBrand }" breakpoint="desktop" gap="l">
+          <neon-stack
+            v-for="brandPalette in brandPalettes"
+            :key="brandPalette"
+            class="palette-creator__palette-group"
+            gap="l"
+          >
             <h3 class="neon-h5">{{ brandPalette }}</h3>
             <neon-field label="Generate from">
               <neon-color
@@ -358,7 +364,7 @@
         </neon-inline>
       </neon-card-body>
       <neon-card-body>
-        <neon-inline>
+        <neon-inline gap="l">
           <h2 class="neon-h4">Functional palettes</h2>
           <neon-tooltip>
             <template #target>
@@ -368,11 +374,16 @@
           </neon-tooltip>
         </neon-inline>
         <br />
-        <neon-inline :class="{ 'palette-creator__palette-group--hide': !toggleFunctional }" breakpoint="desktop">
+        <neon-inline
+          :class="{ 'palette-creator__palette-group--hide': !toggleFunctional }"
+          breakpoint="desktop"
+          gap="l"
+        >
           <neon-stack
             v-for="functionalPalette in functionalPalettes"
             :key="functionalPalette"
             class="palette-creator__palette-group"
+            gap="l"
           >
             <h3 class="neon-h5">{{ functionalPalette }}</h3>
             <neon-field label="Generate from">

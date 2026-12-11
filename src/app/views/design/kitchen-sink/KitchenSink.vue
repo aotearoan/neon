@@ -1,5 +1,5 @@
 <template>
-  <neon-stack class="kitchen-sink-page">
+  <neon-stack class="kitchen-sink-page" gap="l">
     <neon-card>
       <neon-card-header>
         <h2 class="neon-h3">Kitchen Sink</h2>
@@ -25,7 +25,7 @@
     </neon-card>
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-link :external-indicator="true" href="https://getskeleton.com">Test link</neon-link>
           <neon-label :color="selectedPalette" label="Test label" />
           <br />

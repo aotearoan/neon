@@ -91,7 +91,6 @@ const dragInProgress = computed<boolean>(() => {
     ]"
     :draggable="draggable"
     class="neon-draggable-card"
-    gap="none"
     @dragend="onDragEnd"
     @dragleave="onDragLeave"
     @dragover="onDragOver"

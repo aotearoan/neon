@@ -11,8 +11,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Expansion panel sizes</h2>
-        <neon-stack>
-          <neon-stack class="example-expansion-panel">
+        <neon-stack gap="l">
+          <neon-stack class="example-expansion-panel" gap="l">
             <neon-expansion-panel v-model="expanded1" label="Small" size="s">
               <p>{{ content }}</p>
             </neon-expansion-panel>
@@ -28,8 +28,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">More styles</h2>
-        <neon-stack>
-          <neon-stack class="example-expansion-panel">
+        <neon-stack gap="l">
+          <neon-stack class="example-expansion-panel" gap="l">
             <neon-expansion-panel v-model="expanded4" icon="contrast" label="With icon">
               <p>{{ content }}</p>
             </neon-expansion-panel>

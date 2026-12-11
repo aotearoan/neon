@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel" class="field-group-examples">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             The <strong>NeonFieldGroup</strong> component can be used to combine inputs, button and input indicators
             into a single control.
@@ -15,7 +15,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Field Group internal style examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-field-group>
               <neon-input-indicator label="Salary" size="s" />
@@ -51,7 +51,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Field Group external style examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-field-group indicator-style="external">
               <neon-input-indicator label="Salary" size="s" />

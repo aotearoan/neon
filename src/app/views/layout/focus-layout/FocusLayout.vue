@@ -12,7 +12,7 @@
         <h2 class="neon-h3">Example</h2>
       </neon-card-header>
       <neon-card-body>
-        <neon-inline class="focus-layout__example-images">
+        <neon-inline class="focus-layout__example-images" gap="l">
           <img alt="focus layout example" src="/images/focus-layout.png" />
           <img alt="focus layout example desktop" src="/images/focus-layout-desktop.png" />
         </neon-inline>

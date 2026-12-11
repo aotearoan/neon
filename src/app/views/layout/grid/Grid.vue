@@ -22,7 +22,7 @@
     <template #description>
       <neon-card>
         <neon-card-body>
-          <neon-stack>
+          <neon-stack gap="l">
             <p>
               A CSS grid component for top level layout within a page. This component provides functionality to
               dynamically generate the grid CSS and inject it into the page as well as defining the grid for different

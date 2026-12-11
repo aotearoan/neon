@@ -6,7 +6,7 @@
           <h2 class="neon-h3">Different types of banner message</h2>
         </neon-card-header>
         <neon-card-body>
-          <neon-inline breakpoint="mobile-large">
+          <neon-inline breakpoint="mobile-large" gap="l">
             <neon-button color="info" label="Info" @click="infoMessage()" />
             <neon-button color="success" label="Success" @click="successMessage()" />
             <neon-button color="warn" label="Warning" @click="warnMessage()" />
@@ -22,7 +22,7 @@
     <template #description>
       <neon-card>
         <neon-card-body>
-          <neon-stack>
+          <neon-stack gap="l">
             <neon-stack gap="s">
               <p>
                 The <strong>NeonBanner</strong> component can be used to display sticky notifications at the top of the
