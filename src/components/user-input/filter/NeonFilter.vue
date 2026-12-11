@@ -33,7 +33,7 @@
       />
     </template>
     <template #default>
-      <neon-stack class="neon-filter__content">
+      <neon-stack class="neon-filter__content" gap="l">
         <neon-stack gap="m">
           <span class="neon-filter__title">{{ computedTitle }}</span>
           <neon-link class="neon-filter__reset-link" @click="resetFilter">

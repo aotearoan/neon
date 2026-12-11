@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonDraggableCard > renders the component draggable = false 1`] = `
-"<div class="neon-inline--gap-l neon-inline neon-draggable-card--primary neon-draggable-card" draggable="false">
+"<div class="neon-inline--gap-none neon-inline neon-draggable-card--primary neon-draggable-card" draggable="false">
   <!-- @slot inline contents -->
   <transition-stub mode="out-in" name="neon-drag-handle-transition" appear="false" persisted="false" css="true">
     <!--v-if-->
@@ -10,7 +10,7 @@ exports[`NeonDraggableCard > renders the component draggable = false 1`] = `
 `;
 
 exports[`NeonDraggableCard > renders the component draggable = true 1`] = `
-"<div class="neon-inline--gap-l neon-inline neon-draggable-card--primary neon-draggable-card" draggable="true">
+"<div class="neon-inline--gap-none neon-inline neon-draggable-card--primary neon-draggable-card" draggable="true">
   <!-- @slot inline contents -->
   <transition-stub mode="out-in" name="neon-drag-handle-transition" appear="false" persisted="false" css="true">
     <div class="neon-icon--name-drag-handle neon-icon--low-contrast neon-icon neon-draggable-card__handle-icon neon-draggable-card__handle-icon"><svg width="100%" height="100%" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">

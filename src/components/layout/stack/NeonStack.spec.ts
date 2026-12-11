@@ -25,7 +25,7 @@ describe('NeonStack', () => {
     // given
     const { html } = harness;
     // when / then
-    expect(html()).toMatch('neon-stack--gap-l');
+    expect(html()).toMatch('neon-stack--gap-none');
   });
 
   it('renders gap', async () => {

@@ -75,6 +75,21 @@
   /** 192rem spacing **/
   --neon-space-192: calc(48 * var(--neon-base-space));
 
+  /** None - 0rem **/
+  --neon-space-none: 0;
+  /** XS - 2rem **/
+  --neon-space-xs: var(--neon-space-2);
+  /** S - 4rem **/
+  --neon-space-s: var(--neon-space-4);
+  /** M - 8rem  **/
+  --neon-space-m: var(--neon-space-8);
+  /** L - 16rem **/
+  --neon-space-l: var(--neon-space-16);
+  /** XL - 24rem **/
+  --neon-space-xl: var(--neon-space-24);
+  /** XXL - 32rem **/
+  --neon-space-xxl: var(--neon-space-32);
+
   /**
    * Desktop gutter spacing, used as the basis for layout component spacings.
    */
@@ -99,8 +114,6 @@
   @include responsive.responsive(mobile-large) {
     --neon-gutter: var(--neon-gutter-mobile);
   }
-
-  /** stack & inline gaps **/
 
   /**
    * @component NeonStack,NeonInline

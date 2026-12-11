@@ -1,11 +1,13 @@
 /**
- * Describes the available gap options for the NeonInline & Neon Stack components, expanding on NeonSize to add a Zero
- * gap option.
+ * Describes the available gap options for the NeonInline & Neon Stack components.
  * @enum
  */
 export enum NeonLayoutSize {
-  Zero = 'z',
+  None = 'none',
+  ExtraSmall = 'xs',
   Small = 's',
   Medium = 'm',
   Large = 'l',
+  ExtraLarge = 'xl',
+  ExtraExtraLarge = 'xxl',
 }

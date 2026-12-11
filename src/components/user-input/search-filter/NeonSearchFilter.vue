@@ -34,7 +34,7 @@
       />
     </template>
     <template #default>
-      <neon-stack class="neon-search-filter__content">
+      <neon-stack class="neon-search-filter__content" gap="l">
         <neon-stack gap="m">
           <span class="neon-search-filter__title">{{ label }}</span>
           <neon-input

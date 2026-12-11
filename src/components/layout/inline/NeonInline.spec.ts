@@ -26,7 +26,7 @@ describe('NeonInline', () => {
     // given
     const { html } = harness;
     // when / then
-    expect(html()).toMatch('neon-inline--gap-l');
+    expect(html()).toMatch('neon-inline--gap-none');
   });
 
   it('renders gap', async () => {

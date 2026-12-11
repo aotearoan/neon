@@ -2,7 +2,7 @@
   <div :class="`neon-card-list--${listStyle}`" class="neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
     <slot name="filters"></slot>
-    <neon-inline v-if="slots.header" class="neon-card-list__header">
+    <neon-inline v-if="slots.header" class="neon-card-list__header" gap="l">
       <!-- @slot slot for providing titles for the card list -->
       <slot name="header"></slot>
     </neon-inline>

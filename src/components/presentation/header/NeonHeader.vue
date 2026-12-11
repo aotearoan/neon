@@ -1,12 +1,12 @@
 <template>
-  <neon-stack :class="`neon-header--${level}`" class="neon-header">
+  <neon-stack :class="`neon-header--${level}`" class="neon-header" gap="l">
     <neon-breadcrumbs
       v-if="level === NeonHeaderLevel.Page && (backButton || breadcrumbs.length !== 0)"
       :back-button="backButton"
       :back-label="backLabel"
       :breadcrumbs="breadcrumbs"
     />
-    <neon-inline class="neon-header__content">
+    <neon-inline class="neon-header__content" gap="l">
       <neon-stack class="neon-header__content-copy" gap="s">
         <neon-inline class="neon-header__title-wrapper" gap="m">
           <component :is="titleLevel" class="neon-header__title">{{ title }}</component>

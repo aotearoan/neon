@@ -10,6 +10,6 @@ export default defineComponent({
   name: 'NeonStack',
   props: {
     /** Size of the gap between items */
-    gap: { type: String as () => NeonLayoutSize, default: () => NeonLayoutSize.Large },
+    gap: { type: String as () => NeonLayoutSize, default: () => NeonLayoutSize.None },
   },
 });

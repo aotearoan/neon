@@ -167,8 +167,12 @@ $spacings: (
 }
 
 @mixin layout-gaps {
-  &--gap-z {
-    gap: 0;
+  &--gap-none {
+    gap: var(--neon-space-none);
+  }
+
+  &--gap-xs {
+    gap: var(--neon-space-xs);
   }
 
   &--gap-s {
@@ -205,5 +209,13 @@ $spacings: (
     @include responsive.responsive(mobile-large) {
       gap: var(--neon-gap-mobile-l);
     }
+  }
+
+  &--gap-xl {
+    gap: var(--neon-space-xl);
+  }
+
+  &--gap-xxl {
+    gap: var(--neon-space-xxl);
   }
 }
