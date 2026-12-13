@@ -77,6 +77,8 @@
 
   /** None - 0rem **/
   --neon-space-none: 0;
+  /** XXS - 1rem **/
+  --neon-space-xxs: var(--neon-space-1);
   /** XS - 2rem **/
   --neon-space-xs: var(--neon-space-2);
   /** S - 4rem **/

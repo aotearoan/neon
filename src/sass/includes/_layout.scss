@@ -171,6 +171,10 @@ $spacings: (
     gap: var(--neon-space-none);
   }
 
+  &--gap-xxs {
+    gap: var(--neon-space-xss);
+  }
+
   &--gap-xs {
     gap: var(--neon-space-xs);
   }
