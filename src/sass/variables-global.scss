@@ -40,6 +40,8 @@
   --neon-space-10: calc(2.5 * var(--neon-base-space));
   /** 12rem spacing **/
   --neon-space-12: calc(3 * var(--neon-base-space));
+  /** 14rem spacing **/
+  --neon-space-14: calc(3.5 * var(--neon-base-space));
   /** 16rem spacing **/
   --neon-space-16: calc(4 * var(--neon-base-space));
   /** 20rem spacing **/
@@ -290,7 +292,11 @@
   --neon-typography-margin-unit: calc(2 * var(--neon-base-space));
 
   /**
-   * The extra extra small (smallest) font size
+   * The extra extra extra small (smallest) font size
+   */
+  --neon-font-size-xxxs: calc(var(--neon-font-size-xxs) / var(--neon-typography-scale));
+  /**
+   * The extra extra small font size
    */
   --neon-font-size-xxs: calc(var(--neon-font-size-xs) / var(--neon-typography-scale));
   /**
@@ -1235,6 +1241,11 @@
    */
   --neon-opacity-input-background-active: 0;
 
+  /**
+   * @component NeonInput,NeonTextarea,NeonNumber,NeonPassword
+   * Input font size for component size=extra-small
+   */
+  --neon-font-size-input-xs: var(--neon-font-size-m);
   /**
    * @component NeonInput,NeonTextarea,NeonNumber,NeonPassword
    * Input font size for component size=small

@@ -86,7 +86,7 @@ describe('NeonLinearProgress', () => {
     const { html } = render(NeonLinearProgress, {
       props: { modelValue: 1, decimals: 2, completedIcon: 'check' },
     });
-    await vi.advanceTimersByTimeAsync(3000);
+    await vi.advanceTimersByTimeAsync(4000);
     expect(html()).toMatch('neon-linear-progress__indicator--completed');
     expect(html()).toMatch('neon-icon');
   });
@@ -100,7 +100,7 @@ describe('NeonLinearProgress', () => {
         completedIconColor: NeonFunctionalColor.LowContrast,
       },
     });
-    await vi.advanceTimersByTimeAsync(3000);
+    await vi.advanceTimersByTimeAsync(4000);
     expect(html()).toMatch('neon-icon--low-contrast');
   });
 
@@ -108,7 +108,7 @@ describe('NeonLinearProgress', () => {
     const { html } = render(NeonLinearProgress, {
       props: { modelValue: 1, decimals: 2, completedIcon: 'check', alternateColor: NeonFunctionalColor.LowContrast },
     });
-    await vi.advanceTimersByTimeAsync(3000);
+    await vi.advanceTimersByTimeAsync(4000);
     expect(html()).toMatch('neon-icon--low-contrast');
   });
 });

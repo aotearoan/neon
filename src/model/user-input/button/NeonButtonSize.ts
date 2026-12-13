@@ -3,6 +3,8 @@
  * @enum
  */
 export enum NeonButtonSize {
+  /** Extra small buttons are by default <em>26 rem</em> in size */
+  ExtraSmall = 'xs',
   /** Small buttons are by default <em>32 rem</em> in size */
   Small = 's',
   /** Medium buttons are by default <em>40 rem</em> in size */

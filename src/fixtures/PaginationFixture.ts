@@ -8,9 +8,13 @@ export const PaginationFixture = (total: number): NeonPaginationModel => ({
   displayFirstAndLast: true,
 });
 
-export const PaginationFixtureNoUrl = (total: number): NeonPaginationModel => ({
-  page: 1,
+export const PaginationFixtureNoUrl = (
+  total: number,
+  page: number = 1,
+  pageSize: number = 10,
+): NeonPaginationModel => ({
+  page,
   total,
-  pageSize: 10,
+  pageSize,
   displayFirstAndLast: true,
 });

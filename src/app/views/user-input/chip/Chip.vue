@@ -20,6 +20,8 @@
         <h2 class="neon-h3">Chip sizes</h2>
         <neon-stack gap="l">
           <neon-stack gap="m">
+            <neon-chip label="XX Small" size="xxs" />
+            <neon-chip label="Extra Small" size="xs" />
             <neon-chip label="Small" size="s" />
             <neon-chip label="Medium" size="m" />
             <neon-chip label="Large" size="l" />

@@ -6,7 +6,6 @@ import Editor from '@/app/components/editor/Editor.vue';
 import { NeonCard, NeonCardBody, NeonChip, NeonStack, NeonToggle } from '@/neon';
 
 export default defineComponent({
-   
   name: 'Chip',
   components: {
     NeonCard,
@@ -24,7 +23,9 @@ export default defineComponent({
     const click = () => console.log('clicked!');
     const remove = () => console.log('removed!');
 
-    const chipSizes = `<neon-chip label="Small" size="s" />
+    const chipSizes = `<neon-chip label="XX Small" size="xxs" />
+<neon-chip label="Extra Small" size="xs" />
+<neon-chip label="Small" size="s" />
 <neon-chip label="Medium" size="m" />
 <neon-chip label="Large" size="l" />`;
 

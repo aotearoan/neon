@@ -99,8 +99,9 @@ exports[`NeonCardList > renders sortable cards 1`] = `
 "<div class="neon-card-list--list neon-card-list">
   <!-- @slot slot for providing a filter bar component -->
   <!--v-if-->
-  <transition-group-stub tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards"><a class="neon-link--no-style neon-link--outline-background neon-link neon-card-list__link neon-card-list__link" tabindex="0">
-      <!-- @slot the content of the link -->
+  <transition-group-stub tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
+    <div class="neon-stack--gap-none neon-stack neon-card-list__link" no-style="" outline-style="background">
+      <!-- @slot stack contents -->
       <div class="neon-inline--gap-none neon-inline neon-draggable-card--null neon-draggable-card" draggable="true" item="[object Object]">
         <!-- @slot inline contents -->
         <transition-stub mode="out-in" name="neon-drag-handle-transition" appear="false" persisted="false" css="true">
@@ -116,8 +117,9 @@ exports[`NeonCardList > renders sortable cards 1`] = `
           </transition-stub>
         </div>
       </div>
-    </a><a class="neon-link--no-style neon-link--outline-background neon-link neon-card-list__link neon-card-list__link" tabindex="0">
-      <!-- @slot the content of the link -->
+    </div>
+    <div class="neon-stack--gap-none neon-stack neon-card-list__link" no-style="" outline-style="background">
+      <!-- @slot stack contents -->
       <div class="neon-inline--gap-none neon-inline neon-draggable-card--null neon-draggable-card" draggable="true" item="[object Object]">
         <!-- @slot inline contents -->
         <transition-stub mode="out-in" name="neon-drag-handle-transition" appear="false" persisted="false" css="true">
@@ -133,8 +135,9 @@ exports[`NeonCardList > renders sortable cards 1`] = `
           </transition-stub>
         </div>
       </div>
-    </a><a class="neon-link--no-style neon-link--outline-background neon-link neon-card-list__link neon-card-list__link" tabindex="0">
-      <!-- @slot the content of the link -->
+    </div>
+    <div class="neon-stack--gap-none neon-stack neon-card-list__link" no-style="" outline-style="background">
+      <!-- @slot stack contents -->
       <div class="neon-inline--gap-none neon-inline neon-draggable-card--null neon-draggable-card" draggable="true" item="[object Object]">
         <!-- @slot inline contents -->
         <transition-stub mode="out-in" name="neon-drag-handle-transition" appear="false" persisted="false" css="true">
@@ -150,8 +153,9 @@ exports[`NeonCardList > renders sortable cards 1`] = `
           </transition-stub>
         </div>
       </div>
-    </a><a class="neon-link--no-style neon-link--outline-background neon-link neon-card-list__link neon-card-list__link" tabindex="0">
-      <!-- @slot the content of the link -->
+    </div>
+    <div class="neon-stack--gap-none neon-stack neon-card-list__link" no-style="" outline-style="background">
+      <!-- @slot stack contents -->
       <div class="neon-inline--gap-none neon-inline neon-draggable-card--null neon-draggable-card" draggable="true" item="[object Object]">
         <!-- @slot inline contents -->
         <transition-stub mode="out-in" name="neon-drag-handle-transition" appear="false" persisted="false" css="true">
@@ -167,7 +171,7 @@ exports[`NeonCardList > renders sortable cards 1`] = `
           </transition-stub>
         </div>
       </div>
-    </a>
+    </div>
     <div class="neon-card-list__card--disabled neon-card-list__card">
       <!-- @slot override the default loading state card -->
       <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true">

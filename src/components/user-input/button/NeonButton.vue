@@ -3,7 +3,7 @@
     v-if="href"
     ref="button"
     :class="classes"
-    :disabled="disabled || state !== 'ready'"
+    :disabled="disabled || state !== NeonState.Ready"
     :href="disabled ? void 0 : href"
     :tabindex="!disabled ? 0 : -1"
     class="neon-button"
@@ -14,7 +14,7 @@
     @keydown.space.prevent="clickLink"
   >
     <neon-icon
-      v-if="icon || state !== 'ready'"
+      v-if="icon || state !== NeonState.Ready"
       :color="buttonStyle !== 'solid' ? color : undefined"
       :disabled="disabled"
       :inverse="buttonStyle === 'solid' || inverse"
@@ -26,7 +26,7 @@
     v-else
     ref="button"
     :class="classes"
-    :disabled="disabled || state !== 'ready'"
+    :disabled="disabled || state !== NeonState.Ready"
     :tabindex="!disabled ? 0 : -1"
     :type="buttonType"
     class="neon-button"
@@ -34,7 +34,7 @@
     @click="clickButton"
   >
     <neon-icon
-      v-if="icon || state !== 'ready'"
+      v-if="icon || state !== NeonState.Ready"
       :aria-label="iconAriaLabel"
       :color="buttonStyle !== 'solid' ? color : undefined"
       :disabled="disabled"

@@ -337,6 +337,19 @@ describe('NeonCardList', () => {
     }
   });
 
+  it('resultCountLabel is undefined', () => {
+    // given
+    const { container } = render(NeonCardList, {
+      props: {
+        items: modelWithLinks,
+      },
+      slots: { card: '<p>test</p>' },
+      global: { plugins: [router] },
+    });
+    // when / then
+    expect(container.querySelector('.neon-card-list__show-more')).toBeNull();
+  });
+
   it('renders disabled card', () => {
     // given
     const { container } = render(NeonCardList, {
@@ -365,6 +378,35 @@ describe('NeonCardList', () => {
     expect(container.querySelectorAll('.neon-card-list__link--info').length).toEqual(modelWithLinks.length - 1);
     expect(container.querySelector('.neon-pagination')).toBeDefined();
     expect(container.querySelector('.neon-pagination--info')).toBeDefined();
+  });
+
+  it('determine page range to display', async () => {
+    // given
+    const items = CardListModelFixture(10, 'http://getskeleton.com', 0);
+    const { container } = render(NeonCardList, {
+      props: {
+        items,
+        pagination: PaginationFixtureNoUrl(items.length, 5, 1),
+      },
+      slots: { card: '<p>test</p>' },
+      global: { plugins: [router] },
+    });
+
+    expect(container.querySelector('.neon-pagination__link--selected')?.textContent).toBe('5');
+  });
+
+  it('determine page range to display "else"', async () => {
+    // given
+    const items = CardListModelFixture(10, 'http://getskeleton.com', 0);
+    const { container } = render(NeonCardList, {
+      props: {
+        items,
+        pagination: PaginationFixtureNoUrl(items.length, 6, 1),
+      },
+      slots: { card: '<p>test</p>' },
+      global: { plugins: [router] },
+    });
+    expect(container.querySelector('.neon-pagination__link--selected')?.textContent).toBe('6');
   });
 
   it('emits page change events', async () => {

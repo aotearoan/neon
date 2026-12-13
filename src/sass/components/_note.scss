@@ -50,6 +50,12 @@
       }
     }
 
+    .neon-button.neon-button--xs.neon-button--icon-only {
+      min-width: var(--neon-size-xs);
+      width: var(--neon-size-xs);
+      height: var(--neon-size-xs);
+    }
+
     .neon-button.neon-button--s.neon-button--icon-only {
       min-width: var(--neon-size-xs);
       width: var(--neon-size-xs);

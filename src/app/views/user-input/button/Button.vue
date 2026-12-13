@@ -13,9 +13,11 @@
         <h2 class="neon-h3">Button sizes</h2>
         <neon-stack gap="l">
           <neon-inline gap="l">
-            <neon-button label="Small button" size="s" />
-            <neon-button label="Medium button" size="m" />
-            <neon-button label="Large button" size="l" />
+            <neon-button :size="NeonButtonSize.ExtraSmall" label="Extra Small button" />
+            <neon-button :size="NeonButtonSize.Small" label="Small button" />
+            <neon-button :size="NeonButtonSize.Medium" label="Medium button" />
+            <neon-button :size="NeonButtonSize.Large" label="Large button" />
+            <neon-button :size="NeonButtonSize.ExtraLarge" label="Extra Large button" />
           </neon-inline>
           <editor v-model="sizeExamples" />
         </neon-stack>

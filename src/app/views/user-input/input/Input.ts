@@ -23,6 +23,7 @@ export default defineComponent({
     const small = ref('');
     const medium = ref('');
     const large = ref('');
+    const extraLarge = ref('');
     const ready = ref('');
     const loading = ref('');
     const success = ref('');
@@ -39,91 +40,96 @@ export default defineComponent({
     const inputmodeEmail = ref('');
 
     const inputSizeExamples = `<neon-input v-model="small"
-                      placeholder="Type here"
-                      size="s"
-                      type="text"
-          />
-          <neon-input v-model="medium"
-                      placeholder="Type here"
-                      size="m"
-                      type="text"
-          />
-          <neon-input v-model="large"
-                      placeholder="Type here"
-                      size="l"
-                      type="text"
-          />`;
+  placeholder="Type here"
+  size="s"
+  type="text"
+/>
+<neon-input v-model="medium"
+  placeholder="Type here"
+  size="m"
+  type="text"
+/>
+<neon-input v-model="large"
+  placeholder="Type here"
+  size="l"
+  type="text"
+/>
+<neon-input v-model="extra large"
+  placeholder="Type here"
+  size="xl"
+  type="text"
+/>`;
 
     const inputModeExamples = `<neon-input v-model="inputmodeText" placeholder="Default mode" />
 <neon-input v-model="inputmodeEmail" placeholder="Email mode" inputmode="email" type="email" />`;
 
     const inputStateExamples = `<neon-input v-model="ready"
-            placeholder="Type here"
-            size="l" state="ready"
-            type="text"
+  placeholder="Type here"
+  size="l" state="ready"
+  type="text"
 />
 <neon-input v-model="loading"
-            placeholder="Type here"
-            size="l"
-            state="loading"
-            type="text"
+  placeholder="Type here"
+  size="l"
+  state="loading"
+  type="text"
 />
 <neon-input v-model="success"
-            placeholder="Type here"
-            size="l"
-            state="success"
-            type="text"
+  placeholder="Type here"
+  size="l"
+  state="success"
+  type="text"
 />
 <neon-input v-model="error"
-            placeholder="Type here"
-            size="l"
-            state="error"
-            type="text"
+  placeholder="Type here"
+  size="l"
+  state="error"
+  type="text"
 />`;
 
     const inputColorExamples = `<neon-input v-model="lowContrast"
-            color="low-contrast"
-            placeholder="Type here"
-            type="text"
+  color="low-contrast"
+  placeholder="Type here"
+  type="text"
 />
 <neon-input v-model="highContrast"
-            color="high-contrast"
-            placeholder="Type here"
-            type="text"
+  color="high-contrast"
+  placeholder="Type here"
+  type="text"
 />
 <neon-input v-model="brand"
-            color="brand"
-            placeholder="Type here"
-            type="text"
+  color="brand"
+  placeholder="Type here"
+  type="text"
 />
 <neon-input v-model="primary"
-            color="primary"
-            placeholder="Type here"
-            type="text"
+  color="primary"
+  placeholder="Type here"
+  type="text"
 />
 <neon-input v-model="info"
-            color="info"
-            placeholder="Type here"
-            type="text"
+  color="info"
+  placeholder="Type here"
+  type="text"
 />
 <neon-input v-model="disabled"
-            isabled="disabled"
-            placeholder="Type here"
-            type="text"
+  isabled="disabled"
+  placeholder="Type here"
+  type="text"
 />`;
 
     const textareaExamples = `<neon-input v-model="textArea"
-            :maxlength="100"
-            :rows="5"
-            placeholder="Type here"
-            type="text"
+  :maxlength="100"
+  :rows="5"
+  placeholder="Type here"
+  type="text"
 />
 <neon-input v-model="textAreaDisabled"
-            :maxlength="100"
-            :rows="5"
-            disabled="disabled"
-            placeholder="Type here"
-            type="text"
+  :maxlength="100"
+  :rows="5"
+  disabled="disabled"
+  placeholder="Type here"
+  type="text"
 />`;
 
     onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonInput')));
@@ -134,6 +140,7 @@ export default defineComponent({
       small,
       medium,
       large,
+      extraLarge,
       ready,
       loading,
       success,

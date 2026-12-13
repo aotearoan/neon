@@ -113,6 +113,34 @@
   }
 }
 
+@mixin button-extra-small {
+  height: var(--neon-size-xs);
+  min-height: var(--neon-size-xs);
+  font-size: var(--neon-font-size-xs);
+  font-weight: var(--neon-font-weight-bold);
+  line-height: var(--neon-line-height-one);
+  padding: 0 calc(0.75 * (var(--neon-size-xs) - var(--neon-font-size-xs)));
+
+  .neon-icon {
+    width: calc(var(--neon-font-size-xs) * var(--neon-line-height-one));
+    height: calc(var(--neon-font-size-xs) * var(--neon-line-height-one));
+  }
+
+  &.neon-button--icon-only {
+    min-width: var(--neon-size-xs);
+    padding: 0;
+
+    &.neon-button--circular {
+      border-radius: 50%;
+    }
+
+    .neon-icon {
+      width: var(--neon-font-size-m);
+      height: var(--neon-font-size-m);
+    }
+  }
+}
+
 @mixin button-small {
   height: var(--neon-size-s);
   min-height: var(--neon-size-s);
@@ -194,6 +222,38 @@
   }
 }
 
+@mixin button-extra-large {
+  height: var(--neon-size-xl);
+  font-size: var(--neon-h5-size);
+  line-height: var(--neon-line-height-one);
+  padding: 0 calc(0.75 * (var(--neon-size-xl) - var(--neon-h5-size)));
+
+  .neon-icon {
+    width: calc(var(--neon-h5-size) * var(--neon-line-height-one));
+    height: calc(var(--neon-h5-size) * var(--neon-line-height-one));
+  }
+
+  &.neon-button--icon-only {
+    min-width: var(--neon-size-xl);
+    padding: 0;
+
+    &.neon-button--circular {
+      border-radius: 50%;
+    }
+
+    .neon-icon {
+      width: var(--neon-h3-size);
+      height: var(--neon-h3-size);
+    }
+  }
+
+  border-radius: var(--neon-border-radius-button-xl);
+
+  @include responsive.responsive(tablet) {
+    @include button-large;
+  }
+}
+
 @mixin neon-full-width-button {
   width: 100%;
   justify-content: center;
@@ -211,6 +271,10 @@
     text-decoration: none;
     font-family: var(--neon-font-family-button);
 
+    &--xs {
+      @include button-extra-small;
+    }
+
     &--s {
       @include button-small;
     }
@@ -224,35 +288,7 @@
     }
 
     &--xl {
-      height: var(--neon-size-xl);
-      font-size: var(--neon-h5-size);
-      line-height: var(--neon-line-height-one);
-      padding: 0 calc(0.75 * (var(--neon-size-xl) - var(--neon-h5-size)));
-
-      .neon-icon {
-        width: calc(var(--neon-h5-size) * var(--neon-line-height-one));
-        height: calc(var(--neon-h5-size) * var(--neon-line-height-one));
-      }
-
-      &.neon-button--icon-only {
-        min-width: var(--neon-size-xl);
-        padding: 0;
-
-        &.neon-button--circular {
-          border-radius: 50%;
-        }
-
-        .neon-icon {
-          width: var(--neon-h3-size);
-          height: var(--neon-h3-size);
-        }
-      }
-
-      border-radius: var(--neon-border-radius-button-xl);
-
-      @include responsive.responsive(tablet) {
-        @include button-large;
-      }
+      @include button-extra-large;
     }
 
     border-radius: var(--neon-border-radius-button);

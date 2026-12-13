@@ -167,6 +167,7 @@ export default defineComponent({
     };
 
     return {
+      NeonState,
       iconName,
       classes,
       button,

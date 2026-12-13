@@ -16,6 +16,10 @@
       padding-left: var(--neon-space-8);
       font-weight: var(--neon-font-weight-input);
 
+      &.neon-button--xs {
+        font-size: var(--neon-font-size-input-xs);
+      }
+
       &.neon-button--s {
         font-size: var(--neon-font-size-input-s);
       }
@@ -26,6 +30,10 @@
 
       &.neon-button--l {
         font-size: var(--neon-font-size-input-l);
+      }
+
+      &.neon-button--xl {
+        font-size: var(--neon-font-size-input-xl);
       }
     }
 

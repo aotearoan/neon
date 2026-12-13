@@ -15,6 +15,7 @@
             <neon-input v-model="small" placeholder="Type here" size="s" type="text" />
             <neon-input v-model="medium" placeholder="Type here" size="m" type="text" />
             <neon-input v-model="large" placeholder="Type here" size="l" type="text" />
+            <neon-input v-model="extraLarge" placeholder="Type here" size="xl" type="text" />
           </neon-stack>
           <editor v-model="inputSizeExamples" />
         </neon-stack>
