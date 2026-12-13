@@ -5,7 +5,7 @@
   .neon-page {
     position: relative;
     left: 0;
-    width: 100vw;
+    width: 100%;
     @include layout.min-height(100);
 
     .neon-page__content-wrapper {
