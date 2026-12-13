@@ -6,7 +6,6 @@ import type { MenuModel } from '@/app/Menu';
 import { Menu } from '@/app/Menu';
 
 export default defineComponent({
-   
   name: 'Stack',
   components: {
     NeonCard,
@@ -21,6 +20,12 @@ export default defineComponent({
     const headline = ref('Display evenly spaced vertical content');
 
     const template = `<neon-stack>
+  <div>Spicy jalapeno bacon ipsum dolor</div>
+  <div>Flank turkey cupim chuck pastrami</div>
+  <div>Kielbasa salami flank cow, beef sausage biltong</div>
+</neon-stack>
+
+<neon-stack gap="l">
   <div>Spicy jalapeno bacon ipsum dolor</div>
   <div>Flank turkey cupim chuck pastrami</div>
   <div>Kielbasa salami flank cow, beef sausage biltong</div>

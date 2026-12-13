@@ -11,7 +11,15 @@
         <h2 class="neon-h3">Inline examples</h2>
       </neon-card-header>
       <neon-card-body>
-        <h3 class="neon-h4">Default example</h3>
+        <h3 class="neon-h4">Default example (with default gap of 0)</h3>
+        <neon-inline>
+          <div>Spicy jalapeno bacon ipsum dolor</div>
+          <div>Flank turkey cupim chuck pastrami</div>
+          <div>Kielbasa salami flank cow, beef sausage biltong</div>
+        </neon-inline>
+      </neon-card-body>
+      <neon-card-body>
+        <h3 class="neon-h4">With a large gap</h3>
         <neon-inline gap="l">
           <div>Spicy jalapeno bacon ipsum dolor</div>
           <div>Flank turkey cupim chuck pastrami</div>
