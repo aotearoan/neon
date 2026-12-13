@@ -1,6 +1,7 @@
 import { computed, defineComponent, ref } from 'vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
 import NeonInline from '@/components/layout/inline/NeonInline.vue';
+import NeonStack from '@/components/layout/stack/NeonStack.vue';
 import NeonLink from '@/components/navigation/link/NeonLink.vue';
 import NeonPagination from '@/components/navigation/pagination/NeonPagination.vue';
 import { NeonButtonStyle } from '@/model/user-input/button/NeonButtonStyle';
@@ -118,6 +119,8 @@ export default defineComponent({
     const cards = ref<HTMLDivElement | undefined>(undefined);
     const dragIndex = ref<number | undefined>(undefined);
 
+    const getSortableComponent = (isLink?: boolean) => (props.sortable && !isLink ? NeonStack : NeonLink);
+
     const resultCountLabel = computed(() => {
       if (!props.pagination && props.loadOnDemand) {
         const template = props.loadOnDemand.resultCountLabel ?? 'Showing {count} of {total}';
@@ -177,6 +180,7 @@ export default defineComponent({
       onDrop,
       dragIndex,
       isTreeList,
+      getSortableComponent,
     };
   },
 });

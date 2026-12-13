@@ -8,7 +8,8 @@
     </neon-inline>
     <transition-group ref="cards" class="neon-card-list__cards" tag="div">
       <template v-for="(item, index) in items">
-        <neon-link
+        <component
+          :is="getSortableComponent(item?.href)"
           v-if="!item.disabled && (sortable || item.href)"
           :key="`${item.model.id ?? index}-link`"
           :class="color && `neon-card-list__link--${color}`"
@@ -41,7 +42,7 @@
               </template>
             </div>
           </neon-draggable-card>
-        </neon-link>
+        </component>
         <neon-selectable-card
           v-else-if="selectable"
           :key="`${item.model.id ?? index}-selectable`"
