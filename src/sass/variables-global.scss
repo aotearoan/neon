@@ -197,9 +197,41 @@
 
   /** borders **/
   /**
+   * Remove the border radius.
+  */
+  --neon-border-radius-0: 0;
+  /**
+   * Border radius 2rem.
+  */
+  --neon-border-radius-2: 2rem;
+  /**
+   * Border radius 4rem.
+   */
+  --neon-border-radius-4: 4rem;
+  /**
+   * Border radius 8rem.
+   */
+  --neon-border-radius-8: 8rem;
+  /**
+   * Border radius 10rem.
+   */
+  --neon-border-radius-10: 10rem;
+  /**
+   * Border radius 12rem.
+   */
+  --neon-border-radius-12: 12rem;
+  /**
+   * Border radius 16rem.
+   */
+  --neon-border-radius-16: 16rem;
+  /**
+   * Border radius 40rem.
+   */
+  --neon-border-radius-40: 40rem;
+  /**
    * The default border radius used in the majority of components.
    */
-  --neon-border-radius: 2rem;
+  --neon-border-radius: var(--neon-border-radius-2);
   /**
    * The default border width.
    */
@@ -249,7 +281,7 @@
   /**
    * Typography scale multiplier (See <a href="https://type-scale.com/">Major second</a>)
    */
-  --neon-typography-scale: 1.225;
+  --neon-typography-scale: 1.15;
   /**
    * The base typography bottom margin unit used in the typography scale (H*)
    */
@@ -284,6 +316,14 @@
    * The extra extra large font size
    */
   --neon-font-size-xxl: calc(var(--neon-font-size-xl) * var(--neon-typography-scale));
+  /**
+   * The extra extra extra large font size
+   */
+  --neon-font-size-xxxl: calc(var(--neon-font-size-xxl) * var(--neon-typography-scale));
+  /**
+   * The extra extra extra extra large font size
+   */
+  --neon-font-size-xxxxl: calc(var(--neon-font-size-xxxl) * var(--neon-typography-scale));
 
   /**
    * The small letter spacing
@@ -552,7 +592,7 @@
    * @component NeonCard
    * Card border radius
    */
-  --neon-border-radius-card: 2rem;
+  --neon-border-radius-card: var(--neon-border-radius);
   /**
    * @component NeonCard
    * Card border width
@@ -574,7 +614,7 @@
    * @component NeonSwitch
    * Border radius of the switch component in the checkbox style
    */
-  --neon-border-radius-checkbox: 2rem;
+  --neon-border-radius-checkbox: var(--neon-border-radius);
 
   /* alerts */
   /**
@@ -596,7 +636,7 @@
    * @component NeonAlert
    * Alert border radius
    */
-  --neon-border-radius-alert: 0;
+  --neon-border-radius-alert: var(--neon-border-radius-0);
   /**
    * @component NeonAlert
    * Alert icon size
@@ -884,7 +924,7 @@
    * @component NeonTabs
    * Border radius of the tabs
    */
-  --neon-border-radius-tabs: 0;
+  --neon-border-radius-tabs: var(--neon-border-radius-0);
   /**
    * @component NeonTabs
    * Font weight of the tabs
@@ -929,7 +969,7 @@
    * @component NeonToggleChip
    * Border radius of the toggle chip.
    */
-  --neon-border-radius-toggle-chip: 2rem;
+  --neon-border-radius-toggle-chip: var(--neon-border-radius);
   /**
    * @component NeonToggleChip
    * Opacity of the toggle chip in the hover state.
@@ -949,7 +989,7 @@
   /**
    * Scrollbar thumb border radius
    */
-  --neon-border-radius-scrollbar: 8rem;
+  --neon-border-radius-scrollbar: var(--neon-border-radius-8);
 
   /* tooltips */
   /**
@@ -988,7 +1028,7 @@
    * @component NeonDrawer
    * Drawer border radius
    */
-  --neon-border-radius-drawer: 16rem;
+  --neon-border-radius-drawer: var(--neon-border-radius-0);
   /**
    * @component NeonDrawer
    * Drawer height
@@ -1017,12 +1057,12 @@
    * @component NeonToggle
    * Toggle border radius
    */
-  --neon-border-radius-toggle: 0;
+  --neon-border-radius-toggle: var(--neon-border-radius-0);
   /**
    * @component NeonToggle
    * Toggle option border radius
    */
-  --neon-border-radius-toggle-option: 2rem;
+  --neon-border-radius-toggle-option: var(--neon-border-radius);
 
   /* radio buttons */
   /**
@@ -1236,7 +1276,7 @@
    * @component NeonSkeletonLoader
    * Skeleton loader border radius
    */
-  --neon-border-radius-skeleton-loader: 2rem;
+  --neon-border-radius-skeleton-loader: var(--neon-border-radius);
   /**
    * @component NeonSkeletonLoader
    * Skeleton loader width
@@ -1271,7 +1311,7 @@
    * @component NeonLabel
    * Label component border radius
    */
-  --neon-border-radius-label: 2rem;
+  --neon-border-radius-label: var(--neon-border-radius);
   /**
    * @component NeonLabel
    * Label component text transformation
