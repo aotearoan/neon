@@ -60,7 +60,7 @@
       }
 
       &:not(.neon-filter-list__item--disabled) {
-        color: rgba(var(--neon-rgb-text-secondary), 0.75);
+        color: var(--neon-color-text-secondary);
 
         &.neon-filter-list__item--selected,
         &.neon-filter-list__item:hover,
@@ -86,7 +86,6 @@
         &.neon-filter-list__item--selected {
           background-color: var(--neon-color-disabled-background);
         }
-
       }
 
       &-label,
