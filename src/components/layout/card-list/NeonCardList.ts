@@ -1,4 +1,4 @@
-import { computed, defineComponent, ref } from 'vue';
+import { computed, defineComponent, ref, watch } from 'vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
 import NeonInline from '@/components/layout/inline/NeonInline.vue';
 import NeonStack from '@/components/layout/stack/NeonStack.vue';
@@ -162,6 +162,13 @@ export default defineComponent({
     const onDrop = (startIndex: number, endIndex: number) => {
       emit('sort', moveItem(props.items, startIndex, endIndex), startIndex, endIndex);
     };
+
+    watch(
+      () => props.items,
+      () => {
+        dragIndex.value = undefined;
+      },
+    );
 
     return {
       emit,
