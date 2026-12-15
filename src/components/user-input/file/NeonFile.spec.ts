@@ -1,5 +1,5 @@
 import type { RenderResult } from '@testing-library/vue';
-import { render } from '@testing-library/vue';
+import { fireEvent, render } from '@testing-library/vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonState } from '@/model/common/state/NeonState';
@@ -96,6 +96,24 @@ describe('NeonFile', () => {
     expect(container.querySelectorAll('.neon-file .neon-file__actions .neon-button').length).toEqual(1);
     expect(container.querySelector('.neon-file .neon-list')).toBeNull();
     expect(container.querySelector('.neon-file--direct-upload')).toBeDefined();
+  });
+
+  it('clears file input in directUpload mode so selecting the same file can trigger again', async () => {
+    const { container, emitted, rerender } = harness;
+    await rerender({ directUpload: true });
+
+    const input = container.querySelector('.neon-file__input .neon-input__textfield') as HTMLInputElement;
+    const selectedFile = new File(['content'], 'same-name.txt', { type: 'text/plain' });
+
+    Object.defineProperty(input, 'files', {
+      configurable: true,
+      value: [selectedFile],
+    });
+
+    await fireEvent.input(input);
+
+    expect(input.value).toEqual('');
+    expect(emitted()['update:modelValue']).toEqual([[selectedFile]]);
   });
 
   it('renders accept', async () => {

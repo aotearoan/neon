@@ -86,14 +86,23 @@ export default defineComponent({
     const files = ref<File[]>([]);
     const fileInputModel = ref('');
 
+    const clearInputValue = () => {
+      fileInputModel.value = '';
+      if (fileInput.value?.neonInput) {
+        fileInput.value.neonInput.value = '';
+      }
+    };
+
     const fileList = computed(() => {
       return files.value.map((file) => ({ key: file.name, label: file.name }));
     });
 
     const emitFiles = () => {
       emit('update:modelValue', props.multiple ? files.value : files.value[0]);
+
       if (props.directUpload) {
         files.value = [];
+        clearInputValue();
       }
     };
 
