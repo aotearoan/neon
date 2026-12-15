@@ -130,7 +130,7 @@ export { NeonInputIndicatorStyle } from '@/model/user-input/input-indicator/Neon
 export { NeonInputColor } from './model/user-input/input/NeonInputColor';
 export { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
 export { NeonInputType } from '@/model/user-input/input/NeonInputType';
-export type { NeonLabelColor } from './model/presentation/label/NeonLabelColor';
+export { NeonLabelColor } from './model/presentation/label/NeonLabelColor';
 export { NeonLabelSize } from '@/model/presentation/label/NeonLabelSize';
 export { NeonLayoutSize } from '@/model/common/layout/NeonLayoutSize';
 export { NeonListColor } from './model/user-input/list/NeonListColor';
