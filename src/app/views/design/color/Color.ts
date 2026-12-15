@@ -1,31 +1,31 @@
 import { defineComponent } from 'vue';
-import { NeonAnchor, NeonCard, NeonCardBody, NeonCardHeader, NeonNote, NeonStack } from '@/neon';
+import { NeonAnchor, NeonCard, NeonCardBody, NeonCardHeader, NeonInline, NeonNote, NeonStack } from '@/neon';
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-   
   name: 'Color',
   components: {
     NeonAnchor,
     NeonCard,
     NeonCardHeader,
     NeonCardBody,
+    NeonInline,
     NeonNote,
     NeonStack,
     Editor,
   },
   setup() {
-    const example = `<div class="neon-color-text">This is the default text color</div>
+    const example = `<div class="neon-color-text-primary">This is the primary text color</div>
+<div class="neon-color-text-secondary">This is the secondary text color</div>
+<div class="neon-color-text-tertiary">This is the tertiary text color</div>
 <div class="color-example-inverse-bg neon-color-inverse">This is the inverse text color</div>
 <div class="neon-color-brand">This is the brand text color</div>
+<div class="neon-color-accent">This is the accent text color</div>
 <div class="neon-color-primary">This is the primary text color</div>
 <div class="neon-color-info">This is the info text color</div>
 <div class="neon-color-success">This is the success text color</div>
 <div class="neon-color-warn">This is the warn text color</div>
-<div class="neon-color-error">This is the error text color</div>
-<div class="neon-color-neutral">This is the neutral text color</div>
-<div class="neon-color-high-contrast">This is the high-contrast text color</div>
-<div class="neon-color-low-contrast">This is the low-contrast text color</div>`;
+<div class="neon-color-error">This is the error text color</div>`;
 
     const colorPalette = `  --neon-rgb-brand-l5: 251, 240, 255; // #fbf0ff
   --neon-color-brand-l5: rgb(var(--neon-rgb-brand-l5));

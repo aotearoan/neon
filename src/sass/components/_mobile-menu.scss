@@ -7,7 +7,7 @@
     flex-direction: row;
     width: 100%;
     background-color: var(--neon-background-color-mobile-menu);
-    border-top: var(--neon-border-top-mobile-menu);
+    border-top: var(--neon-height-mobile-menu-indicator) solid var(--neon-border-color-top-mobile-menu);
 
     &__item {
       width: 100%;
@@ -15,7 +15,7 @@
       .neon-link {
         .neon-mobile-menu__link-container {
           padding-top: var(--neon-space-12);
-          padding-bottom: var(--neon-space-8);
+          padding-bottom: var(--neon-space-12);
           width: 100%;
           justify-content: center;
           flex-direction: column;

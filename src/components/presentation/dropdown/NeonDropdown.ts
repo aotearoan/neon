@@ -3,7 +3,7 @@ import { NeonDropdownPlacement } from '@/model/presentation/dropdown/NeonDropdow
 import { NeonDropdownPlacementUtils } from '@/utils/presentation/dropdown/NeonDropdownPlacementUtils';
 import { NeonClosableUtils } from '@/utils/common/closable/NeonClosableUtils';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import { NeonDropdownStyle } from '@/model/presentation/dropdown/NeonDropdownStyle';
 import NeonBadge from '@/components/presentation/badge/NeonBadge.vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
@@ -69,11 +69,11 @@ export default defineComponent({
     /**
      * The color of the dropdown button
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.LowContrast },
+    color: { type: String as () => NeonButtonColor, default: NeonButtonColor.LowContrast },
     /**
      * The alternate color of the dropdown button (for gradient buttons).
      */
-    alternateColor: { type: String as () => NeonFunctionalColor, default: null },
+    alternateColor: { type: String as () => NeonButtonColor, default: null },
     /**
      * The style of the dropdown button
      */

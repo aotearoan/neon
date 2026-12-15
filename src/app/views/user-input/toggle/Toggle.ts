@@ -6,7 +6,6 @@ import type { MenuModel } from '@/app/Menu';
 import { Menu } from '@/app/Menu';
 
 export default defineComponent({
-   
   name: 'Toggle',
   components: {
     NeonCard,
@@ -114,7 +113,7 @@ export default defineComponent({
   <template #option="{ option, index }">
     <neon-stack gap="s">
       <span v-if="option.label">{{ option.label }}</span>
-      <span v-if="option.description" class="neon-color-low-contrast">
+      <span v-if="option.description" class="neon-color-text-tertiary">
         {{ option.description }}
       </span>
     </neon-stack>
@@ -129,7 +128,7 @@ export default defineComponent({
   <template #option="{ option, index }">
     <neon-stack gap="s">
       <span v-if="option.label">{{ option.label }}</span>
-      <span v-if="option.description" class="neon-color-low-contrast">
+      <span v-if="option.description" className="neon-color-text-tertiary">
         {{ option.description }}
       </span>
     </neon-stack>
@@ -148,7 +147,7 @@ export default defineComponent({
   <template #option="{ option, index }">
     <neon-stack gap="s">
       <span v-if="option.label">{{ option.label }}</span>
-      <span v-if="option.description" class="neon-color-low-contrast">
+      <span v-if="option.description" class="neon-color-text-tertiary">
         {{ option.description }}
       </span>
     </neon-stack>

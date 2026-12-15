@@ -20,11 +20,7 @@
     @each $color in palettes.$neon-functional-colors {
       &--#{$color} {
         color: var(--neon-color-inverse);
-        @if ($color == high-contrast) {
-          background-color: var(--neon-color-text-secondary);
-        } @else {
-          background-color: var(--neon-color-#{$color});
-        }
+        background-color: var(--neon-color-#{$color});
       }
     }
 

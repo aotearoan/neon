@@ -35,9 +35,9 @@ export default defineComponent({
      */
     size: { type: String as () => NeonSize, default: NeonSize.Medium },
     /**
-     * The color of the selected list items..
+     * The color of the selected list items.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.LowContrast },
+    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
     /**
      * The number of visible items. If there are more items they will be placed behind an expansion
      * button which toggles displaying displayCount items and all items.

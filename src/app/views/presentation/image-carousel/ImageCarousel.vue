@@ -14,6 +14,7 @@
           <neon-stack size="s">
             <h2 class="neon-h3">Neon Image Carousel</h2>
             <neon-image-carousel :images="images" class="image-carousel__wrapper" />
+            <br />
             <editor v-model="template" />
           </neon-stack>
         </neon-card-body>

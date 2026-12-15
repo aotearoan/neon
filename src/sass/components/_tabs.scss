@@ -11,7 +11,7 @@
         $tab-hover-color: var(--neon-color-tab-hover-#{$color});
 
         .neon-tabs__menu-item {
-          &.neon-tabs__menu-item {
+          &.neon-tabs__menu-item--selected {
             .neon-tabs__menu-item-container {
               @include svg.color-with-svg($tab-selected-color);
               transition: all ease-in-out var(--neon-animation-speed-fast);
@@ -166,11 +166,7 @@
           left: 0;
           width: 100%;
           height: var(--neon-border-width-tabs);
-          background-color: var(--neon-border-color-tabs-underline);
-        }
-
-        .neon-tabs__menu-item-container:before {
-          background-color: var(--neon-border-color-tabs-underline);
+          background-color: var(--neon-border-color);
         }
       }
 

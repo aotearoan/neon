@@ -2,59 +2,69 @@
 @use '../includes/svg';
 
 @mixin icon {
+  $neon-icon-types: (neon-expansion-indicator, neon-icon);
+
+  @each $neon-icon-type in $neon-icon-types {
+    .#{$neon-icon-type} {
+      @each $color in palettes.$neon-functional-colors {
+        &--#{$color}:not(.#{$neon-icon-type}--disabled) {
+          @include svg.svg-colors(var(--neon-color-#{$color}));
+        }
+      }
+    }
+  }
+
   .neon-icon {
     display: inline-flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
 
-    .neon-svg--fill-inverse {
-      fill: var(--neon-color-inverse);
+    .neon-svg--fill {
       transition: fill ease-in-out var(--neon-animation-speed-fast);
     }
 
-    .neon-svg--stroke-inverse {
-      stroke: var(--neon-color-inverse);
+    .neon-svg--stroke {
       transition: stroke ease-in-out var(--neon-animation-speed-fast);
     }
 
-    .neon-svg--fill-text {
-      fill: var(--neon-color-text-primary);
-      transition: fill ease-in-out var(--neon-animation-speed-fast);
-    }
-
-    .neon-svg--stroke-text {
-      stroke: var(--neon-color-text-primary);
-      transition: stroke ease-in-out var(--neon-animation-speed-fast);
-    }
-  }
-
-  $neon-icon-types: (neon-expansion-indicator, neon-icon);
-
-  @each $neon-icon-type in $neon-icon-types {
-    .#{$neon-icon-type} {
-      @include svg.svg-colors(var(--neon-color-text-secondary));
-
-      @each $color in palettes.$neon-functional-colors {
-        &--#{$color}:not(.#{$neon-icon-type}--disabled):not(.#{$neon-icon-type}--inverse) {
-          @include svg.svg-colors(var(--neon-color-#{$color}));
-        }
+    &.neon-icon--low-contrast {
+      .neon-svg--fill {
+        fill: var(--neon-color-low-contrast);
       }
 
-      &--inverse {
-        @include svg.svg-colors(var(--neon-color-inverse));
+      .neon-svg--stroke {
+        stroke: var(--neon-color-low-contrast);
+      }
+    }
+
+    &.neon-icon--high-contrast {
+      .neon-svg--fill {
+        fill: var(--neon-color-high-contrast);
       }
 
-      &--disabled {
-        .neon-svg--fill {
-          fill: var(--neon-color-disabled-text);
-          transition: fill ease-in-out var(--neon-animation-speed-fast);
-        }
+      .neon-svg--stroke {
+        stroke: var(--neon-color-high-contrast);
+      }
+    }
 
-        .neon-svg--stroke {
-          stroke: var(--neon-color-disabled-text);
-          transition: stroke ease-in-out var(--neon-animation-speed-fast);
-        }
+    &.neon-icon--inverse {
+      .neon-svg--fill {
+        fill: var(--neon-color-inverse);
+      }
+
+      .neon-svg--stroke {
+        stroke: var(--neon-color-inverse);
+      }
+    }
+
+    &.neon-icon--disabled {
+      .neon-svg--fill {
+        fill: var(--neon-color-disabled-text);
+      }
+
+      .neon-svg--stroke {
+        stroke: var(--neon-color-disabled-text);
       }
     }
   }

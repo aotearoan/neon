@@ -30,7 +30,7 @@ export default defineComponent({
      */
     menu: { type: Array as () => NeonMenuModel[], required: true },
     /**
-     * The menu highlight color (excludes low-contrast and neutral).
+     * The menu highlight color.
      */
     color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Brand },
     /**

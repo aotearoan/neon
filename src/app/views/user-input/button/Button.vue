@@ -12,7 +12,7 @@
       <neon-card-body>
         <h2 class="neon-h3">Button sizes</h2>
         <neon-stack gap="l">
-          <neon-inline gap="l">
+          <neon-inline breakpoint="desktop" gap="l">
             <neon-button :size="NeonButtonSize.ExtraSmall" label="Extra Small button" />
             <neon-button :size="NeonButtonSize.Small" label="Small button" />
             <neon-button :size="NeonButtonSize.Medium" label="Medium button" />
@@ -27,10 +27,9 @@
         <neon-stack gap="l">
           <neon-inline class="example--wrap" gap="l">
             <neon-button color="low-contrast" label="Low contrast" />
-            <neon-button color="neutral" label="Neutral" />
             <neon-button color="high-contrast" label="High contrast" />
             <div class="example--padded example--info">
-              <neon-button :inverse="true" label="Inverse" />
+              <neon-button color="inverse" label="Inverse" />
             </div>
           </neon-inline>
           <editor v-model="neutralColorExamples" />
@@ -83,8 +82,8 @@
         <neon-stack gap="l">
           <neon-stack gap="l">
             <neon-button button-style="solid" label="Solid button" />
-            <neon-button button-style="outline" label="Outline button" />
-            <neon-button button-style="text" label="Text button" />
+            <neon-button button-style="outline" color="high-contrast" label="Outline button" />
+            <neon-button button-style="text" icon="moon" label="Text button" />
             <neon-note color="info">
               <span><strong>Note:</strong> add an <em>href</em> to buttons and they will be rendered as links</span>
             </neon-note>

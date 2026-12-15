@@ -26,8 +26,8 @@
         <h2 class="neon-h3">Filter list colors</h2>
         <neon-stack gap="l">
           <neon-stack gap="m">
-            <h4>High contrast</h4>
-            <neon-filter-list v-model="hcModel" :items="items" color="high-contrast" />
+            <h4>Accent</h4>
+            <neon-filter-list v-model="accentModel" :items="items" color="accent" />
             <h4>Brand</h4>
             <neon-filter-list v-model="brandModel" :items="items" color="brand" />
             <h4>Primary</h4>

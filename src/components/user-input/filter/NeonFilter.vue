@@ -23,11 +23,11 @@
       </neon-field-group>
       <neon-button
         v-else
+        :color="color"
         :disabled="disabled"
         :label="computedLabel"
         :size="size"
         button-style="outline"
-        color="high-contrast"
         indicator
         @click="open = true"
       />
@@ -41,9 +41,9 @@
           </neon-link>
           <neon-input
             v-model="filterString"
+            :color="color"
             :icon="filterString === '' ? 'search' : 'close'"
             :placeholder="placeholder"
-            color="high-contrast"
             @icon-click="filterString !== '' ? (filterString = '') : undefined"
           />
         </neon-stack>
@@ -71,9 +71,9 @@
         </neon-stack>
         <neon-button
           :button-style="isDirty ? 'solid' : 'outline'"
+          :color="color"
           :label="computedShowLabel"
           class="neon-filter__cta"
-          color="high-contrast"
           full-width
           @click="ctaClick"
         />

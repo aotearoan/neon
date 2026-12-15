@@ -523,7 +523,7 @@ export class Menu {
               {
                 path: 'chip',
                 page: 'Chip',
-                keywords: 'tags tagging label filter clickable remove removable',
+                keywords: 'tags tagging label filter clickable remove removable chips',
                 component: 'NeonChip',
               },
               {

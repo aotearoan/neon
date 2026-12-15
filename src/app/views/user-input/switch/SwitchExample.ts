@@ -43,7 +43,7 @@ export default defineComponent({
 <neon-switch v-model="checked2" label="Medium" />
 <neon-switch v-model="checked3" label="Large" size="l" />`;
 
-    const colorTemplate = `<neon-switch v-model="checked4" color="low-contrast" label="Low contrast" size="m" />
+    const colorTemplate = `<neon-switch v-model="checked4" color="primary" label="Primary" size="m" />
 <neon-switch v-model="checked5" color="info" label="Info" size="m" />`;
 
     const labelTemplate = `<neon-switch v-model="checked6" color="primary" label="Right label" size="m" />

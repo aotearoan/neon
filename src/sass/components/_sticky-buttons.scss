@@ -29,7 +29,7 @@
           top: calc(-1 * var(--neon-space-16));
           background: linear-gradient(to bottom, transparent, var(--neon-background-color));
           width: 100%;
-          height: var(--neon-space-16);
+          height: 16rem;
           pointer-events: none;
           touch-action: none;
         }

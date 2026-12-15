@@ -16,6 +16,9 @@
         <editor v-model="template" />
       </neon-card-body>
     </neon-card>
+    <br />
+    <br />
+    <br />
   </component-documentation>
 </template>
 

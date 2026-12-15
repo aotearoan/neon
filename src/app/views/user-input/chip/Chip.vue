@@ -33,7 +33,6 @@
         <h2 class="neon-h3">Chip colors</h2>
         <neon-stack gap="l">
           <neon-stack gap="m">
-            <neon-chip label="Neutral" />
             <neon-chip color="low-contrast" label="Low Contrast" />
             <neon-chip color="high-contrast" label="High Contrast" />
             <neon-chip color="brand" label="Brand" />

@@ -192,7 +192,7 @@ export default defineComponent({
               (child.keywords || '') +
               (child.component ? ` ${child.component.toLowerCase()}` : '') +
               (child.subComponents ? '' + child.subComponents.map((sc) => sc.name.toLowerCase()).join(' ') : ''),
-            href: `/${item.path}/${child.path}`,
+            href: group.group !== 'Model' && group.group !== 'Utilities' ? `/${item.path}/${child.path}` : undefined,
             subMenu: getSubMenu(child, item.path),
           })),
         })),

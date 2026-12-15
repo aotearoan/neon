@@ -1,7 +1,7 @@
 import { defineComponent, onMounted, onUnmounted, ref, useAttrs, watch } from 'vue';
 import type { NeonDropdownMenuItem } from '@/model/presentation/dropdown/NeonDropdownMenuItem';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import NeonDropdown from '@/components/presentation/dropdown/NeonDropdown.vue';
 import { NeonDropdownPlacement } from '@/model/presentation/dropdown/NeonDropdownPlacement';
 import { NeonScrollUtils } from '@/utils/common/dom/NeonScrollUtils';
@@ -34,7 +34,7 @@ export default defineComponent({
     /**
      * The dropdown color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.LowContrast },
+    color: { type: String as () => NeonButtonColor, default: NeonButtonColor.LowContrast },
     /**
      * Whether the dropdown button is disabled or not.
      */

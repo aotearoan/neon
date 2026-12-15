@@ -28,8 +28,6 @@ export default defineComponent({
     const loading = ref('');
     const success = ref('');
     const error = ref('');
-    const lowContrast = ref('');
-    const highContrast = ref('');
     const brand = ref('');
     const primary = ref('');
     const info = ref('');
@@ -87,17 +85,7 @@ export default defineComponent({
   type="text"
 />`;
 
-    const inputColorExamples = `<neon-input v-model="lowContrast"
-  color="low-contrast"
-  placeholder="Type here"
-  type="text"
-/>
-<neon-input v-model="highContrast"
-  color="high-contrast"
-  placeholder="Type here"
-  type="text"
-/>
-<neon-input v-model="brand"
+    const inputColorExamples = `<neon-input v-model="brand"
   color="brand"
   placeholder="Type here"
   type="text"
@@ -113,7 +101,7 @@ export default defineComponent({
   type="text"
 />
 <neon-input v-model="disabled"
-  isabled="disabled"
+  disabled="disabled"
   placeholder="Type here"
   type="text"
 />`;
@@ -145,8 +133,6 @@ export default defineComponent({
       loading,
       success,
       error,
-      lowContrast,
-      highContrast,
       brand,
       primary,
       info,

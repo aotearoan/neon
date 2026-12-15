@@ -6,7 +6,6 @@ import ComponentDocumentation from '@/app/components/component-documentation/Com
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-   
   name: 'Badge',
   components: {
     NeonCard,
@@ -45,6 +44,7 @@ export default defineComponent({
 />`;
 
     const colorsTemplate = `<neon-badge label="LB" color="brand" />
+<neon-badge color="inverse" label="IV" />
 <neon-badge icon="user" color="success" />`;
 
     const gradientsTemplate = `<neon-badge icon="user" color="brand" alternate-color="warn" />

@@ -63,12 +63,12 @@ export default defineComponent({
       {
         key: 'newest',
         label: 'Newest first',
-        separatorBefore: true,
+        separatorBefore: false,
       },
       {
         key: 'oldest',
         label: 'Oldest first',
-        separatorBefore: true,
+        separatorBefore: false,
       },
     ]);
 

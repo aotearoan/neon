@@ -23,11 +23,11 @@
       </neon-field-group>
       <neon-button
         v-else
+        :color="color"
         :disabled="disabled"
         :label="label"
         :size="size"
         button-style="outline"
-        color="high-contrast"
         icon="search"
         icon-position="right"
         @click="onOpen"
@@ -39,20 +39,20 @@
           <span class="neon-search-filter__title">{{ label }}</span>
           <neon-input
             ref="searchElement"
+            :color="color"
             :icon="search === '' ? 'search' : 'times'"
             :model-value="search"
             :placeholder="placeholder"
-            color="high-contrast"
             @icon-click="onSearchClear()"
             @update:model-value="onSearchChange"
           />
         </neon-stack>
         <neon-button
           :button-style="isDirty ? 'solid' : 'outline'"
+          :color="color"
           :disabled="searchCount === 0"
           :label="computedShowLabel"
           class="neon-search-filter__cta"
-          color="high-contrast"
           full-width
           @click="updateSearch(search)"
         />

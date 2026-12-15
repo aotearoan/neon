@@ -1,6 +1,8 @@
 @mixin color {
   .neon-color {
     position: relative;
+    width: fit-content;
+    max-width: 150rem;
 
     &__input {
       position: absolute;

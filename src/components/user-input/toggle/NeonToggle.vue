@@ -2,7 +2,7 @@
   <div
     :class="[
       `neon-toggle--${toggleStyle}`,
-      `neon-toggle--${disabled ? 'low-contrast' : color}`,
+      `neon-toggle--${color}`,
       `neon-toggle--${orientation}`,
       `neon-toggle--${size}`,
       { 'neon-toggle--disabled': disabled },

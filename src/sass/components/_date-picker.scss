@@ -5,7 +5,7 @@
 @mixin date-picker {
   .neon-date-picker {
     position: relative;
-    width: 100%;
+    width: fit-content;
 
     @each $color in palettes.$neon-functional-colors {
       &--#{$color} {
@@ -124,7 +124,7 @@
         text-transform: uppercase;
         font-size: var(--neon-font-size-xs);
         letter-spacing: var(--neon-letter-spacing-m);
-        color: var(--neon-color-low-contrast);
+        color: var(--neon-color-text-tertiary);
         text-decoration: none;
       }
 

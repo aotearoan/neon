@@ -29,7 +29,7 @@
     }
 
     .neon-button--outline {
-      --neon-background-color-outline-button: var(--neon-background-color);
+      --neon-background-color-outline-button: var(--neon-background-color-high-contrast);
     }
 
     @include responsive.responsive(mobile-large) {

@@ -60,9 +60,9 @@ describe('NeonSwitch', () => {
     // given
     const { html, rerender } = harness;
     // when
-    await rerender({ ...props, color: NeonFunctionalColor.LowContrast });
+    await rerender({ ...props, color: NeonFunctionalColor.Warn });
     // then
-    expect(html()).toMatch('neon-switch--low-contrast');
+    expect(html()).toMatch('neon-switch--warn');
   });
 
   it('renders default disabled', () => {

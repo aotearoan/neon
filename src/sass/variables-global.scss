@@ -250,17 +250,6 @@
    */
   --neon-border-style: solid;
 
-  /** background colors **/
-  /**
-   * The background color for light mode, prefer <em>--neon-background-color</em> unless this is required for a
-   * specific use case on dark mode.
-   */
-  --neon-background-color-light: var(--neon-color-high-contrast-l5);
-  /**
-   * The background color for dark mode, prefer <em>--neon-background-color</em> unless this is required for a
-   * specific use case on light mode.
-   */
-  --neon-background-color-dark: var(--neon-color-high-contrast-d5);
 
   /** z-index **/
   /** z-index below the default */
@@ -839,7 +828,7 @@
    * @component NeonMobileMenu
    * Height of the mobile menu indicator. This is the line that appears above the active menu item.
    */
-  --neon-height-mobile-menu-indicator: 4rem;
+  --neon-height-mobile-menu-indicator: 2rem;
   /**
    * @component NeonMobileMenu
    * Opacity of the mobile menu focus state.
@@ -1382,21 +1371,6 @@
    * Size (height) of an XXXL Badge
    */
   --neon-size-xxxl-badge: var(--neon-size-xxxl);
-  /**
-   * @component NeonBadge
-   * Default opacity of an editable badge button
-   */
-  --neon-opacity-badge-editable-button: 0.33;
-  /**
-   * @component NeonBadge
-   * Opacity of an editable badge button on hover
-   */
-  --neon-opacity-badge-editable-button-hover: 0.66;
-  /**
-   * @component NeonBadge
-   * Opacity of an editable badge content, i.e. the text or icon
-   */
-  --neon-opacity-badge-editable-content: 0.33;
 
   /* color input */
   /**

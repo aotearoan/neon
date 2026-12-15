@@ -26,7 +26,7 @@ export default defineComponent({
      */
     modelValue: { type: String, required: true },
     /**
-     * The tab highlight color (excludes low-contrast).
+     * The tab highlight color.
      */
     color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
     /**

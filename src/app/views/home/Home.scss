@@ -40,6 +40,7 @@
     font-weight: var(--neon-font-weight-extra-light);
     margin-top: var(--neon-space-40);
     text-align: center;
+    color: var(--neon-color-text-tertiary);
   }
 
   p {
@@ -89,8 +90,8 @@
     }
 
     .highlight-icon {
-      width: var(--neon-space-96);
-      height: var(--neon-space-96);
+      width: 96rem;
+      height: 96rem;
       margin: var(--neon-space-16);
     }
   }

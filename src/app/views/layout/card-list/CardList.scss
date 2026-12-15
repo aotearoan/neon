@@ -5,7 +5,7 @@
   }
 
   .card-description {
-    color: var(--neon-color-low-contrast);
+    color: var(--neon-color-text-tertiary);
     font-size: var(--neon-font-size-xs);
   }
 }
@@ -21,7 +21,11 @@
 }
 
 .neon-card-list__card--disabled {
-  .card-title,
+  .grid-card-contents {
+    background-color: var(--neon-color-disabled-background);
+  }
+
+  F .card-title,
   .card-description {
     color: var(--neon-color-disabled-text);
   }

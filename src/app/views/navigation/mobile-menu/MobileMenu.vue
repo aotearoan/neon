@@ -13,7 +13,7 @@
         <neon-stack gap="l">
           <neon-stack class="mobile-menu-container" gap="l">
             <neon-mobile-menu :menu="menu" color="primary" />
-            <neon-mobile-menu :menu="menuWithDisabledItem" color="high-contrast" />
+            <neon-mobile-menu :menu="menuWithDisabledItem" color="primary" />
           </neon-stack>
           <editor v-model="template" />
         </neon-stack>

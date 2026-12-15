@@ -39,7 +39,6 @@
               :key="`${item.key}LinkIcon`"
               :name="item.icon"
               class="neon-menu__item-icon"
-              color="neutral"
             />
             <span class="neon-menu__item-label">{{ item.label }}</span>
           </div>

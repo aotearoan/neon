@@ -3,7 +3,7 @@
     <div class="component-documentation__header">
       <div class="component-documentation__header-container">
         <h1 class="component-documentation__title">{{ componentTitle }}</h1>
-        <span v-if="headline" class="component-documentation__headline neon-color-neutral">{{ headline }}</span>
+        <span v-if="headline" class="component-documentation__headline">{{ headline }}</span>
         <neon-tabs v-model="selected" :tabs="tabs" :underline="false" color="brand" />
       </div>
     </div>
@@ -25,7 +25,12 @@
       <h2 v-if="slots.default" class="neon-h3">Description</h2>
       <slot name="description"></slot>
     </neon-tab>
-    <neon-tab v-if="apiIndex >= 0" :selected="selected === tabs[apiIndex].key" :tab="tabs[apiIndex]" :toggle-on-if="true">
+    <neon-tab
+      v-if="apiIndex >= 0"
+      :selected="selected === tabs[apiIndex].key"
+      :tab="tabs[apiIndex]"
+      :toggle-on-if="true"
+    >
       <h3 class="component-documentation__tab-title">API</h3>
       <api-docs v-if="apiModel" :api-model="apiModel" :component-name="componentName" />
       <api-docs

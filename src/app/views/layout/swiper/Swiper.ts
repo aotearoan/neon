@@ -6,7 +6,6 @@ import type { MenuModel } from '@/app/Menu';
 import { Menu } from '@/app/Menu';
 
 export default defineComponent({
-   
   name: 'Swiper',
   components: {
     NeonCard,
@@ -33,31 +32,31 @@ export default defineComponent({
   <neon-swiper>
     <neon-inline gap="s" breakpoint="">
       <neon-toggle-chip v-model="filterAccepted"
-                        color="high-contrast"
+                        color="primary"
                         label="Accepted"
                         size="s"
                         :show-check="false"
       />
       <neon-toggle-chip v-model="filterPending"
-                        color="high-contrast"
+                        color="primary"
                         label="Pending"
                         size="s"
                         :show-check="false"
       />
       <neon-toggle-chip v-model="filterRejected"
-                        color="high-contrast"
+                        color="primary"
                         label="Rejected"
                         size="s"
                         :show-check="false"
       />
       <neon-toggle-chip v-model="filterPaid"
-                        color="high-contrast"
+                        color="primary"
                         label="Paid"
                         size="s"
                         :show-check="false"
       />
       <neon-toggle-chip v-model="filterCancelled"
-                        color="high-contrast"
+                        color="primary"
                         label="Cancelled"
                         size="s"
                         :show-check="false"

@@ -1,33 +1,43 @@
 @use '../includes/palettes';
+@use '../includes/svg';
 
 @mixin badge {
   .neon-badge {
     position: relative;
+    @include svg.color-with-svg(var(--neon-color-inverse));
 
     &--with-icon,
     &--with-label {
       @each $color in palettes.$neon-functional-colors {
         &.neon-badge--#{$color}:not(.neon-badge--disabled) {
-          $neon-badge-color: var(--neon-color-#{$color});
-          @if ($color == high-contrast) {
-            color: var(--neon-color-inverse);
-            $neon-badge-color: var(--neon-color-text-secondary);
-          } @else {
-            color: var(--neon-color-inverse);
-          }
-
+          $neon-badge-color: var(--neon-background-color-badge-#{$color});
           background: $neon-badge-color;
 
           @each $alternateColor in palettes.$neon-functional-colors {
             &.neon-badge--alternate-color-#{$alternateColor} {
               background: linear-gradient(
-                              var(--neon-background-gradient-angle-badge),
-                              $neon-badge-color,
-                              var(--neon-color-#{$alternateColor})
+                      var(--neon-background-gradient-angle-badge),
+                      $neon-badge-color,
+                      var(--neon-background-color-badge-#{$alternateColor})
               );
             }
           }
         }
+      }
+
+      &.neon-badge--high-contrast:not(.neon-badge--disabled) {
+        background-color: var(--neon-background-color-badge-high-contrast);
+        @include svg.color-with-svg(var(--neon-color-inverse));
+      }
+
+      &.neon-badge--low-contrast:not(.neon-badge--disabled) {
+        background-color: var(--neon-background-color-badge-low-contrast);
+        @include svg.color-with-svg(var(--neon-color-text-tertiary));
+      }
+
+      &.neon-badge--inverse:not(.neon-badge--disabled) {
+        background-color: var(--neon-background-color-badge-inverse);
+        @include svg.color-with-svg(var(--neon-color-text-primary));
       }
     }
 
@@ -69,28 +79,16 @@
         }
       }
 
-      @each $color in palettes.$neon-functional-colors {
-        &.neon-badge--#{$color}:not(.neon-badge--disabled) {
-          .neon-badge__upload {
-            .neon-button {
-              background: rgba(var(--neon-rgb-#{$color}), var(--neon-opacity-badge-editable-button));
-              transition: background-color ease-in-out var(--neon-animation-speed-slow);
-
-              &:focus,
-              &:hover {
-                background: rgba(var(--neon-rgb-#{$color}), var(--neon-opacity-badge-editable-button-hover));
-              }
-            }
-          }
-        }
-      }
-
       &:not(.neon-badge--disabled) {
-        &.neon-badge--with-icon,
-        &.neon-badge--with-label {
-          .neon-badge__label,
-          .neon-badge__icon {
-            opacity: var(--neon-opacity-badge-editable-content);
+        .neon-badge__upload {
+          .neon-button {
+            background: var(--neon-background-color-editable-badge);
+            transition: background-color ease-in-out var(--neon-animation-speed-slow);
+
+            &:focus,
+            &:hover {
+              background: var(--neon-background-color-editable-badge-hover);
+            }
           }
         }
       }
@@ -103,7 +101,7 @@
 
       &.neon-badge--editable {
         .neon-button {
-          background: rgba(var(--neon-rgb-disabled-background), 0.75);
+          background: var(--neon-color-disabled-background);
 
           svg {
             display: none;

@@ -2,7 +2,8 @@ import { computed, defineComponent, ref, useAttrs } from 'vue';
 import { NeonInputType } from '@/model/user-input/input/NeonInputType';
 import { NeonState } from '@/model/common/state/NeonState';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import { NeonDebounceUtils } from '@/utils/common/debounce/NeonDebounceUtils';
 import { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
@@ -41,7 +42,7 @@ export default defineComponent({
     /**
      * Color of the input
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * The HTML input mode as specified <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inputmode">here</a>.
      */
@@ -180,13 +181,13 @@ export default defineComponent({
     const iconColor = computed(() => {
       switch (props.state) {
         case NeonState.Success:
-          return NeonFunctionalColor.Success;
+          return NeonIconColor.Success;
         case NeonState.Error:
-          return NeonFunctionalColor.Error;
+          return NeonIconColor.Error;
         case NeonState.Loading:
           return props.color;
         default:
-          return NeonFunctionalColor.LowContrast;
+          return NeonIconColor.LowContrast;
       }
     });
 

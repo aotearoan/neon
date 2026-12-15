@@ -16,7 +16,7 @@
           <div>
             <p>
               Hover over
-              <neon-tooltip>
+              <neon-tooltip placement="top">
                 <template #target>
                   <strong>me</strong>
                 </template>
@@ -28,7 +28,7 @@
             </p>
             <p>
               Hover over
-              <neon-tooltip tooltip-style="popover">
+              <neon-tooltip placement="right" tooltip-style="popover">
                 <template #target>
                   <strong>me</strong>
                 </template>
@@ -44,7 +44,7 @@
               to see the popover style.
             </p>
             <br />
-            <neon-tooltip outline-color="low-contrast" outline-style="border" tooltip-style="popover">
+            <neon-tooltip outline-style="border" placement="right" tooltip-style="popover">
               <template #target>
                 <neon-button color="low-contrast" label="Hover me" size="s" />
               </template>

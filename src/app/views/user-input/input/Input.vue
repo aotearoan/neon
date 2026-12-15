@@ -24,12 +24,10 @@
         <h2 class="neon-h3">Input colors</h2>
         <neon-stack gap="l">
           <neon-stack gap="m">
-            <neon-input v-model="lowContrast" color="low-contrast" placeholder="Type here" type="text" />
-            <neon-input v-model="highContrast" color="high-contrast" placeholder="Type here" type="text" />
             <neon-input v-model="brand" color="brand" placeholder="Type here" type="text" />
             <neon-input v-model="primary" color="primary" placeholder="Type here" type="text" />
             <neon-input v-model="info" color="info" placeholder="Type here" type="text" />
-            <neon-input v-model="disabled" isabled="disabled" placeholder="Type here" type="text" />
+            <neon-input v-model="disabled" disabled="disabled" placeholder="Type here" type="text" />
           </neon-stack>
           <editor v-model="inputColorExamples" />
         </neon-stack>

@@ -179,9 +179,9 @@ describe('NeonExpansionPanel', () => {
       const { container, rerender } = harness;
       await rerender({ icon });
       // when / then
-      expect(container.querySelector('.neon-expansion-panel--neutral')).toBeDefined();
-      expect(container.querySelector('.neon-expansion-indicator--neutral')).toBeDefined();
-      expect(container.querySelector('.neon-expansion-panel__label-container .neon-icon--neutral')).toBeDefined();
+      expect(container.querySelector('.neon-expansion-panel--low-contrast')).toBeDefined();
+      expect(container.querySelector('.neon-expansion-indicator--low-contrast')).toBeDefined();
+      expect(container.querySelector('.neon-expansion-panel__label-container .neon-icon--low-contrast')).toBeDefined();
     });
 
     it('renders color', async () => {

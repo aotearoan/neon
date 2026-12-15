@@ -129,7 +129,7 @@
         box-shadow: var(--neon-inset-shadow-switch);
 
         &:focus {
-          box-shadow: 0 0 0 4rem rgba(var(--neon-rgb-low-contrast), 0.3), var(--neon-inset-shadow-switch);
+          box-shadow: 0 0 0 4rem var(--neon-color-hover), var(--neon-inset-shadow-switch);
         }
 
       }
@@ -139,7 +139,7 @@
         position: relative;
         border-radius: var(--neon-border-radius-switch-indicator);
         background-color: var(--neon-color-switch-indicator);
-        box-shadow: 0 0 2rem 1rem rgba(var(--neon-rgb-neutral-d5), 0.3);
+        box-shadow: 0 0 2rem 1rem rgba(var(--neon-background-color), 0.3);
       }
 
       &.neon-switch--disabled {
@@ -153,7 +153,7 @@
         }
 
         .neon-switch__indicator {
-          background-color: var(--neon-color-disabled-text);
+          background-color: var(--neon-color-disabled-border);
         }
 
         .neon-switch__label {
@@ -170,7 +170,7 @@
             box-shadow: var(--neon-inset-shadow);
 
             &:focus {
-              box-shadow: 0 0 0 4rem rgba(var(--neon-rgb-low-contrast), 0.3);
+              box-shadow: 0 0 0 4rem var(--neon-color-hover);
             }
           }
 
@@ -188,7 +188,7 @@
           &:not(.neon-switch--checked) {
             &:hover {
               .neon-switch__checkbox {
-                background-color: rgba(var(--neon-rgb-switch-off), 0.125);
+                background-color: rgba(var(--neon-rgb-#{$color}), 0.2);
               }
             }
           }

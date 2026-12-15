@@ -66,7 +66,7 @@
               <template #option="{ option, index }">
                 <neon-stack gap="s">
                   <span v-if="option.label">{{ option.label }}</span>
-                  <span v-if="option.description" class="neon-color-low-contrast">
+                  <span v-if="option.description" class="neon-color-text-tertiary">
                     {{ option.description }}
                   </span>
                 </neon-stack>
@@ -89,7 +89,7 @@
               <template #option="{ option, index }">
                 <neon-stack gap="s">
                   <span v-if="option.label">{{ option.label }}</span>
-                  <span v-if="option.description" class="neon-color-low-contrast">
+                  <span v-if="option.description" class="neon-color-text-tertiary">
                     {{ option.description }}
                   </span>
                 </neon-stack>
@@ -111,7 +111,7 @@
               <template #option="{ option, index }">
                 <neon-stack gap="s">
                   <span v-if="option.label">{{ option.label }}</span>
-                  <span v-if="option.description" class="neon-color-low-contrast">
+                  <span v-if="option.description" class="neon-color-text-tertiary">
                     {{ option.description }}
                   </span>
                 </neon-stack>

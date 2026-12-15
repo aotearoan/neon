@@ -85,7 +85,7 @@
                 :model-value="progressNoOutput"
                 :output="false"
                 :total="55"
-                alternate-color="success"
+                alternate-color="info"
                 color="success"
               />
             </neon-inline>

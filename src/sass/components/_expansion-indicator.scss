@@ -1,4 +1,5 @@
 @use '../includes/svg';
+@use '../includes/palettes';
 
 @mixin expansion-indicator {
   .neon-expansion-indicator__line1,
@@ -49,8 +50,52 @@
       }
     }
 
-    &.neon-expansion-indicator--disabled {
-      @include svg.svg-colors(var(--neon-color-disabled-text));
+    @include svg.svg-colors(var(--neon-color-inverse));
+
+    @each $color in palettes.$neon-functional-colors {
+      &--#{$color} {
+        @include svg.svg-colors(var(--neon-color-#{$color}));
+      }
+    }
+
+    &--disabled {
+      .neon-svg--fill {
+        fill: var(--neon-color-disabled-text);
+      }
+
+      .neon-svg--stroke {
+        stroke: var(--neon-color-disabled-text);
+      }
+    }
+
+    &--low-contrast {
+      .neon-svg--fill {
+        fill: var(--neon-color-low-contrast);
+      }
+
+      .neon-svg--stroke {
+        stroke: var(--neon-color-low-contrast);
+      }
+    }
+
+    &--high-contrast {
+      .neon-svg--fill {
+        fill: var(--neon-color-high-contrast);
+      }
+
+      .neon-svg--stroke {
+        stroke: var(--neon-color-high-contrast);
+      }
+    }
+
+    &--inverse {
+      .neon-svg--fill {
+        fill: var(--neon-color-inverse);
+      }
+
+      .neon-svg--stroke {
+        stroke: var(--neon-color-inverse);
+      }
     }
   }
 }

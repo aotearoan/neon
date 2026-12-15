@@ -66,6 +66,9 @@
         <neon-stack gap="l">
           <neon-inline gap="l">
             <neon-badge color="brand" label="LB" />
+            <div class="color-example-inverse-bg">
+              <neon-badge color="inverse" label="IV" />
+            </div>
             <neon-badge color="success" icon="user" />
           </neon-inline>
           <editor v-model="colorsTemplate" />

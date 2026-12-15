@@ -59,7 +59,7 @@
 
     &--with-placeholder {
       .neon-dropdown__button {
-        color: rgba(var(--neon-rgb-placeholder), 0.6);
+        color: var(--neon-color-disabled-text);
         font-style: var(--neon-font-style-placeholder);
         font-weight: var(--neon-font-weight-placeholder);
       }

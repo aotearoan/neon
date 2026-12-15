@@ -17,7 +17,7 @@
       user-select: none;
       margin-top: calc(4 * var(--neon-base-space));
       font-size: var(--neon-font-size-s);
-      color: var(--neon-color-low-contrast);
+      color: var(--neon-color-text-tertiary);
     }
 
     &__header {
@@ -65,6 +65,7 @@
         .neon-card-header {
           padding: 0;
         }
+
       }
 
       &--disabled {
@@ -86,6 +87,7 @@
             background-color: rgba(var(--neon-rgb-#{$color}), 0.03125);
           }
         }
+
       }
     }
 
@@ -122,6 +124,7 @@
           padding: 0;
           border: none;
         }
+
       }
 
       .neon-card-list__show-more {
@@ -197,6 +200,7 @@
           position: relative;
         }
 
+
         .tree-vertical-line {
           position: absolute;
           top: 0;
@@ -204,7 +208,7 @@
           left: 57%;
           transform: translateX(-50%);
           width: 2px;
-          background-color: var(--neon-color-high-contrast-l3);
+          background-color: var(--neon-border-color);
 
           &::after {
             content: "";
@@ -215,7 +219,7 @@
             width: 10px;
             height: 10px;
             border-radius: 50%;
-            background-color: var(--neon-color-high-contrast-l3);
+            background-color: var(--neon-border-color);
           }
         }
       }

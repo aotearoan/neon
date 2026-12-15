@@ -24,7 +24,7 @@
               <neon-input-indicator label="%" size="s" />
             </neon-field-group>
             <neon-field-group>
-              <neon-input-indicator aria-label="Username" for="userField" icon="single-neutral" />
+              <neon-input-indicator aria-label="Username" for="userField" icon="user" />
               <neon-input id="userField" v-model="field2" placeholder="Username" type="text" />
             </neon-field-group>
             <neon-field-group>
@@ -45,7 +45,7 @@
               <neon-input-indicator label="%" size="s" />
             </neon-field-group>
             <neon-field-group indicator-style="external">
-              <neon-input-indicator aria-label="Username" for="userField" icon="single-neutral" />
+              <neon-input-indicator aria-label="Username" for="userField" icon="user" />
               <neon-input id="userField" v-model="field2" placeholder="Username" type="text" />
             </neon-field-group>
             <neon-field-group indicator-style="external">

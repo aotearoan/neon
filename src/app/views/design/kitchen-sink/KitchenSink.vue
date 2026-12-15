@@ -84,12 +84,14 @@
 
           <neon-number v-model="testNumber" :color="selectedPalette" :disabled="disabled" :spin-buttons="true" />
           <neon-slider id="basicSliderId" v-model="testSlider" :color="selectedPalette" :disabled="disabled" />
-          <neon-range-slider
-            id="basicRangeSliderId"
-            v-model="testRangeSlider"
-            :color="selectedPalette"
-            :disabled="disabled"
-          />
+          <div>
+            <neon-range-slider
+              id="basicRangeSliderId"
+              v-model="testRangeSlider"
+              :color="selectedPalette"
+              :disabled="disabled"
+            />
+          </div>
           <neon-search
             v-model="testSearch"
             :color="selectedPalette"
@@ -125,7 +127,9 @@
               placeholder="Placeholder..."
             />
           </neon-field>
-          <neon-toggle-chip v-model="testToggleChip" :color="selectedPalette" :disabled="disabled" label="Medium" />
+          <div>
+            <neon-toggle-chip v-model="testToggleChip" :color="selectedPalette" :disabled="disabled" label="Medium" />
+          </div>
           <neon-button :color="selectedPalette" :disabled="disabled" icon="plus" label="Solid button" size="l" />
           <neon-button
             :color="selectedPalette"
@@ -181,7 +185,7 @@
           <neon-tabs v-model="selectedTab" :color="selectedPalette" :tabs="tabs" />
           <neon-action-menu v-model="selectedActionMenu" :color="selectedPalette" :model="actionMenuModel" />
           <neon-menu :color="selectedPalette" :menu="testMenu" />
-          <neon-tree-menu v-model="testTreeMenu" />
+          <neon-tree-menu id="tree-menu" v-model="testTreeMenu" />
           <neon-selectable-card v-model="testSelectableCard" :color="selectedPalette" :disabled="disabled">
             <neon-card-body>
               <span>Pig doner tri-tip tongue pork, shank kevin pork belly shoulder</span>

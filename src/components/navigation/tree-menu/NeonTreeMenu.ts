@@ -28,7 +28,7 @@ export default defineComponent({
      */
     modelValue: { type: Array as () => NeonTreeMenuSectionModel[], required: true },
     /**
-     * The menu highlight color (excludes low-contrast and neutral).
+     * The menu highlight color.
      */
     color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Brand },
     /**

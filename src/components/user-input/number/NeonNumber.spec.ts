@@ -2,7 +2,7 @@ import NeonNumber from './NeonNumber.vue';
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
 import { beforeEach, describe, expect, it } from 'vitest';
 
@@ -42,18 +42,16 @@ describe('NeonNumber', () => {
     // when / then
     expect(container.querySelector('.neon-number--primary')).toBeDefined();
     expect(container.querySelector('.neon-input--primary')).toBeDefined();
-    expect(container.querySelectorAll('.neon-button--primary').length).toEqual(2);
   });
 
   it('renders color', async () => {
     // given
     const { container, rerender } = harness;
     // when
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonInputColor.Brand });
     // then
     expect(container.querySelector('.neon-number--brand')).toBeDefined();
     expect(container.querySelector('.neon-input--brand')).toBeDefined();
-    expect(container.querySelectorAll('.neon-button--brand').length).toEqual(2);
   });
 
   it('renders enabled', () => {

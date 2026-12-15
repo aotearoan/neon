@@ -22,7 +22,7 @@
         <h2 class="neon-h3">Switch colors</h2>
         <neon-stack gap="l">
           <div>
-            <neon-switch v-model="checked4" color="low-contrast" label="Low contrast" size="m" />
+            <neon-switch v-model="checked4" color="primary" label="Primary" size="m" />
             <neon-switch v-model="checked5" color="info" label="Info" size="m" />
           </div>
           <editor v-model="colorTemplate" />

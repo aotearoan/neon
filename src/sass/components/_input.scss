@@ -1,4 +1,13 @@
-@use '../includes/palettes';
+$neon-input-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
 
 @mixin input-size($size) {
   .neon-input__text,
@@ -73,6 +82,24 @@
     }
   }
 
+  &.neon-input--state-success {
+    .neon-input__textfield {
+      &,
+      &:focus {
+        border-color: var(--neon-color-success);
+      }
+    }
+  }
+
+  &.neon-input--state-error {
+    .neon-input__textfield {
+      &,
+      &:focus {
+        border-color: var(--neon-color-error);
+      }
+    }
+  }
+
   &.neon-input--with-icon {
     .neon-input__icon:not(.neon-input__icon--read-only) {
       cursor: pointer;
@@ -90,7 +117,7 @@
       position: relative;
     }
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in $neon-input-colors {
       &.neon-input--#{$color} {
         &.neon-input--focused {
           .neon-input__text,
@@ -103,8 +130,8 @@
     }
 
     .neon-icon:focus {
-      background-color: rgba(var(--neon-rgb-low-contrast), 0.125);
-      box-shadow: 0 0 0 2rem rgba(var(--neon-rgb-low-contrast), 0.125);
+      background-color: var(--neon--color-hover);
+      box-shadow: 0 0 0 2rem var(--neon-color-hover);
     }
 
     &.neon-input--with-state-highlight.neon-input--state-success {

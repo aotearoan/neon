@@ -1,5 +1,5 @@
 <template>
-  <neon-stack gap="l">
+  <neon-stack>
     <neon-card>
       <neon-card-header>
         <h1>Getting Started</h1>
@@ -45,10 +45,10 @@
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
+        <neon-anchor id="html" />
         <h2 class="neon-h4">HTML</h2>
         <neon-stack gap="l">
           <neon-stack gap="s">
-            <neon-anchor id="html" />
             <p>
               Add the necessary <em>app</em> & <em>neon</em> styles to the HTML element as well as the light/dark mode,
               e.g. to set dark mode by default:

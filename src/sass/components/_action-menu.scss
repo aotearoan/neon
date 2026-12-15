@@ -20,6 +20,7 @@
         &:hover,
         &:focus {
           background-color: var(--neon-color-action-menu-hover);
+          color: var(--neon-color-text-primary);
         }
       }
 
@@ -30,13 +31,22 @@
           }
         }
 
-        color: var(--neon-color-inverse);
+        &,
+        &:hover,
+        &:focus {
+          color: var(--neon-color-inverse);
+        }
+
         transition: background-color ease-in-out var(--neon-animation-speed-slow),
         color ease-in-out var(--neon-animation-speed-slow);
       }
 
       &.neon-action-menu__link--disabled {
-        color: var(--neon-color-disabled-text);
+        &,
+        &:hover,
+        &:focus {
+          color: var(--neon-color-disabled-text);
+        }
       }
 
       &:hover {

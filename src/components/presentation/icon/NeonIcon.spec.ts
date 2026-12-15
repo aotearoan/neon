@@ -3,6 +3,7 @@ import { render } from '@testing-library/vue';
 import NeonIcon from './NeonIcon.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 
 describe('NeonIcon', () => {
   const name = 'check';
@@ -20,14 +21,14 @@ describe('NeonIcon', () => {
   });
 
   it('renders with id replacement', () => {
-    const { html } = render(NeonIcon, { props: { name: 'check', id: 'test' } });
+    const { html } = render(NeonIcon, { props: { name: 'add', id: 'test' } });
     expect(html()).toMatchSnapshot();
   });
 
   it('renders inverse', async () => {
     const { html, rerender } = harness;
 
-    await rerender({ name, inverse: true });
+    await rerender({ name, color: NeonIconColor.Inverse });
     expect(html()).toMatch('neon-icon--inverse');
   });
 

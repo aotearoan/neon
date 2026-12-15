@@ -1,5 +1,5 @@
-@mixin box-shadow-outline($outline-rgb) {
-  box-shadow: 0 0 0 4rem rgba($outline-rgb, 0.3);
+@mixin box-shadow-outline($outline-color) {
+  box-shadow: 0 0 0 4rem $outline-color;
 }
 
 @mixin focus-text-outline($outline-rgb) {
@@ -31,10 +31,10 @@
   }
 }
 
-@mixin focus-border-outline($outline-rgb) {
+@mixin focus-border-outline($outline-color) {
   &--outline-border {
     &:focus-visible {
-      @include box-shadow-outline($outline-rgb);
+      @include box-shadow-outline($outline-color);
     }
   }
 }
@@ -59,8 +59,8 @@
 
     &:focus-visible {
       &:before {
-        width: var(--neon-space-8);
-        height: var(--neon-space-8);
+        width: 8rem;
+        height: 8rem;
         background-color: rgb($outline-rgb);
         opacity: 1;
       }

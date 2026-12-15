@@ -9,7 +9,7 @@ import NeonSwitch from '@/components/user-input/switch/NeonSwitch.vue';
 import type { NeonFilterItem } from '@/model/user-input/filter/NeonFilterItem';
 import { NeonNumberUtils } from '@/utils/common/number/NeonNumberUtils';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonFilterColor } from '@/model/user-input/filter/NeonFilterColor';
 
 /**
  * A filtering component consisting of a button and a dropdown with a list of options. The button either displayed the
@@ -41,7 +41,7 @@ export default defineComponent({
     /**
      * The color of the component.
      */
-    color: { type: String as () => NeonFunctionalColor, default: () => NeonFunctionalColor.HighContrast },
+    color: { type: String as () => NeonFilterColor, default: NeonFilterColor.HighContrast },
     /**
      * The size of the dropdown button.
      */

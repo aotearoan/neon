@@ -25,8 +25,8 @@
 
   .color-item {
     padding: var(--neon-space-8) var(--neon-space-12);
-    min-width: var(--neon-space-48);
-    min-height: var(--neon-space-48);
+    min-width: 48rem;
+    min-height: 48rem;
     flex-direction: row;
     font-family: var(--neon-font-family-monospaced);
     font-variation-settings: var(--monospaced-font-variation-settings);
@@ -51,7 +51,6 @@
   background-color: var(--neon-color-text-primary);
   border-radius: 0;
   margin-left: calc(-2 * var(--neon-base-space));
-  padding-left: calc(2 * var(--neon-base-space));
-  padding-right: calc(2 * var(--neon-base-space));
+  padding: calc(2 * var(--neon-base-space));
   width: fit-content;
 }

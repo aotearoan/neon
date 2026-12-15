@@ -12,41 +12,24 @@
 
         .neon-filter-list__item--selected:not(.neon-filter-list__item--disabled) {
           background-color: rgba($list-rgb, 0.09375);
-          @if (not($color == 'low-contrast' or $color == 'neutral')) {
-            @include svg.color-with-svg($list-foreground-color);
-          }
+          @include svg.color-with-svg($list-foreground-color);
 
           &:hover,
           &:focus {
             background-color: rgba($list-rgb, 0.25);
-            @if (not($color == 'low-contrast' or $color == 'neutral')) {
-              @include svg.color-with-svg(rgb($list-rgb));
-            }
+            @include svg.color-with-svg(rgb($list-rgb));
           }
         }
 
         .neon-filter-list__show-toggle {
-          @if (not($color == 'low-contrast' or $color == 'neutral')) {
-            color: $list-foreground-color;
+          color: $list-foreground-color;
 
-            &:hover,
-            &:focus {
-              color: rgb($list-rgb);
+          &:hover,
+          &:focus {
+            color: rgb($list-rgb);
 
-              &:after {
-                background-color: rgb($list-rgb);
-              }
-            }
-          } @else {
-            color: rgba(var(--neon-rgb-text-secondary), 0.75);
-
-            &:hover,
-            &:focus {
-              color: var(--neon-color-text-secondary);
-
-              &:after {
-                background-color: var(--neon-color-text-secondary);
-              }
+            &:after {
+              background-color: rgb($list-rgb);
             }
           }
         }
@@ -87,7 +70,7 @@
 
         &.neon-filter-list__item:hover,
         &.neon-filter-list__item:focus {
-          background-color: rgba(var(--neon-rgb-low-contrast), 0.05);
+          background-color: var(--neon-color-hover);
         }
       }
 
@@ -97,11 +80,11 @@
         &,
         &:focus,
         &:hover {
-          color: rgba(var(--neon-rgb-disabled-text), 0.75);
+          color: var(--neon-color-disabled-text);
         }
 
         &.neon-filter-list__item--selected {
-          background-color: rgba(var(--neon-rgb-disabled-background), 0.25);
+          background-color: var(--neon-color-disabled-background);
         }
 
       }

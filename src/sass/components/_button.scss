@@ -1,5 +1,4 @@
 @use '../includes/responsive';
-@use '../includes/palettes';
 @use '../includes/outline';
 @use '../includes/svg';
 
@@ -25,7 +24,7 @@
   }
 
   &:focus-visible:not(.neon-button--disabled):not(.neon-button--no-outline) {
-    @include outline.box-shadow-outline(var(--neon-rgb-#{$from-color}));
+    @include outline.box-shadow-outline(var(--neon-color-outline-#{$from-color}));
   }
 }
 
@@ -50,7 +49,7 @@
   }
 
   &:focus-visible:not(.neon-button--disabled):not(.neon-button--no-outline) {
-    @include outline.box-shadow-outline(var(--neon-background-rgb-solid-button-dark-#{$color}));
+    @include outline.box-shadow-outline(var(--neon-color-outline-#{$color}));
   }
 }
 
@@ -59,14 +58,22 @@
   border: var(--neon-border-width-outline-button) var(--neon-border-style) var(--neon-border-color-outline-button-inactive-#{$color});
 
   &:not(.neon-button--disabled) {
-    color: var(--neon-background-outline-button-active-#{$color});
-    @include svg.svg-colors(var(--neon-background-outline-button-active-#{$color}));
+    $text-color: var(--neon-background-outline-button-active-#{$color});
+    @if ($color == 'high-contrast') {
+      $text-color: var(--neon-color-text-primary);
+    } @else if ($color == 'low-contrast') {
+      $text-color: var(--neon-color-text-tertiary);
+    } @else if ($color == 'inverse') {
+      $text-color: var(--neon-color-inverse);
+    }
+
+    @include svg.color-with-svg($text-color);
   }
 
   &:hover:not(.neon-button--disabled),
   &:active:not(.neon-button--disabled) {
     @if ($color == 'inverse') {
-      @include svg.color-with-svg(var(--neon-color-text-secondary));
+      @include svg.color-with-svg(var(--neon-color-text-primary));
     } @else {
       @include svg.color-with-svg(var(--neon-color-inverse));
     }
@@ -83,13 +90,19 @@
   }
 
   &:focus-visible:not(.neon-button--disabled):not(.neon-button--no-outline) {
-    @include outline.box-shadow-outline(var(--neon-rgb-#{$color}));
+    @include outline.box-shadow-outline(var(--neon-color-outline-#{$color}));
   }
 }
 
 @mixin text-button($color) {
   transition: all ease-in-out var(--neon-animation-speed-fast);
   color: var(--neon-color-#{$color});
+
+  @if ($color == 'high-contrast') {
+    @include svg.color-with-svg(var(--neon-color-text-primary));
+  } @else if ($color == 'low-contrast') {
+    @include svg.color-with-svg(var(--neon-color-text-tertiary));
+  }
 
   &:not(.neon-button--text-transparent) {
     background: var(--neon-background-color-text-button);
@@ -341,29 +354,33 @@
       }
     }
 
-    @each $color in palettes.$neon-button-colors {
+    $neon-button-colors: (
+            low-contrast,
+            high-contrast,
+            brand,
+            accent,
+            primary,
+            info,
+            success,
+            warn,
+            error,
+            inverse,
+    );
+
+    @each $color in $neon-button-colors {
       &--#{$color} {
         &.neon-button--solid:not(.neon-button--disabled) {
           @if ($color == 'inverse') {
-            .neon-button__label {
-              color: var(--neon-color-solid-button-inverse);
-            }
             @include svg.color-with-svg(var(--neon-color-solid-button-inverse));
           } @else if ($color == 'low-contrast') {
-            .neon-button__label {
-              color: var(--neon-color-solid-button-inverse);
-            }
             @include svg.color-with-svg(var(--neon-color-solid-button-inverse));
           } @else {
-            .neon-button__label {
-              color: var(--neon-color-solid-button);
-            }
             @include svg.color-with-svg(var(--neon-color-solid-button));
           }
 
           @include solid-button($color);
 
-          @each $alternateColor in palettes.$neon-button-colors {
+          @each $alternateColor in $neon-button-colors {
             &.neon-button--alternate-color-#{$alternateColor}:not(.neon-button--disabled) {
               @include gradient-button($color, $alternateColor);
             }

@@ -212,91 +212,47 @@
       </neon-card-body>
       <neon-card-body class="color-palettes">
         <neon-anchor id="neutral-palettes" />
-        <h2 class="neon-h4">Neutral palettes</h2>
-        <h3 class="neon-h5">neutral</h3>
-        <p>Used the most often, this is the default grayscale palette used across all components.</p>
-        <div class="color-list">
-          <div class="color-list-section">
-            <div
-              v-for="i in 5"
-              :key="`l${i}`"
-              :ref="`neutrall${6 - i}`"
-              :class="`neon-neutral-bg-color-l${6 - i}`"
-              class="color-item neon-dark-text"
-            >
-              {{ `l${6 - i}` }}
-            </div>
-            <div
-              v-for="i in 5"
-              :key="`d${i}`"
-              :ref="`neutrald${i}`"
-              :class="`neon-neutral-bg-color-d${i}`"
-              class="color-item neon-light-text"
-            >
-              {{ `d${i}` }}
-            </div>
-          </div>
-        </div>
-        <h3 class="neon-h5">high-contrast</h3>
-        <p>
-          A higher contrast grayscale palette which can be used for greater accessibility and higher impact without
-          adding color.
+        <h2 class="neon-h4">Neutral palette</h2>
+        <p>A grayscale <em>neutral</em> palette is provided & used for:
+          <ul>
+            <li>text colors</li>
+            <li>background colors</li>
+            <li>border colors</li>
+            <li><em>high-contrast</em> components e.g. black & white high visibility buttons & controls</li>
+            <li><em>low-contrast</em> components e.g. subtle, low visibility buttons & controls</li>
+          </ul>
         </p>
         <div class="color-list">
           <div class="color-list-section">
-            <div
-              v-for="i in 5"
-              :key="`l${i}`"
-              :ref="`high-contrastl${6 - i}`"
-              :class="`neon-high-contrast-bg-color-l${6 - i}`"
-              class="color-item neon-dark-text"
-            >
-              {{ `l${6 - i}` }}
-            </div>
-            <div
-              v-for="i in 5"
-              :key="`d${i}`"
-              :ref="`high-contrastd${i}`"
-              :class="`neon-high-contrast-bg-color-d${i}`"
-              class="color-item neon-light-text"
-            >
-              {{ `d${i}` }}
-            </div>
+            <neon-inline>
+              <div
+                v-for="i in 5"
+                :key="`l${i}`"
+                :ref="`neutrall${6 - i}`"
+                :class="`neon-neutral-bg-color-l${6 - i}`"
+                class="color-item neon-dark-text"
+              >
+                {{ `l${6 - i}` }}
+              </div>
+            </neon-inline>
+            <neon-inline>
+              <div
+                v-for="i in 5"
+                :key="`d${i}`"
+                :ref="`neutrald${i}`"
+                :class="`neon-neutral-bg-color-d${i}`"
+                class="color-item neon-light-text"
+              >
+                {{ `d${i}` }}
+              </div>
+            </neon-inline>
           </div>
         </div>
-        <h3 class="neon-h5">low-contrast</h3>
-        <p>
-          A lower contrast grayscale palette which can be used for more subtle components which shouldn't draw the
-          user's attention.
-        </p>
-        <div class="color-list">
-          <div class="color-list-section">
-            <div
-              v-for="i in 5"
-              :key="`l${i}`"
-              :ref="`low-contrastl${6 - i}`"
-              :class="`neon-low-contrast-bg-color-l${6 - i}`"
-              class="color-item neon-dark-text"
-            >
-              {{ `l${6 - i}` }}
-            </div>
-            <div
-              v-for="i in 5"
-              :key="`d${i}`"
-              :ref="`low-contrastd${i}`"
-              :class="`neon-low-contrast-bg-color-d${i}`"
-              class="color-item neon-light-text"
-            >
-              {{ `d${i}` }}
-            </div>
-          </div>
-        </div>
-        <neon-note color="warn"
-          ><span
-            ><strong>Note: </strong> the <em>low-contrast</em> palette doesn't provide adequate contrast ratio support
-            for accessibility at all color steps. Use with care.</span
-          ></neon-note
-        >
+        <neon-note color="warn">
+          <span>
+            <strong>Note: </strong> the <em>neutral</em> palette is transparent so it can blend into non grayscale background color overrides. This needs to betaken into account when overriding colors and creating new components.
+          </span>
+        </neon-note>
       </neon-card-body>
       <neon-card-body>
         <neon-anchor id="color-classes" />
@@ -309,7 +265,9 @@
           <neon-stack gap="s">
             <h3 class="neon-h5">Text colors</h3>
             <div>
-              <div class="neon-color-text">This is the default text color</div>
+              <div class="neon-color-text-primary">This is the primary text color</div>
+              <div class="neon-color-text-secondary">This is the secondary text color</div>
+              <div class="neon-color-text-tertiary">This is the tertiary text color</div>
               <div class="color-example-inverse-bg neon-color-inverse">This is the inverse text color</div>
               <div class="neon-color-brand">This is the brand text color</div>
               <div class="neon-color-accent">This is the accent text color</div>
@@ -318,9 +276,6 @@
               <div class="neon-color-success">This is the success text color</div>
               <div class="neon-color-warn">This is the warn text color</div>
               <div class="neon-color-error">This is the error text color</div>
-              <div class="neon-color-neutral">This is the neutral text color</div>
-              <div class="neon-color-high-contrast">This is the high-contrast text color</div>
-              <div class="neon-color-low-contrast">This is the low-contrast text color</div>
             </div>
             <editor v-model="example" />
           </neon-stack>

@@ -29,9 +29,7 @@ export default defineComponent({
 <neon-chip label="Medium" size="m" />
 <neon-chip label="Large" size="l" />`;
 
-    const chipColors = `<neon-chip label="Neutral" />
-<neon-chip label="Low Contrast" color="low-contrast" />
-<neon-chip label="High Contrast" color="high-contrast" />
+    const chipColors = `<neon-chip label="High Contrast" color="high-contrast" />
 <neon-chip label="Brand" color="brand" />
 <neon-chip label="Info" color="info" />
 <neon-chip label="Success" color="success" />

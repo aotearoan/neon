@@ -58,7 +58,7 @@
     &.neon-table--hover {
       tbody {
         tr:hover {
-          background-color: rgba(var(--neon-rgb-low-contrast), 0.125);
+          background-color: var(--neon-color-hover);
         }
       }
     }

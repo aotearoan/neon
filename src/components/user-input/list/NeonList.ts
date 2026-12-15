@@ -1,7 +1,7 @@
 import { defineComponent } from 'vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import type { NeonListItem } from '@/model/user-input/list/NeonListItem';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonListColor } from '@/model/user-input/list/NeonListColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 
 /**
@@ -25,7 +25,7 @@ export default defineComponent({
     /**
      * The file component color
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.LowContrast },
+    color: { type: String as () => NeonListColor, default: NeonListColor.LowContrast },
     /**
      * The disabled state of the component
      */

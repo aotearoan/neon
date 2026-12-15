@@ -19,6 +19,9 @@
   }
 
   &.neon {
+    --neon-height-mobile-menu: 0rem;
+    --neon-height-mobile-menu-indicator: 0rem;
+
     .app-side-nav {
       & > hr {
         display: none;

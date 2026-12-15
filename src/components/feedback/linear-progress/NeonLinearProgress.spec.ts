@@ -97,18 +97,18 @@ describe('NeonLinearProgress', () => {
         modelValue: 1,
         decimals: 2,
         completedIcon: 'check',
-        completedIconColor: NeonFunctionalColor.LowContrast,
+        completedIconColor: NeonFunctionalColor.Warn,
       },
     });
     await vi.advanceTimersByTimeAsync(4000);
-    expect(html()).toMatch('neon-icon--low-contrast');
+    expect(html()).toMatch('neon-icon--warn');
   });
 
   it('renders completed icon alternate color override', async () => {
     const { html } = render(NeonLinearProgress, {
-      props: { modelValue: 1, decimals: 2, completedIcon: 'check', alternateColor: NeonFunctionalColor.LowContrast },
+      props: { modelValue: 1, decimals: 2, completedIcon: 'check', alternateColor: NeonFunctionalColor.Warn },
     });
     await vi.advanceTimersByTimeAsync(4000);
-    expect(html()).toMatch('neon-icon--low-contrast');
+    expect(html()).toMatch('neon-icon--warn');
   });
 });

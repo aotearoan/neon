@@ -16,7 +16,7 @@
             <neon-expansion-indicator :expanded="true" />
             <neon-expansion-indicator :expanded="false" color="primary" />
             <div class="example-inverse-bg">
-              <neon-expansion-indicator :expanded="false" :inverse="true" />
+              <neon-expansion-indicator :expanded="false" color="inverse" />
             </div>
             <neon-expansion-indicator :disabled="true" />
           </neon-inline>

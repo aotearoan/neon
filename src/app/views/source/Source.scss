@@ -40,12 +40,12 @@
   &__param-name {
     font-family: var(--neon-font-family-monospaced);
     font-weight: var(--neon-font-weight-medium);
-    color: var(--neon-color-neutral);
+    color: var(--neon-color-text-tertiary);
   }
 
   &__params-title,
   &__returns-title {
-    color: var(--neon-color-neutral);
+    color: var(--neon-color-text-tertiary);
     font-size: var(--neon-font-size-xs);
     margin-top: var(--neon-space-16);
     text-transform: uppercase;

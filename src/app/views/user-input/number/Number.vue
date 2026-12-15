@@ -77,7 +77,6 @@
         <h2 class="neon-h3">Number colors</h2>
         <neon-stack gap="l">
           <neon-stack gap="m">
-            <neon-number v-model="hcNumber" color="high-contrast" placeholder="Value" />
             <neon-number v-model="primaryNumber" color="primary" placeholder="Value" />
             <neon-number v-model="brandNumber" :spin-buttons="true" color="brand" placeholder="Value" />
             <neon-number v-model="infoNumber" :editable="false" :spin-buttons="true" color="info" placeholder="Value" />

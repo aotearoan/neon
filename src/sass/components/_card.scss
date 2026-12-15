@@ -8,16 +8,20 @@
   .neon-card-body,
   .neon-card-footer {
     margin-bottom: 0;
+    margin-left: var(--neon-space-16);
+    margin-right: var(--neon-space-16);
     justify-content: center;
 
     &:first-child {
       border-bottom-left-radius: var(--neon-border-radius-card);
       border-top-right-radius: 0;
+      margin-left: 0;
     }
 
     &:last-child {
       border-bottom-left-radius: 0;
       border-top-right-radius: var(--neon-border-radius-card);
+      margin-right: 0;
     }
   }
 
@@ -46,6 +50,7 @@
     border-radius: var(--neon-border-radius-card);
     border: var(--neon-border-card);
     box-shadow: var(--neon-box-shadow-card);
+    max-width: calc(100vw - 2 * var(--neon-gutter));
 
     &--s {
       & > .neon-card-header,

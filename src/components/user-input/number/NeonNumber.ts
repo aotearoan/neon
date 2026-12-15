@@ -1,5 +1,5 @@
 import { computed, defineComponent, ref, useAttrs } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
@@ -46,7 +46,7 @@ export default defineComponent({
     /**
      * The component color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * The component size.
      */

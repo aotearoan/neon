@@ -104,6 +104,10 @@
       outline: none;
     }
 
+    &-icon {
+      @include svg.color-with-svg(var(--neon-color-text-secondary));
+    }
+
     &-icon,
     .neon-dropdown .neon-dropdown__button .neon-icon {
       width: calc(1.5 * var(--neon-font-size-#{$size}));
@@ -164,7 +168,7 @@
         .neon-dropdown__button {
           background-color: transparent;
 
-          @include svg.color-with-svg(var(--neon-color-neutral));
+          @include svg.color-with-svg(var(--neon-color-text-tertiary));
           transition: color ease-in-out var(--neon-animation-speed-fast);
 
           &.neon-dropdown__button:hover:not(:disabled),
@@ -176,7 +180,7 @@
         .neon-dropdown-menu__item {
           &:not(.neon-dropdown-menu__item--highlighted) .neon-link,
           &--group-title {
-            color: var(--neon-color-neutral);
+            color: var(--neon-color-text-tertiary);
           }
         }
       }
@@ -201,7 +205,7 @@
       white-space: nowrap;
 
       & > .neon-link {
-        color: var(--neon-color-neutral);
+        color: var(--neon-color-text-tertiary);
         transition: color ease-in-out var(--neon-animation-speed-fast);
       }
 

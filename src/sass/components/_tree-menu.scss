@@ -54,14 +54,14 @@
       }
 
       .neon-tree-menu__section-link-icon {
-        width: var(--neon-space-16);
-        height: var(--neon-space-16);
+        width: 16rem;
+        height: 16rem;
         margin-right: var(--neon-space-12);
       }
 
       .neon-tree-menu__section-link-expansion-icon {
-        width: var(--neon-space-8);
-        height: var(--neon-space-8);
+        width: 16rem;
+        height: 16rem;
         margin-left: auto;
         transition: transform var(--neon-animation-speed-fast) ease-in-out;
       }

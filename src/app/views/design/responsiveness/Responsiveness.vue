@@ -28,6 +28,7 @@
             </ul>
           </neon-stack>
         </neon-stack>
+        <br />
         <h2 class="neon-h4">Minimum width</h2>
         <neon-stack gap="l">
           <p>

@@ -2,6 +2,14 @@
   flex-direction: row;
   flex-wrap: wrap;
 
+  &.icons-inverse {
+    label {
+      color: var(--neon-color-inverse);
+    }
+
+    background-color: var(--neon-color-text-primary);
+  }
+
   .icon-container {
     min-width: calc(40 * var(--neon-space-4));
     min-height: calc(40 * var(--neon-space-4));
@@ -14,7 +22,7 @@
   }
 
   .neon-icon {
-    height: var(--neon-space-40);
+    height: 40rem;
   }
 
   label {

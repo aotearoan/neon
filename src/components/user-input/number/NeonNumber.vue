@@ -15,11 +15,11 @@
     <neon-button
       v-if="spinButtons"
       :aria-label="decrementLabel"
-      :color="color"
       :disabled="disabled || (min !== undefined && min === modelValue)"
       :size="size"
       button-style="outline"
       class="neon-number__decrement"
+      color="high-contrast"
       icon="minus"
       @click="decrement()"
     />
@@ -50,11 +50,11 @@
     <neon-button
       v-if="spinButtons"
       :aria-label="incrementLabel"
-      :color="color"
       :disabled="disabled || (max !== undefined && max === modelValue)"
       :size="size"
       button-style="outline"
       class="neon-number__increment"
+      color="high-contrast"
       icon="plus"
       @click="increment()"
     />

@@ -60,7 +60,7 @@ export default defineComponent({
         alt: 'Impression, Sunrise [close up] -  Claude Monet',
       },
       {
-        src: '/images/image-carousel/pic-09.png',
+        src: 'images/image-carousel/pic-09.png',
         alt: 'Gala Contemplating the Mediterranean Sea which at Twenty Meters Becomes the Portrait of Abraham Lincoln-Homage to Rothko - Salvador Dalí',
       },
     ];

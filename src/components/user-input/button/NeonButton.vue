@@ -15,9 +15,14 @@
   >
     <neon-icon
       v-if="icon || state !== NeonState.Ready"
-      :color="buttonStyle !== 'solid' ? color : undefined"
+      :color="
+        buttonStyle === NeonButtonStyle.Solid
+          ? NeonButtonColor.Inverse
+          : buttonStyle === NeonButtonStyle.Input
+            ? NeonButtonColor.LowContrast
+            : color
+      "
       :disabled="disabled"
-      :inverse="buttonStyle === 'solid' || inverse"
       :name="iconName"
     />
     <span v-if="label" class="neon-button__label">{{ label }}</span>
@@ -36,9 +41,14 @@
     <neon-icon
       v-if="icon || state !== NeonState.Ready"
       :aria-label="iconAriaLabel"
-      :color="buttonStyle !== 'solid' ? color : undefined"
+      :color="
+        buttonStyle === NeonButtonStyle.Solid
+          ? NeonButtonColor.Inverse
+          : buttonStyle === NeonButtonStyle.Input
+            ? NeonButtonColor.LowContrast
+            : color
+      "
       :disabled="disabled"
-      :inverse="buttonStyle === 'solid' || inverse"
       :name="iconName"
     />
     <span v-if="label || buttonStyle === 'input'" class="neon-button__label">
@@ -46,10 +56,15 @@
     </span>
     <neon-expansion-indicator
       v-if="indicator"
-      :color="buttonStyle === 'text' ? color : 'low-contrast'"
+      :color="
+        buttonStyle === NeonButtonStyle.Text
+          ? color
+          : buttonStyle === NeonButtonStyle.Solid
+            ? NeonButtonColor.Inverse
+            : NeonButtonColor.LowContrast
+      "
       :disabled="disabled"
       :expanded="indicatorExpanded"
-      :inverse="buttonStyle === 'solid' || inverse"
       class="neon-button__indicator"
     />
   </button>

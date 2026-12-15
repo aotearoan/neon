@@ -1,6 +1,6 @@
 import { defineComponent } from 'vue';
 import { NeonLabelSize } from '@/model/presentation/label/NeonLabelSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonLabelColor } from '@/model/presentation/label/NeonLabelColor';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 
@@ -36,10 +36,10 @@ export default defineComponent({
     /**
      * The label color
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.HighContrast },
+    color: { type: String as () => NeonLabelColor, default: NeonLabelColor.HighContrast },
     /**
      * Alternate color for creating gradient labels. NOTE: can also be the same color as 'color'.
      */
-    alternateColor: { type: String as () => NeonFunctionalColor, default: null },
+    alternateColor: { type: String as () => NeonLabelColor, default: null },
   },
 });

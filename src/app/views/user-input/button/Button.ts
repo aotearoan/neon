@@ -29,10 +29,9 @@ export default defineComponent({
 <neon-button :size="xl" label="Extra Large button" />`;
 
     const neutralColorExamples = `<neon-button color="low-contrast" label="Low contrast" />
-<neon-button color="neutral" label="Neutral" />
 <neon-button color="high-contrast" label="High contrast" />
 <div class="example--padded example--info">
-  <neon-button :inverse="true" label="Inverse" />
+  <neon-button color="inverse" label="Inverse" />
 </div>`;
 
     const brandColorExamples = `<neon-button color="brand" label="Brand" />

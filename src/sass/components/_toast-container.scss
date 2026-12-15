@@ -41,7 +41,7 @@
           @include svg.color-with-svg(var(--neon-color-toast-#{$color}));
 
           &:focus-within {
-            @include outline.box-shadow-outline(var(--neon-rgb-#{$color}));
+            @include outline.box-shadow-outline(var(--neon-color-outline-#{$color}));
           }
         }
       }

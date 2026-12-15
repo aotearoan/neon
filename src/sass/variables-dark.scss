@@ -5,67 +5,48 @@
   -webkit-tap-highlight-color: transparent;
 
   /**
+   * Default background color. This is generally the background color of the page.
+   */
+  --neon-background-color: var(--neon-color-neutral-d5);
+
+  /**
    * @component NeonCard
    * Background color of the card.
    */
-  --neon-background-color-card: var(--neon-color-high-contrast-d5);
+  --neon-background-color-card: var(--neon-background-color);
   /**
    * @component NeonCard
    * Card border.
    */
   --neon-border-card: none;
-  /**
-   * Default background color. This is generally the background color of the page.
-   */
-  --neon-background-color: var(--neon-background-color-dark);
 
 
-  /**
-   * primary text color RGB values
-   */
-  --neon-rgb-text-primary: var(--neon-rgb-text-primary-dark);
   /**
    * primary text color variable
    */
   --neon-color-text-primary: var(--neon-color-text-primary-dark);
   /**
-   * secondary text color RGB values
-   */
-  --neon-rgb-text-secondary: var(--neon-rgb-text-secondary-dark);
-  /**
    * secondary text color variable
    */
   --neon-color-text-secondary: var(--neon-color-text-secondary-dark);
-  /**
-   * tertiary text color RGB values
-   */
-  --neon-rgb-text-tertiary: var(--neon-rgb-text-tertiary-dark);
   /**
    * tertiary text color variable
    */
   --neon-color-text-tertiary: var(--neon-color-text-tertiary-dark);
   /**
-   * inverse text color RGB values
-   */
-  --neon-rgb-inverse: var(--neon-rgb-text-primary-light);
-  /**
    * inverse text color variable
    */
-  --neon-color-inverse: var(--neon-color-text-primary-light);
+  --neon-rgb-inverse: var(--neon-rgb-inverse-dark);
+  --neon-color-inverse: var(--neon-color-inverse-dark);
 
-
   /**
-   * base low contrast color RGB values
+   * base high contrast color RGB values (derived from primary text color)
    */
-  --neon-rgb-low-contrast: var(--neon-rgb-low-contrast-l1);
+  --neon-rgb-high-contrast: 16, 16, 16;
   /**
-   * base neutral color RGB values
+   * base low contrast color RGB values (derived from neutral-d3 color)
    */
-  --neon-rgb-neutral: var(--neon-rgb-neutral-l1);
-  /**
-   * base high contrast color RGB values
-   */
-  --neon-rgb-high-contrast: var(--neon-rgb-high-contrast-l1);
+  --neon-rgb-low-contrast: 45, 45, 45;
   /**
    * base brand color RGB values
    */
@@ -99,15 +80,11 @@
   /**
    * base low contrast color variable
    */
-  --neon-color-low-contrast: var(--neon-color-low-contrast-l1);
-  /**
-   * base neutral color variable
-   */
-  --neon-color-neutral: var(--neon-color-neutral-l1);
+  --neon-color-low-contrast: var(--neon-color-neutral-d3);
   /**
    * base high contrast color variable
    */
-  --neon-color-high-contrast: var(--neon-color-high-contrast-l1);
+  --neon-color-high-contrast: var(--neon-color-text-primary);
   /**
    * base brand color variable
    */
@@ -141,15 +118,11 @@
   /**
    * background low contrast color variable
    */
-  --neon-background-color-low-contrast: var(--neon-color-low-contrast-d5);
-  /**
-   * background neutral color variable
-   */
-  --neon-background-color-neutral: var(--neon-color-neutral-d5);
+  --neon-background-color-low-contrast: var(--neon-color-neutral-d4);
   /**
    * background high contrast color variable
    */
-  --neon-background-color-high-contrast: var(--neon-color-high-contrast-d5);
+  --neon-background-color-high-contrast: var(--neon-color-neutral-d5);
   /**
    * background brand color variable
    */
@@ -179,11 +152,55 @@
    */
   --neon-background-color-error: var(--neon-color-error-d5);
 
+  /*
+   * Outline colors
+   */
+  /**
+   * Outline color low contrast
+   */
+  --neon-color-outline-low-contrast: rgba(var(--neon-rgb-neutral-d2), 0.5);
+  /**
+   * Outline color high contrast
+   */
+  --neon-color-outline-high-contrast: rgba(var(--neon-rgb-neutral-l5), 0.5);
+  /**
+   * Outline color inverse
+   */
+  --neon-color-outline-inverse: rgba(var(--neon-rgb-neutral-d5), 0.5);
+  /**
+   * Outline color brand
+   */
+  --neon-color-outline-brand: rgba(var(--neon-rgb-brand), 0.5);
+  /**
+   * Outline color accent
+   */
+  --neon-color-outline-accent: rgba(var(--neon-rgb-accent), 0.5);
+  /**
+   * Outline color primary
+   */
+  --neon-color-outline-primary: rgba(var(--neon-rgb-primary), 0.5);
+  /**
+   * Outline color info
+   */
+  --neon-color-outline-info: rgba(var(--neon-rgb-info), 0.5);
+  /**
+   * Outline color success
+   */
+  --neon-color-outline-success: rgba(var(--neon-rgb-success), 0.5);
+  /**
+   * Outline color warn
+   */
+  --neon-color-outline-warn: rgba(var(--neon-rgb-warn), 0.5);
+  /**
+   * Outline color error
+   */
+  --neon-color-outline-error: rgba(var(--neon-rgb-error), 0.5);
+
 
   /**
    * default border color
    */
-  --neon-border-color: var(--neon-color-low-contrast-d5);
+  --neon-border-color: var(--neon-color-neutral-d3);
   /**
    * default border
    */
@@ -193,29 +210,17 @@
    */
   --neon-border-hr: 1rem var(--neon-border-style) var(--neon-border-color);
 
+  /**
+     * Global hover color
+     * @component NeonDropdownMenu
+     */
+  --neon-color-hover: var(--neon-color-neutral-d4);
 
   /**
    * HTML label element color
    */
   --neon-color-label: var(--neon-color-text-secondary);
-  /**
-   * Label component high-contrast background color
-   * @component NeonLabel
-   */
-  --neon-background-color-high-contrast-label: var(--neon-color-high-contrast-d4);
 
-  /**
-   * Disabled text RGB values
-   */
-  --neon-rgb-disabled-text: var(--neon-rgb-disabled-text-dark);
-  /**
-   * Disabled border RGB values
-   */
-  --neon-rgb-disabled-border: var(--neon-rgb-disabled-border-dark);
-  /**
-   * Disabled background RGB values
-   */
-  --neon-rgb-disabled-background: var(--neon-rgb-disabled-background-dark);
   /**
    * Disabled text color variable
    */
@@ -233,19 +238,14 @@
   /* switch */
   /**
    * @component NeonSwitch
-   * Switch color RGB values in off state.
-   */
-  --neon-rgb-switch-off: var(--neon-rgb-neutral-d2);
-  /**
-   * @component NeonSwitch
    * Switch color variable in off state.
    */
-  --neon-color-switch-off: var(--neon-color-neutral-d2);
+  --neon-color-switch-off: var(--neon-color-neutral-d3);
   /**
    * @component NeonSwitch
    * Switch indicator color
    */
-  --neon-color-switch-indicator: var(--neon-color-neutral-d4);
+  --neon-color-switch-indicator: var(--neon-color-neutral-d5);
   /**
    * @component NeonSwitch
    * Switch inset shadow
@@ -270,12 +270,7 @@
    * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the high-contrast button top color.
    */
-  --neon-background-solid-button-light-high-contrast: var(--neon-color-text-primary);
-  /**
-   * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the high-contrast button bottom RGB color value.
-   */
-  --neon-background-rgb-solid-button-dark-high-contrast: var(--neon-rgb-text-primary);
+  --neon-background-solid-button-light-high-contrast: var(--neon-color-text-secondary);
   /**
    * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the high-contrast button bottom color.
@@ -287,51 +282,24 @@
    * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the inverse button top color.
    */
-  --neon-background-solid-button-light-inverse: var(--neon-color-inverse);
-  /**
-   * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the inverse button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-inverse: var(--neon-rgb-inverse);
+  --neon-background-solid-button-light-inverse: var(--neon-color-text-secondary-light);
   /**
    * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the inverse button bottom color value.
    */
-  --neon-background-solid-button-dark-inverse: var(--neon-color-inverse);
+  --neon-background-solid-button-dark-inverse: var(--neon-color-text-primary-light);
 
 
   /**
    * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the low-contrast button top color.
    */
-  --neon-background-solid-button-light-low-contrast: var(--neon-color-low-contrast-d4);
-  /**
-   * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the low-contrast button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-low-contrast: var(--neon-rgb-low-contrast-d5);
+  --neon-background-solid-button-light-low-contrast: var(--neon-color-neutral-d2);
   /**
    * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the low-contrast button bottom color value.
    */
-  --neon-background-solid-button-dark-low-contrast: var(--neon-color-low-contrast-d5);
-
-
-  /**
-   * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the neutral button top color.
-   */
-  --neon-background-solid-button-light-neutral: var(--neon-color-low-contrast-l2);
-  /**
-   * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the neutral button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-neutral: var(--neon-rgb-low-contrast-l1);
-  /**
-   * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the neutral button bottom color value.
-   */
-  --neon-background-solid-button-dark-neutral: var(--neon-color-low-contrast-l1);
+  --neon-background-solid-button-dark-low-contrast: var(--neon-color-neutral-d3);
 
 
   /**
@@ -339,11 +307,6 @@
    * Solid buttons support a gradient from top to bottom. This is the brand button top color.
    */
   --neon-background-solid-button-light-brand: var(--neon-color-brand-l2);
-  /**
-   * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the brand button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-brand: var(--neon-rgb-brand-l1);
   /**
    * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the brand button bottom color value.
@@ -358,11 +321,6 @@
   --neon-background-solid-button-light-accent: var(--neon-color-accent-l2);
   /**
    * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the accent button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-accent: var(--neon-rgb-accent-l1);
-  /**
-   * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the accent button bottom color value.
    */
   --neon-background-solid-button-dark-accent: var(--neon-color-accent-l1);
@@ -373,11 +331,6 @@
    * Solid buttons support a gradient from top to bottom. This is the primary button top color.
    */
   --neon-background-solid-button-light-primary: var(--neon-color-primary-l2);
-  /**
-   * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the primary button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-primary: var(--neon-rgb-primary-l1);
   /**
    * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the primary button bottom color value.
@@ -392,11 +345,6 @@
   --neon-background-solid-button-light-info: var(--neon-color-info-l2);
   /**
    * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the info button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-info: var(--neon-rgb-info-l1);
-  /**
-   * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the info button bottom color value.
    */
   --neon-background-solid-button-dark-info: var(--neon-color-info-l1);
@@ -407,11 +355,6 @@
    * Solid buttons support a gradient from top to bottom. This is the success button top color.
    */
   --neon-background-solid-button-light-success: var(--neon-color-success-l2);
-  /**
-   * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the success button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-success: var(--neon-rgb-success-l1);
   /**
    * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the success button bottom color value.
@@ -426,11 +369,6 @@
   --neon-background-solid-button-light-warn: var(--neon-color-warn-l2);
   /**
    * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the warn button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-warn: var(--neon-rgb-warn-l1);
-  /**
-   * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the warn button bottom color value.
    */
   --neon-background-solid-button-dark-warn: var(--neon-color-warn-l1);
@@ -443,11 +381,6 @@
   --neon-background-solid-button-light-error: var(--neon-color-error-l2);
   /**
    * @component NeonButton
-   * Solid buttons support a gradient from top to bottom. This is the error button bottom RGB color variable.
-   */
-  --neon-background-rgb-solid-button-dark-error: var(--neon-rgb-error-l1);
-  /**
-   * @component NeonButton
    * Solid buttons support a gradient from top to bottom. This is the error button bottom color value.
    */
   --neon-background-solid-button-dark-error: var(--neon-color-error-l1);
@@ -458,7 +391,7 @@
    * @component NeonButton
    * Outline button background color. Generally this is transparent so it works on all backgrounds. But this variable is here if an override is ever needed.
    */
-  --neon-background-color-outline-button: var(--neon-background-color);
+  --neon-background-color-outline-button: transparent;
 
 
   /**
@@ -470,12 +403,12 @@
    * @component NeonButton
    * high-contrast outline button background color in hover state.
    */
-  --neon-background-outline-button-hover-high-contrast: var(--neon-color-high-contrast-l2);
+  --neon-background-outline-button-hover-high-contrast: var(--neon-color-neutral-l5);
   /**
    * @component NeonButton
    * high-contrast outline button background color in active state.
    */
-  --neon-background-outline-button-active-high-contrast: var(--neon-color-high-contrast-l1);
+  --neon-background-outline-button-active-high-contrast: var(--neon-color-neutral-l5);
 
 
   /**
@@ -487,12 +420,12 @@
    * @component NeonButton
    * inverse outline button background color in hover state.
    */
-  --neon-background-outline-button-hover-inverse: var(--neon-color-high-contrast-d5);
+  --neon-background-outline-button-hover-inverse: var(--neon-color-inverse);
   /**
    * @component NeonButton
    * inverse outline button background color in active state.
    */
-  --neon-background-outline-button-active-inverse: var(--neon-color-high-contrast-d4);
+  --neon-background-outline-button-active-inverse: var(--neon-color-inverse);
 
 
   /**
@@ -504,30 +437,12 @@
    * @component NeonButton
    * low-contrast outline button background color in hover state.
    */
-  --neon-background-outline-button-hover-low-contrast: var(--neon-color-low-contrast-l2);
+  --neon-background-outline-button-hover-low-contrast: var(--neon-color-high-contrast);
   /**
    * @component NeonButton
    * low-contrast outline button background color in active state.
    */
-  --neon-background-outline-button-active-low-contrast: var(--neon-color-low-contrast-l1);
-
-
-  /**
-   * @component NeonButton
-   * neutral outline button border color.
-   */
-  --neon-border-color-outline-button-inactive-neutral: var(--neon-border-color);
-  /**
-   * @component NeonButton
-   * neutral outline button background color in hover state.
-   */
-  --neon-background-outline-button-hover-neutral: var(--neon-color-low-contrast-l2);
-  /**
-   * @component NeonButton
-   * neutral outline button background color in active state.
-   */
-  --neon-background-outline-button-active-neutral: var(--neon-color-low-contrast-l1);
-
+  --neon-background-outline-button-active-low-contrast: var(--neon-color-high-contrast);
 
   /**
    * @component NeonButton
@@ -647,25 +562,25 @@
    * @component NeonButton
    * Text style button background color.
    */
-  --neon-background-color-text-button: rgba(var(--neon-rgb-neutral-d3), 0.2);
+  --neon-background-color-text-button: var(--neon-color-neutral-d4);
   /**
    * @component NeonButton
    * Text style button background color in hover state.
    */
-  --neon-background-color-text-button-hover: rgba(var(--neon-rgb-neutral-d3), 0.4);
+  --neon-background-color-text-button-hover: var(--neon-color-neutral-d3);
   /**
    * @component NeonButton
    * Text style button background color in active state.
    */
-  --neon-background-color-text-button-active: rgba(var(--neon-rgb-neutral-d3), 0.6);
+  --neon-background-color-text-button-active: var(--neon-color-neutral-d3);
 
 
   /* note */
   /**
-   * @component NeonNote
-   * Note background color
-   */
-  --neon-background-color-note: rgba(var(--neon-rgb-high-contrast-d3), 0.5);
+  * @component NeonNote
+  * low-contrast note background color.
+  */
+  --neon-background-color-note: var(--neon-color-neutral-d4);
   /**
    * @component NeonNote
    * Note text color.
@@ -696,12 +611,35 @@
   --neon-color-link-visited: rgba(var(--neon-rgb-primary-l1), 0.6);
 
 
+  /* list component */
+  /**
+   * @component NeonList
+   * High contrast background color
+   */
+  --neon-background-color-list-high-contrast: var(--neon-color-neutral-d3);
+  /**
+   * @component NeonList
+   * High contrast background hover color
+   */
+  --neon-background-color-list-high-contrast-hover: var(--neon-color-neutral-d2);
+  /**
+   * @component NeonList
+   * Low contrast background color
+   */
+  --neon-background-color-list-low-contrast: var(--neon-color-neutral-d4);
+  /**
+   * @component NeonList
+   * Low contrast background hover color
+   */
+  --neon-background-color-list-low-contrast-hover: var(--neon-color-neutral-d3);
+
+
   /* action menu */
   /**
    * @component NeonActionMenu
    * Action menu hover color.
    */
-  --neon-color-action-menu-hover: var(--neon-color-neutral-d3);
+  --neon-color-action-menu-hover: var(--neon-color-neutral-d4);
 
 
   /* menu */
@@ -720,14 +658,14 @@
   /* mobile menu */
   /**
    * @component NeonMobileMenu
-   * Mobile menu top border.
+   * Mobile menu top border color.
    */
-  --neon-border-top-mobile-menu: var(--neon-height-mobile-menu-indicator) var(--neon-border-style) var(--neon-border-color);
+  --neon-border-color-top-mobile-menu: var(--neon-border-color);
   /**
    * @component NeonMobileMenu
    * Mobile menu background color.
    */
-  --neon-background-color-mobile-menu: var(--neon-background-color-card);
+  --neon-background-color-mobile-menu: var(--neon-background-color);
   /**
    * @component NeonMobileMenu
    * Mobile menu item color
@@ -759,7 +697,7 @@
   /**
    * HTML pre element background color.
    */
-  --neon-background-color-pre: var(--neon-color-high-contrast-d4);
+  --neon-background-color-pre: var(--neon-background-color);
 
 
   /* toggle */
@@ -773,26 +711,6 @@
    * Toggle (style=toggle) border in the checked state.
    */
   --neon-border-toggle-checked: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color);
-  /**
-   * @component NeonToggle
-   * Toggle (style=toggle) background opacity.
-   */
-  --neon-opacity-toggle-background: 0;
-  /**
-   * @component NeonToggle
-   * Toggle (style=toggle) content opacity.
-   */
-  --neon-opacity-toggle-color: 0.5;
-  /**
-   * @component NeonToggle
-   * Toggle (style=toggle) checked opacity.
-   */
-  --neon-opacity-toggle-checked: 0;
-  /**
-   * @component NeonToggle
-   * Toggle (style=toggle) hover state opacity.
-   */
-  --neon-opacity-toggle-hover: 0.05;
 
 
   /* drawer */
@@ -800,7 +718,7 @@
    * @component NeonDrawer
    * Drawer background color.
    */
-  --neon-background-color-drawer: var(--neon-background-color-card);
+  --neon-background-color-drawer: var(--neon-background-color);
 
 
   /* radio buttons */
@@ -809,11 +727,6 @@
    * Background color of the toggle component in the radio button style.
    */
   --neon-background-radio-button: none;
-  /**
-   * @component NeonToggle
-   * Background color of the toggle component in the radio button style when active.
-   */
-  --neon-color-radio-button-bg-active: rgba(var(--neon-rgb-neutral-l3), 0.125);
   /**
    * @component NeonToggle
    * Color of the radio button labels of the toggle component in the radio button style.
@@ -846,17 +759,12 @@
    * @component NeonInput
    * Background color of the input.
    */
-  --neon-background-color-input: rgba(var(--neon-rgb-neutral-d5), 0.5);
-  /**
-   * @component NeonInput
-   * Input placeholder RGB color variable.
-   */
-  --neon-rgb-placeholder: var(--neon-rgb-neutral-d1);
+  --neon-background-color-input: var(--neon-color-neutral-d5);
   /**
    * @component NeonInput
    * Input placeholder color value.
    */
-  --neon-color-placeholder: var(--neon-color-neutral-d1);
+  --neon-color-placeholder: var(--neon-color-disabled-text);
 
 
   /**
@@ -876,7 +784,7 @@
    * @component NeonDropZone
    * Drop zone background color.
    */
-  --neon-background-color-drop-zone: var(--neon-background-color-card);
+  --neon-background-color-drop-zone: var(--neon-background-color);
   /**
    * @component NeonDropZone
    * Drop zone color.
@@ -894,7 +802,7 @@
    * @component NeonAlert
    * Alert and toast box shadow.
    */
-  --neon-box-shadow-alert: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d5);
+  --neon-box-shadow-alert: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d2);
 
 
   /**
@@ -990,17 +898,79 @@
    * @component NeonDropdown,NeonDropdownMenu,NeonSelect
    * Border color of the dropdown component used for the separator.
    */
-  --neon-border-color-dropdown: var(--neon-color-neutral-d3);
+  --neon-border-color-dropdown: var(--neon-border-color);
   /**
    * @component NeonDropdown,NeonDropdownMenu,NeonSelect
    * Shadow of the dropdown component content when open.
    */
-  --neon-box-shadow-dropdown: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d5);
+  --neon-box-shadow-dropdown: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d4);
   /**
    * @component NeonDropdown,NeonDropdownMenu,NeonSelect
    * Background color of the dropdown component content.
    */
-  --neon-background-color-dropdown-content: var(--neon-background-color-card);
+  --neon-background-color-dropdown-content: var(--neon-background-color);
+
+  /* badge */
+  /**
+   * @component NeonBadge
+   * Editable badge background color
+   */
+  --neon-background-color-editable-badge: rgba(var(--neon-rgb-neutral-l3), 0.5);
+  /**
+   * @component NeonBadge
+   * Editable badge background color hover
+   */
+  --neon-background-color-editable-badge-hover: rgba(var(--neon-rgb-neutral-l3), 0.25);
+  /**
+   * @component NeonBadge
+   * High contrast badge color
+   */
+  --neon-background-color-badge-high-contrast: var(--neon-color-high-contrast);
+  /**
+   * @component NeonBadge
+   * Low contrast badge color
+   */
+  --neon-background-color-badge-low-contrast: var(--neon-color-low-contrast);
+  /**
+   * @component NeonBadge
+   * Inverse badge color
+   */
+  --neon-background-color-badge-inverse: var(--neon-color-inverse);
+  /**
+   * @component NeonBadge
+   * Brand badge color
+   */
+  --neon-background-color-badge-brand: var(--neon-color-brand);
+  /**
+   * @component NeonBadge
+   * Accent badge color
+   */
+  --neon-background-color-badge-accent: var(--neon-color-accent);
+  /**
+   * @component NeonBadge
+   * Primary badge color
+   */
+  --neon-background-color-badge-primary: var(--neon-color-primary);
+  /**
+   * @component NeonBadge
+   * Info badge color
+   */
+  --neon-background-color-badge-info: var(--neon-color-info);
+  /**
+   * @component NeonBadge
+   * Success badge color
+   */
+  --neon-background-color-badge-success: var(--neon-color-success);
+  /**
+   * @component NeonBadge
+   * Warning badge color
+   */
+  --neon-background-color-badge-warn: var(--neon-color-warn);
+  /**
+   * @component NeonBadge
+   * Error badge color
+   */
+  --neon-background-color-badge-error: var(--neon-color-error);
 
 
   /* tooltip */
@@ -1008,35 +978,15 @@
    * @component NeonTooltip
    * Box shadow of the tooltip.
    */
-  --neon-box-shadow-tooltip: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d5);
+  --neon-box-shadow-tooltip: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d4);
+  /**
+  * @component NeonTooltip
+  * Border color of the tooltip.
+  */
+  --neon-tooltip-border-color: var(--neon-color-neutral-d5);
 
 
   /* tabs */
-  /**
-   * @component NeonTabs
-   * Border color of the underline beneath the tabs.
-   */
-  --neon-border-color-tabs-underline: var(--neon-border-color);
-  /**
-   * @component NeonTabs
-   * unselected tab text color.
-   */
-  --neon-color-tab: var(--neon-color-text-tertiary);
-  /**
-   * @component NeonTabs
-   * low-contrast tab selected color.
-   */
-  --neon-color-tab-selected-low-contrast: var(--neon-color-low-contrast-l1);
-  /**
-   * @component NeonTabs
-   * neutral tab selected color.
-   */
-  --neon-color-tab-selected-neutral: var(--neon-color-neutral-l1);
-  /**
-   * @component NeonTabs
-   * high-contrast tab selected color.
-   */
-  --neon-color-tab-selected-high-contrast: var(--neon-color-high-contrast-l1);
   /**
    * @component NeonTabs
    * brand tab selected color.
@@ -1073,21 +1023,6 @@
    */
   --neon-color-tab-selected-error: var(--neon-color-error-l1);
 
-  /**
-   * @component NeonTabs
-   * low-contrast tab color in the hover state.
-   */
-  --neon-color-tab-hover-low-contrast: var(--neon-color-low-contrast-l2);
-  /**
-   * @component NeonTabs
-   * neutral tab color in the hover state.
-   */
-  --neon-color-tab-hover-neutral: var(--neon-color-neutral-l2);
-  /**
-   * @component NeonTabs
-   * high-contrast tab color in the hover state.
-   */
-  --neon-color-tab-hover-high-contrast: var(--neon-color-high-contrast-l2);
   /**
    * @component NeonTabs
    * brand tab color in the hover state.
@@ -1143,17 +1078,17 @@
    * @component NeonSkeletonLoader
    * 1st loading color.
    */
-  --neon-color-loading-1: rgb(16, 16, 16);
+  --neon-color-loading-1: rgb(24, 24, 24);
   /**
    * @component NeonSkeletonLoader
    * 2nd loading color.
    */
-  --neon-color-loading-2: rgb(24, 24, 24);
+  --neon-color-loading-2: rgb(32, 32, 32);
   /**
    * @component NeonSkeletonLoader
    * 3rd loading color.
    */
-  --neon-color-loading-3: rgba(24, 24, 24, 0.5);
+  --neon-color-loading-3: rgba(32, 32, 32, 0.5);
 
 
   /* scrollbars */
@@ -1168,20 +1103,38 @@
    * @component NeonDrawer,NeonModal,NeonDialog, NeonImageCarousel
    * Overlay background color when focussed content is open.
    */
-  --neon-background-color-overlay: rgba(var(--neon-rgb-inverse), .75);
+  --neon-background-color-overlay: rgba(var(--neon-rgb-neutral-d4), .5);
   /**
    * @component NeonDrawer,NeonModal,NeonDialog
    * Opaque overlay background color when focussed content is open.
    */
-  --neon-background-color-overlay-opaque: var(--neon-color-high-contrast-d5);
+  --neon-background-color-overlay-opaque: var(--neon-color-neutral-d5);
+
+
+  /* chips */
+  /**
+  * @component NeonChip
+  * High contrast chip background color
+  */
+  --neon-background-color-high-contrast-chip: var(--neon-color-neutral-d4);
+  /**
+  * @component NeonChip
+  * High contrast chip hover background color
+  */
+  --neon-background-color-high-contrast-chip-hover: var(--neon-color-neutral-d3);
+  /**
+  * @component NeonChip
+  * Low contrast chip background color
+  */
+  --neon-background-color-low-contrast-chip: var(--neon-color-neutral-d3);
+  /**
+  * @component NeonChip
+  * Low contrast chip hover background color
+  */
+  --neon-background-color-low-contrast-chip-hover: var(--neon-color-neutral-d2);
 
 
   /* toggle chips */
-  /**
-   * @component NeonToggleChip
-   * Toggle chip border width.
-   */
-  --neon-border-width-toggle-chip: 0;
   /**
    * @component NeonToggleChip
    * Toggle chip text color.
@@ -1191,7 +1144,7 @@
    * @component NeonToggleChip
    * Toggle chip border color.
    */
-  --neon-border-color-toggle-chip: var(--neon-color-neutral-d3);
+  --neon-border-color-toggle-chip: var(--neon-border-color);
   /**
    * @component NeonToggleChip
    * Toggle chip background color.
@@ -1209,12 +1162,17 @@
    * @component NeonSlider,NeonRangeSlider
    * Slider track color.
    */
-  --neon-color-slider-track: var(--neon-color-neutral-d3);
+  --neon-color-slider-track: var(--neon-color-neutral-d4);
   /**
    * @component NeonSlider,NeonRangeSlider
    * Slider thumb color.
    */
-  --neon-slider-thumb-color: var(--neon-color-neutral-l4);
+  --neon-color-slider-thumb: var(--neon-color-text-primary);
+  /**
+  * @component NeonSlider,NeonRangeSlider
+  * Slider thumb disabled color.
+  */
+  --neon-color-slider-thumb-disabled: var(--neon-color-neutral-d2);
   /**
    * @component NeonSlider,NeonRangeSlider
    * Slider box shadow.
@@ -1232,7 +1190,7 @@
    * @component NeonTopNav
    * Background color of the top nav.
    */
-  --neon-background-color-top-nav: var(--neon-background-color-card);
+  --neon-background-color-top-nav: var(--neon-background-color);
   /**
    * @component NeonTopNav
    * Border color of the top nav.
@@ -1245,7 +1203,7 @@
    * @component NeonSideNav
    * Background color of the side nav.
    */
-  --neon-background-color-side-nav: var(--neon-background-color-card);
+  --neon-background-color-side-nav: var(--neon-background-color);
 
 
   /* input indicators */
@@ -1274,7 +1232,7 @@
    * @component NeonSwiper
    * Background color of the swiper.
    */
-  --neon-background-color-swiper: var(--neon-background-color-card);
+  --neon-background-color-swiper: var(--neon-background-color);
 
 
   /* image carousel */
@@ -1282,17 +1240,17 @@
    * @component NeonImageCarousel
    * Color of the carousel navigation indicator.
    */
-  --neon-color-image-carousel-nav-indicator: var(--neon-color-neutral-d1);
+  --neon-color-image-carousel-nav-indicator: var(--neon-color-neutral-l5);
   /**
    * @component NeonImageCarousel
    * Color of the carousel navigation indicator when in expanded mode.
    */
-  --neon-color-image-carousel-expanded-nav-indicator: var(--neon-color-neutral-d1);
+  --neon-color-image-carousel-expanded-nav-indicator: var(--neon-color-neutral-l5);
   /**
    * @component NeonImageCarousel
    * Color of the buttons in expanded mode.
    */
-  --neon-color-image-carousel-expanded-button: var(--neon-color-text-primary);
+  --neon-color-image-carousel-expanded-button: var(--neon-color-neutral-l5);
   /**
    * @component NeonImageCarousel
    * Color of the disabled buttons in expanded mode.
@@ -1338,7 +1296,7 @@
    * @component NeonStickyButtons
    * Background color of the sticky button container.
    */
-  --neon-background-color-sticky-buttons: var(--neon-color-high-contrast-d5);
+  --neon-background-color-sticky-buttons: var(--neon-background-color);
 
   /* header */
   /**

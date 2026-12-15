@@ -1,4 +1,5 @@
 @use '../includes/palettes';
+@use '../includes/outline';
 @use '../includes/toggle-mixins';
 @use '../includes/svg';
 
@@ -38,26 +39,16 @@
 
       @each $color in palettes.$neon-functional-colors {
         &.neon-toggle--#{$color} {
-          $toggle-rgb: var(--neon-rgb-#{$color}) !default;
-          $toggle-color: var(--neon-color-#{$color}) !default;
-
-          @if ($color == high-contrast) {
-            $toggle-rgb: var(--neon-rgb-text-secondary);
-            $toggle-color: var(--neon-color-text-secondary);
-          }
-
-          @include svg.color-with-svg(rgba($toggle-rgb, var(--neon-opacity-toggle-color)));
+          @include svg.color-with-svg(var(--neon-color-#{$color}));
 
           .neon-toggle__label:not(.neon-toggle__label--disabled) {
             &.neon-toggle__label--checked {
-              @include svg.color-with-svg($toggle-color);
               border: var(--neon-border-toggle-checked);
             }
 
-            &:hover:not(.neon-toggle__label--checked):not(.neon-toggle__label--disabled),
-            &:focus:not(.neon-toggle__label--checked) {
-              @include svg.color-with-svg($toggle-color);
-              background-color: rgba($toggle-rgb, var(--neon-opacity-toggle-hover));
+            &:hover:not(.neon-toggle__label--disabled),
+            &:focus-visible {
+              background-color: var(--neon-color-hover);
             }
           }
 
@@ -96,12 +87,9 @@
 
             color: var(--neon-color-radio-button-label);
 
-            &:hover,
             &:focus-visible {
-              &:not(.neon-toggle__label--checked) {
-                .neon-toggle__radio-button {
-                  background: rgba(var(--neon-rgb-#{$color}), 0.125);
-                }
+              .neon-toggle__radio-button {
+                @include outline.box-shadow-outline(var(--neon-color-outline-#{$color}));
               }
             }
 
@@ -114,9 +102,10 @@
 
               .neon-toggle__radio-button {
                 border: var(--neon-border-width-radio-button) var(--neon-border-style) var(--neon-color-#{$color});
+                background: var(--neon-color-#{$color});
 
                 &-indicator {
-                  background-color: var(--neon-color-#{$color});
+                  background-color: var(--neon-background-color);
                   box-shadow: var(--neon-box-shadow);
                 }
               }
@@ -140,12 +129,16 @@
         color: var(--neon-color-disabled-text);
 
         .neon-toggle__radio-button {
-          background: var(--neon-color-disabled-background);
           color: var(--neon-color-disabled-text);
           border: var(--neon-border-style) var(--neon-border-width) var(--neon-color-disabled-border);
+        }
+
+        &.neon-toggle__label--checked .neon-toggle__radio-button {
+          border: none;
+          background-color: var(--neon-color-disabled-border);
 
           &-indicator {
-            background-color: var(--neon-color-disabled-text);
+            background-color: var(--neon-color-disabled-background);
           }
         }
       }

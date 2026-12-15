@@ -43,8 +43,6 @@ export default defineComponent({
       NeonFunctionalColor.Success,
       NeonFunctionalColor.Warn,
       NeonFunctionalColor.Error,
-      NeonFunctionalColor.LowContrast,
-      NeonFunctionalColor.HighContrast,
     ];
 
     const initials = computed(() => {

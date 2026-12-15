@@ -82,10 +82,10 @@ export default defineComponent({
   },
   setup() {
     const disabled = ref<boolean>(false);
-    const selectedPalette = ref<NeonFunctionalColor>(NeonFunctionalColor.LowContrast);
+    const selectedPalette = ref<NeonFunctionalColor>(NeonFunctionalColor.Primary);
     const paletteOptions: NeonSelectOption[] = Object.entries(NeonFunctionalColor).map(([label, key]) => ({
       key,
-      label: label === 'LowContrast' ? 'Low contrast' : label === 'HighContrast' ? 'High contrast' : label,
+      label,
     }));
 
     const toggleModel: NeonToggleModel[] = [
