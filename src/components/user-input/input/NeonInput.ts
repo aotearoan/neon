@@ -27,8 +27,8 @@ export default defineComponent({
     modelValue: { type: String, default: null },
     /**
      * The type of input this is. NOTE: Neon provides custom components as alternatives in the following cases:
-     * * file (use <a href="/user-input/file">NeonFile</a>)
-     * * password (use <a href="/user-input/password">NeonPassword</a>)
+     * file (use <a href="/user-input/file">NeonFile</a>)
+     * password (use <a href="/user-input/password">NeonPassword</a>)
      */
     type: { type: String as () => NeonInputType, default: NeonInputType.Text },
     /**
@@ -100,7 +100,7 @@ export default defineComponent({
      */
     maxlengthLabel: { type: String, default: 'No characters left | 1 character left | {count} characters left' },
     /**
-     * Debounce time in ms. If no value is provided, the default value set in NeonDebounceUtils is used (=0ms).
+     * Debounce time in ms, if no value is provided the default value set in NeonDebounceUtils is used (=0ms).
      */
     debounce: { type: Number, default: undefined },
   },

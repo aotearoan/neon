@@ -1,6 +1,5 @@
 /**
- * Debounce utility used for debouncing user input. This has the benefit of also providing a global default which can
- * also be set to 0 for improving test code (no need to wait for input). The default debounce timeout is set to 0ms.
+ * Debounce utility used for debouncing user input. The default debounce timeout is set to 0ms.
  */
 export class NeonDebounceUtils {
   private static debounceTimeout = 0;
