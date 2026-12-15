@@ -4,8 +4,6 @@
  * @enum
  */
 export enum NeonBadgeColor {
-  /** Low contrast is a more subtle neutral palette which can be used for secondary actions & supporting text. */
-  LowContrast = 'low-contrast',
   /**
    * Display the button as high-contrast with inverted colors. This is useful for placing a button on a colored background.
    * NOTE: Supports Solid & Outline button styles only (gradient & text buttons are not supported)

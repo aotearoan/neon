@@ -30,11 +30,6 @@
         @include svg.color-with-svg(var(--neon-color-inverse));
       }
 
-      &.neon-badge--low-contrast:not(.neon-badge--disabled) {
-        background-color: var(--neon-background-color-badge-low-contrast);
-        @include svg.color-with-svg(var(--neon-color-text-tertiary));
-      }
-
       &.neon-badge--inverse:not(.neon-badge--disabled) {
         background-color: var(--neon-background-color-badge-inverse);
         @include svg.color-with-svg(var(--neon-color-text-primary));
