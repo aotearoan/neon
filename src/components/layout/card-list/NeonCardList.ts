@@ -21,6 +21,8 @@ import { NeonCardListStyle } from '@/model/layout/card-list/NeonCardListStyle';
 import { moveItem } from '@/utils/common/array/NeonArrayUtils';
 import NeonDraggableCard from '@/components/layout/card-list/draggable-card/NeonDraggableCard.vue';
 import NeonSkeletonLoader from '@/components/feedback/skeleton-loader/NeonSkeletonLoader.vue';
+import NeonToggle from '@/components/user-input/toggle/NeonToggle.vue';
+import type { NeonToggleModel } from '@/model/user-input/toggle/NeonToggleModel';
 
 type NeonCardListItem = NeonCardListModel<
   (NeonIdentifiable | (NeonIdentifiable & NeonSelectable)) & {
@@ -47,6 +49,7 @@ export default defineComponent({
     NeonLoadingStateCard,
     NeonSplashLoader,
     NeonSkeletonLoader,
+    NeonToggle,
   },
   props: {
     /**
@@ -76,6 +79,10 @@ export default defineComponent({
      * Make cards selectable.
      */
     selectable: { type: Boolean, default: false },
+    /**
+     * Support selecting multiple cards.
+     */
+    multiple: { type: Boolean, default: true },
     /**
      * Model for configuring the on-demand loading layout.
      */
@@ -131,6 +138,31 @@ export default defineComponent({
 
       return undefined;
     });
+
+    const singleSelectModel = computed<Array<NeonToggleModel>>(() => {
+      if (props.selectable && !props.multiple) {
+        return props.items.map((item) => ({
+          key: (item as unknown as NeonCardListModel<NeonIdentifiable>)?.model.id,
+          label: '',
+          disabled: (item as unknown as NeonCardListModel<NeonIdentifiable>).disabled,
+        }));
+      }
+
+      return [];
+    });
+
+    const singleSelectValue = computed<string>(() => {
+      if (props.selectable && !props.multiple) {
+        const selected = props.items.find((item) => (item as unknown as NeonSelectable).selected);
+        return (selected as unknown as NeonCardListModel<NeonIdentifiable>)?.model.id || '';
+      }
+
+      return '';
+    });
+
+    const toggleSingleSelect = (id: string) => {
+      emit('toggle-selected', id, true);
+    };
 
     const showMoreLabel = computed(() => {
       if (!props.pagination && props.loadOnDemand) {
@@ -188,6 +220,9 @@ export default defineComponent({
       dragIndex,
       isTreeList,
       getSortableComponent,
+      singleSelectValue,
+      singleSelectModel,
+      toggleSingleSelect,
     };
   },
 });

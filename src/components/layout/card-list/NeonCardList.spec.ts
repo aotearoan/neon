@@ -232,6 +232,21 @@ describe('NeonCardList', () => {
     expect(html()).toMatchSnapshot();
   });
 
+  it('renders single selectable cards', () => {
+    // given
+    const { html } = render(NeonCardList, {
+      props: {
+        items: modelSelectable,
+        selectable: true,
+        multiple: false,
+      },
+      slots: { card: '<p>test</p>' },
+      global: { plugins: [router] },
+    });
+    // when / then
+    expect(html()).toMatchSnapshot();
+  });
+
   it('renders sortable cards', () => {
     // given
     const { html } = render(NeonCardList, {
@@ -273,6 +288,25 @@ describe('NeonCardList', () => {
     await fireEvent.click(container.querySelectorAll('.neon-selectable-card')[0] as HTMLDivElement);
     // then
     expect(emitted()['toggle-selected'][0]).toEqual([modelSelectable[0].model.id, !modelSelectable[0].selected]);
+  });
+
+  it('emits toggle-selection event when card is clicked, single select mode', async () => {
+    // given
+    const { container, emitted } = render(NeonCardList, {
+      props: {
+        items: modelSelectable,
+        selectable: true,
+        multiple: false,
+      },
+      slots: { card: '<p>test</p>' },
+      global: { plugins: [router] },
+    });
+    // when
+    const inputs = container.querySelectorAll<HTMLInputElement>('.neon-toggle__input');
+    await fireEvent.click(inputs[1]);
+
+    // then
+    expect(emitted()['toggle-selected'][0]).toEqual([modelSelectable[1].model.id, true]);
   });
 
   it('renders default labels', () => {

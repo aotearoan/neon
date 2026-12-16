@@ -121,6 +121,24 @@
           <editor v-model="cardRadioButtons" />
         </neon-stack>
       </neon-card-body>
+      <neon-card-body>
+        <h2 class="neon-h3">Table style single select</h2>
+        <neon-stack gap="l">
+          <neon-stack>
+            <neon-toggle v-model="selected12" :model="modelCard" name="toggle-12" toggle-style="table">
+              <template #option="{ option, index }">
+                <neon-stack gap="s">
+                  <span v-if="option.label">{{ option.label }}</span>
+                  <span v-if="option.description" class="neon-color-text-tertiary">
+                    {{ option.description }}
+                  </span>
+                </neon-stack>
+              </template>
+            </neon-toggle>
+          </neon-stack>
+          <editor v-model="tableRadioButtons" />
+        </neon-stack>
+      </neon-card-body>
     </neon-card>
   </component-documentation>
 </template>

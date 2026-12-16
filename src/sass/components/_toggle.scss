@@ -67,11 +67,16 @@
     }
 
     &--card,
+    &--table,
     &--radio-buttons {
       align-items: flex-start;
 
       .neon-toggle__label {
         padding: var(--neon-space-8) 0;
+      }
+
+      .neon-toggle__radio-button {
+        transition: background-color ease-in-out var(--neon-animation-speed-fast);
       }
 
       @include toggle-mixins.radio-button-layout;
@@ -121,6 +126,20 @@
               border-color: var(--neon-color-#{$color});
             }
           }
+
+          &.neon-toggle--table {
+            .neon-toggle__label:not(.neon-toggle__label--disabled) {
+              &.neon-toggle__label:hover,
+              &.neon-toggle__label:focus-visible {
+                background-color: rgba(var(--neon-rgb-#{$color}), 0.03125);
+                border-bottom-color: var(--neon-border-color);
+
+                .neon-toggle__radio-button {
+                  box-shadow: none;
+                }
+              }
+            }
+          }
         }
       }
 
@@ -152,6 +171,31 @@
         border: var(--neon-border-input);
         width: 100%;
         border-radius: var(--neon-border-radius-input);
+      }
+    }
+
+    &.neon-toggle--table {
+      width: 100%;
+      align-items: center;
+      gap: 0;
+      border-top: var(--neon-border);
+
+      .neon-toggle__label {
+        outline: none;
+        padding: var(--neon-space-16);
+        padding-left: var(--neon-space-8);
+        border-bottom: var(--neon-border);
+        width: 100%;
+        border-radius: 0;
+        gap: var(--neon-space-20);
+
+        .neon-toggle__radio-button {
+          align-self: center;
+
+          &:not(.neon-toggle__label--disabled):not(.neon-toggle__label--checked) {
+            border-color: var(--neon-border-color);
+          }
+        }
       }
     }
 

@@ -110,7 +110,7 @@
       </neon-card-body>
       <neon-card-body>
         <neon-stack gap="l">
-          <h2 class="neon-h3">Selectable card list example</h2>
+          <h2 class="neon-h3">Multi select card list example</h2>
           <neon-card-list
             :items="selectableFilteredModel"
             :load-on-demand="selectableConfig"
@@ -129,6 +129,30 @@
             </template>
           </neon-card-list>
           <editor v-model="selectableTemplate" />
+        </neon-stack>
+      </neon-card-body>
+      <neon-card-body>
+        <neon-stack gap="l">
+          <h2 class="neon-h3">Single select card list example</h2>
+          <neon-card-list
+            :items="singleSelectableFilteredModel"
+            :load-on-demand="singleSelectableConfig"
+            :multiple="false"
+            :selectable="true"
+            color="brand"
+            @toggle-selected="toggleSingleSelected"
+          >
+            <template #header>
+              <neon-input v-model="singleSelectableFilter" placeholder="Filter results…" size="s" />
+            </template>
+            <template #card="{ model, index }">
+              <div class="card-contents">
+                <span class="card-title">{{ model.title }}</span>
+                <span class="card-description">{{ model.description }}</span>
+              </div>
+            </template>
+          </neon-card-list>
+          <editor v-model="singleSelectableTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -164,7 +164,7 @@
     .neon-number {
       width: 100%;
 
-      input.neon-number__input.neon-input__textfield {
+      .neon-number__input input.neon-input__textfield {
         &,
         &:focus {
           border: none;

@@ -91,6 +91,17 @@
       }
     }
 
+    &.neon-card-list--single-select {
+      .neon-card-list__card {
+        padding: 0;
+        border-bottom: none;
+
+        .neon-toggle__label {
+          justify-content: flex-start;
+        }
+      }
+    }
+
     &.neon-card-list--grid {
       .neon-card-list__cards {
         display: grid;
