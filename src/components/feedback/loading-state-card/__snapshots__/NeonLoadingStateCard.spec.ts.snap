@@ -6,15 +6,15 @@ exports[`NeonLoadingStateCard > renders card 1`] = `
     <!-- @slot inline contents -->
     <div class="neon-inline--gap-s neon-inline neon-loading-state-card__main-content">
       <!-- @slot inline contents -->
-      <div class="neon-skeleton-loader neon-loading-state-card__thumbnail">
+      <div aria-busy="true" class="neon-skeleton-loader neon-loading-state-card__thumbnail" role="status">
         <div class="neon-skeleton-loader__item"></div>
       </div>
-      <div class="neon-skeleton-loader neon-loading-state-card__main-content-item">
+      <div aria-busy="true" class="neon-skeleton-loader neon-loading-state-card__main-content-item" role="status">
         <div class="neon-skeleton-loader__item"></div>
         <div class="neon-skeleton-loader__item"></div>
       </div>
     </div>
-    <div class="neon-skeleton-loader neon-loading-state-card__additional-content">
+    <div aria-busy="true" class="neon-skeleton-loader neon-loading-state-card__additional-content" role="status">
       <div class="neon-skeleton-loader__item"></div>
     </div>
   </div>

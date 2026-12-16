@@ -1,0 +1,88 @@
+@use '../includes/svg';
+
+@mixin image-loader {
+  .neon-image-loader {
+    flex: 1 0 auto;
+    position: relative;
+    transition: all var(--neon-animation-speed-fast) ease-in-out;
+
+    img,
+    .neon-icon,
+    .neon-skeleton-loader {
+      border-radius: var(--neon-border-radius-image-loader);
+      transition: all var(--neon-animation-speed-fast) ease-in-out;
+    }
+
+    .neon-skeleton-loader {
+      position: absolute;
+      flex: 1 0 auto;
+      opacity: 1;
+    }
+
+    .neon-icon {
+      flex: 1 0 auto;
+      width: 100%;
+
+      svg {
+        width: 24rem;
+        height: 24rem;
+      }
+    }
+
+    img {
+      opacity: 0;
+    }
+
+    &.neon-image-loader--error,
+    &.neon-image-loader--loaded {
+      .neon-skeleton-loader {
+        opacity: 0;
+      }
+    }
+
+    &.neon-image-loader--loaded {
+      img {
+        opacity: 1;
+      }
+    }
+
+    &.neon-image-loader--error {
+      img {
+        display: none;
+      }
+    }
+
+    .neon-icon {
+      background-color: var(--neon-color-disabled-background);
+    }
+
+    &--contain,
+    &--cover {
+      width: 100%;
+      height: 100%;
+
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    &--contain {
+      object-fit: contain;
+      align-items: center;
+      justify-content: center;
+
+      img {
+        object-fit: contain;
+      }
+    }
+
+    &--cover {
+      object-fit: cover;
+
+      img {
+        object-fit: cover;
+      }
+    }
+  }
+}

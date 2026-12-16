@@ -20,6 +20,7 @@
 @use './presentation/tabs/Tabs';
 @use './presentation/image-carousel/ImageCarousel';
 @use './presentation/empty-state/EmptyState';
+@use 'src/app/views/presentation/image-loader/ImageLoader';
 @use './source/Source';
 @use './user-input/button/Button';
 @use './user-input/drop-zone/DropZone';

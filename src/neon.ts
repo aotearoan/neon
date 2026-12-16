@@ -40,6 +40,7 @@ export { default as NeonGridArea } from './components/layout/grid/grid-area/Neon
 export { default as NeonHeader } from './components/presentation/header/NeonHeader.vue';
 export { default as NeonIcon } from './components/presentation/icon/NeonIcon.vue';
 export { default as NeonImageCarousel } from './components/presentation/image-carousel/NeonImageCarousel.vue';
+export { default as NeonImageLoader } from './components/presentation/image-loader/NeonImageLoader.vue';
 export { default as NeonInline } from './components/layout/inline/NeonInline.vue';
 export { default as NeonInput } from './components/user-input/input/NeonInput.vue';
 export { default as NeonInputIndicator } from './components/user-input/input-indicator/NeonInputIndicator.vue';
@@ -130,6 +131,7 @@ export { NeonInputIndicatorStyle } from '@/model/user-input/input-indicator/Neon
 export { NeonInputColor } from './model/user-input/input/NeonInputColor';
 export { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
 export { NeonInputType } from '@/model/user-input/input/NeonInputType';
+export { NeonImageObjectFit } from './model/presentation/image-loader/NeonImageObjectFit';
 export { NeonLabelColor } from './model/presentation/label/NeonLabelColor';
 export { NeonLabelSize } from '@/model/presentation/label/NeonLabelSize';
 export { NeonLayoutSize } from '@/model/common/layout/NeonLayoutSize';

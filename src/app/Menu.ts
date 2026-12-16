@@ -483,6 +483,13 @@ export class Menu {
                 anchors: ['Examples', 'API'],
               },
               {
+                path: 'image-loader',
+                page: 'ImageLoader',
+                name: 'Image Loader',
+                component: 'NeonImageLoader',
+                anchors: ['Examples', 'API'],
+              },
+              {
                 path: 'label',
                 page: 'Label',
                 component: 'NeonLabel',

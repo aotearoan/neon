@@ -1514,4 +1514,11 @@
    * Set the margin below the field component
    */
   --neon-margin-bottom-field: var(--neon-space-8);
+
+  /* Image loader component */
+  /**
+   * @component NeonImageLoader
+   * The border radius of the image loader component
+   */
+  --neon-border-radius-image-loader: var(--neon-border-radius-4);
 }

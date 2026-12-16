@@ -1078,17 +1078,17 @@
    * @component NeonSkeletonLoader
    * 1st loading color.
    */
-  --neon-color-loading-1: rgb(24, 24, 24);
+  --neon-color-loading-1: #191919;
   /**
    * @component NeonSkeletonLoader
    * 2nd loading color.
    */
-  --neon-color-loading-2: rgb(32, 32, 32);
+  --neon-color-loading-2: rgba(255, 255, 255, 0.02);
   /**
    * @component NeonSkeletonLoader
    * 3rd loading color.
    */
-  --neon-color-loading-3: rgba(32, 32, 32, 0.5);
+  --neon-color-loading-3: rgba(255, 255, 255, 0.025);
 
 
   /* scrollbars */

@@ -1,0 +1,14 @@
+.image-loader {
+  .image-loader__images {
+    align-items: flex-start;
+  }
+
+  .image-loader__image {
+    max-width: 250rem;
+  }
+
+  .image-loader__image-fixed {
+    max-width: 250rem;
+    max-height: 250rem;
+  }
+}
