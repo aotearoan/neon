@@ -28,15 +28,15 @@ jobs:
 
       - name: install Node Dependencies
         if: steps.cache-node-modules.outputs.cache-hit != 'true'
-        run: npm install
+        run: pnpm install
 
       - name: Build
-        run: npm run build
+        run: pnpm run build
 
       - name: Lint code
-        run: npm run lint-ci
+        run: pnpm run lint-ci
 
       - name: Run unit test and collect coverage
-        run: npm run test
+        run: pnpm run test
         env:
           FORCE_COLOR: true
