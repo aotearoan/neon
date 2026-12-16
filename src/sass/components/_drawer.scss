@@ -121,6 +121,14 @@
         background-color: var(--neon-background-color-overlay);
       }
     }
+
+    &__close {
+      --neon-border-color-outline-button-inactive-primary: transparent;
+      position: absolute;
+      z-index: var(--neon-z-index-above);
+      @include layout.top($multiplier: 0.5);
+      @include layout.right($multiplier: 0.5);
+    }
   }
 
   .neon-page--with-top-nav {

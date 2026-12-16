@@ -128,7 +128,7 @@ export default defineComponent({
   ],
   setup(props, { emit, expose }) {
     const attrs = useAttrs();
-    const neonInput = ref<HTMLElement | null>(null);
+    const neonInput = ref<HTMLInputElement | null>(null);
     const focused = ref(false);
 
     const sanitizedAttributes = computed(() => {

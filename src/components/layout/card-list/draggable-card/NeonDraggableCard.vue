@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import NeonInline from '@/components/layout/inline/NeonInline.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 
 /**
  * Draggable card component for use with NeonCardList.
@@ -15,7 +15,7 @@ const props = defineProps<{
   /**
    * The color used for the card hover states.
    */
-  color?: NeonFunctionalColor;
+  color?: NeonIconColor;
   /**
    * The index of the card currently being dragged.
    */
@@ -100,7 +100,7 @@ const dragInProgress = computed<boolean>(() => {
     <transition mode="out-in" name="neon-drag-handle-transition">
       <neon-icon
         v-if="draggable"
-        :color="NeonFunctionalColor.LowContrast"
+        :color="NeonIconColor.LowContrast"
         class="neon-draggable-card__handle-icon"
         name="drag-handle"
       />

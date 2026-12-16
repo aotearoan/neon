@@ -24,12 +24,6 @@ import NeonSkeletonLoader from '@/components/feedback/skeleton-loader/NeonSkelet
 import NeonToggle from '@/components/user-input/toggle/NeonToggle.vue';
 import type { NeonToggleModel } from '@/model/user-input/toggle/NeonToggleModel';
 
-type NeonCardListItem = NeonCardListModel<
-  (NeonIdentifiable | (NeonIdentifiable & NeonSelectable)) & {
-    children?: NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>[];
-  }
->[];
-
 /**
  * TODO: consider refactoring since it's no longer just a layout component when selectable.
  * Represent lists of objects as cards. This is intended to be a more responsive replacement for tables. This component
@@ -56,7 +50,11 @@ export default defineComponent({
      * Items to display as cards. Each item should be a NeonCardListModel.
      */
     items: {
-      type: Array as () => NeonCardListItem[],
+      type: Array as () => NeonCardListModel<
+        (NeonIdentifiable | (NeonIdentifiable & NeonSelectable)) & {
+          children?: NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>[];
+        }
+      >[],
       required: true,
     },
     /**

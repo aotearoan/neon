@@ -43,7 +43,7 @@
       <template v-else>
         <template v-for="(item, index) in items">
           <component
-            :is="getSortableComponent(item?.href)"
+            :is="getSortableComponent(!!item.href)"
             v-if="!item.disabled && (sortable || item.href)"
             :key="`${item.model.id ?? index}-link`"
             :class="color && `neon-card-list__link--${color}`"
@@ -120,8 +120,8 @@
                 <div v-if="isTreeList && $slots['tree-card']" class="neon-card-list__tree">
                   <div class="neon-card-list__tree-parent">
                     <neon-link
-                      v-if="item.model?.href"
-                      :href="item.model.href"
+                      v-if="item.href"
+                      :href="item.href"
                       class="neon-card-list__link"
                       no-style
                       outline-style="background"
@@ -134,14 +134,14 @@
                   </div>
 
                   <div class="neon-card-list__tree-children">
-                    <div v-if="item.model?.children?.length > 0" class="tree-line-column">
+                    <div v-if="(item.model?.children?.length ?? 0) > 0" class="tree-line-column">
                       <div class="tree-vertical-line"></div>
                     </div>
 
                     <div class="tree-children-content">
                       <div
                         v-for="(child, cIndex) in item.model?.children || []"
-                        :key="`${child.id ?? cIndex}-child`"
+                        :key="`${child.model.id ?? cIndex}-child`"
                         class="tree-child-item"
                       >
                         <div class="neon-card-list__card tree-child">

@@ -112,4 +112,5 @@ $neon-components: null !default;
   @include components.draggable-card;
   @include components.focus-layout;
   @include components.image-loader;
+  @include components.form;
 }

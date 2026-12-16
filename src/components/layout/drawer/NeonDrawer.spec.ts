@@ -68,6 +68,24 @@ describe('NeonDrawer', () => {
     expect(html()).not.toMatch('neon-drawer--with-overlay');
   });
 
+  it('renders close button when closeIcon is enabled', async () => {
+    // given
+    const { container, rerender } = harness;
+    await rerender({ open: true, closeIcon: true });
+    // when / then
+    expect(container.querySelector('.neon-drawer__close')).not.toBeNull();
+  });
+
+  it('emits close event on close button click', async () => {
+    // given
+    const { container, emitted } = render(NeonDrawer, { props: { open: true, closeIcon: true } });
+    const closeButton = container.querySelector('.neon-drawer__close');
+    // when / then
+    expect(closeButton).not.toBeNull();
+    await fireEvent.click(closeButton as Element);
+    expect(emitted().close).toEqual([[]]);
+  });
+
   it('emits close event on escape key', async () => {
     // given
     const { emitted, getByText } = render(NeonDrawer, { props: { open: true }, slots: { default: '<p>XDD</p>' } });

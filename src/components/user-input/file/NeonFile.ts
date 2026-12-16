@@ -126,11 +126,11 @@ export default defineComponent({
 
     const onInput = (event: Event) => {
       if (event.target) {
-        const theFiles = (event.target as HTMLInputElement).files;
+        const theFiles = (event.target as unknown as HTMLInputElement).files;
         const newFiles = theFiles
           ? Array.from(theFiles).filter((file) => !files.value.find((f) => f.name === file.name))
           : [];
-        files.value = props.multiple ? [...files.value, ...newFiles] : newFiles;
+        files.value = props.multiple ? [...(files.value as File[]), ...newFiles] : newFiles;
         emitFiles();
       }
     };

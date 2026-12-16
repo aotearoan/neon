@@ -268,6 +268,13 @@ export class Menu {
                 component: 'NeonFooter',
               },
               {
+                path: 'form',
+                page: 'Form',
+                component: 'NeonForm',
+                keywords: 'submit form',
+                anchors: ['Examples', 'Description', 'API'],
+              },
+              {
                 path: 'grid',
                 page: 'Grid',
                 component: 'NeonGrid',
