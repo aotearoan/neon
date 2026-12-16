@@ -28,7 +28,7 @@ export default defineComponent({
 
     const sanitizedAttributes = computed(() => {
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
-      const { iconClick, ...sanitized } = attrs;
+      const { iconClick, class: _unused, ...sanitized } = attrs;
       return sanitized;
     });
 

@@ -11,7 +11,7 @@ exports[`NeonEmptyState > renders content 1`] = `
     <p>No items found</p>
   </div>
   <div class="neon-inline--gap-m neon-inline neon-empty-state__ctas">
-    <!-- @slot inline contents --><a href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--primary neon-button--solid neon-button--state-ready neon-button neon-empty-state__cta neon-empty-state__cta neon-button--m neon-button--primary neon-button--solid neon-button--state-ready neon-button neon-empty-state__cta neon-empty-state__cta" tabindex="0" disabled="false" role="button">
+    <!-- @slot inline contents --><a href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--primary neon-button--solid neon-button--state-ready neon-button neon-empty-state__cta" tabindex="0" disabled="false" role="button">
       <!-- @slot the content of the link -->
       <!--v-if--><span class="neon-button__label">Add something</span>
     </a>

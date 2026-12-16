@@ -139,6 +139,7 @@ export default defineComponent({
         onFocus,
         // eslint-disable-next-line @typescript-eslint/no-unused-vars
         onIconClick,
+        class: _unused,
         ...sanitized
       } = attrs;
 

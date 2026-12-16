@@ -98,7 +98,7 @@ export default defineComponent({
     const attrs = useAttrs();
 
     const sanitizedAttributes = computed(() => {
-      const { ...sanitized } = attrs;
+      const { class: _unused, ...sanitized } = attrs;
       return sanitized;
     });
 

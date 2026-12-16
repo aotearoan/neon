@@ -4,7 +4,7 @@ exports[`NeonBadge > renders editable 1`] = `
 "<div class="neon-badge--primary neon-badge--m neon-badge--with-image neon-badge--editable neon-badge--square neon-badge"><img alt="Badge" src="/test.jpg" class="neon-badge__image">
   <div aria-disabled="false" class="neon-file--primary neon-file--m neon-file--single neon-file--direct-upload neon-file neon-badge__upload">
     <!--v-if-->
-    <div class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-file__input" accept="image/*" multiple="false"><input aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="file" class="neon-input__textfield neon-input__text neon-file__input" accept="image/*" value="">
+    <div class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-file__input" accept="image/*" multiple="false"><input aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="file" class="neon-input__textfield neon-input__text" accept="image/*" value="">
       <!--v-if-->
     </div>
     <div class="neon-button-group neon-file__actions">
