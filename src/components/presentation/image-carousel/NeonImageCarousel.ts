@@ -2,6 +2,7 @@ import { defineComponent, onMounted, onUnmounted, ref, watch } from 'vue';
 import type { NeonCarouselImage } from '@/model/presentation/image-carousel/NeonCarouselImage';
 import NeonLink from '@/components/navigation/link/NeonLink.vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
+import NeonInline from '@/components/layout/inline/NeonInline.vue';
 import NeonStack from '@/components/layout/stack/NeonStack.vue';
 
 /**
@@ -16,6 +17,7 @@ export default defineComponent({
   name: 'NeonImageCarousel',
   components: {
     NeonButton,
+    NeonInline,
     NeonLink,
     NeonStack,
   },
@@ -98,6 +100,34 @@ export default defineComponent({
       }
     };
 
+    const isVideoFilename = (filenameOrUrl: string): boolean => {
+      if (!filenameOrUrl) {
+        return false;
+      }
+
+      const hasExtension = filenameOrUrl.includes('.');
+      const extension = filenameOrUrl.split('.').pop()?.toLowerCase();
+
+      return (hasExtension && extension && ['mp4'].includes(extension)) || false;
+    };
+
+    const pauseVideoPlayback = (slideIndex: number): void => {
+      if (!carouselItems.value) {
+        return;
+      }
+
+      const leavingSlide: HTMLElement | undefined = Array.from(
+        carouselItems.value.querySelectorAll('.neon-image-carousel__item'),
+      )
+        .filter((x) => x)
+        .at(slideIndex) as HTMLElement | undefined;
+
+      if (leavingSlide) {
+        const video: HTMLVideoElement | null = leavingSlide.querySelector('.neon-image-carousel__video');
+        video?.pause();
+      }
+    };
+
     onMounted(() => {
       const options = {
         root: carouselItems.value,
@@ -152,6 +182,15 @@ export default defineComponent({
     );
 
     watch(
+      () => currentImage.value,
+      (newValue: number, oldValue: number | undefined) => {
+        if (typeof oldValue !== 'undefined') {
+          pauseVideoPlayback(oldValue);
+        }
+      },
+    );
+
+    watch(
       () => props.expanded,
       (value: boolean) => {
         if (isExpanded.value !== value) {
@@ -172,6 +211,7 @@ export default defineComponent({
       previous,
       scrollTo,
       toggleExpanded,
+      isVideoFilename,
     };
   },
 });

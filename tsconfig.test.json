@@ -1,35 +1,17 @@
 {
   "extends": "./tsconfig.json",
-  "include": [
-    "env.d.ts",
-    "**/*.d.ts",
-    "src/**/*",
-    "src/*.ts",
-    "src/**/*.vue",
-    "test/**/*"
-  ],
-  "exclude": [
-    "dist",
-    "node_modules",
-    "src/app/**/*"
-  ],
+  "include": ["env.d.ts", "**/*.d.ts", "src/**/*", "src/*.ts", "src/**/*.vue", "test/**/*"],
+  "exclude": ["dist", "node_modules", "src/app/**/*"],
   "compilerOptions": {
     "rootDir": ".",
     "ignoreDeprecations": "6.0",
-    "target": "es2020",
-    "module": "es2020",
-    "lib": [
-      "dom",
-      "es2020"
-    ],
+    "target": "es2022",
+    "module": "es2022",
+    "lib": ["dom", "es2022"],
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
+      "@/*": ["./src/*"]
     },
-    "rootDirs": [
-      "src"
-    ],
+    "rootDirs": ["src"],
     "outDir": "dist/",
     "strict": true,
     "jsx": "react-jsx",
@@ -49,10 +31,6 @@
     "sourceMap": true,
     "declaration": true,
     "declarationDir": "./dist/",
-    "types": [
-      "vitest/globals",
-      "node",
-      "vue"
-    ]
+    "types": ["vitest/globals", "node", "vue"]
   }
 }

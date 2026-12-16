@@ -10,27 +10,16 @@
     "version.ts",
     "src/**/*.json"
   ],
-  "exclude": [
-    "dist",
-    "node_modules",
-    "**/*.spec.ts"
-  ],
+  "exclude": ["dist", "node_modules", "**/*.spec.ts"],
   "compilerOptions": {
     "resolveJsonModule": true,
-    "target": "es2020",
-    "module": "es2020",
-    "lib": [
-      "dom",
-      "es2020"
-    ],
+    "target": "es2022",
+    "module": "es2022",
+    "lib": ["dom", "es2022"],
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
+      "@/*": ["./src/*"]
     },
-    "rootDirs": [
-      "src"
-    ],
+    "rootDirs": ["src"],
     "outDir": "dist/",
     "allowJs": true,
     "strict": true,
@@ -49,11 +38,7 @@
     "sourceMap": true,
     "declaration": true,
     "declarationDir": "./dist/",
-    "types": [
-      "node",
-      "vue",
-      "vite/client"
-    ]
+    "types": ["node", "vue", "vite/client"]
   },
   "references": [
     {

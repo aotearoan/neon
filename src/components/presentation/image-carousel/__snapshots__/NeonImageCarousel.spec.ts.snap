@@ -19,6 +19,14 @@ exports[`NeonImageCarousel > renders carousel 1`] = `
         <li class="neon-image-carousel__item"><img alt="Pic 2 alt" src="/images/image-carousel/pic-02.jpg" class="neon-image-carousel__image">
           <!--v-if-->
         </li>
+        <li class="neon-image-carousel__item"><video aria-label="Video 1 alt" class="neon-image-carousel__video" controls="">
+            <source src="/images/image-carousel/video-01.mp4">
+          </video>
+          <!--v-if-->
+        </li>
+        <li class="neon-image-carousel__item"><img alt="Video 1 alt" src="" class="neon-image-carousel__image">
+          <!--v-if-->
+        </li>
       </ul><button class="neon-button--l neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--with-icon neon-button--icon-only neon-button neon-image-carousel__next neon-image-carousel__next" tabindex="0" type="button" title="Next">
         <div class="neon-icon--name-chevron-right neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
             <path class="neon-svg--fill" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
@@ -40,7 +48,17 @@ exports[`NeonImageCarousel > renders carousel 1`] = `
           <div class="neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>
           </div>
-        </a></div><span class="neon-image-carousel__label" tabindex="-1">2 images</span>
+        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 3" role="button">
+          <!-- @slot the content of the link -->
+          <div class="neon-image-carousel__nav-item" tabindex="-1">
+            <div class="neon-image-carousel__nav-item-indicator"></div>
+          </div>
+        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 4" role="button">
+          <!-- @slot the content of the link -->
+          <div class="neon-image-carousel__nav-item" tabindex="-1">
+            <div class="neon-image-carousel__nav-item-indicator"></div>
+          </div>
+        </a></div><span class="neon-image-carousel__label" tabindex="-1">4 images</span>
     </div>
   </div>
 </div>"
@@ -65,6 +83,14 @@ exports[`NeonImageCarousel > renders carousel without label 1`] = `
         <li class="neon-image-carousel__item"><img alt="Pic 2 alt" src="/images/image-carousel/pic-02.jpg" class="neon-image-carousel__image">
           <!--v-if-->
         </li>
+        <li class="neon-image-carousel__item"><video aria-label="Video 1 alt" class="neon-image-carousel__video" controls="">
+            <source src="/images/image-carousel/video-01.mp4">
+          </video>
+          <!--v-if-->
+        </li>
+        <li class="neon-image-carousel__item"><img alt="Video 1 alt" src="" class="neon-image-carousel__image">
+          <!--v-if-->
+        </li>
       </ul><button class="neon-button--l neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--with-icon neon-button--icon-only neon-button neon-image-carousel__next neon-image-carousel__next" tabindex="0" type="button" title="Next">
         <div class="neon-icon--name-chevron-right neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
             <path class="neon-svg--fill" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
@@ -82,6 +108,16 @@ exports[`NeonImageCarousel > renders carousel without label 1`] = `
             <div class="neon-image-carousel__nav-item-indicator"></div>
           </div>
         </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 2" role="button">
+          <!-- @slot the content of the link -->
+          <div class="neon-image-carousel__nav-item" tabindex="-1">
+            <div class="neon-image-carousel__nav-item-indicator"></div>
+          </div>
+        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 3" role="button">
+          <!-- @slot the content of the link -->
+          <div class="neon-image-carousel__nav-item" tabindex="-1">
+            <div class="neon-image-carousel__nav-item-indicator"></div>
+          </div>
+        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 4" role="button">
           <!-- @slot the content of the link -->
           <div class="neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>

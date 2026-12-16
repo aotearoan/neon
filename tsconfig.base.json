@@ -1,27 +1,18 @@
 {
   "extends": "@vue/tsconfig/tsconfig.json",
-  "include": [
-    "vite.config.*",
-    "package.json"
-  ],
+  "include": ["vite.config.*", "package.json"],
   "compilerOptions": {
-    "target": "es2020",
-    "module": "es2020",
+    "target": "es2022",
+    "module": "es2022",
     "moduleResolution": "bundler",
     // workaround for https://github.com/vuejs/tsconfig/issues/6
     "preserveValueImports": false,
     "importsNotUsedAsValues": "remove",
     "verbatimModuleSyntax": true,
     // end workaround
-    "lib": [
-      "dom",
-      "es2020"
-    ],
+    "lib": ["dom", "es2022"],
     "composite": true,
     "noEmit": false,
-    "types": [
-      "node",
-      "vite/client"
-    ]
+    "types": ["node", "vite/client"]
   }
 }

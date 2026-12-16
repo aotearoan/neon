@@ -69,7 +69,8 @@
       }
     }
 
-    .neon-image-carousel__image {
+    .neon-image-carousel__image,
+    .neon-image-carousel__video {
       object-fit: contain;
       cursor: pointer;
       max-width: 100%;
@@ -86,28 +87,32 @@
     }
 
     .neon-image-carousel__nav-item {
-      width: 12rem;
-      height: 12rem;
       justify-content: center;
       align-items: center;
       cursor: pointer;
 
       &-indicator {
-        width: 10rem;
-        height: 10rem;
-        border-radius: 50%;
-        border: var(--neon-border);
-        border-color: var(--neon-color-image-carousel-nav-indicator);
+        width: 12rem;
+        height: 12rem;
+        border-radius: 12rem;
+        background-color: var(--neon-color-disabled-border);
+        transition: all ease-in-out var(--neon-animation-speed-fast);
+
       }
 
       &--active,
       &:hover {
         .neon-image-carousel__nav-item-indicator {
           background-color: var(--neon-color-image-carousel-nav-indicator);
-          border: none;
         }
 
         margin-left: var(--neon-image-carousel-swipe-distance);
+      }
+
+      &--active {
+        .neon-image-carousel__nav-item-indicator {
+          width: 32rem;
+        }
       }
 
       &:focus-visible {
@@ -176,7 +181,8 @@
         }
       }
 
-      .neon-image-carousel__image {
+      .neon-image-carousel__image,
+      .neon-image-carousel__video {
         cursor: default;
       }
 
@@ -200,19 +206,23 @@
       }
 
       .neon-image-carousel__nav-item {
-        width: 24rem;
-        height: 24rem;
-
         &-indicator {
           width: 12rem;
           height: 12rem;
           border-color: var(--neon-color-image-carousel-expanded-nav-indicator);
+          transition: all ease-in-out var(--neon-animation-speed-fast);
         }
 
         &--active,
         &:hover {
           .neon-image-carousel__nav-item-indicator {
             background-color: var(--neon-color-image-carousel-expanded-nav-indicator);
+          }
+        }
+
+        &--active {
+          .neon-image-carousel__nav-item-indicator {
+            width: 32rem;
           }
         }
       }
