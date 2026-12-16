@@ -9,20 +9,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
           node-version: ~24.14.1
-      - run: pnpm install
+      - run: pnpm install --frozen-lockfile
   publish-npm:
     needs: build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
           node-version: ~24.14.1
           registry-url: https://registry.npmjs.org/
-      - run: pnpm install
+      - run: pnpm install --frozen-lockfile
       - run: pnpm run build
       - run: pnpm pack
       - run: |
@@ -35,11 +35,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
           node-version: ~24.14.1
           registry-url: https://npm.pkg.github.com/
-      - run: pnpm install
+      - run: pnpm install --frozen-lockfile
       - run: pnpm run build
       - run: pnpm pack
       - run: |
@@ -52,12 +52,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
           node-version: ~24.14.1
           registry-url: https://npm.pkg.github.com/
       - run: |
           git config user.name "aotearoan"
           git config user.email "andrew@aotearoan.com"
-      - run: pnpm install
+      - run: pnpm install --frozen-lockfile
       - run: pnpm run gh-pages-deploy
