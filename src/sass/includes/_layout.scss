@@ -1,3 +1,4 @@
+@use 'sass:list';
 @use 'sass:map';
 @use 'responsive';
 
@@ -30,28 +31,34 @@ $spacings: (
 
 @mixin spacing-horizontal($paddingOrMargin, $breakpoint, $multiplier) {
   @include responsive.responsive($breakpoint) {
-    #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 2)}));
+    #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 2)}));
   }
 }
 
 @mixin spacing-vertical($paddingOrMargin, $breakpoint, $multiplier) {
   @include responsive.responsive($breakpoint) {
-    #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 1)}));
+    #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 1)}));
+  }
+}
+
+@mixin spacing-position($property, $breakpoint, $index, $multiplier) {
+  @include responsive.responsive($breakpoint) {
+    #{$property}: calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), $index)}));
   }
 }
 
 @mixin spacing-top($paddingOrMargin, $breakpoint) {
   @include responsive.responsive($breakpoint) {
-    #{$paddingOrMargin}-top: var(--#{nth(map.get($spacings, $breakpoint), 1)});
+    #{$paddingOrMargin}-top: var(--#{list.nth(map.get($spacings, $breakpoint), 1)});
   }
 }
 
 @mixin spacing($paddingOrMargin, $breakpoint, $multiplier: 1, $square: false) {
   @include responsive.responsive($breakpoint) {
     @if ($square) {
-      #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 1)}));
+      #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 1)}));
     } @else {
-      #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 1)})) calc(#{$multiplier} * var(--#{nth(map.get($spacings, $breakpoint), 2)}));
+      #{$paddingOrMargin}: calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 1)})) calc(#{$multiplier} * var(--#{list.nth(map.get($spacings, $breakpoint), 2)}));
     }
   }
 }
@@ -96,6 +103,30 @@ $spacings: (
   @include spacing-vertical('padding-bottom', larger-than-tablet, $multiplier-bottom);
   @include spacing-vertical('padding-bottom', tablet, $multiplier-bottom);
   @include spacing-vertical('padding-bottom', mobile-large, $multiplier-bottom);
+}
+
+@mixin top($multiplier: 1) {
+  @include spacing-position('top', larger-than-tablet, 1, $multiplier);
+  @include spacing-position('top', tablet, 1, $multiplier);
+  @include spacing-position('top', mobile-large, 1, $multiplier);
+}
+
+@mixin right($multiplier: 1) {
+  @include spacing-position('right', larger-than-tablet, 2, $multiplier);
+  @include spacing-position('right', tablet, 2, $multiplier);
+  @include spacing-position('right', mobile-large, 2, $multiplier);
+}
+
+@mixin bottom($multiplier: 1) {
+  @include spacing-position('bottom', larger-than-tablet, 1, $multiplier);
+  @include spacing-position('bottom', tablet, 1, $multiplier);
+  @include spacing-position('bottom', mobile-large, 1, $multiplier);
+}
+
+@mixin left($multiplier: 1) {
+  @include spacing-position('left', larger-than-tablet, 2, $multiplier);
+  @include spacing-position('left', tablet, 2, $multiplier);
+  @include spacing-position('left', mobile-large, 2, $multiplier);
 }
 
 // margin mixins
@@ -166,8 +197,16 @@ $spacings: (
 }
 
 @mixin layout-gaps {
-  &--gap-z {
-    gap: 0;
+  &--gap-none {
+    gap: var(--neon-space-none);
+  }
+
+  &--gap-xxs {
+    gap: var(--neon-space-xss);
+  }
+
+  &--gap-xs {
+    gap: var(--neon-space-xs);
   }
 
   &--gap-s {
@@ -204,5 +243,13 @@ $spacings: (
     @include responsive.responsive(mobile-large) {
       gap: var(--neon-gap-mobile-l);
     }
+  }
+
+  &--gap-xl {
+    gap: var(--neon-space-xl);
+  }
+
+  &--gap-xxl {
+    gap: var(--neon-space-xxl);
   }
 }

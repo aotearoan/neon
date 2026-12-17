@@ -6,8 +6,7 @@
     display: flex;
     align-items: flex-start;
     background-color: var(--neon-background-color-footer);
-    border-top: var(--neon-border-top-footer);
-    color: var(--neon-color-neutral);
+    color: var(--neon-color-text-tertiary);
     margin: 0 calc(-1 * var(--neon-gutter));
 
     &__container {
@@ -23,6 +22,7 @@
         padding: 0 var(--neon-gutter);
         font-size: var(--neon-font-size-m);
         max-width: var(--neon-max-width-page);
+        margin: 0 auto;
       }
 
       @include responsive.responsive(tablet) {
@@ -32,9 +32,9 @@
     }
   }
 
-  .neon-page--with-side-nav .neon-footer .neon-footer__container {
+  .neon-page--center .neon-footer .neon-footer__container {
     @include responsive.responsive(larger-than-tablet) {
-      max-width: calc(var(--neon-max-width-page) - var(--neon-side-nav-width));
+      max-width: 100%;
     }
   }
 
@@ -42,33 +42,26 @@
     .neon-footer {
       margin: 0;
       position: relative;
-      border-top: none;
 
       &__container {
         z-index: var(--neon-z-index-above);
-      }
-
-      &:before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        height: var(--neon-footer-height);
-        width: calc(100vw - var(--neon-side-nav-width));
-        border-top: var(--neon-border-color) var(--neon-border-style) var(--neon-border-width-footer);
-        background-color: var(--neon-background-color-footer);
-
-        @include responsive.responsive(tablet) {
-          margin: 0 calc(-1 * var(--neon-gutter));
-          width: calc(100% + 2 * var(--neon-gutter));
-        }
       }
     }
   }
 
   .neon-page--center {
-    .neon-footer__container {
+    .neon-footer {
+      max-width: calc(var(--neon-max-width-page) + 2 * var(--neon-gutter));
       margin: 0 auto;
+      padding-left: var(--neon-gutter);
+      padding-right: var(--neon-gutter);
+      width: 100%;
+
+      .neon-footer__container {
+        margin: 0 auto;
+        padding: 0;
+        border-top: var(--neon-border-top-footer);
+      }
     }
   }
 }

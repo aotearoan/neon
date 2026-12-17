@@ -44,12 +44,12 @@ export default defineComponent({
     const route = useRoute();
     const routerUrl = computed(() => (props.href?.indexOf('/') === 0 ? props.href : undefined));
 
-    const activeRoute = computed(() => routerUrl.value && route.fullPath.indexOf(routerUrl.value) === 0);
+    const activeRoute = computed(() => routerUrl.value && route.fullPath.startsWith(routerUrl.value));
     const exactRoute = computed(() => activeRoute.value && props.href === route.fullPath);
 
     const sanitizedAttributes = computed(() => {
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
-      const { onClick, ...sanitized } = attrs;
+      const { onClick, class: _unused, ...sanitized } = attrs;
       return sanitized;
     });
 

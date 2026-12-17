@@ -6,7 +6,7 @@ import { Menu } from '@/app/Menu';
 import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
 
 export default defineComponent({
-  name: 'ImageDevice',
+  name: 'ImageCarousel',
   components: {
     NeonCard,
     NeonCardBody,
@@ -60,8 +60,16 @@ export default defineComponent({
         alt: 'Impression, Sunrise [close up] -  Claude Monet',
       },
       {
-        src: '/images/image-carousel/pic-09.png',
+        src: 'images/image-carousel/pic-09.png',
         alt: 'Gala Contemplating the Mediterranean Sea which at Twenty Meters Becomes the Portrait of Abraham Lincoln-Homage to Rothko - Salvador Dalí',
+      },
+      {
+        src: 'images/image-carousel/pic-10.gif',
+        alt: 'XCOPY Right Click and Save As guy',
+      },
+      {
+        src: 'images/image-carousel/video-01.mp4',
+        alt: 'A video artwork by Joe Pease',
       },
     ];
 

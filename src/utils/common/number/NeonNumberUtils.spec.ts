@@ -1,4 +1,5 @@
 import { NeonNumberUtils } from './NeonNumberUtils';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonNumberUtils', () => {
   describe('parseNumber', () => {
@@ -65,7 +66,6 @@ describe('NeonNumberUtils', () => {
     });
 
     it('format template', () => {
-      // eslint-disable-next-line no-template-curly-in-string
       expect(NeonNumberUtils.formatNumber(240.34, { format: '${value}NZD' })).toEqual('$240.34NZD');
     });
   });

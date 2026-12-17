@@ -2,11 +2,11 @@
 @use '../includes/layout';
 @use '../includes/responsive';
 
-// base HTML & body styles required for initialising Neon. These are styles that are used outside the .neon-app
-// scope (the mount point of the Vue app).
+// base HTML & body styles required for initialising Neon.
 @mixin base-html {
   background-color: var(--neon-background-color);
   font-size: 1px;
+  overscroll-behavior: none;
 
   body {
     text-rendering: optimizeLegibility;

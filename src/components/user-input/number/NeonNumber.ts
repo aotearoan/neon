@@ -1,5 +1,5 @@
 import { computed, defineComponent, ref, useAttrs } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
@@ -46,7 +46,7 @@ export default defineComponent({
     /**
      * The component color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * The component size.
      */
@@ -117,7 +117,7 @@ export default defineComponent({
 
     const sanitizedAttributes = computed(() => {
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
-      const { onBlur, onFocus, ...sanitized } = attrs;
+      const { onBlur, onFocus, class: _unused, ...sanitized } = attrs;
       return sanitized;
     });
 
@@ -143,7 +143,7 @@ export default defineComponent({
     });
 
     const computedValue = computed(() => {
-      const newValue = props.modelValue !== null ? +props.modelValue : props.min ?? 0;
+      const newValue = props.modelValue !== null ? +props.modelValue : (props.min ?? 0);
       return computedRawDecimals.value !== undefined ? Number(newValue.toFixed(computedRawDecimals.value)) : newValue;
     });
 
@@ -166,12 +166,12 @@ export default defineComponent({
       return computedRawDecimals.value !== undefined && props.modelValue !== null
         ? props.modelValue.toFixed(computedRawDecimals.value)
         : props.modelValue === null
-        ? ''
-        : `${props.modelValue}`;
+          ? ''
+          : `${props.modelValue}`;
     });
 
     const displayValue = computed(() => {
-      return focus.value ? (rawValue.value !== undefined ? `${rawValue.value}` : '') : formattedValue.value;
+      return focus.value ? (rawValue.value !== undefined ? rawValue.value : '') : formattedValue.value;
     });
 
     const computedStep = computed(() => {

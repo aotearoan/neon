@@ -13,11 +13,17 @@
 
   /** page **/
   /**
-   * @component NeonPage,NeonTopNav,NeonFooter
+   * @component NeonPage,NeonTopNav,NeonFooter,NeonBasicLayout,NeonListLayout
    * The maximum page width - topnav, footer and page content will be limited to this width for better layout and
    * usability (does not include side nav).
    */
-  --neon-max-width-page: 1536rem;
+  --neon-max-width-page: 1600rem;
+  /**
+   * @component NeonFocusLayout
+   * The maximum page width for the NeonFocusLayout component. This can be used for login/registration forms and other
+   * places where user focus is required.
+   */
+  --neon-max-width-page-narrow: 382rem;
 
   /** standardized spacings 1rem = 1px **/
   /** 1rem spacing **/
@@ -34,6 +40,8 @@
   --neon-space-10: calc(2.5 * var(--neon-base-space));
   /** 12rem spacing **/
   --neon-space-12: calc(3 * var(--neon-base-space));
+  /** 14rem spacing **/
+  --neon-space-14: calc(3.5 * var(--neon-base-space));
   /** 16rem spacing **/
   --neon-space-16: calc(4 * var(--neon-base-space));
   /** 20rem spacing **/
@@ -69,6 +77,23 @@
   /** 192rem spacing **/
   --neon-space-192: calc(48 * var(--neon-base-space));
 
+  /** None - 0rem **/
+  --neon-space-none: 0;
+  /** XXS - 1rem **/
+  --neon-space-xxs: var(--neon-space-1);
+  /** XS - 2rem **/
+  --neon-space-xs: var(--neon-space-2);
+  /** S - 4rem **/
+  --neon-space-s: var(--neon-space-4);
+  /** M - 8rem  **/
+  --neon-space-m: var(--neon-space-8);
+  /** L - 16rem **/
+  --neon-space-l: var(--neon-space-16);
+  /** XL - 24rem **/
+  --neon-space-xl: var(--neon-space-24);
+  /** XXL - 32rem **/
+  --neon-space-xxl: var(--neon-space-32);
+
   /**
    * Desktop gutter spacing, used as the basis for layout component spacings.
    */
@@ -93,8 +118,6 @@
   @include responsive.responsive(mobile-large) {
     --neon-gutter: var(--neon-gutter-mobile);
   }
-
-  /** stack & inline gaps **/
 
   /**
    * @component NeonStack,NeonInline
@@ -178,9 +201,41 @@
 
   /** borders **/
   /**
+   * Remove the border radius.
+  */
+  --neon-border-radius-0: 0;
+  /**
+   * Border radius 2rem.
+  */
+  --neon-border-radius-2: 2rem;
+  /**
+   * Border radius 4rem.
+   */
+  --neon-border-radius-4: 4rem;
+  /**
+   * Border radius 8rem.
+   */
+  --neon-border-radius-8: 8rem;
+  /**
+   * Border radius 10rem.
+   */
+  --neon-border-radius-10: 10rem;
+  /**
+   * Border radius 12rem.
+   */
+  --neon-border-radius-12: 12rem;
+  /**
+   * Border radius 16rem.
+   */
+  --neon-border-radius-16: 16rem;
+  /**
+   * Border radius 40rem.
+   */
+  --neon-border-radius-40: 40rem;
+  /**
    * The default border radius used in the majority of components.
    */
-  --neon-border-radius: 2rem;
+  --neon-border-radius: var(--neon-border-radius-2);
   /**
    * The default border width.
    */
@@ -195,17 +250,6 @@
    */
   --neon-border-style: solid;
 
-  /** background colors **/
-  /**
-   * The background color for light mode, prefer <em>--neon-background-color</em> unless this is required for a
-   * specific use case on dark mode.
-   */
-  --neon-background-color-light: var(--neon-color-high-contrast-l5);
-  /**
-   * The background color for dark mode, prefer <em>--neon-background-color</em> unless this is required for a
-   * specific use case on light mode.
-   */
-  --neon-background-color-dark: var(--neon-color-high-contrast-d5);
 
   /** z-index **/
   /** z-index below the default */
@@ -230,14 +274,18 @@
   /**
    * Typography scale multiplier (See <a href="https://type-scale.com/">Major second</a>)
    */
-  --neon-typography-scale: 1.225;
+  --neon-typography-scale: 1.15;
   /**
    * The base typography bottom margin unit used in the typography scale (H*)
    */
   --neon-typography-margin-unit: calc(2 * var(--neon-base-space));
 
   /**
-   * The extra extra small (smallest) font size
+   * The extra extra extra small (smallest) font size
+   */
+  --neon-font-size-xxxs: calc(var(--neon-font-size-xxs) / var(--neon-typography-scale));
+  /**
+   * The extra extra small font size
    */
   --neon-font-size-xxs: calc(var(--neon-font-size-xs) / var(--neon-typography-scale));
   /**
@@ -265,6 +313,14 @@
    * The extra extra large font size
    */
   --neon-font-size-xxl: calc(var(--neon-font-size-xl) * var(--neon-typography-scale));
+  /**
+   * The extra extra extra large font size
+   */
+  --neon-font-size-xxxl: calc(var(--neon-font-size-xxl) * var(--neon-typography-scale));
+  /**
+   * The extra extra extra extra large font size
+   */
+  --neon-font-size-xxxxl: calc(var(--neon-font-size-xxxl) * var(--neon-typography-scale));
 
   /**
    * The small letter spacing
@@ -343,7 +399,11 @@
   /** The line height ratio for headings */
   --neon-line-height-headings-ratio: 1.25;
   /** The standard line height ratio */
-  --neon-line-height-ratio: 1.4;
+  --neon-line-height-ratio: 1.333;
+  /** The large line height ratio */
+  --neon-line-height-ratio-large: 1.42;
+  /** The extra large line height ratio */
+  --neon-line-height-ratio-extra-large: 1.6;
   /**
    * The <em>1</em> line height ratio - depending on the font, a strict line-height: 1 can result in cropping of content
    * below the baseline e.g. 'g'
@@ -529,7 +589,7 @@
    * @component NeonCard
    * Card border radius
    */
-  --neon-border-radius-card: 2rem;
+  --neon-border-radius-card: var(--neon-border-radius);
   /**
    * @component NeonCard
    * Card border width
@@ -551,7 +611,7 @@
    * @component NeonSwitch
    * Border radius of the switch component in the checkbox style
    */
-  --neon-border-radius-checkbox: 2rem;
+  --neon-border-radius-checkbox: var(--neon-border-radius);
 
   /* alerts */
   /**
@@ -573,7 +633,7 @@
    * @component NeonAlert
    * Alert border radius
    */
-  --neon-border-radius-alert: 0;
+  --neon-border-radius-alert: var(--neon-border-radius-0);
   /**
    * @component NeonAlert
    * Alert icon size
@@ -768,7 +828,7 @@
    * @component NeonMobileMenu
    * Height of the mobile menu indicator. This is the line that appears above the active menu item.
    */
-  --neon-height-mobile-menu-indicator: 4rem;
+  --neon-height-mobile-menu-indicator: 2rem;
   /**
    * @component NeonMobileMenu
    * Opacity of the mobile menu focus state.
@@ -861,7 +921,7 @@
    * @component NeonTabs
    * Border radius of the tabs
    */
-  --neon-border-radius-tabs: 0;
+  --neon-border-radius-tabs: var(--neon-border-radius-0);
   /**
    * @component NeonTabs
    * Font weight of the tabs
@@ -906,7 +966,7 @@
    * @component NeonToggleChip
    * Border radius of the toggle chip.
    */
-  --neon-border-radius-toggle-chip: 2rem;
+  --neon-border-radius-toggle-chip: var(--neon-border-radius);
   /**
    * @component NeonToggleChip
    * Opacity of the toggle chip in the hover state.
@@ -926,7 +986,7 @@
   /**
    * Scrollbar thumb border radius
    */
-  --neon-border-radius-scrollbar: 8rem;
+  --neon-border-radius-scrollbar: var(--neon-border-radius-8);
 
   /* tooltips */
   /**
@@ -965,7 +1025,7 @@
    * @component NeonDrawer
    * Drawer border radius
    */
-  --neon-border-radius-drawer: 16rem;
+  --neon-border-radius-drawer: var(--neon-border-radius-0);
   /**
    * @component NeonDrawer
    * Drawer height
@@ -977,6 +1037,13 @@
    */
   --neon-width-drawer: var(--neon-side-nav-width);
 
+  /* chip input */
+  /**
+   * @component NeonChipInput
+   * Minimum width of the chip input field.
+   */
+  --neon-min-width-chip-input: 10ch;
+
   /* toggle */
   /**
    * @component NeonToggle
@@ -987,12 +1054,12 @@
    * @component NeonToggle
    * Toggle border radius
    */
-  --neon-border-radius-toggle: 0;
+  --neon-border-radius-toggle: var(--neon-border-radius-0);
   /**
    * @component NeonToggle
    * Toggle option border radius
    */
-  --neon-border-radius-toggle-option: 2rem;
+  --neon-border-radius-toggle-option: var(--neon-border-radius);
 
   /* radio buttons */
   /**
@@ -1165,6 +1232,11 @@
 
   /**
    * @component NeonInput,NeonTextarea,NeonNumber,NeonPassword
+   * Input font size for component size=extra-small
+   */
+  --neon-font-size-input-xs: var(--neon-font-size-m);
+  /**
+   * @component NeonInput,NeonTextarea,NeonNumber,NeonPassword
    * Input font size for component size=small
    */
   --neon-font-size-input-s: var(--neon-font-size-m);
@@ -1206,7 +1278,7 @@
    * @component NeonSkeletonLoader
    * Skeleton loader border radius
    */
-  --neon-border-radius-skeleton-loader: 2rem;
+  --neon-border-radius-skeleton-loader: var(--neon-border-radius);
   /**
    * @component NeonSkeletonLoader
    * Skeleton loader width
@@ -1241,7 +1313,7 @@
    * @component NeonLabel
    * Label component border radius
    */
-  --neon-border-radius-label: 2rem;
+  --neon-border-radius-label: var(--neon-border-radius);
   /**
    * @component NeonLabel
    * Label component text transformation
@@ -1299,21 +1371,6 @@
    * Size (height) of an XXXL Badge
    */
   --neon-size-xxxl-badge: var(--neon-size-xxxl);
-  /**
-   * @component NeonBadge
-   * Default opacity of an editable badge button
-   */
-  --neon-opacity-badge-editable-button: 0.33;
-  /**
-   * @component NeonBadge
-   * Opacity of an editable badge button on hover
-   */
-  --neon-opacity-badge-editable-button-hover: 0.66;
-  /**
-   * @component NeonBadge
-   * Opacity of an editable badge content, i.e. the text or icon
-   */
-  --neon-opacity-badge-editable-content: 0.33;
 
   /* color input */
   /**
@@ -1353,10 +1410,17 @@
 
   /* image carousel */
   /**
-   * @component NeonImageDevice
+   * @component NeonImageCarousel
    * Image carousel background blur radius when opened full screen
    */
   --neon-blur-radius-image-carousel: 0;
+
+  /* focus layout */
+  /**
+   * @component NeonFocusLayout
+   * Focus layout container fixed height for sticky buttons
+   */
+  --neon-height-focus-layout-sticky-buttons: 72rem;
 
   /* tree menu */
   /**
@@ -1450,4 +1514,11 @@
    * Set the margin below the field component
    */
   --neon-margin-bottom-field: var(--neon-space-8);
+
+  /* Image loader component */
+  /**
+   * @component NeonImageLoader
+   * The border radius of the image loader component
+   */
+  --neon-border-radius-image-loader: var(--neon-border-radius-4);
 }

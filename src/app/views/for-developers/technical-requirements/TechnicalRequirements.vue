@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Technical Requirements</h1>
@@ -9,7 +9,7 @@
       <neon-card-body>
         <neon-anchor id="browser-support" />
         <h2 class="neon-h4">Browser Support</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon aims to support all popular modern browsers. However, based on Microsoft's recommendations, it must be
             pointed out the legacy Microsoft browsers

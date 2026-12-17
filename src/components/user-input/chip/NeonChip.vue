@@ -20,9 +20,9 @@
       @keydown.enter="keyDown()"
       @keydown.delete="action === 'remove' && keyDown()"
     >
-      <neon-icon v-if="icon" :color="color" :name="icon" class="neon-chip__icon" />
+      <neon-icon v-if="icon" :color="color" :disabled="disabled" :name="icon" class="neon-chip__icon" />
       <span class="neon-chip__label">{{ label }}</span>
-      <neon-icon v-if="action === 'remove'" class="neon-chip__close" color="neutral" name="times" />
+      <neon-icon v-if="action === 'remove'" :color="color" :disabled="disabled" class="neon-chip__close" name="times" />
     </div>
   </transition>
 </template>

@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             NeonAvatar is a component for displaying user avatars that can show either an image or automatically
             generated initials. When displaying initials, it generates a background color based on the user's name.
@@ -12,7 +12,7 @@
 
       <neon-card-body>
         <h2 class="neon-h3">Basic Usage</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-inline gap="m">
             <neon-avatar name="John Doe" />
             <neon-avatar :image-url="baseUrl + 'images/doge.jpg'" />
@@ -23,7 +23,7 @@
 
       <neon-card-body>
         <h2 class="neon-h3">Avatar Sizes</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-inline gap="m">
             <neon-avatar :size="NeonBadgeSize.Small" name="John Doe" />
             <neon-avatar :size="NeonBadgeSize.Medium" name="John Doe" />
@@ -38,7 +38,7 @@
 
       <neon-card-body>
         <h2 class="neon-h3">Avatar Shapes</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-inline gap="m">
             <neon-avatar name="John Doe" />
             <neon-avatar :circular="false" name="John Doe" />
@@ -49,7 +49,7 @@
 
       <neon-card-body>
         <h2 class="neon-h3">Profile Initials</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-inline gap="m">
             <neon-avatar name="John Doe" />
             <neon-avatar name="John" />
@@ -61,7 +61,7 @@
 
       <neon-card-body>
         <h2 class="neon-h3">Profile Color</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-inline gap="m">
             <div class="color-example">
               <neon-avatar name="Alice Smith" />
@@ -81,7 +81,7 @@
 
       <neon-card-body>
         <h2 class="neon-h3">Custom Color</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-inline gap="m">
             <neon-avatar :color="NeonFunctionalColor.Brand" name="John Doe" />
             <neon-avatar :color="NeonFunctionalColor.Accent" name="John Doe" />

@@ -1,13 +1,6 @@
 @use '../includes/palettes';
 @use '../includes/outline';
 
-@function neon-tooltip-border-color() {
-  @if (var(--neon-border-width-tooltip) == 0) {
-    @return var(--neon-color-inverse);
-  }
-  @return var(--neon-border-color);
-}
-
 @mixin tooltip {
   .neon-tooltip {
     display: inline-flex;
@@ -30,7 +23,7 @@
     }
 
     .neon-tooltip__content-wrapper {
-      z-index: var(--neon-z-index-above-3);
+      z-index: var(--neon-z-index-top);
       position: absolute;
       display: none;
       width: var(--neon-tooltip-max-width);
@@ -66,7 +59,7 @@
       text-transform: none;
       line-height: var(--neon-line-height-ratio);
       font-weight: var(--neon-font-weight-medium);
-      background: var(--neon-color-text-secondary);
+      background: var(--neon-color-text-primary);
       color: var(--neon-color-inverse);
       border: var(--neon-border-width-tooltip) solid var(--neon-border-color);
       box-shadow: var(--neon-box-shadow-tooltip);
@@ -97,7 +90,7 @@
       .neon-tooltip__arrow {
         top: calc(100% + var(--neon-space-4));
         margin-top: -6rem;
-        border-top: 6rem solid var(--neon-color-text-secondary);
+        border-top: 6rem solid var(--neon-color-text-primary);
         z-index: var(--neon-z-index-above-2);
       }
     }
@@ -110,7 +103,7 @@
       .neon-tooltip__arrow {
         bottom: calc(100% + var(--neon-space-4));
         margin-bottom: -6rem;
-        border-bottom: 6rem solid var(--neon-color-text-secondary);
+        border-bottom: 6rem solid var(--neon-color-text-primary);
         z-index: var(--neon-z-index-above-2);
       }
     }
@@ -119,8 +112,9 @@
     &.neon-tooltip--right {
       .neon-tooltip__content-wrapper {
         height: var(--neon-tooltip-max-height);
-        top: calc(50% - 1rem);
+        top: 50%;
         margin-top: calc(-0.5 * var(--neon-tooltip-max-height));
+        justify-content: center;
       }
 
       .neon-tooltip__arrow,
@@ -144,7 +138,7 @@
       .neon-tooltip__arrow {
         left: calc(100% + var(--neon-space-4));
         margin-left: -6rem;
-        border-left: 6rem solid var(--neon-color-text-secondary);
+        border-left: 6rem solid var(--neon-color-text-primary);
         z-index: var(--neon-z-index-above-2);
       }
     }
@@ -161,7 +155,7 @@
       .neon-tooltip__arrow {
         right: calc(100% + var(--neon-space-4));
         margin-right: -6rem;
-        border-right: 6rem solid var(--neon-color-text-secondary);
+        border-right: 6rem solid var(--neon-color-text-primary);
         z-index: var(--neon-z-index-above-2);
       }
     }
@@ -198,7 +192,7 @@
           text-transform: none;
           line-height: var(--neon-line-height-ratio);
           font-weight: var(--neon-font-weight-normal);
-          background: var(--neon-color-inverse);
+          background: var(--neon-background-color);
           color: var(--neon-color-text-secondary);
         }
 
@@ -221,7 +215,7 @@
         .neon-tooltip__arrow {
           top: calc(100% + var(--neon-space-4) + 1rem);
           margin-top: -6rem;
-          border-top-color: neon-tooltip-border-color();
+          border-top-color: var(--neon-tooltip-border-color);
         }
 
         .neon-tooltip__arrow-overlay {
@@ -241,7 +235,7 @@
         .neon-tooltip__arrow {
           bottom: calc(100% + var(--neon-space-4) + 1rem);
           margin-bottom: -6rem;
-          border-bottom-color: neon-tooltip-border-color();
+          border-bottom-color: var(--neon-tooltip-border-color);
         }
 
         .neon-tooltip__arrow-overlay {
@@ -261,7 +255,7 @@
         .neon-tooltip__arrow {
           left: calc(100% + var(--neon-space-4) + 1rem);
           margin-left: -6rem;
-          border-left-color: neon-tooltip-border-color();
+          border-left-color: var(--neon-tooltip-border-color);
         }
 
         .neon-tooltip__arrow-overlay {
@@ -281,7 +275,7 @@
         .neon-tooltip__arrow {
           right: calc(100% + var(--neon-space-4) + 1rem);
           margin-right: -6rem;
-          border-right-color: neon-tooltip-border-color();
+          border-right-color: var(--neon-tooltip-border-color);
         }
 
         .neon-tooltip__arrow-overlay {

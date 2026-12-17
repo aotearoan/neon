@@ -49,7 +49,7 @@ export default defineComponent({
      * Items to display as cards. Each item should be a NeonCardListModel.
      */
     items: {
-      type: Array as () => Array<NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>>,
+      type: Array as () => NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>[],
       required: true,
     },
     /**

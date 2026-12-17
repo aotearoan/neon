@@ -2,15 +2,19 @@ import type { NeonPaginationModel } from '@/model/navigation/pagination/NeonPagi
 
 export const PaginationFixture = (total: number): NeonPaginationModel => ({
   page: 1,
-  urlTemplate: '/products?page={page}',
+  urlTemplate: '/test?page={page}',
   total,
   pageSize: 10,
   displayFirstAndLast: true,
 });
 
-export const PaginationFixtureNoUrl = (total: number): NeonPaginationModel => ({
-  page: 1,
+export const PaginationFixtureNoUrl = (
+  total: number,
+  page: number = 1,
+  pageSize: number = 10,
+): NeonPaginationModel => ({
+  page,
   total,
-  pageSize: 10,
+  pageSize,
   displayFirstAndLast: true,
 });

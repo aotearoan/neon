@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>i18n Internationalization</h1>
@@ -9,7 +9,7 @@
       <neon-card-body>
         <neon-anchor id="text-strings" />
         <h2 class="neon-h4">Text Strings</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon does not support i18n implicitly but rather adopts the approach of providing default English strings as
             component parameters where text is necessary. This means Neon works out of the box with English and can

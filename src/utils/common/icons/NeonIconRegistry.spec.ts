@@ -1,4 +1,5 @@
 import { NeonIconRegistry } from './NeonIconRegistry';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonIconRegistry', () => {
   it('add/get icon', () => {

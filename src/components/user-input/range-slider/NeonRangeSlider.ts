@@ -15,11 +15,11 @@ export default defineComponent({
     /**
      * This is the <em>v-model</em> property which is an array containing the lower and upper bounds of the selected range.
      */
-    modelValue: { type: Array as () => Array<number>, required: true },
+    modelValue: { type: Array as () => number[], required: true },
     /**
      * The list of ids for the lower bound and upper bound inputs, e.g. ['lowerBoundId', 'upperBoundId']
      */
-    ids: { type: Array as () => Array<string>, required: false },
+    ids: { type: Array as () => string[], required: false },
 
     /**
      * Slider color.

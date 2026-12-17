@@ -23,10 +23,10 @@
     <neon-icon
       v-if="switchStyle === 'checkbox'"
       :disabled="disabled"
-      :inverse="true"
       :name="indeterminate ? 'dash' : 'check'"
       :tabindex="!disabled && label ? 0 : undefined"
       class="neon-switch__checkbox"
+      color="inverse"
     />
     <span v-if="switchStyle === 'switch'" :tabindex="!disabled ? 0 : undefined" class="neon-switch__switch">
       <span class="neon-switch__indicator"></span>

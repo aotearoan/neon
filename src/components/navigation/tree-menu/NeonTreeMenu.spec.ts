@@ -4,6 +4,7 @@ import NeonTreeMenu from './NeonTreeMenu.vue';
 import { router } from '@/../test/unit/test-router';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import type { NeonTreeMenuSectionModel } from '@/model/navigation/tree-menu/NeonTreeMenuSectionModel';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonTreeMenu', () => {
   const id = 'testTreeManu';
@@ -144,7 +145,7 @@ describe('NeonTreeMenu', () => {
     {
       key: 'link-section',
       label: 'Link Section',
-      href: '/some-url',
+      href: '/test',
       expanded: true,
     },
     {
@@ -155,7 +156,7 @@ describe('NeonTreeMenu', () => {
         {
           key: 'disabled-menu',
           label: 'Disabled Menu',
-          href: '/disabled-url',
+          href: '/test',
         },
       ],
     },
@@ -242,11 +243,9 @@ describe('NeonTreeMenu', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ expandAll: true });
     // when
-    const disabledEl = container.querySelector('.neon-tree-menu__section--disabled') as HTMLElement;
+    const disabledEl = container.querySelector('.neon-tree-menu__section--disabled')!;
     expect(disabledEl).toBeDefined();
-    const disabledElLink = container.querySelector(
-      '.neon-tree-menu__section--disabled .neon-tree-menu__section-link',
-    ) as HTMLElement;
+    const disabledElLink = container.querySelector('.neon-tree-menu__section--disabled .neon-tree-menu__section-link')!;
     await fireEvent.click(disabledElLink);
     // then
     expect(emitted()['update:modelValue']).not.toBeDefined();
@@ -259,9 +258,7 @@ describe('NeonTreeMenu', () => {
     const item = container.querySelectorAll('.neon-tree-menu__section-link').item(0) as HTMLElement;
     await fireEvent.click(item);
     // then
-    const result = (
-      emitted()['update:modelValue'][0] as Array<Array<NeonTreeMenuSectionModel>>
-    )[0] as Array<NeonTreeMenuSectionModel>;
+    const result = (emitted()['update:modelValue'][0] as NeonTreeMenuSectionModel[][])[0];
     expect(result).toBeDefined();
     expect(result[0].expanded).toEqual(true);
   });
@@ -273,7 +270,7 @@ describe('NeonTreeMenu', () => {
     const item = container.querySelectorAll('.neon-tree-menu__section-link').item(2) as HTMLElement;
     await fireEvent.click(item);
     // then
-    const result = (emitted().click[0] as Array<Array<NeonTreeMenuSectionModel>>)[0] as Array<NeonTreeMenuSectionModel>;
+    const result = (emitted().click[0] as NeonTreeMenuSectionModel[][])[0];
     expect(result).toBeDefined();
   });
 
@@ -286,9 +283,7 @@ describe('NeonTreeMenu', () => {
       .item(0) as HTMLElement;
     await fireEvent.keyDown(item, { key: 'Space', code: 'Space' });
     // then
-    const result = (
-      emitted()['update:modelValue'][0] as Array<Array<NeonTreeMenuSectionModel>>
-    )[0] as Array<NeonTreeMenuSectionModel>;
+    const result = (emitted()['update:modelValue'][0] as NeonTreeMenuSectionModel[][])[0];
     expect(result).toBeDefined();
     expect(result[0].expanded).toEqual(true);
   });
@@ -300,9 +295,7 @@ describe('NeonTreeMenu', () => {
     const link = getByText('Alert');
     await fireEvent.keyDown(link, { key: 'Space', code: 'Space' });
     // then
-    const result = (
-      emitted()['update:modelValue'][0] as Array<Array<NeonTreeMenuSectionModel>>
-    )[0] as Array<NeonTreeMenuSectionModel>;
+    const result = (emitted()['update:modelValue'][0] as NeonTreeMenuSectionModel[][])[0];
     expect(result).toBeDefined();
     expect(result[0].children?.[0].expanded).toEqual(false);
   });
@@ -314,9 +307,7 @@ describe('NeonTreeMenu', () => {
     const link = getByText('Alert');
     await fireEvent.keyDown(link, { key: 'Enter', code: 'Enter' });
     // then
-    const result = (
-      emitted()['update:modelValue'][0] as Array<Array<NeonTreeMenuSectionModel>>
-    )[0] as Array<NeonTreeMenuSectionModel>;
+    const result = (emitted()['update:modelValue'][0] as NeonTreeMenuSectionModel[][])[0];
     expect(result).toBeDefined();
     expect(result[0].children?.[0].expanded).toEqual(false);
   });

@@ -6,7 +6,7 @@ import { SupportingClassesDocs } from '@/app/SupportingClassesDocs';
 import type { BlockTag, DeclarationReflection, SomeType } from 'typedoc';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names,vue/no-reserved-component-names
+  // eslint-disable-next-line vue/no-reserved-component-names
   name: 'Source',
   components: {
     NeonButton,
@@ -28,7 +28,7 @@ export default defineComponent({
     const ghLink = ref<string | null>(null);
 
     const isClassEnum = (doc: DeclarationReflection | null) =>
-      doc?.groups?.find((group) => group.title === 'Enumerations');
+      doc?.groups.find((group) => group.title === 'Enumerations');
 
     watch(
       () => route.path,
@@ -117,9 +117,9 @@ export default defineComponent({
 
     const modelSummaries = (modelValue: DeclarationReflection) => {
       if (modelValue.comment?.summary) {
-        return modelValue.comment?.summary;
-      } else if (modelValue.type?.declaration?.signatures?.[0]?.comment.summary) {
-        return modelValue.type?.declaration.signatures[0].comment.summary;
+        return modelValue.comment.summary;
+      } else if (modelValue.type?.declaration?.signatures?.[0]?.comment?.summary) {
+        return modelValue.type.declaration.signatures[0].comment.summary;
       }
 
       return [];
@@ -183,7 +183,7 @@ export default defineComponent({
     };
 
     const displayMember = (member: DeclarationReflection) => {
-      return member.flags?.isPublic === true && !(member.name === 'constructor' && !member.signatures?.[0]?.parameters);
+      return member.flags.isPublic && !(member.name === 'constructor' && !member.signatures?.[0]?.parameters);
     };
 
     const memberComments = (member: DeclarationReflection) => {
@@ -195,18 +195,18 @@ export default defineComponent({
     };
 
     const apiType = computed<string>(() => {
-      if (classDocs.value?.children?.[0]?.variant === 'declaration' && !classDocs.value?.children?.[0]?.children) {
+      if (classDocs.value?.children?.[0]?.variant === 'declaration' && !classDocs.value.children[0]?.children) {
         return 'functions';
       }
 
       return 'class';
     });
 
-    const classMembers = computed<Array<DeclarationReflection>>(() => {
+    const classMembers = computed<DeclarationReflection[]>(() => {
       if (classDocs.value?.children?.[0]?.children) {
-        return classDocs.value?.children?.[0]?.children;
+        return classDocs.value.children[0]?.children;
       } else if (classDocs.value?.children?.[0]?.variant === 'declaration') {
-        return classDocs.value?.children;
+        return classDocs.value.children;
       }
 
       return [];

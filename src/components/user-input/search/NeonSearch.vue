@@ -54,14 +54,14 @@
             :autocomplete="autocomplete"
             :color="color"
             :disabled="disabled"
-            :model-Value="filter"
+            :model-value="filter"
             :placeholder="placeholder"
             :size="size"
             class="neon-search__input"
             v-bind="sanitizedAttributes"
             @focus="showOptions()"
             @keydown.enter.prevent.stop.capture=""
-            @update:modelValue="onFilterChange"
+            @update:model-value="onFilterChange"
             @icon-click="onFilterChange('')"
           />
         </div>

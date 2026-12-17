@@ -148,6 +148,8 @@
   </div>
 </template>
 
+<script lang="ts" src="./App.ts"></script>
+
 <style lang="scss">
 @use './App';
 
@@ -159,5 +161,3 @@
   }
 }
 </style>
-
-<script lang="ts" src="./App.ts"></script>

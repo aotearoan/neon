@@ -41,13 +41,15 @@
         border-left: var(--neon-border-width-note) var(--neon-border-style) var(--neon-color-#{$color});
 
         .neon-note__title {
-          @if ($color == low-contrast or $color == high-contrast or $color == neutral) {
-            color: var(--neon-color-text-primary);
-          } @else {
-            color: var(--neon-color-#{$color});
-          }
+          color: var(--neon-color-#{$color});
         }
       }
+    }
+
+    .neon-button.neon-button--xs.neon-button--icon-only {
+      min-width: var(--neon-size-xs);
+      width: var(--neon-size-xs);
+      height: var(--neon-size-xs);
     }
 
     .neon-button.neon-button--s.neon-button--icon-only {

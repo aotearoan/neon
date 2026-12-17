@@ -20,13 +20,13 @@ export default defineComponent({
     /**
      * The list of tabs to display.
      * */
-    tabs: { type: Array as () => Array<NeonTabModel>, required: true },
+    tabs: { type: Array as () => NeonTabModel[], required: true },
     /**
      * The key of the selected tab.
      */
     modelValue: { type: String, required: true },
     /**
-     * The tab highlight color (excludes low-contrast).
+     * The tab highlight color.
      */
     color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
     /**
@@ -50,7 +50,7 @@ export default defineComponent({
     'update:modelValue',
   ],
   setup(props, { emit }) {
-    const menuItem = ref<Array<typeof NeonLink>>([]);
+    const menuItem = ref<(typeof NeonLink)[]>([]);
 
     const onClick = (key: string, changeFocus = false) => {
       if (changeFocus) {

@@ -1,7 +1,8 @@
 import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonExpansionIndicator from './NeonExpansionIndicator.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonExpansionIndicator', () => {
   const props = {};
@@ -32,7 +33,7 @@ describe('NeonExpansionIndicator', () => {
     // given
     const { html, rerender } = harness;
     // when / then
-    await rerender({ inverse: true });
+    await rerender({ color: NeonButtonColor.Inverse });
     expect(html()).toMatch('neon-expansion-indicator--inverse');
   });
 
@@ -48,7 +49,7 @@ describe('NeonExpansionIndicator', () => {
     // given
     const { html, rerender } = harness;
     // when / then
-    await rerender({ color: NeonFunctionalColor.Info });
+    await rerender({ color: NeonButtonColor.Info });
     expect(html()).toMatch('neon-expansion-indicator--info');
   });
 });

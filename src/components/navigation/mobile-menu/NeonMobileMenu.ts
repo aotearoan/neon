@@ -23,7 +23,7 @@ export default defineComponent({
     /**
      * The menu configuration. The highlighted 'active' menu is determined by the current Vue route.
      */
-    menu: { type: Array as () => Array<NeonMenuItem>, required: true },
+    menu: { type: Array as () => NeonMenuItem[], required: true },
     /**
      * The menu color.
      */
@@ -36,11 +36,11 @@ export default defineComponent({
      */
     'click',
   ],
-  setup(props, { emit }) {
+  setup(_props, { emit }) {
     const route = useRoute();
 
     const routeMatches = (path: string) => {
-      return route?.path.indexOf(path) >= 0;
+      return route.path.includes(path);
     };
 
     const onClick = (key: string) => {

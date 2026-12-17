@@ -36,7 +36,7 @@ export interface AppMenuLinkModel extends NeonTreeMenuItemModel {
 }
 
 export default defineComponent({
-  name: 'App',
+  name: 'AppApp',
   components: {
     NeonButton,
     NeonTopNav,
@@ -58,9 +58,9 @@ export default defineComponent({
     const route = useRoute();
 
     const modes = Object.values(NeonMode);
-    const modeIcons = ['light-mode-sunny', 'astrology-moon', 'contrast'];
+    const modeIcons = ['light-mode-sunny', 'moon', 'contrast'];
     const selectedModeIndex = ref(2);
-    const indexModel = ref<Array<AppMenuGroup>>([]);
+    const indexModel = ref<AppMenuGroup[]>([]);
     const indexFilter = ref('');
     const menuOpen = ref(false);
     const isMobile = ref(false);
@@ -75,7 +75,7 @@ export default defineComponent({
         item.label.toString() +
         (item.keywords ? item.keywords.toString() : '') +
         (item.subMenu ? item.subMenu.map((sm) => sm.label).join(' ') : '');
-      return searchString.toLowerCase().indexOf(lowercaseFilter.value) >= 0 ? item : undefined;
+      return searchString.toLowerCase().includes(lowercaseFilter.value) ? item : undefined;
     };
 
     const filterSection = (item: NeonTreeMenuSectionModel): NeonTreeMenuSectionModel | undefined => {
@@ -91,9 +91,9 @@ export default defineComponent({
 
       return children.length > 0
         ? { ...item, children }
-        : item.label.toString().toLowerCase().indexOf(lowercaseFilter.value) >= 0
-        ? item
-        : undefined;
+        : item.label.toString().toLowerCase().includes(lowercaseFilter.value)
+          ? item
+          : undefined;
     };
 
     const filteredModel = computed((): AppMenuGroup[] => {
@@ -192,7 +192,7 @@ export default defineComponent({
               (child.keywords || '') +
               (child.component ? ` ${child.component.toLowerCase()}` : '') +
               (child.subComponents ? '' + child.subComponents.map((sc) => sc.name.toLowerCase()).join(' ') : ''),
-            href: `/${item.path}/${child.path}`,
+            href: group.group !== 'Model' && group.group !== 'Utilities' ? `/${item.path}/${child.path}` : undefined,
             subMenu: getSubMenu(child, item.path),
           })),
         })),

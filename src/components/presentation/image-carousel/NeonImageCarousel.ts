@@ -2,6 +2,7 @@ import { defineComponent, onMounted, onUnmounted, ref, watch } from 'vue';
 import type { NeonCarouselImage } from '@/model/presentation/image-carousel/NeonCarouselImage';
 import NeonLink from '@/components/navigation/link/NeonLink.vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
+import NeonInline from '@/components/layout/inline/NeonInline.vue';
 import NeonStack from '@/components/layout/stack/NeonStack.vue';
 
 /**
@@ -16,6 +17,7 @@ export default defineComponent({
   name: 'NeonImageCarousel',
   components: {
     NeonButton,
+    NeonInline,
     NeonLink,
     NeonStack,
   },
@@ -27,7 +29,7 @@ export default defineComponent({
     /**
      * The images to be displayed in the carousel.
      */
-    images: { type: Array as () => Array<NeonCarouselImage>, required: true },
+    images: { type: Array as () => NeonCarouselImage[], required: true },
     /**
      * Provide an alternative image count label. This can be useful for translations. The default is e.g.
      * <em>2 images</em>.
@@ -68,8 +70,8 @@ export default defineComponent({
     const initialised = ref<boolean>(false);
     const currentImage = ref<number>(0);
     const carouselItems = ref<HTMLUListElement | null>(null);
-    const carouselItem = ref<Array<HTMLLIElement>>([]);
-    const observers = ref<Array<IntersectionObserver>>([]);
+    const carouselItem = ref<HTMLLIElement[]>([]);
+    const observers = ref<IntersectionObserver[]>([]);
     const isExpanded = ref<boolean>(false);
 
     const changeImage = (index: number) => {
@@ -95,6 +97,34 @@ export default defineComponent({
     const previous = () => {
       if (currentImage.value !== 0) {
         scrollTo(currentImage.value - 1);
+      }
+    };
+
+    const isVideoFilename = (filenameOrUrl: string): boolean => {
+      if (!filenameOrUrl) {
+        return false;
+      }
+
+      const hasExtension = filenameOrUrl.includes('.');
+      const extension = filenameOrUrl.split('.').pop()?.toLowerCase();
+
+      return (hasExtension && extension && ['mp4'].includes(extension)) || false;
+    };
+
+    const pauseVideoPlayback = (slideIndex: number): void => {
+      if (!carouselItems.value) {
+        return;
+      }
+
+      const leavingSlide: HTMLElement | undefined = Array.from(
+        carouselItems.value.querySelectorAll('.neon-image-carousel__item'),
+      )
+        .filter((x) => x)
+        .at(slideIndex) as HTMLElement | undefined;
+
+      if (leavingSlide) {
+        const video: HTMLVideoElement | null = leavingSlide.querySelector('.neon-image-carousel__video');
+        video?.pause();
       }
     };
 
@@ -129,7 +159,9 @@ export default defineComponent({
     });
 
     onUnmounted(() => {
-      observers.value.forEach((observer) => observer.disconnect());
+      observers.value.forEach((observer) => {
+        observer.disconnect();
+      });
     });
 
     const toggleExpanded = () => {
@@ -147,6 +179,15 @@ export default defineComponent({
         }
       },
       { immediate: true },
+    );
+
+    watch(
+      () => currentImage.value,
+      (newValue: number, oldValue: number | undefined) => {
+        if (typeof oldValue !== 'undefined') {
+          pauseVideoPlayback(oldValue);
+        }
+      },
     );
 
     watch(
@@ -170,6 +211,7 @@ export default defineComponent({
       previous,
       scrollTo,
       toggleExpanded,
+      isVideoFilename,
     };
   },
 });

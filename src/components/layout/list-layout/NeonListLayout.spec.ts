@@ -9,6 +9,7 @@ import { LoadOnDemandWithLabelsFixture } from '@/fixtures/LoadOnDemandFixture';
 import { flushPromises } from '@vue/test-utils';
 import { nextTick } from 'vue';
 import { NeonCardListStyle } from '@/model/layout/card-list/NeonCardListStyle';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonListLayout', () => {
   const title = 'test title';
@@ -190,6 +191,7 @@ describe('NeonListLayout', () => {
     // given
     const { container, emitted } = render(NeonListLayout, {
       props: {
+        title,
         items,
         loadOnDemand: { total: items.length + 1 },
       },
@@ -197,7 +199,7 @@ describe('NeonListLayout', () => {
       global: { plugins: [router] },
     });
     // when
-    await fireEvent.click(container.querySelector('.neon-card-list__show-more') as HTMLButtonElement);
+    await fireEvent.click(container.querySelector('.neon-card-list__show-more')!);
     // then
     expect(emitted()['show-more'].length).toEqual(1);
   });
@@ -264,5 +266,29 @@ describe('NeonListLayout', () => {
     });
 
     getByText('empty state');
+    getByText(title);
+  });
+
+  it('renders empty state with breadcrumbs', () => {
+    const breadcrumbs = breadcrumbsFixture();
+    const backLabel = 'Back to list';
+    const { queryByText, getByText } = render(NeonListLayout, {
+      props: {
+        title,
+        items: [],
+        breadcrumbs,
+        backLabel,
+      },
+      global: {
+        plugins: [router],
+      },
+      slots: {
+        emptyState: '<p>empty state</p>',
+      },
+    });
+
+    getByText('empty state');
+    getByText(title);
+    expect(queryByText(backLabel)).not.toBeNull();
   });
 });

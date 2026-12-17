@@ -6,7 +6,6 @@ import type { MenuModel } from '@/app/Menu';
 import { Menu } from '@/app/Menu';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
   name: 'Inline',
   components: {
     NeonCard,
@@ -25,6 +24,13 @@ export default defineComponent({
   <div>Flank turkey cupim chuck pastrami</div>
   <div>Kielbasa salami flank cow, beef sausage biltong</div>
 </neon-inline>
+
+<neon-inline gap="l">
+  <div>Spicy jalapeno bacon ipsum dolor</div>
+  <div>Flank turkey cupim chuck pastrami</div>
+  <div>Kielbasa salami flank cow, beef sausage biltong</div>
+</neon-inline>
+
 <neon-inline breakpoint="desktop">
   <div>Spicy jalapeno bacon ipsum dolor</div>
   <div>Flank turkey cupim chuck pastrami</div>

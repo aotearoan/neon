@@ -1,6 +1,7 @@
-import { computed, defineComponent, ref } from 'vue';
+import { computed, defineComponent, ref, watch } from 'vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
 import NeonInline from '@/components/layout/inline/NeonInline.vue';
+import NeonStack from '@/components/layout/stack/NeonStack.vue';
 import NeonLink from '@/components/navigation/link/NeonLink.vue';
 import NeonPagination from '@/components/navigation/pagination/NeonPagination.vue';
 import { NeonButtonStyle } from '@/model/user-input/button/NeonButtonStyle';
@@ -19,6 +20,9 @@ import { NeonState } from '@/model/common/state/NeonState';
 import { NeonCardListStyle } from '@/model/layout/card-list/NeonCardListStyle';
 import { moveItem } from '@/utils/common/array/NeonArrayUtils';
 import NeonDraggableCard from '@/components/layout/card-list/draggable-card/NeonDraggableCard.vue';
+import NeonSkeletonLoader from '@/components/feedback/skeleton-loader/NeonSkeletonLoader.vue';
+import NeonToggle from '@/components/user-input/toggle/NeonToggle.vue';
+import type { NeonToggleModel } from '@/model/user-input/toggle/NeonToggleModel';
 
 /**
  * TODO: consider refactoring since it's no longer just a layout component when selectable.
@@ -38,13 +42,19 @@ export default defineComponent({
     NeonDraggableCard,
     NeonLoadingStateCard,
     NeonSplashLoader,
+    NeonSkeletonLoader,
+    NeonToggle,
   },
   props: {
     /**
      * Items to display as cards. Each item should be a NeonCardListModel.
      */
     items: {
-      type: Array as () => Array<NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>>,
+      type: Array as () => NeonCardListModel<
+        (NeonIdentifiable | (NeonIdentifiable & NeonSelectable)) & {
+          children?: NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>[];
+        }
+      >[],
       required: true,
     },
     /**
@@ -67,6 +77,10 @@ export default defineComponent({
      * Make cards selectable.
      */
     selectable: { type: Boolean, default: false },
+    /**
+     * Support selecting multiple cards.
+     */
+    multiple: { type: Boolean, default: true },
     /**
      * Model for configuring the on-demand loading layout.
      */
@@ -101,12 +115,16 @@ export default defineComponent({
     /**
      * Emitted when the sort order of cards changes.
      * @type {Array<NeonCardListModel<T>>} - the new order of the items.
+     * @type {number} - the original index of the moved item.
+     * @type {number} - the new index of the moved item.
      */
     'sort',
   ],
   setup(props, { emit, slots }) {
     const cards = ref<HTMLDivElement | undefined>(undefined);
     const dragIndex = ref<number | undefined>(undefined);
+
+    const getSortableComponent = (isLink?: boolean) => (props.sortable && !isLink ? NeonStack : NeonLink);
 
     const resultCountLabel = computed(() => {
       if (!props.pagination && props.loadOnDemand) {
@@ -119,6 +137,31 @@ export default defineComponent({
       return undefined;
     });
 
+    const singleSelectModel = computed<Array<NeonToggleModel>>(() => {
+      if (props.selectable && !props.multiple) {
+        return props.items.map((item) => ({
+          key: (item as unknown as NeonCardListModel<NeonIdentifiable>)?.model.id,
+          label: '',
+          disabled: (item as unknown as NeonCardListModel<NeonIdentifiable>).disabled,
+        }));
+      }
+
+      return [];
+    });
+
+    const singleSelectValue = computed<string>(() => {
+      if (props.selectable && !props.multiple) {
+        const selected = props.items.find((item) => (item as unknown as NeonSelectable).selected);
+        return (selected as unknown as NeonCardListModel<NeonIdentifiable>)?.model.id || '';
+      }
+
+      return '';
+    });
+
+    const toggleSingleSelect = (id: string) => {
+      emit('toggle-selected', id, true);
+    };
+
     const showMoreLabel = computed(() => {
       if (!props.pagination && props.loadOnDemand) {
         return props.loadOnDemand.showMoreLabel ?? 'Load more';
@@ -128,6 +171,7 @@ export default defineComponent({
     });
 
     const total = computed(() => props.loadOnDemand?.total ?? props.pagination?.total ?? 0);
+    const isTreeList = computed(() => props.listStyle === NeonCardListStyle.Tree);
 
     const onPageChange = (newPage: number) => {
       if (cards.value?.scrollTo) {
@@ -146,8 +190,15 @@ export default defineComponent({
     };
 
     const onDrop = (startIndex: number, endIndex: number) => {
-      emit('sort', moveItem(props.items, startIndex, endIndex));
+      emit('sort', moveItem(props.items, startIndex, endIndex), startIndex, endIndex);
     };
+
+    watch(
+      () => props.items,
+      () => {
+        dragIndex.value = undefined;
+      },
+    );
 
     return {
       emit,
@@ -165,6 +216,11 @@ export default defineComponent({
       onDrag,
       onDrop,
       dragIndex,
+      isTreeList,
+      getSortableComponent,
+      singleSelectValue,
+      singleSelectModel,
+      toggleSingleSelect,
     };
   },
 });

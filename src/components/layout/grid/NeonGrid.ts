@@ -18,7 +18,7 @@ export default defineComponent({
     /**
      * The grid layouts
      */
-    layouts: { type: Array as () => Array<NeonGridModel>, required: true },
+    layouts: { type: Array as () => NeonGridModel[], required: true },
     /**
      * Id of the grid, should be unique on the page
      */
@@ -44,7 +44,7 @@ export default defineComponent({
           .map((row) => {
             return row
               .map((column) => {
-                if (processed.indexOf(column) >= 0) {
+                if (processed.includes(column)) {
                   return '';
                 }
 
@@ -101,8 +101,12 @@ export default defineComponent({
       }
     };
 
-    onMounted(() => init());
-    onUnmounted(() => destroy());
+    onMounted(() => {
+      init();
+    });
+    onUnmounted(() => {
+      destroy();
+    });
 
     watch(
       () => props.layouts,

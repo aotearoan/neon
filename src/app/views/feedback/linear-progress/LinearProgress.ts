@@ -48,7 +48,7 @@ export default defineComponent({
 
     const colorExamples = `<neon-linear-progress :model-value="progressPercentage" />
 <neon-linear-progress color="info" :model-value="progressCounter" :total="55" />
-<neon-linear-progress color="success" alternate-color="success" :model-value="progressNoOutput" :total="55" :output="false" />`;
+<neon-linear-progress color="success" alternate-color="info" :model-value="progressNoOutput" :total="55" :output="false" />`;
 
     onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLinearProgress')));
 

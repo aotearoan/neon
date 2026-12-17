@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             <strong>NeonChip</strong> is a clickable or removable chip which can be used as a tag or to indicate
             selected values in filters and other more complex inputs (e.g. search / multiselect). Clicking the chip
@@ -18,8 +18,10 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Chip sizes</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
+            <neon-chip label="XX Small" size="xxs" />
+            <neon-chip label="Extra Small" size="xs" />
             <neon-chip label="Small" size="s" />
             <neon-chip label="Medium" size="m" />
             <neon-chip label="Large" size="l" />
@@ -29,9 +31,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Chip colors</h2>
-        <neon-stack>
-          <neon-stack>
-            <neon-chip label="Neutral" />
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-chip color="low-contrast" label="Low Contrast" />
             <neon-chip color="high-contrast" label="High Contrast" />
             <neon-chip color="brand" label="Brand" />
@@ -45,8 +46,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Chip actions</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-chip color="info" label="Clickable" @click="click" />
             <neon-chip action="remove" color="info" label="Removable" @close="remove" />
             <neon-chip :disabled="true" action="remove" color="info" label="Disabled" />
@@ -56,8 +57,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Chip with icon</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-chip icon="moon" label="With icon" />
           </neon-stack>
           <editor v-model="chipIcons" />

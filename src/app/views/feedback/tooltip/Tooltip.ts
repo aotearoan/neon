@@ -6,7 +6,6 @@ import ComponentDocumentation from '@/app/components/component-documentation/Com
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
   name: 'Tooltip',
   components: {
     NeonTooltip,
@@ -43,7 +42,7 @@ export default defineComponent({
     </template>
   </neon-tooltip> to see the popover style.</p>
   <br />
-  <neon-tooltip tooltip-style="popover" outline-style="border" outline-color="low-contrast">
+  <neon-tooltip tooltip-style="popover" outline-style="border">
     <template #target>
       <neon-button size="s" label="Hover me" />
     </template>

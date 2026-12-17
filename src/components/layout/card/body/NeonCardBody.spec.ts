@@ -1,5 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonCardBody from './NeonCardBody.vue';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonCardBody', () => {
   it('renders default slot contents', () => {

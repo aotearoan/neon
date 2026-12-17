@@ -10,7 +10,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Default Stepper</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stepper
             :completed-index="3"
             :model-value="2"
@@ -21,7 +21,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Color Example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stepper
             :completed-index="3"
             :model-value="3"

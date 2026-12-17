@@ -1,7 +1,8 @@
 import { fireEvent, render, type RenderResult } from '@testing-library/vue';
 import NeonEmptyState from './NeonEmptyState.vue';
-import { router } from '../../../../test/unit/test-router';
-import { NeonEmptyStateType } from '../../../model/presentation/empty-state/NeonEmptyStateType';
+import { router } from '@/../test/unit/test-router';
+import { NeonEmptyStateType } from '@/model/presentation/empty-state/NeonEmptyStateType';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonEmptyState', () => {
   let harness: RenderResult;
@@ -13,7 +14,7 @@ describe('NeonEmptyState', () => {
         ctas: [
           {
             label: 'Add something',
-            href: '/go-here',
+            href: '/test',
           },
         ],
         image: 'error',

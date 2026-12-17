@@ -15,9 +15,9 @@
     &__show-more {
       align-self: center;
       user-select: none;
-      margin-top: var(--neon-space-16);
+      margin-top: calc(4 * var(--neon-base-space));
       font-size: var(--neon-font-size-s);
-      color: var(--neon-color-low-contrast);
+      color: var(--neon-color-text-tertiary);
     }
 
     &__header {
@@ -26,7 +26,6 @@
       margin-bottom: var(--neon-space-8);
       font-size: var(--neon-font-size-xs);
       color: var(--neon-color-text-primary);
-
       @include responsive.responsive(mobile-large) {
         display: none;
       }
@@ -66,6 +65,7 @@
         .neon-card-header {
           padding: 0;
         }
+
       }
 
       &--disabled {
@@ -86,6 +86,18 @@
           &:hover {
             background-color: rgba(var(--neon-rgb-#{$color}), 0.03125);
           }
+        }
+
+      }
+    }
+
+    &.neon-card-list--single-select {
+      .neon-card-list__card {
+        padding: 0;
+        border-bottom: none;
+
+        .neon-toggle__label {
+          justify-content: flex-start;
         }
       }
     }
@@ -108,6 +120,119 @@
       .neon-card-list__card {
         width: 100%;
         padding: 0 0 var(--neon-space-24) 0;
+      }
+    }
+
+    &.neon-card-list--tree {
+      .neon-card-list__cards {
+        border: none;
+
+        &:not(:focus-visible) {
+          border: none;
+        }
+
+        & > .neon-card-list__card {
+          padding: 0;
+          border: none;
+        }
+
+      }
+
+      .neon-card-list__show-more {
+        margin-top: 0;
+        border-radius: var(--neon-border-radius);
+        border: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color-input);
+        background: var(--neon-background-color-light);
+      }
+
+      .neon-card-list__show-more-button {
+        margin: var(--neon-space-16) 0;
+        align-self: start;
+      }
+
+      .neon-card-list__view-room {
+        margin-top: 0;
+        border-radius: var(--neon-border-radius);
+        border: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color-input);
+        background: var(--neon-background-color-light);
+        padding: var(--neon-space-4) var(--neon-space-8);
+      }
+
+      .neon-card-list__tree-parent {
+        position: relative;
+        padding: var(--neon-space-16);
+      }
+
+      .neon-card-list__tree-children {
+        display: flex;
+        flex-direction: row;
+        position: relative;
+        width: 100%;
+        margin-bottom: var(--neon-space-16);
+
+        .tree-child-item {
+          &:first-of-type .tree-child {
+            border-top: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color-input);
+          }
+
+          .tree-child {
+            border-bottom: var(--neon-border);
+            transition: background-color 0.2s ease;
+            cursor: pointer;
+
+            &:hover {
+              background-color: rgba(var(--neon-rgb-brand), 0.03125);
+            }
+
+            .tree-card__title {
+              color: var(--neon-color-text-primary);
+              font-size: var(--neon-base-font-size);
+              font-weight: var(--neon-font-weight-semi-bold);
+              line-height: var(--neon-line-height-one);
+            }
+
+            a.neon-card-list__link:first-of-type {
+              display: block;
+            }
+
+            @include responsive.responsive(mobile-large) {
+              padding-top: 0;
+            }
+          }
+        }
+
+        .tree-children-content {
+          width: 100%;
+          max-width: inherit;
+        }
+
+        .tree-line-column {
+          width: 74rem;
+          position: relative;
+        }
+
+
+        .tree-vertical-line {
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 57%;
+          transform: translateX(-50%);
+          width: 2px;
+          background-color: var(--neon-border-color);
+
+          &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: var(--neon-border-color);
+          }
+        }
       }
     }
   }

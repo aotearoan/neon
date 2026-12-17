@@ -1,5 +1,5 @@
 import { defineComponent } from 'vue';
-import type { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 
 /**
  * Custom animated chevron component which is used in dropdowns and expansion panels. This may be useful in creating
@@ -13,16 +13,12 @@ export default defineComponent({
      */
     expanded: { type: Boolean, default: false },
     /**
-     * Display the expansion indicator in the inverse text color
-     */
-    inverse: { type: Boolean, default: false },
-    /**
      * Display the expansion indicator in the disabled color
      */
     disabled: { type: Boolean, default: false },
     /**
      * The color of the chevron.
      */
-    color: { type: String as () => NeonFunctionalColor, default: null },
+    color: { type: String as () => NeonButtonColor, default: NeonButtonColor.LowContrast },
   },
 });

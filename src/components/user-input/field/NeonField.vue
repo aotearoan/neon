@@ -14,7 +14,12 @@
     <div class="neon-field__contents">
       <!-- @slot optionally wrap the field with the label -->
       <slot></slot>
-      <span v-if="!noMessage" :class="`neon-color-${messageColor}`" class="neon-field__message" @click.prevent.stop="">
+      <span
+        v-if="!noMessage"
+        :class="`neon-color-${messageColor || 'text-tertiary'}`"
+        class="neon-field__message"
+        @click.prevent.stop=""
+      >
         {{ message }}
       </span>
     </div>

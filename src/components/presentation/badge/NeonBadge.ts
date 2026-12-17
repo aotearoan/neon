@@ -1,5 +1,5 @@
 import { computed, defineComponent } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonBadgeColor } from '@/model/presentation/badge/NeonBadgeColor';
 import NeonFile from '@/components/user-input/file/NeonFile.vue';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import { NeonJazziconUtils } from '@/utils/presentation/badge/NeonJazziconUtils';
@@ -15,15 +15,6 @@ export default defineComponent({
     NeonFile,
     NeonIcon,
   },
-  emits: [
-    /**
-     * emitted when the user selects or clears their image in edit mode.
-     * NOTE: This emit event DOES NOT set the badge image, it is the responsibility of the parent component to pass an
-     * image URL back into the component's image property to set it, e.g. a data URI.
-     * @type {File}
-     */
-    'change-image',
-  ],
   props: {
     /**
      * The two character <em>initials</em> to display on the badge.
@@ -46,13 +37,13 @@ export default defineComponent({
      */
     size: { type: String as () => NeonBadgeSize, default: NeonBadgeSize.Medium },
     /**
-     * The color of the badge. This is one of the provided NeonFunctionalColors.
+     * The color of the badge. This is one of the provided NeonBadgeColor.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonBadgeColor, default: NeonBadgeColor.Primary },
     /**
      * Alternate color for creating gradient badges. NOTE: can also be the same color as 'color'.
      */
-    alternateColor: { type: String as () => NeonFunctionalColor, default: null },
+    alternateColor: { type: String as () => NeonBadgeColor, default: null },
     /**
      * Allow editing of the image. This will place an image file lookup button on top of the image allowing the user to
      * choose a new image to upload.
@@ -79,8 +70,17 @@ export default defineComponent({
      */
     editButtonTitle: { type: String, default: 'Edit' },
   },
+  emits: [
+    /**
+     * emitted when the user selects or clears their image in edit mode.
+     * NOTE: This emit event DOES NOT set the badge image, it is the responsibility of the parent component to pass an
+     * image URL back into the component's image property to set it, e.g. a data URI.
+     * @type {File}
+     */
+    'change-image',
+  ],
   setup(props, { emit }) {
-    const getColor = (key: NeonFunctionalColor) => {
+    const getColor = (key: NeonBadgeColor) => {
       let colorString = getComputedStyle(document.documentElement).getPropertyValue(`--neon-rgb-${key}-l1`);
       if (colorString.length === 0) {
         colorString = '0, 0, 0';
@@ -94,12 +94,12 @@ export default defineComponent({
 
     const palette = computed(() => [
       '#000000',
-      getColor(NeonFunctionalColor.Brand),
-      getColor(NeonFunctionalColor.Primary),
-      getColor(NeonFunctionalColor.Info),
-      getColor(NeonFunctionalColor.Success),
-      getColor(NeonFunctionalColor.Warn),
-      getColor(NeonFunctionalColor.Error),
+      getColor(NeonBadgeColor.Brand),
+      getColor(NeonBadgeColor.Primary),
+      getColor(NeonBadgeColor.Info),
+      getColor(NeonBadgeColor.Success),
+      getColor(NeonBadgeColor.Warn),
+      getColor(NeonBadgeColor.Error),
     ]);
 
     const svg = computed(() =>
@@ -115,6 +115,7 @@ export default defineComponent({
     return {
       emit,
       svg,
+      NeonBadgeColor,
     };
   },
 });

@@ -18,29 +18,23 @@
               <neon-toggle-chip
                 v-model="filterAccepted"
                 :show-check="false"
-                color="high-contrast"
+                color="primary"
                 label="Accepted"
                 size="s"
               />
-              <neon-toggle-chip
-                v-model="filterPending"
-                :show-check="false"
-                color="high-contrast"
-                label="Pending"
-                size="s"
-              />
+              <neon-toggle-chip v-model="filterPending" :show-check="false" color="primary" label="Pending" size="s" />
               <neon-toggle-chip
                 v-model="filterRejected"
                 :show-check="false"
-                color="high-contrast"
+                color="primary"
                 label="Rejected"
                 size="s"
               />
-              <neon-toggle-chip v-model="filterPaid" :show-check="false" color="high-contrast" label="Paid" size="s" />
+              <neon-toggle-chip v-model="filterPaid" :show-check="false" color="primary" label="Paid" size="s" />
               <neon-toggle-chip
                 v-model="filterCancelled"
                 :show-check="false"
-                color="high-contrast"
+                color="primary"
                 label="Cancelled"
                 size="s"
               />

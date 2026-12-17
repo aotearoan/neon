@@ -68,7 +68,7 @@ export default defineComponent({
      * Disabled dates, a list of <a href="https://en.wikipedia.org/wiki/ISO_8601" target="_blank">ISO 8601</a> format
      * dates for which to disable selection.
      */
-    disabledDates: { type: Array as () => Array<string>, default: () => [] },
+    disabledDates: { type: Array as () => string[], default: () => [] },
     /**
      * This is the placeholder for the text input when no value is provided.
      */
@@ -118,6 +118,14 @@ export default defineComponent({
      */
     nextDecadeLabel: { type: String, default: 'Next decade' },
   },
+  emits: [
+    /**
+     * Emits a change in the selected date.
+     * @type {string} a date string in the
+     * <a href="https://en.wikipedia.org/wiki/ISO_8601" target="_blank">ISO 8601</a> format.
+     */
+    'update:modelValue',
+  ],
   setup(props, { emit }) {
     const attrs = useAttrs();
     const optional = !attrs.required;
@@ -180,9 +188,13 @@ export default defineComponent({
       if (!props.disabled) {
         resetCalendarPages();
         if (calendarRef.value) {
-          const selected = calendarRef.value.querySelector('.neon-date-picker__calendar-date--selected') as HTMLElement;
+          const selected = calendarRef.value.querySelector<HTMLInputElement>(
+            '.neon-date-picker__calendar-date--selected',
+          )!;
           if (selected) {
-            setTimeout(() => selected.focus());
+            setTimeout(() => {
+              selected.focus();
+            });
           }
         }
       }
@@ -286,7 +298,7 @@ export default defineComponent({
 
     const isDisabled = (isoDate: string) => {
       return (
-        props.disabledDates?.indexOf(isoDate) >= 0 ||
+        props.disabledDates.includes(isoDate) ||
         (props.min && props.min > isoDate) ||
         (props.max && props.max < isoDate)
       );

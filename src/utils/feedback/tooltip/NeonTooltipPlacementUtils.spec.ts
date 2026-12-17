@@ -1,17 +1,32 @@
 import { NeonTooltipPlacementUtils } from '@/utils/feedback/tooltip/NeonTooltipPlacementUtils';
 import { NeonPosition } from '@/model/common/position/NeonPosition';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonTooltipPlacementUtils', () => {
   beforeEach(() => {
-    // eslint-disable-next-line no-global-assign
-    document = {
-      // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-      // @ts-ignore
-      documentElement: {
-        clientWidth: 400,
-        clientHeight: 400,
-      },
-    };
+    Object.defineProperty(global.document.body, 'getBoundingClientRect', {
+      value: () => ({
+        bottom: 400,
+        height: 400,
+        left: 0,
+        right: 400,
+        top: 0,
+        width: 400,
+        x: 0,
+        y: 0,
+      }),
+      writable: true,
+    });
+
+    Object.defineProperty(global.document.documentElement, 'clientWidth', {
+      value: 400,
+      writable: true,
+    });
+
+    Object.defineProperty(global.document.documentElement, 'clientHeight', {
+      value: 400,
+      writable: true,
+    });
   });
 
   it('calculate same placement Bottom', () => {

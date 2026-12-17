@@ -13,7 +13,7 @@
 
     &:focus-visible {
       outline: none;
-      @include outline.box-shadow-outline(var(--neon-rgb-high-contrast));
+      @include outline.box-shadow-outline(var(--neon-color-outline-high-contrast));
     }
 
     .neon-image-carousel__container {
@@ -69,7 +69,8 @@
       }
     }
 
-    .neon-image-carousel__image {
+    .neon-image-carousel__image,
+    .neon-image-carousel__video {
       object-fit: contain;
       cursor: pointer;
       max-width: 100%;
@@ -86,18 +87,17 @@
     }
 
     .neon-image-carousel__nav-item {
-      width: 12rem;
-      height: 12rem;
       justify-content: center;
       align-items: center;
       cursor: pointer;
 
       &-indicator {
-        width: 10rem;
-        height: 10rem;
-        border-radius: 50%;
-        border: var(--neon-border);
-        border-color: var(--neon-color-image-carousel-nav-indicator);
+        width: 12rem;
+        height: 12rem;
+        border-radius: 12rem;
+        background-color: var(--neon-color-disabled-border);
+        transition: all ease-in-out var(--neon-animation-speed-fast);
+
       }
 
       &--active,
@@ -109,6 +109,12 @@
         margin-left: var(--neon-image-carousel-swipe-distance);
       }
 
+      &--active {
+        .neon-image-carousel__nav-item-indicator {
+          width: 32rem;
+        }
+      }
+
       &:focus-visible {
         outline: none;
       }
@@ -118,7 +124,7 @@
 
         .neon-image-carousel__nav-item-indicator {
           outline: none;
-          @include outline.box-shadow-outline(var(--neon-rgb-high-contrast));
+          @include outline.box-shadow-outline(var(--neon-color-outline-high-contrast));
         }
       }
     }
@@ -129,7 +135,7 @@
       padding-top: var(--neon-space-4);
       font-size: var(--neon-font-size-xs);
       line-height: var(--neon-font-size-m);
-      color: var(--neon-color-neutral);
+      color: var(--neon-color-text-tertiary);
     }
 
     .neon-image-carousel__previous,
@@ -147,7 +153,7 @@
       @include layout.height(100);
       max-width: 100%;
       max-height: 100%;
-      background-color: var(--neon-background-color-overlay);
+      background-color: var(--neon-background-color-overlay-opaque);
       z-index: var(--neon-z-index-top);
       -webkit-backdrop-filter: blur(var(--neon-blur-radius-image-carousel));
       backdrop-filter: blur(var(--neon-blur-radius-image-carousel));
@@ -161,7 +167,7 @@
 
         .neon-button {
           &:not(:disabled) {
-            @include svg.color-with-svg(var(--neon-color-image-carousel-expanded-button));
+            color: var(--neon-color-image-carousel-expanded-button);
 
             &:hover,
             &:focus-visible {
@@ -170,12 +176,13 @@
           }
 
           &:disabled {
-            @include svg.color-with-svg(var(--neon-color-image-carousel-expanded-button-disabled));
+            color: var(--neon-color-image-carousel-expanded-button-disabled);
           }
         }
       }
 
-      .neon-image-carousel__image {
+      .neon-image-carousel__image,
+      .neon-image-carousel__video {
         cursor: default;
       }
 
@@ -199,19 +206,23 @@
       }
 
       .neon-image-carousel__nav-item {
-        width: 24rem;
-        height: 24rem;
-
         &-indicator {
           width: 12rem;
           height: 12rem;
           border-color: var(--neon-color-image-carousel-expanded-nav-indicator);
+          transition: all ease-in-out var(--neon-animation-speed-fast);
         }
 
         &--active,
         &:hover {
           .neon-image-carousel__nav-item-indicator {
             background-color: var(--neon-color-image-carousel-expanded-nav-indicator);
+          }
+        }
+
+        &--active {
+          .neon-image-carousel__nav-item-indicator {
+            width: 32rem;
           }
         }
       }

@@ -8,7 +8,7 @@
         </p>
       </neon-card-body>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <h2 class="neon-h3">With both back and breadcrumbs</h2>
           <neon-breadcrumbs :breadcrumbs="breadcrumbs" />
           <editor v-model="exampleAll" language="html" />

@@ -2,6 +2,10 @@
 
 @mixin banner {
   .neon-banner {
+    @include responsive.responsive(larger-than-tablet) {
+      --neon-gutter: var(--neon-space-24);
+    }
+
     z-index: var(--neon-z-index-top);
 
     &__message {
@@ -14,7 +18,7 @@
 
     .neon-note__content {
       width: 100%;
-      max-width: calc(var(--neon-max-width-page));
+      max-width: 100vw;
       display: flex;
       justify-content: space-between;
       flex-direction: row;
@@ -25,7 +29,7 @@
     }
 
     .neon-button--outline {
-      --neon-background-color-outline-button: var(--neon-background-color);
+      --neon-background-color-outline-button: var(--neon-background-color-high-contrast);
     }
 
     @include responsive.responsive(mobile-large) {

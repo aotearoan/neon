@@ -17,8 +17,8 @@
           :title="closeLabel"
           button-style="text"
           class="neon-image-carousel__close"
-          color="low-contrast"
-          icon="close"
+          color="high-contrast"
+          icon="times"
           size="l"
           transparent
           @click="isExpanded && toggleExpanded()"
@@ -29,7 +29,7 @@
           :transparent="true"
           button-style="text"
           class="neon-image-carousel__previous"
-          color="neutral"
+          color="high-contrast"
           icon="chevron-left"
           size="l"
           @click.capture.stop="previous"
@@ -42,7 +42,17 @@
             :class="{ 'neon-image-carousel__item--active': index === currentImage }"
             class="neon-image-carousel__item"
           >
+            <video
+              v-if="isVideoFilename(image.src)"
+              :aria-label="image.alt"
+              class="neon-image-carousel__video"
+              controls
+              @click.stop="!isExpanded && toggleExpanded()"
+            >
+              <source :src="image.src" />
+            </video>
             <img
+              v-else
               :alt="image.alt"
               :src="image.src"
               class="neon-image-carousel__image"
@@ -57,14 +67,14 @@
           :transparent="true"
           button-style="text"
           class="neon-image-carousel__next"
-          color="neutral"
+          color="high-contrast"
           icon="chevron-right"
           size="l"
           @click.capture.stop="next"
         />
       </div>
       <neon-stack class="neon-image-carousel__nav-container" gap="s">
-        <div class="neon-image-carousel__nav" tabindex="-1">
+        <neon-inline class="neon-image-carousel__nav" gap="s" tabindex="-1">
           <neon-link
             v-for="(_image, index) in images"
             :key="index"
@@ -86,7 +96,7 @@
               <div class="neon-image-carousel__nav-item-indicator"></div>
             </div>
           </neon-link>
-        </div>
+        </neon-inline>
         <span v-if="!hideLabel" class="neon-image-carousel__label" tabindex="-1">
           {{ imageCountLabel || `${images.length} ${images.length === 1 ? 'image' : 'images'}` }}
         </span>

@@ -38,8 +38,8 @@ export default defineComponent({
      */
     message: { type: String, default: '' },
     /**
-     * The color of message displayed under input. Can be any functional color.
+     * The color of message displayed under input. Can be any functional color. The default is the tertiary text color.
      */
-    messageColor: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.LowContrast },
+    messageColor: { type: String as () => NeonFunctionalColor, default: null },
   },
 });

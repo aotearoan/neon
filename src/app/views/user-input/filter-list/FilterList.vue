@@ -10,8 +10,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Filter list sizes</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <h4>Small</h4>
             <neon-filter-list v-model="smallModel" :items="items" size="s" />
             <h4>Medium</h4>
@@ -24,10 +24,10 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Filter list colors</h2>
-        <neon-stack>
-          <neon-stack>
-            <h4>High contrast</h4>
-            <neon-filter-list v-model="hcModel" :items="items" color="high-contrast" />
+        <neon-stack gap="l">
+          <neon-stack gap="m">
+            <h4>Accent</h4>
+            <neon-filter-list v-model="accentModel" :items="items" color="accent" />
             <h4>Brand</h4>
             <neon-filter-list v-model="brandModel" :items="items" color="brand" />
             <h4>Primary</h4>
@@ -38,8 +38,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Filter list selection type</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <h4>Single select</h4>
             <neon-filter-list v-model="singleModel" :items="items" :multiple="false" />
             <h4>Multi select</h4>
@@ -50,8 +50,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Limit items displayed</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <h4>Unlimited (default)</h4>
             <neon-filter-list v-model="unlimitedModel" :display-count="0" :items="longItemList" />
             <h4>Limited</h4>

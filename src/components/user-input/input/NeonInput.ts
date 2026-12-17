@@ -2,7 +2,8 @@ import { computed, defineComponent, ref, useAttrs } from 'vue';
 import { NeonInputType } from '@/model/user-input/input/NeonInputType';
 import { NeonState } from '@/model/common/state/NeonState';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import { NeonDebounceUtils } from '@/utils/common/debounce/NeonDebounceUtils';
 import { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
@@ -26,8 +27,8 @@ export default defineComponent({
     modelValue: { type: String, default: null },
     /**
      * The type of input this is. NOTE: Neon provides custom components as alternatives in the following cases:
-     * * file (use <a href="/user-input/file">NeonFile</a>)
-     * * password (use <a href="/user-input/password">NeonPassword</a>)
+     * file (use <a href="/user-input/file">NeonFile</a>)
+     * password (use <a href="/user-input/password">NeonPassword</a>)
      */
     type: { type: String as () => NeonInputType, default: NeonInputType.Text },
     /**
@@ -41,7 +42,7 @@ export default defineComponent({
     /**
      * Color of the input
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * The HTML input mode as specified <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inputmode">here</a>.
      */
@@ -99,7 +100,7 @@ export default defineComponent({
      */
     maxlengthLabel: { type: String, default: 'No characters left | 1 character left | {count} characters left' },
     /**
-     * Debounce time in ms. If no value is provided, the default value set in NeonDebounceUtils is used (=0ms).
+     * Debounce time in ms, if no value is provided the default value set in NeonDebounceUtils is used (=0ms).
      */
     debounce: { type: Number, default: undefined },
   },
@@ -127,7 +128,7 @@ export default defineComponent({
   ],
   setup(props, { emit, expose }) {
     const attrs = useAttrs();
-    const neonInput = ref<HTMLElement | null>(null);
+    const neonInput = ref<HTMLInputElement | null>(null);
     const focused = ref(false);
 
     const sanitizedAttributes = computed(() => {
@@ -138,6 +139,7 @@ export default defineComponent({
         onFocus,
         // eslint-disable-next-line @typescript-eslint/no-unused-vars
         onIconClick,
+        class: _unused,
         ...sanitized
       } = attrs;
 
@@ -159,7 +161,7 @@ export default defineComponent({
         default:
           if (props.icon) {
             return props.icon;
-          } else if (props.modelValue && (props.modelValue?.length || 0) > 0) {
+          } else if (props.modelValue && (props.modelValue.length || 0) > 0) {
             return 'times';
           }
 
@@ -173,27 +175,27 @@ export default defineComponent({
         !props.hideIcon &&
         (props.state !== 'ready' ||
           props.icon ||
-          (props.modelValue && !props.disabled && (props.modelValue?.length || 0) > 0))
+          (props.modelValue && !props.disabled && (props.modelValue.length || 0) > 0))
       );
     });
 
     const iconColor = computed(() => {
       switch (props.state) {
         case NeonState.Success:
-          return NeonFunctionalColor.Success;
+          return NeonIconColor.Success;
         case NeonState.Error:
-          return NeonFunctionalColor.Error;
+          return NeonIconColor.Error;
         case NeonState.Loading:
           return props.color;
         default:
-          return NeonFunctionalColor.LowContrast;
+          return NeonIconColor.LowContrast;
       }
     });
 
     const counterLabel = computed<string | null>(() => {
       if (props.maxlength && props.maxlength > 0) {
         const templates = props.maxlengthLabel.split(' | ');
-        const remainingChars = props.maxlength - (props.modelValue?.length || 0);
+        const remainingChars = props.maxlength - (props.modelValue.length || 0);
         switch (remainingChars) {
           case 0:
             return templates[0];
@@ -250,7 +252,7 @@ export default defineComponent({
         event.key !== 'Backspace' &&
         props.maxlength &&
         props.modelValue &&
-        (props.modelValue?.length || 0) >= props.maxlength
+        (props.modelValue.length || 0) >= props.maxlength
       ) {
         event.preventDefault();
       }

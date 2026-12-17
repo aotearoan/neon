@@ -1,4 +1,5 @@
 import { NeonJazziconUtils } from './NeonJazziconUtils';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonJazziconUtils', () => {
   it('renders jazzicons', () => {

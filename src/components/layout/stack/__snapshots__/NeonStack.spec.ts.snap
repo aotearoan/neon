@@ -1,8 +1,8 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NeonStack renders slot contents 1`] = `
-<div class="neon-stack--gap-l neon-stack">
+exports[`NeonStack > renders slot contents 1`] = `
+"<div class="neon-stack--gap-none neon-stack">
   <!-- @slot stack contents -->
   <p>test</p>
-</div>
+</div>"
 `;

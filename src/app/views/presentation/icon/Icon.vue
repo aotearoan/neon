@@ -4,7 +4,7 @@
       <neon-card>
         <neon-card-body>
           <h2 class="neon-h3">Icon colors</h2>
-          <neon-stack>
+          <neon-stack gap="l">
             <div class="icons-wrapper">
               <neon-icon name="contrast" />
               <neon-icon color="primary" name="contrast" />
@@ -16,10 +16,10 @@
       </neon-card>
     </template>
     <template #description>
-      <neon-stack>
+      <neon-stack gap="l">
         <neon-card>
           <neon-card-body>
-            <neon-stack>
+            <neon-stack gap="l">
               <p>
                 A component for rendering SVG images. These images are generally, but not limited to, <em>icons</em>.
                 This component can render any SVG of any size. Size is not restricted in the NeonIcon component but
@@ -58,6 +58,43 @@
               <neon-link href="/utils/common/icons/RegisterIcons">RegisterIcons</neon-link>
               .
             </p>
+          </neon-card-body>
+        </neon-card>
+        <neon-card>
+          <neon-card-header>
+            <h2 class="neon-h3">Steps to add a new icon</h2>
+          </neon-card-header>
+          <neon-card-body>
+            <neon-stack gap="l">
+              <ul>
+                <li>
+                  <p>
+                    Change the width and height attributes to <em>100%</em>. The <em>viewbox</em> can remain the same
+                    size.
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    Everywhere defined with the stroke="currentColor" attribute add <em>class="neon-svg--stroke"</em>.
+                    <br />Similarly for fills, everywhere defined with the fill="currentColor" attribute add
+                    <em>class="neon-svg--fill"</em>. <br />These take care of disabled and other style variations
+                    automatically.
+                  </p>
+                </li>
+                <li>
+                  <p>Save the icon to the <em>src/icons</em> directory.</p>
+                </li>
+                <li>
+                  <neon-stack gap="s">
+                    <p>Register the icon in <em>src/utils/common/RegisterIcons.ts</em>:</p>
+                    <br />
+                    <pre class="neon-color-primary">import dot from '@/icons/dot.svg';</pre>
+                    <pre class="neon-color-primary">...</pre>
+                    <pre class="neon-color-primary">NeonIconRegistry.addIcon('dot', dot);</pre>
+                  </neon-stack>
+                </li>
+              </ul>
+            </neon-stack>
           </neon-card-body>
         </neon-card>
         <neon-card>

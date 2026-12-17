@@ -38,6 +38,13 @@ export default defineComponent({
      */
     placeholder: { type: String, required: false },
   },
+  emits: [
+    /**
+     * Emit an update to the selected color.
+     * @type {string} the hex code of the selected color.
+     */
+    'update:modelValue',
+  ],
   setup(props, { emit }) {
     const attrs = useAttrs();
     const localValue = computed({

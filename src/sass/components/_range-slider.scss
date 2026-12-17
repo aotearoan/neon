@@ -12,15 +12,15 @@
 }
 
 @mixin range-slider-track-lower-disabled {
-  $disabled-track-color: var(--neon-color-disabled-background);
-  background: linear-gradient($disabled-track-color, $disabled-track-color) 0 / var(--sx) 100% no-repeat var(--neon-color-disabled-text);
+  $disabled-track-color: var(--neon-color-slider-track);
+  background: linear-gradient($disabled-track-color, $disabled-track-color) 0 / var(--sx) 100% no-repeat var(--neon-color-slider-thumb-disabled);
 }
 
 @mixin range-slider {
   .neon-range-slider {
     position: relative;
     width: 100%;
-    height: var(--neon-space-64);
+    height: 64rem;
 
     .neon-range-slider__lower {
       @each $color in palettes.$neon-functional-colors {
@@ -111,7 +111,7 @@
     .neon-slider__output {
       font-size: var(--neon-font-size-s);
       font-variant-numeric: tabular-nums;
-      height: var(--neon-space-16);
+      height: 16rem;
       display: flex;
     }
 
@@ -121,7 +121,7 @@
       touch-action: none;
     }
 
-    .neon-range-slider__lower,
+    .neon-ran ge-slider__lower,
     .neon-range-slider__upper {
       position: absolute;
       top: var(--neon-space-12);

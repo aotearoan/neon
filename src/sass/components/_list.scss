@@ -7,36 +7,51 @@
 
     @each $color in palettes.$neon-functional-colors {
       &--#{$color} {
-        $list-foreground-rgb: var(--neon-rgb-#{$color});
+        $list-color-rgb: var(--neon-rgb-#{$color});
 
         .neon-list__item {
-          background-color: rgba($list-foreground-rgb, 0.125);
-          @if (not($color == 'low-contrast' or $color == 'neutral')) {
-            @include svg.color-with-svg(rgba($list-foreground-rgb, 0.75));
-          } @else {
-            @include svg.color-with-svg(rgba(var(--neon-rgb-text-secondary), 0.75));
-          }
+          background-color: rgba($list-color-rgb, 0.125);
+          @include svg.color-with-svg(var(--neon-color-#{$color}));
 
           &:hover,
           &:focus {
-            background-color: rgba($list-foreground-rgb, 0.25);
-            @if (not($color == 'low-contrast' or $color == 'neutral')) {
-              @include svg.color-with-svg(rgba($list-foreground-rgb));
-            } @else {
-              @include svg.color-with-svg(var(--neon-color-text-secondary));
-            }
+            background-color: rgba($list-color-rgb, 0.25);
           }
         }
       }
+    }
 
-      &--disabled {
-        .neon-list__item {
-          &,
-          &:focus,
-          &:hover {
-            background-color: var(--neon-color-disabled-background);
-            color: rgba(var(--neon-rgb-disabled-text), 0.75);
-          }
+    &--high-contrast {
+      .neon-list__item {
+        background-color: var(--neon-background-color-list-high-contrast);
+        @include svg.color-with-svg(var(--neon-color-text-primary));
+
+        &:hover,
+        &:focus {
+          background-color: var(--neon-background-color-list-high-contrast-hover);
+        }
+      }
+    }
+
+    &--low-contrast {
+      .neon-list__item {
+        background-color: var(--neon-background-color-list-low-contrast);
+        @include svg.color-with-svg(var(--neon-color-text-tertiary));
+
+        &:hover,
+        &:focus {
+          background-color: var(--neon-background-color-list-low-contrast-hover);
+        }
+      }
+    }
+
+    &.neon-list--disabled {
+      .neon-list__item {
+        &,
+        &:focus,
+        &:hover {
+          background-color: var(--neon-color-disabled-background);
+          color: var(--neon-color-disabled-text);
         }
       }
     }
@@ -65,10 +80,10 @@
       }
 
       .neon-icon {
-        width: var(--neon-space-16);
-        min-width: var(--neon-space-16);
-        min-height: var(--neon-space-16);
-        height: var(--neon-space-16);
+        width: 16rem;
+        min-width: 16rem;
+        min-height: 16rem;
+        height: 16rem;
       }
     }
 

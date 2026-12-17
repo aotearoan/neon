@@ -7,6 +7,7 @@ import { nextTick } from 'vue';
 import { NeonDropdownPlacementUtils } from '@/utils/presentation/dropdown/NeonDropdownPlacementUtils';
 import { NeonDropdownPlacement } from '@/model/presentation/dropdown/NeonDropdownPlacement';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonDropdownMenu', () => {
   const model = [
@@ -60,7 +61,7 @@ describe('NeonDropdownMenu', () => {
   ];
 
   afterEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it('renders default color', () => {
@@ -139,7 +140,7 @@ describe('NeonDropdownMenu', () => {
       global: { plugins: [router] },
     });
     // when
-    const dd = container.querySelector('.neon-dropdown') as HTMLElement;
+    const dd = container.querySelector('.neon-dropdown')!;
     await fireEvent.click(dd);
     const listItem = container.querySelectorAll('.neon-dropdown-menu__item')[1];
     await fireEvent.mouseOver(listItem);
@@ -168,7 +169,7 @@ describe('NeonDropdownMenu', () => {
       global: { plugins: [router] },
     });
     // when
-    const dd = container.querySelector('.neon-dropdown__button') as HTMLElement;
+    const dd = container.querySelector('.neon-dropdown__button')!;
     await fireEvent.click(dd);
 
     Object.defineProperty(global, 'innerHeight', {
@@ -176,12 +177,12 @@ describe('NeonDropdownMenu', () => {
       writable: true,
     });
 
-    jest.spyOn(NeonDropdownPlacementUtils, 'calculatePlacement').mockReturnValue(NeonDropdownPlacement.TopLeft);
+    vi.spyOn(NeonDropdownPlacementUtils, 'calculatePlacement').mockReturnValue(NeonDropdownPlacement.TopLeft);
 
     global.dispatchEvent(new Event('resize'));
     await nextTick();
     // then
-    const containerEl = container.querySelector('.neon-dropdown__content') as HTMLElement;
+    const containerEl = container.querySelector('.neon-dropdown__content')!;
     expect(containerEl.classList.contains('neon-dropdown__content--top-left')).toEqual(true);
   });
 
@@ -299,9 +300,7 @@ describe('NeonDropdownMenu', () => {
       global: { plugins: [router] },
     });
     // when
-    const el = container.querySelector(
-      '.neon-dropdown-menu__item:first-child  .neon-dropdown-menu__item-container',
-    ) as HTMLDivElement;
+    const el = container.querySelector('.neon-dropdown-menu__item:first-child  .neon-dropdown-menu__item-container')!;
     await fireEvent.click(el);
     // then
     expect(emitted().click[0]).toEqual([model[0]]);
@@ -316,9 +315,7 @@ describe('NeonDropdownMenu', () => {
       global: { plugins: [router] },
     });
     // when
-    const el = container.querySelector(
-      '.neon-dropdown-menu__item:last-child .neon-dropdown-menu__item-container',
-    ) as HTMLDivElement;
+    const el = container.querySelector('.neon-dropdown-menu__item:last-child .neon-dropdown-menu__item-container')!;
     await fireEvent.click(el);
     // then
     expect(emitted().click).toBeUndefined();
@@ -333,7 +330,7 @@ describe('NeonDropdownMenu', () => {
       global: { plugins: [router] },
     });
     // when
-    const el = container.querySelector('.neon-dropdown-menu__item:nth-child(2) .neon-link') as HTMLAnchorElement;
+    const el = container.querySelector('.neon-dropdown-menu__item:nth-child(2) .neon-link')!;
     await fireEvent.click(el);
     // then
     expect(emitted().click).toBeUndefined();
@@ -349,9 +346,9 @@ describe('NeonDropdownMenu', () => {
       global: { plugins: [router] },
     });
     // when
-    const dd = container.querySelector('.neon-dropdown__button') as HTMLElement;
+    const dd = container.querySelector('.neon-dropdown__button')!;
     await fireEvent.click(dd);
-    const el = container.querySelector('.neon-dropdown-menu__item:nth-child(2) .neon-link') as HTMLAnchorElement;
+    const el = container.querySelector<HTMLAnchorElement>('.neon-dropdown-menu__item:nth-child(2) .neon-link')!;
     el.focus();
     await fireEvent.keyDown(el, { key: 'ArrowUp', code: 'ArrowUp' });
     expect(

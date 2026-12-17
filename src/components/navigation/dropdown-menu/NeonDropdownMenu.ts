@@ -1,7 +1,7 @@
 import { defineComponent, onMounted, onUnmounted, ref, useAttrs, watch } from 'vue';
 import type { NeonDropdownMenuItem } from '@/model/presentation/dropdown/NeonDropdownMenuItem';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import NeonDropdown from '@/components/presentation/dropdown/NeonDropdown.vue';
 import { NeonDropdownPlacement } from '@/model/presentation/dropdown/NeonDropdownPlacement';
 import { NeonScrollUtils } from '@/utils/common/dom/NeonScrollUtils';
@@ -26,7 +26,7 @@ export default defineComponent({
     /**
      * A list of menu items to render in the dropdown menu.
      */
-    model: { type: Array as () => Array<NeonDropdownMenuItem>, required: true },
+    model: { type: Array as () => NeonDropdownMenuItem[], required: true },
     /**
      * The size of the dropdown - Small, Medium or Large.
      */
@@ -34,7 +34,7 @@ export default defineComponent({
     /**
      * The dropdown color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.LowContrast },
+    color: { type: String as () => NeonButtonColor, default: NeonButtonColor.LowContrast },
     /**
      * Whether the dropdown button is disabled or not.
      */
@@ -59,7 +59,7 @@ export default defineComponent({
     const attrs = useAttrs();
     const dropdown = ref<InstanceType<typeof NeonDropdown> | null>(null);
     const dropdownPlacement = ref<NeonDropdownPlacement | null>(null);
-    const items = ref<Array<HTMLLIElement>>([]);
+    const items = ref<HTMLLIElement[]>([]);
     const open = ref(false);
     const highlightedKey = ref<string | null>(null);
     const highlightedIndex = ref(-1);
@@ -145,7 +145,7 @@ export default defineComponent({
       if (!item.disabled) {
         if (item.href) {
           const anchor = items.value[highlightedIndex.value]?.firstElementChild as HTMLAnchorElement;
-          anchor && anchor.click();
+          anchor.click();
         } else {
           emit('click', item);
         }

@@ -1,7 +1,7 @@
 import { defineComponent } from 'vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
 import type { NeonButtonModel } from '@/model/user-input/button/NeonButtonModel';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonEmptyStateColor } from '@/model/presentation/empty-state/NeonEmptyStateColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import NeonInline from '@/components/layout/inline/NeonInline.vue';
 import NeonStack from '@/components/layout/stack/NeonStack.vue';
@@ -31,9 +31,9 @@ export default defineComponent({
      */
     type: { type: String as () => NeonEmptyStateType, default: () => NeonEmptyStateType.EmptyState },
     /**
-     * The accent color of the image. This is a functional color from the NeonFunctionalColor enum.
+     * The accent color of the image. This is a functional color from the NeonEmptyStateColor enum.
      */
-    imageColor: { type: String as () => NeonFunctionalColor, default: () => NeonFunctionalColor.Brand },
+    imageColor: { type: String as () => NeonEmptyStateColor, default: () => NeonEmptyStateColor.Brand },
     /**
      * The title of the empty state component.
      */
@@ -46,7 +46,7 @@ export default defineComponent({
      * A list of CTA buttons to display in the empty state. These are
      * NeonButtonModel objects.
      */
-    ctas: { type: Array as () => Array<NeonButtonModel>, default: () => [] },
+    ctas: { type: Array as () => NeonButtonModel[], default: () => [] },
   },
   emits: [
     /**
@@ -60,7 +60,7 @@ export default defineComponent({
     return {
       emit,
       NeonButtonStyle,
-      NeonFunctionalColor,
+      NeonEmptyStateColor,
     };
   },
 });

@@ -12,7 +12,7 @@ export default defineComponent({
     /**
      * Size of the gap between items
      */
-    gap: { type: String as () => NeonLayoutSize, default: () => NeonLayoutSize.Large },
+    gap: { type: String as () => NeonLayoutSize, default: () => NeonLayoutSize.None },
     /**
      * Breakpoint at which to layout switches to vertical column layout. If no breakpoint is provided there is no
      * responsive switch.

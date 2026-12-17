@@ -3,19 +3,24 @@ import { render } from '@testing-library/vue';
 import NeonBanner from './NeonBanner.vue';
 import { NeonBannerService } from '@/utils/feedback/banner/NeonBannerService';
 import { nextTick } from 'vue';
+import type { MockInstance } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonBanner', () => {
   let harness: RenderResult;
-  let callbackMock: jest.Mock;
+  let callbackMock: MockInstance;
 
   beforeEach(() => {
     harness = render(NeonBanner);
-    callbackMock = jest.fn();
+    callbackMock = vi.fn();
   });
 
   it('matches snapshot', async () => {
     // given
-    NeonBannerService.info({ message: 'test message', action: { label: 'dismiss', callback: callbackMock } });
+    NeonBannerService.info({
+      message: 'test message',
+      action: { label: 'dismiss', callback: callbackMock as unknown as () => void },
+    });
     await nextTick();
     const { html } = harness;
     // then
@@ -27,7 +32,7 @@ describe('NeonBanner', () => {
     NeonBannerService.info({
       key: 'test',
       message: 'test message',
-      action: { label: 'dismiss', callback: callbackMock },
+      action: { label: 'dismiss', callback: callbackMock as unknown as () => void },
     });
     await nextTick();
     NeonBannerService.remove('test');

@@ -1,3 +1,4 @@
+@use 'sass:math';
 @use '../includes/palettes';
 
 /* from https://css-tricks.com/sliding-nightmare-understanding-range-input/ */
@@ -18,7 +19,7 @@ $neon-width-slider-tooltip: 201rem;
   height: var(--neon-height-slider-thumb);
   border-radius: var(--neon-border-radius-slider-thumb);
   pointer-events: all;
-  background: var(--neon-slider-thumb-color);
+  background: var(--neon-color-slider-thumb);
   box-shadow: var(--neon-box-shadow-slider);
   border: var(--neon-border-slider-thumb);
 }
@@ -33,14 +34,15 @@ $neon-width-slider-tooltip: 201rem;
 @mixin disabled-track {
   cursor: not-allowed;
   $disabled-track-color: var(--neon-color-disabled-text);
-  background: linear-gradient($disabled-track-color, $disabled-track-color) 0 / var(--sx) 100% no-repeat var(--neon-color-disabled-background);
+  background: linear-gradient($disabled-track-color, $disabled-track-color) 0 / var(--sx) 100% no-repeat var(--neon-color-slider-track);
 }
 
 @mixin thumb-disabled {
+  position: relative;
   cursor: not-allowed;
-  background: var(--neon-color-disabled-text);
+  background: var(--neon-color-slider-thumb-disabled);
   box-shadow: none;
-  border-color: var(--neon-color-disabled-text);
+  border-color: var(--neon-color-slider-thumb-disabled);
 }
 
 @mixin slider {
@@ -96,7 +98,7 @@ $neon-width-slider-tooltip: 201rem;
       display: flex;
       width: $neon-width-slider-tooltip;
       bottom: 52rem;
-      left: calc(var(--sx) - #{floor(0.5 * $neon-width-slider-tooltip)});
+      left: calc(var(--sx) - #{math.floor(0.5 * $neon-width-slider-tooltip)});
       justify-content: center;
       transition: opacity var(--neon-animation-speed-slow) ease-in-out;
       transition-delay: 1.5s;
@@ -153,7 +155,7 @@ $neon-width-slider-tooltip: 201rem;
     outline: none;
 
     &:focus {
-      $neon-box-shadow-slider-thumb-focus: 0 0 0 4rem rgba(var(--neon-rgb-low-contrast), 0.3);
+      $neon-box-shadow-slider-thumb-focus: 0 0 0 4rem var(--neon-color-hover);
 
       &::-webkit-slider-thumb {
         box-shadow: $neon-box-shadow-slider-thumb-focus;

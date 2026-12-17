@@ -3,6 +3,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonMobileMenu from './NeonMobileMenu.vue';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { router } from '@/../test/unit/test-router';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonMobileMenu', () => {
   const menu = [
@@ -30,7 +31,7 @@ describe('NeonMobileMenu', () => {
   let harness: RenderResult;
 
   beforeEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
 
     harness = render(NeonMobileMenu, {
       props: {
@@ -68,9 +69,7 @@ describe('NeonMobileMenu', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const item = container.querySelector(
-      '.neon-mobile-menu__item:nth-child(1) .neon-mobile-menu__link-container',
-    ) as HTMLElement;
+    const item = container.querySelector('.neon-mobile-menu__item:nth-child(1) .neon-mobile-menu__link-container')!;
     fireEvent.click(item);
     // then
     expect(emitted().click[0]).toEqual([menu[0].key]);
@@ -80,9 +79,7 @@ describe('NeonMobileMenu', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const item = container.querySelector(
-      '.neon-mobile-menu__item--disabled .neon-mobile-menu__link-container',
-    ) as HTMLElement;
+    const item = container.querySelector('.neon-mobile-menu__item--disabled .neon-mobile-menu__link-container')!;
     fireEvent.click(item);
     // then
     expect(emitted().click).toBeUndefined();

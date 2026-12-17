@@ -1,6 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonSideNav from './NeonSideNav.vue';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonSideNav', () => {
   let harness: RenderResult;

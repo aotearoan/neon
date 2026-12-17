@@ -33,8 +33,8 @@ export default defineComponent({
     CssVariableCard,
   },
   setup() {
-    const variables = ref<Array<CssVariable>>([]);
-    const filteredVariables = computed<Array<NeonCardListModel<CssVariable>>>(() => {
+    const variables = ref<CssVariable[]>([]);
+    const filteredVariables = computed<NeonCardListModel<CssVariable>[]>(() => {
       const filterString = filter.value.toLowerCase();
       return variables.value
         .filter((variable) => variable.name.toLowerCase().includes(filterString))

@@ -18,11 +18,13 @@
     @keydown.space.prevent="toggleTooltip()"
   >
     <div ref="content" class="neon-tooltip__content-wrapper">
-      <div class="neon-tooltip__arrow"></div>
-      <div v-if="tooltipStyle === 'popover'" class="neon-tooltip__arrow-overlay"></div>
-      <div :id="id" class="neon-tooltip__content" role="tooltip">
-        <!-- @slot the tooltip content -->
-        <slot name="content"></slot>
+      <div class="neon-tooltip__content-group">
+        <div class="neon-tooltip__arrow"></div>
+        <div v-if="tooltipStyle === 'popover'" class="neon-tooltip__arrow-overlay"></div>
+        <div :id="id" class="neon-tooltip__content" role="tooltip">
+          <!-- @slot the tooltip content -->
+          <slot name="content"></slot>
+        </div>
       </div>
     </div>
     <!-- @slot the tooltip target, i.e. the text, icon or otherwise which when hovered over triggers the tooltip to open  -->

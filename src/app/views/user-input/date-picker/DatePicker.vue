@@ -16,8 +16,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Size examples</h2>
-        <neon-stack>
-          <neon-stack class="date-example">
+        <neon-stack gap="l">
+          <neon-stack class="date-example" gap="m">
             <neon-date-picker v-model="dateSmall" size="s" />
             <neon-date-picker v-model="dateMedium" size="m" />
             <neon-date-picker v-model="dateLarge" size="l" />
@@ -27,8 +27,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Color examples</h2>
-        <neon-stack>
-          <neon-stack class="date-example">
+        <neon-stack gap="l">
+          <neon-stack class="date-example" gap="m">
             <neon-date-picker v-model="dateSmall" color="brand" />
             <neon-date-picker v-model="dateLarge" color="info" />
           </neon-stack>
@@ -37,8 +37,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Disabled examples</h2>
-        <neon-stack>
-          <neon-stack class="date-example">
+        <neon-stack gap="l">
+          <neon-stack class="date-example" gap="m">
             <h3 class="neon-h6">Disabled input</h3>
             <neon-date-picker v-model="dateDisabled" :disabled="true" />
             <h3 class="neon-h6">Disabled specific date selection</h3>
@@ -51,14 +51,14 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Locale example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-date-picker v-model="dateLocale" locale="ja-JP" />
           <editor v-model="dateLocaleExample" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Placement example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-date-picker v-model="datePlacement" placement="top-left" />
           <editor v-model="datePlacementExample" />
         </neon-stack>

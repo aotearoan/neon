@@ -1,4 +1,5 @@
 import { NeonColorUtils } from './NeonColorUtils';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonColorUtils', () => {
   it('converts rgb to hex', () => {
@@ -7,7 +8,7 @@ describe('NeonColorUtils', () => {
   });
 
   it('calculates luminance', () => {
-    expect(NeonColorUtils.luminance([128, 128, 128])).toEqual(0.2158605001138992);
+    expect(NeonColorUtils.luminance([128, 128, 128])).toEqual(0.21586050011389923);
   });
 
   it('calculates luminance zero', () => {
@@ -20,7 +21,7 @@ describe('NeonColorUtils', () => {
 
   it('converts rgb to xyz', () => {
     expect(NeonColorUtils.rgbToXyz([128, 128, 128])).toEqual([
-      0.5998708056221469, 0.5998708256178397, 0.5998708056221468,
+      0.5998708056221469, 0.5998708256178397, 0.5998708056221469,
     ]);
   });
 
@@ -30,12 +31,12 @@ describe('NeonColorUtils', () => {
 
   it('converts rgb to Lab', () => {
     expect(NeonColorUtils.rgbToLab([128, 128, 128])).toEqual([
-      53.585015771669404, -0.000009997846384113274, 0.00000399913857584977,
+      53.585015771669404, -0.000009997846384113274, 0.0000039991385536453095,
     ]);
   });
 
   it('converts rgb to Hcl', () => {
-    expect(NeonColorUtils.rgbToHcl([128, 128, 128])).toEqual([158, 0.00001076801010721928, 53.585015771669404]);
+    expect(NeonColorUtils.rgbToHcl([128, 128, 128])).toEqual([158, 0.00001076801009897275, 53.585015771669404]);
   });
 
   it('checks accessibility & fails', () => {

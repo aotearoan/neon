@@ -4,13 +4,14 @@ import NeonDatePicker from './NeonDatePicker.vue';
 import { NeonDateUtils } from '@/utils/common/date/NeonDateUtils';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonDatePicker', () => {
   const date = new Date(2023, 3, 16);
   let harness: RenderResult;
 
   beforeEach(() => {
-    jest.useFakeTimers().setSystemTime(new Date('2023-03-16'));
+    vi.useFakeTimers().setSystemTime(new Date('2023-03-16'));
 
     harness = render(NeonDatePicker, {
       props: { modelValue: NeonDateUtils.dateToIso(date) },
@@ -18,7 +19,7 @@ describe('NeonDatePicker', () => {
   });
 
   afterEach(() => {
-    jest.useFakeTimers().clearAllTimers();
+    vi.useFakeTimers().clearAllTimers();
   });
 
   it('renders closed', () => {
@@ -29,7 +30,7 @@ describe('NeonDatePicker', () => {
   it('renders open', async () => {
     const { container, html } = harness;
 
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     expect(html()).toMatchSnapshot();
   });
@@ -38,17 +39,17 @@ describe('NeonDatePicker', () => {
     const { container, html, rerender } = harness;
 
     await rerender({ locale: 'de-DE' });
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     expect(html()).toMatchSnapshot();
   });
 
   it('renders with defaults of today', async () => {
     const { container, html } = render(NeonDatePicker, {
-      props: { modelValue: null },
+      props: { modelValue: undefined },
     });
 
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     expect(html()).toMatchSnapshot();
   });
@@ -56,9 +57,9 @@ describe('NeonDatePicker', () => {
   it('emits date', async () => {
     // given
     const { container, emitted } = render(NeonDatePicker, {
-      props: { modelValue: null },
+      props: { modelValue: undefined },
     });
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // when
     const dateButton = container.querySelectorAll('.neon-date-picker__calendar-date')[30] as HTMLButtonElement;
@@ -70,12 +71,12 @@ describe('NeonDatePicker', () => {
   it('clears date', async () => {
     // given
     const { container, emitted } = render(NeonDatePicker, {
-      props: { modelValue: null },
+      props: { modelValue: undefined },
     });
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // when
-    const clearButton = container.querySelector('.neon-date-picker__calendar-clear-button') as HTMLButtonElement;
+    const clearButton = container.querySelector('.neon-date-picker__calendar-clear-button')!;
     await fireEvent.click(clearButton);
     // then
     expect(emitted()['update:modelValue']).toEqual([[null]]);
@@ -84,10 +85,10 @@ describe('NeonDatePicker', () => {
   it('closes popup', async () => {
     // given
     const { container } = harness;
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // when
-    const doneButton = container.querySelector('.neon-date-picker__calendar-done-button') as HTMLButtonElement;
+    const doneButton = container.querySelector('.neon-date-picker__calendar-done-button')!;
     await fireEvent.click(doneButton);
     // then
     expect(container.querySelector('.neon-date-picker--open')).toBeNull();
@@ -99,7 +100,7 @@ describe('NeonDatePicker', () => {
       props: { disabled: true },
     });
     // when
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // then
     expect(container.querySelector('.neon-date-picker--open')).toBeNull();
@@ -108,10 +109,10 @@ describe('NeonDatePicker', () => {
   it('displays list of months when clicking change date', async () => {
     // given
     const { container } = harness;
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // when
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
     // then
     expect(container.querySelectorAll('.neon-date-picker__calendar-option').length).toEqual(12);
@@ -120,12 +121,12 @@ describe('NeonDatePicker', () => {
   it('displays list of years when clicking change year', async () => {
     // given
     const { container } = harness;
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
     // when
-    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeYearButton);
     // then
     expect(container.querySelectorAll('.neon-date-picker__calendar-option').length).toEqual(10);
@@ -134,14 +135,14 @@ describe('NeonDatePicker', () => {
   it('navigates to previous decade', async () => {
     // given
     const { container } = harness;
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
-    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeYearButton);
     // when
-    const previousDecadeButton = container.querySelector('.neon-date-picker__previous-button') as HTMLButtonElement;
+    const previousDecadeButton = container.querySelector('.neon-date-picker__previous-button')!;
     await fireEvent.click(previousDecadeButton);
     // then
     expect(container.querySelector('.neon-date-picker__calendar-title-readonly')?.textContent).toEqual('2010–2019');
@@ -150,14 +151,14 @@ describe('NeonDatePicker', () => {
   it('navigates to next decade', async () => {
     // given
     const { container } = harness;
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
-    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeYearButton);
     // when
-    const nextDecadeButton = container.querySelector('.neon-date-picker__next-button') as HTMLButtonElement;
+    const nextDecadeButton = container.querySelector('.neon-date-picker__next-button')!;
     await fireEvent.click(nextDecadeButton);
     // then
     expect(container.querySelector('.neon-date-picker__calendar-title-readonly')?.textContent).toEqual('2030–2039');
@@ -166,11 +167,11 @@ describe('NeonDatePicker', () => {
   it('selects year', async () => {
     // given
     const { container } = harness;
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
-    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeYearButton);
     // when
     const yearButton = container.querySelectorAll('.neon-date-picker__calendar-option')[6] as HTMLButtonElement;
@@ -184,12 +185,12 @@ describe('NeonDatePicker', () => {
   it('navigates to previous year', async () => {
     // given
     const { container } = harness;
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
     // when
-    const previousYearButton = container.querySelector('.neon-date-picker__previous-button') as HTMLButtonElement;
+    const previousYearButton = container.querySelector('.neon-date-picker__previous-button')!;
     await fireEvent.click(previousYearButton);
     // then
     expect(
@@ -200,12 +201,12 @@ describe('NeonDatePicker', () => {
   it('navigates to next year', async () => {
     // given
     const { container } = harness;
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
     // when
-    const nextYearButton = container.querySelector('.neon-date-picker__next-button') as HTMLButtonElement;
+    const nextYearButton = container.querySelector('.neon-date-picker__next-button')!;
     await fireEvent.click(nextYearButton);
     // then
     expect(
@@ -216,9 +217,9 @@ describe('NeonDatePicker', () => {
   it('selects month', async () => {
     // given
     const { container } = harness;
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
     // when
     const monthButton = container.querySelectorAll('.neon-date-picker__calendar-option')[10] as HTMLButtonElement;
@@ -232,12 +233,12 @@ describe('NeonDatePicker', () => {
   it('navigates to previous month', async () => {
     // given
     const { container } = render(NeonDatePicker, {
-      props: { modelValue: null },
+      props: { modelValue: undefined },
     });
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // when
-    const previousMonthButton = container.querySelector('.neon-date-picker__previous-button') as HTMLButtonElement;
+    const previousMonthButton = container.querySelector('.neon-date-picker__previous-button')!;
     await fireEvent.click(previousMonthButton);
     // then
     expect(
@@ -247,14 +248,14 @@ describe('NeonDatePicker', () => {
 
   it('navigates to previous month - start of year', async () => {
     // given
-    jest.useFakeTimers().setSystemTime(new Date('2023-01-16'));
+    vi.useFakeTimers().setSystemTime(new Date('2023-01-16'));
     const { container } = render(NeonDatePicker, {
-      props: { modelValue: null },
+      props: { modelValue: undefined },
     });
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // when
-    const previousMonthButton = container.querySelector('.neon-date-picker__previous-button') as HTMLButtonElement;
+    const previousMonthButton = container.querySelector('.neon-date-picker__previous-button')!;
     await fireEvent.click(previousMonthButton);
     // then
     expect(
@@ -265,12 +266,12 @@ describe('NeonDatePicker', () => {
   it('navigates to next month', async () => {
     // given
     const { container } = render(NeonDatePicker, {
-      props: { modelValue: null },
+      props: { modelValue: undefined },
     });
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // when
-    const nextMonthButton = container.querySelector('.neon-date-picker__next-button') as HTMLButtonElement;
+    const nextMonthButton = container.querySelector('.neon-date-picker__next-button')!;
     await fireEvent.click(nextMonthButton);
     // then
     expect(
@@ -280,14 +281,14 @@ describe('NeonDatePicker', () => {
 
   it('navigates to next month - end of year', async () => {
     // given
-    jest.useFakeTimers().setSystemTime(new Date('2023-12-16'));
+    vi.useFakeTimers().setSystemTime(new Date('2023-12-16'));
     const { container } = render(NeonDatePicker, {
-      props: { modelValue: null },
+      props: { modelValue: undefined },
     });
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // when
-    const nextMonthButton = container.querySelector('.neon-date-picker__next-button') as HTMLButtonElement;
+    const nextMonthButton = container.querySelector('.neon-date-picker__next-button')!;
     await fireEvent.click(nextMonthButton);
     // then
     expect(
@@ -324,12 +325,12 @@ describe('NeonDatePicker', () => {
   it('disables select dates', async () => {
     // given
     const { container } = render(NeonDatePicker, {
-      props: { modelValue: null, disabledDates: ['2023-03-29'] },
+      props: { modelValue: undefined, disabledDates: ['2023-03-29'] },
     });
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // then
-    const dateButton = container.querySelector('.neon-date-picker__calendar-date--disabled') as HTMLButtonElement;
+    const dateButton = container.querySelector<HTMLButtonElement>('.neon-date-picker__calendar-date--disabled')!;
     expect(dateButton.textContent).toEqual('29');
     expect(dateButton.disabled).toEqual(true);
   });
@@ -338,9 +339,9 @@ describe('NeonDatePicker', () => {
     // given
     const placeholder = 'XD';
     const { container } = render(NeonDatePicker, {
-      props: { modelValue: null, placeholder },
+      props: { modelValue: undefined, placeholder },
     });
-    expect((container.querySelector('.neon-button__label') as HTMLInputElement).textContent).toEqual(placeholder);
+    expect(container.querySelector('.neon-button__label')!.textContent).toEqual(placeholder);
   });
 
   it('renders change month replacement strings', () => {
@@ -368,9 +369,9 @@ describe('NeonDatePicker', () => {
       },
     });
     // when
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
     // then
     expect(html()).toMatchSnapshot();
@@ -385,11 +386,11 @@ describe('NeonDatePicker', () => {
       },
     });
     // when
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
-    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeYearButton);
     // then
     expect(html()).toMatchSnapshot();
@@ -399,22 +400,22 @@ describe('NeonDatePicker', () => {
     // given
     const { container } = render(NeonDatePicker, {
       props: {
-        modelValue: null,
+        modelValue: undefined,
         min: '2022-01-01',
         max: '2025-01-01',
       },
     });
     // when
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
-    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeYearButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeYearButton);
     // then
-    const previousDecadeButton = container.querySelector('.neon-date-picker__previous-button') as HTMLButtonElement;
+    const previousDecadeButton = container.querySelector<HTMLButtonElement>('.neon-date-picker__previous-button')!;
     expect(previousDecadeButton.disabled).toEqual(true);
-    const nextDecadeButton = container.querySelector('.neon-date-picker__next-button') as HTMLButtonElement;
+    const nextDecadeButton = container.querySelector<HTMLButtonElement>('.neon-date-picker__next-button')!;
     expect(nextDecadeButton.disabled).toEqual(true);
     expect(container.querySelectorAll('.neon-date-picker__calendar-option--disabled').length).toEqual(6);
   });
@@ -423,20 +424,20 @@ describe('NeonDatePicker', () => {
     // given
     const { container } = render(NeonDatePicker, {
       props: {
-        modelValue: null,
+        modelValue: undefined,
         min: '2023-02-01',
         max: '2023-07-31',
       },
     });
     // when
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
-    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title') as HTMLButtonElement;
+    const changeDateButton = container.querySelector('.neon-date-picker__calendar-header-title')!;
     await fireEvent.click(changeDateButton);
     // then
-    const previousDecadeButton = container.querySelector('.neon-date-picker__previous-button') as HTMLButtonElement;
+    const previousDecadeButton = container.querySelector<HTMLButtonElement>('.neon-date-picker__previous-button')!;
     expect(previousDecadeButton.disabled).toEqual(true);
-    const nextDecadeButton = container.querySelector('.neon-date-picker__next-button') as HTMLButtonElement;
+    const nextDecadeButton = container.querySelector<HTMLButtonElement>('.neon-date-picker__next-button')!;
     expect(nextDecadeButton.disabled).toEqual(true);
     expect(container.querySelector('.neon-date-picker__calendar-title-readonly')).toBeDefined();
     expect(container.querySelectorAll('.neon-date-picker__calendar-option--disabled').length).toEqual(6);
@@ -446,18 +447,17 @@ describe('NeonDatePicker', () => {
     // given
     const { container } = render(NeonDatePicker, {
       props: {
-        modelValue: null,
         min: '2023-03-05',
         max: '2023-03-22',
       },
     });
     // when
-    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button') as HTMLInputElement;
+    const trigger = container.querySelector('.neon-date-picker .neon-dropdown__button')!;
     await fireEvent.click(trigger);
     // then
-    const previousDecadeButton = container.querySelector('.neon-date-picker__previous-button') as HTMLButtonElement;
+    const previousDecadeButton = container.querySelector<HTMLButtonElement>('.neon-date-picker__previous-button')!;
     expect(previousDecadeButton.disabled).toEqual(true);
-    const nextDecadeButton = container.querySelector('.neon-date-picker__next-button') as HTMLButtonElement;
+    const nextDecadeButton = container.querySelector<HTMLButtonElement>('.neon-date-picker__next-button')!;
     expect(nextDecadeButton.disabled).toEqual(true);
     expect(container.querySelector('.neon-date-picker__calendar-title-readonly')).toBeDefined();
     expect(container.querySelectorAll('.neon-date-picker__calendar-date--disabled').length).toEqual(13);

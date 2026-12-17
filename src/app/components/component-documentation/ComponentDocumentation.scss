@@ -78,6 +78,7 @@ $fixed-content-height: 348rem;
     font-weight: var(--neon-font-weight-extra-light);
     font-size: var(--neon-h6-size);
     letter-spacing: var(--neon-letter-spacing-m);
+    color: var(--neon-color-text-secondary);
 
     @include responsive.responsive(mobile-large) {
       margin-bottom: var(--neon-space-8);

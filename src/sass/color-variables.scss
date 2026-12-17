@@ -1,20 +1,4 @@
 .neon {
-  --neon-color-text-primary-light: rgb(var(--neon-rgb-text-primary-light));
-  --neon-color-text-secondary-light: rgb(var(--neon-rgb-text-secondary-light));
-  --neon-color-text-tertiary-light: rgb(var(--neon-rgb-text-tertiary-light));
-
-  --neon-color-text-primary-dark: rgb(var(--neon-rgb-text-primary-dark));
-  --neon-color-text-secondary-dark: rgb(var(--neon-rgb-text-secondary-dark));
-  --neon-color-text-tertiary-dark: rgb(var(--neon-rgb-text-tertiary-dark));
-
-  --neon-color-disabled-background-dark: rgb(var(--neon-rgb-disabled-background-dark));
-  --neon-color-disabled-border-dark: rgb(var(--neon-rgb-disabled-border-dark));
-  --neon-color-disabled-text-dark: rgb(var(--neon-rgb-disabled-text-dark));
-
-  --neon-color-disabled-background-light: rgb(var(--neon-rgb-disabled-background-light));
-  --neon-color-disabled-border-light: rgb(var(--neon-rgb-disabled-border-light));
-  --neon-color-disabled-text-light: rgb(var(--neon-rgb-disabled-text-light));
-
   --neon-color-neutral-l5: rgb(var(--neon-rgb-neutral-l5));
   --neon-color-neutral-l4: rgb(var(--neon-rgb-neutral-l4));
   --neon-color-neutral-l3: rgb(var(--neon-rgb-neutral-l3));
@@ -26,27 +10,25 @@
   --neon-color-neutral-d4: rgb(var(--neon-rgb-neutral-d4));
   --neon-color-neutral-d5: rgb(var(--neon-rgb-neutral-d5));
 
-  --neon-color-low-contrast-l5: rgb(var(--neon-rgb-low-contrast-l5));
-  --neon-color-low-contrast-l4: rgb(var(--neon-rgb-low-contrast-l4));
-  --neon-color-low-contrast-l3: rgb(var(--neon-rgb-low-contrast-l3));
-  --neon-color-low-contrast-l2: rgb(var(--neon-rgb-low-contrast-l2));
-  --neon-color-low-contrast-l1: rgb(var(--neon-rgb-low-contrast-l1));
-  --neon-color-low-contrast-d1: rgb(var(--neon-rgb-low-contrast-d1));
-  --neon-color-low-contrast-d2: rgb(var(--neon-rgb-low-contrast-d2));
-  --neon-color-low-contrast-d3: rgb(var(--neon-rgb-low-contrast-d3));
-  --neon-color-low-contrast-d4: rgb(var(--neon-rgb-low-contrast-d4));
-  --neon-color-low-contrast-d5: rgb(var(--neon-rgb-low-contrast-d5));
+  --neon-color-text-primary-dark: var(--neon-color-neutral-l5);
+  --neon-color-text-secondary-dark: var(--neon-color-neutral-l3);
+  --neon-color-text-tertiary-dark: var(--neon-color-neutral-l1);
+  --neon-rgb-inverse-dark: var(--neon-rgb-neutral-d5);
+  --neon-color-inverse-dark: var(--neon-color-neutral-d5);
 
-  --neon-color-high-contrast-l5: rgb(var(--neon-rgb-high-contrast-l5));
-  --neon-color-high-contrast-l4: rgb(var(--neon-rgb-high-contrast-l4));
-  --neon-color-high-contrast-l3: rgb(var(--neon-rgb-high-contrast-l3));
-  --neon-color-high-contrast-l2: rgb(var(--neon-rgb-high-contrast-l2));
-  --neon-color-high-contrast-l1: rgb(var(--neon-rgb-high-contrast-l1));
-  --neon-color-high-contrast-d1: rgb(var(--neon-rgb-high-contrast-d1));
-  --neon-color-high-contrast-d2: rgb(var(--neon-rgb-high-contrast-d2));
-  --neon-color-high-contrast-d3: rgb(var(--neon-rgb-high-contrast-d3));
-  --neon-color-high-contrast-d4: rgb(var(--neon-rgb-high-contrast-d4));
-  --neon-color-high-contrast-d5: rgb(var(--neon-rgb-high-contrast-d5));
+  --neon-color-text-primary-light: var(--neon-color-neutral-d5);
+  --neon-color-text-secondary-light: var(--neon-color-neutral-d3);
+  --neon-color-text-tertiary-light: var(--neon-color-neutral-d1);
+  --neon-rgb-inverse-light: var(--neon-rgb-neutral-l5);
+  --neon-color-inverse-light: var(--neon-color-neutral-l5);
+
+  --neon-color-disabled-background-dark: var(--neon-color-neutral-d4);
+  --neon-color-disabled-border-dark: var(--neon-color-neutral-d3);
+  --neon-color-disabled-text-dark: var(--neon-color-neutral-d2);
+
+  --neon-color-disabled-background-light: var(--neon-color-neutral-l4);
+  --neon-color-disabled-border-light: var(--neon-color-neutral-l3);
+  --neon-color-disabled-text-light: var(--neon-color-neutral-l2);
 
   --neon-color-brand-l5: rgb(var(--neon-rgb-brand-l5));
   --neon-color-brand-l4: rgb(var(--neon-rgb-brand-l4));

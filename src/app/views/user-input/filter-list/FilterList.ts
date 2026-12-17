@@ -90,7 +90,7 @@ export default defineComponent({
     const smallModel = ref([items.value[0].key]);
     const mediumModel = ref([items.value[0].key]);
     const largeModel = ref([items.value[0].key]);
-    const hcModel = ref([items.value[0].key]);
+    const accentModel = ref([items.value[0].key]);
     const brandModel = ref([items.value[0].key]);
     const primaryModel = ref([items.value[0].key]);
     const singleModel = ref([items.value[0].key]);
@@ -111,9 +111,9 @@ export default defineComponent({
                   size="l"
 />`;
 
-    const colorExamples = `<neon-filter-list v-model="hcModel"
+    const colorExamples = `<neon-filter-list v-model="accentModel"
                   :items="items"
-                  color="high-contrast"
+                  color="accent"
 />
 <neon-filter-list v-model="brandModel"
                   :items="items"
@@ -156,7 +156,7 @@ export default defineComponent({
       smallModel,
       mediumModel,
       largeModel,
-      hcModel,
+      accentModel,
       brandModel,
       primaryModel,
       singleModel,

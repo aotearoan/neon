@@ -8,7 +8,7 @@ export class NeonEventBus {
   public static messagePrefix = 'neon-';
 
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  private static listeners: Record<string, Array<(...args: any[]) => void>> = {};
+  private static listeners: Record<string, ((...args: any[]) => void)[]> = {};
 
   /**
    * Start listening to event bus events.
@@ -32,7 +32,7 @@ export class NeonEventBus {
    */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   public static off(event: string, callback: (...args: any[]) => void) {
-    NeonEventBus.listeners[event] = NeonEventBus.listeners[event].filter((fn) => fn !== callback);
+    NeonEventBus.listeners[event] = NeonEventBus.listeners[event]?.filter((fn) => fn !== callback);
   }
 
   /**
@@ -43,6 +43,8 @@ export class NeonEventBus {
    */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   public static emit(event: string, ...args: any[]) {
-    NeonEventBus.listeners[event]?.forEach((callbackFn) => callbackFn(...args));
+    NeonEventBus.listeners[event]?.forEach((callbackFn) => {
+      callbackFn(...args);
+    });
   }
 }

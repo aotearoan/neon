@@ -4,15 +4,6 @@
  * @enum
  */
 export enum NeonFunctionalColor {
-  /** Low contrast is a more subtle neutral palette which can be used for secondary actions & supporting text. */
-  LowContrast = 'low-contrast',
-  /** Neutral is the base greyscale palette. */
-  Neutral = 'neutral',
-  /**
-   * High contrast is a higher contrast palette than can be used for increased accessibility or for a stronger black &
-   * white application.
-   * */
-  HighContrast = 'high-contrast',
   /** Brand is the main brand color palette, this is useful for branded CTAs, text & controls. */
   Brand = 'brand',
   /** Accent is an alternative brand accent palette used when multiple brand colors are required */

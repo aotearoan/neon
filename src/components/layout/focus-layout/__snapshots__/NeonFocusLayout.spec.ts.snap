@@ -1,0 +1,10 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NeonFocusLayout > renders default 1`] = `
+"<div class="neon-focus-layout">
+  <div class="neon-focus-layout__container">
+    <!-- @slot the page contents -->
+    <p>test slot</p>
+  </div>
+</div>"
+`;

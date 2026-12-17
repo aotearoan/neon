@@ -6,7 +6,7 @@ import { NeonCard, NeonCardBody, NeonNote, NeonStack } from '@/neon';
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
+   
   name: 'Note',
   components: {
     NeonNote,

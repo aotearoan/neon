@@ -17,7 +17,7 @@ export default defineComponent({
     NeonButton,
   },
   setup() {
-    const messages = ref<Array<NeonBannerModel>>([]);
+    const messages = ref<NeonBannerModel[]>([]);
 
     const internalId = ref(1);
 

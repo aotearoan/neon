@@ -9,14 +9,14 @@
       <neon-card-body>
         <neon-anchor id="installation" />
         <h2 class="neon-h4">Installation</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="s">
             <p>Install with NPM:</p>
-            <editor language="bash" modelValue="npm install @aotearoan/neon" />
+            <editor language="bash" model-value="npm install @aotearoan/neon" />
           </neon-stack>
           <neon-stack gap="s">
             <p>or yarn:</p>
-            <editor language="bash" modelValue="yarn add @aotearoan/neon" />
+            <editor language="bash" model-value="yarn add @aotearoan/neon" />
           </neon-stack>
         </neon-stack>
       </neon-card-body>
@@ -31,10 +31,10 @@
       <neon-card-body>
         <neon-anchor id="sass" />
         <h2 class="neon-h4">SASS</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="s">
             <p>Import the theme:</p>
-            <editor language="scss" modelValue="@use '@aotearoan/neon/theme';" />
+            <editor language="scss" model-value="@use '@aotearoan/neon/theme';" />
           </neon-stack>
           <neon-stack gap="s">
             <p>
@@ -45,10 +45,10 @@
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
+        <neon-anchor id="html" />
         <h2 class="neon-h4">HTML</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="s">
-            <neon-anchor id="html" />
             <p>
               Add the necessary <em>app</em> & <em>neon</em> styles to the HTML element as well as the light/dark mode,
               e.g. to set dark mode by default:

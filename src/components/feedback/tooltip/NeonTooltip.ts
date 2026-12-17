@@ -42,7 +42,7 @@ export default defineComponent({
      */
     placementContainer: { type: Object as () => HTMLElement, default: null },
   },
-  setup(props) {
+  setup: function (props) {
     const tooltip = ref<HTMLElement | null>(null);
     const content = ref<HTMLElement | null>(null);
     const tooltipPlacement = ref<NeonPosition | null>(props.placement);
@@ -50,9 +50,7 @@ export default defineComponent({
 
     const recalculatePlacement = () => {
       tooltipPlacement.value = NeonTooltipPlacementUtils.calculatePlacement(
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
         tooltip.value!,
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
         content.value!,
         props.placement,
         props.placementContainer,
@@ -69,7 +67,11 @@ export default defineComponent({
     };
 
     const toggleTooltip = () => {
-      open.value ? closeTooltip() : openTooltip();
+      if (open.value) {
+        closeTooltip();
+      } else {
+        openTooltip();
+      }
     };
 
     return {

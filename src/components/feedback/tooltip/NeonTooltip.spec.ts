@@ -4,6 +4,7 @@ import NeonTooltip from './NeonTooltip.vue';
 import { NeonTooltipStyle } from '@/model/feedback/tooltip/NeonTooltipStyle';
 import { NeonOutlineStyle } from '@/model/common/accessibility/NeonOutlineStyle';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonTooltip', () => {
   const slotValue = 'lol';

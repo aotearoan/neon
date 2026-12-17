@@ -16,7 +16,6 @@ import Normalizer from 'prismjs/plugins/normalize-whitespace/prism-normalize-whi
 import { NeonButton, NeonClipboardService, NeonIcon, NeonToastService } from '@/neon';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
   name: 'Editor',
   components: {
     NeonButton,
@@ -29,6 +28,7 @@ export default defineComponent({
     language: { type: String, default: 'html' },
     ghLink: { type: String, default: null },
   },
+  emits: ['update:modelValue'],
   setup(props, { emit }) {
     const clipboard = ref(NeonClipboardService);
 
@@ -42,7 +42,9 @@ export default defineComponent({
 
     const highlighter = (code: string) => Prism.highlight(code, Prism.languages[props.language], props.language);
 
-    const onEdit = (newValue: string) => emit('update:modelValue', newValue);
+    const onEdit = (newValue: string) => {
+      emit('update:modelValue', newValue);
+    };
 
     const copyText = () =>
       clipboard.value.copyTo(props.modelValue).then(() => {

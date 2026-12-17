@@ -21,14 +21,14 @@ export default defineComponent({
      */
     'icon-click',
   ],
-  setup(props, { emit }) {
+  setup(_props, { emit }) {
     const attrs = useAttrs();
 
     const show = ref(false);
 
     const sanitizedAttributes = computed(() => {
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
-      const { iconClick, ...sanitized } = attrs;
+      const { iconClick, class: _unused, ...sanitized } = attrs;
       return sanitized;
     });
 

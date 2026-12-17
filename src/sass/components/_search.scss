@@ -94,6 +94,50 @@
         }
       }
 
+      &--xxs {
+        min-height: var(--neon-size-xxs);
+
+        .neon-search__search-icon {
+          width: var(--neon-font-size-xxs);
+          height: var(--neon-font-size-xxs);
+        }
+
+        .neon-search__input {
+          max-height: calc(var(--neon-size-xxs) - 2 * var(--neon-border-width));
+
+          .neon-icon {
+            top: calc(0.5 * var(--neon-base-space));
+            right: calc(2 * var(--neon-base-space));
+          }
+        }
+
+        .neon-chip--xxs {
+          height: calc(var(--neon-size-xxs) - 3 * var(--neon-base-space));
+        }
+      }
+
+      &--xs {
+        min-height: var(--neon-size-xs);
+
+        .neon-search__search-icon {
+          width: var(--neon-font-size-xs);
+          height: var(--neon-font-size-xs);
+        }
+
+        .neon-search__input {
+          max-height: calc(var(--neon-size-xs) - 2 * var(--neon-border-width));
+
+          .neon-icon {
+            top: calc(0.5 * var(--neon-base-space));
+            right: calc(2 * var(--neon-base-space));
+          }
+        }
+
+        .neon-chip--xs {
+          height: calc(var(--neon-size-xs) - 3 * var(--neon-base-space));
+        }
+      }
+
       &--s {
         min-height: var(--neon-size-s);
 

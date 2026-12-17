@@ -2,6 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonModal from './NeonModal.vue';
 import { NeonResponsive } from '@/model/common/responsive/NeonResponsive';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonModal', () => {
   const props = { open: true };

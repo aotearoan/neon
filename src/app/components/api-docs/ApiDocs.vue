@@ -13,7 +13,7 @@
           <section v-if="hasProps" class="api-docs__section">
             <h3 class="neon-h4 api-docs__title">Properties</h3>
             <div
-              v-for="prop in apiModel.props.filter((prop) => !prop.tags || prop.tags.ignore === undefined)"
+              v-for="prop in (apiModel.props || []).filter((prop) => !prop.tags || prop.tags.ignore === undefined)"
               :key="prop.name"
               class="api-docs__property"
             >
@@ -39,7 +39,7 @@
           </section>
           <section v-if="hasEvents" class="api-docs__section">
             <h3 class="neon-h4 api-docs__title">Events</h3>
-            <div v-for="event in apiModel.events" :key="event.name" class="api-docs__event">
+            <div v-for="event in apiModel.events || []" :key="event.name" class="api-docs__event">
               <div class="api-docs__attribute api-docs__name">{{ event.name }}</div>
               <div class="api-docs__attribute">
                 <label>Type</label>
@@ -57,7 +57,7 @@
           </section>
           <section v-if="hasSlots" class="api-docs__section">
             <h3 class="neon-h4 api-docs__title">Slots</h3>
-            <div v-for="slot in apiModel.slots" :key="slot.name" class="api-docs__slot">
+            <div v-for="slot in apiModel.slots || []" :key="slot.name" class="api-docs__slot">
               <div class="api-docs__attribute api-docs__name">
                 <span>{{ slot.name }}</span>
                 <neon-label v-if="slot.scoped" color="brand" label="scoped" size="xxs" />
@@ -67,12 +67,16 @@
                 class="api-docs__attribute api-docs__description"
                 v-html="slot.description"
               />
-              <div>
+              <div v-if="(slot.bindings || []).length > 0">
                 <br />
-                <span><strong>Bindings</strong></span>
-                <div v-for="binding in slot.bindings" :key="binding.name">
-                  {{ binding.name }} ({{ binding.type.name }}) - {{ binding.description }}
-                </div>
+                <span class="api-docs__bindings-title">Bindings</span>
+                <ul>
+                  <li v-for="binding in slot.bindings" :key="binding.name" class="api-docs__bindings-binding">
+                    <span class="api-docs__bindings-name">{{ binding.name }}</span>
+                    <span>{{ binding.type?.name ? ` (${binding.type?.name})` : '' }}</span>
+                    <span>{{ binding.description ? ` — ${binding.description}` : '' }}</span>
+                  </li>
+                </ul>
               </div>
             </div>
           </section>

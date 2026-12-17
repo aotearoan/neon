@@ -10,32 +10,31 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Input sizes</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-input v-model="small" placeholder="Type here" size="s" type="text" />
             <neon-input v-model="medium" placeholder="Type here" size="m" type="text" />
             <neon-input v-model="large" placeholder="Type here" size="l" type="text" />
+            <neon-input v-model="extraLarge" placeholder="Type here" size="xl" type="text" />
           </neon-stack>
           <editor v-model="inputSizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Input colors</h2>
-        <neon-stack>
-          <neon-stack>
-            <neon-input v-model="lowContrast" color="low-contrast" placeholder="Type here" type="text" />
-            <neon-input v-model="highContrast" color="high-contrast" placeholder="Type here" type="text" />
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-input v-model="brand" color="brand" placeholder="Type here" type="text" />
             <neon-input v-model="primary" color="primary" placeholder="Type here" type="text" />
             <neon-input v-model="info" color="info" placeholder="Type here" type="text" />
-            <neon-input v-model="disabled" isabled="disabled" placeholder="Type here" type="text" />
+            <neon-input v-model="disabled" disabled="disabled" placeholder="Type here" type="text" />
           </neon-stack>
           <editor v-model="inputColorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Input mode</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-input v-model="inputmodeText" placeholder="Default mode" />
             <neon-input v-model="inputmodeEmail" inputmode="email" placeholder="Email mode" type="email" />
@@ -45,8 +44,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Input states</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-input v-model="ready" placeholder="Type here" size="l" state="ready" type="text" />
             <neon-input v-model="loading" placeholder="Type here" size="l" state="loading" type="text" />
             <neon-input v-model="success" placeholder="Type here" size="l" state="success" type="text" />
@@ -57,8 +56,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Textarea examples</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-input v-model="textArea" :maxlength="100" :rows="5" placeholder="Type here" type="text" />
             <neon-input
               v-model="textAreaDisabled"

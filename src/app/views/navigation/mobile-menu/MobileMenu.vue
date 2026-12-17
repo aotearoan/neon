@@ -10,10 +10,10 @@
       <neon-card-body>
         <h2 class="neon-h3">Examples</h2>
         <br />
-        <neon-stack>
-          <neon-stack class="mobile-menu-container">
+        <neon-stack gap="l">
+          <neon-stack class="mobile-menu-container" gap="l">
             <neon-mobile-menu :menu="menu" color="primary" />
-            <neon-mobile-menu :menu="menuWithDisabledItem" color="high-contrast" />
+            <neon-mobile-menu :menu="menuWithDisabledItem" color="primary" />
           </neon-stack>
           <editor v-model="template" />
         </neon-stack>

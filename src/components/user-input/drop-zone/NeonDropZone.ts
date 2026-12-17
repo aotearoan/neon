@@ -32,7 +32,7 @@ export default defineComponent({
     const active = ref(false);
 
     const processDragOverOrEnter = (event: DragEvent) => {
-      if (event?.dataTransfer) {
+      if (event.dataTransfer) {
         event.preventDefault();
         event.dataTransfer.effectAllowed = 'copy';
         active.value = true;

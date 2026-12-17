@@ -6,7 +6,6 @@ import Editor from '@/app/components/editor/Editor.vue';
 import { NeonCard, NeonCardBody, NeonChip, NeonStack, NeonToggle } from '@/neon';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
   name: 'Chip',
   components: {
     NeonCard,
@@ -24,13 +23,13 @@ export default defineComponent({
     const click = () => console.log('clicked!');
     const remove = () => console.log('removed!');
 
-    const chipSizes = `<neon-chip label="Small" size="s" />
+    const chipSizes = `<neon-chip label="XX Small" size="xxs" />
+<neon-chip label="Extra Small" size="xs" />
+<neon-chip label="Small" size="s" />
 <neon-chip label="Medium" size="m" />
 <neon-chip label="Large" size="l" />`;
 
-    const chipColors = `<neon-chip label="Neutral" />
-<neon-chip label="Low Contrast" color="low-contrast" />
-<neon-chip label="High Contrast" color="high-contrast" />
+    const chipColors = `<neon-chip label="High Contrast" color="high-contrast" />
 <neon-chip label="Brand" color="brand" />
 <neon-chip label="Info" color="info" />
 <neon-chip label="Success" color="success" />

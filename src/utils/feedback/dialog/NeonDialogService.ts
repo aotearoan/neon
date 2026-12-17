@@ -24,11 +24,11 @@ export class NeonDialogService {
     NeonDialogService.resolve(false);
     await nextTick();
     NeonDialogService.emit(dialog);
-    return new Promise((resolve) =>
+    return new Promise((resolve) => {
       NeonEventBus.on(this.resolveEventKey, (key: boolean) => {
         resolve(key);
-      }),
-    );
+      });
+    });
   }
 
   /**

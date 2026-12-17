@@ -46,7 +46,25 @@
   .api-docs__description {
     display: inline !important;
     letter-spacing: normal;
-    color: var(--neon-color-high-contrast);
+    color: var(--neon-color-text-primary);
+  }
+
+  .api-docs__bindings-title {
+    color: var(--neon-color-text-tertiary);
+    font-size: var(--neon-font-size-xs);
+    margin-top: var(--neon-space-16);
+    text-transform: uppercase;
+  }
+
+  .api-docs__bindings-binding {
+    display: inline-flex;
+    gap: var(--neon-space-4);
+  }
+
+  .api-docs__bindings-name {
+    font-family: var(--neon-font-family-monospaced);
+    font-weight: var(--neon-font-weight-medium);
+    color: var(--neon-color-text-tertiary);
   }
 
   table {
@@ -83,7 +101,7 @@
         }
 
         &:first-child {
-          border-bottom: var(--neon-border-width-table) var(--neon-border-style) var(--neon-color-neutral);
+          border-bottom: var(--neon-border-width-table) var(--neon-border-style) var(--neon-color-text-tertiary);
         }
       }
 

@@ -5,6 +5,7 @@ import { NeonToggleStyle } from '@/model/user-input/toggle/NeonToggleStyle';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonOrientation } from '@/model/common/layout/NeonOrientation';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonToggle', () => {
   const name = 'xd';
@@ -174,7 +175,9 @@ describe('NeonToggle', () => {
     // when / then
     const inputs = container.querySelectorAll('.neon-toggle__input');
     expect(inputs.length).toEqual(3);
-    inputs.forEach((input) => expect(input.getAttribute('name')).toEqual(name));
+    inputs.forEach((input) => {
+      expect(input.getAttribute('name')).toEqual(name);
+    });
   });
 
   it('renders disabled option', () => {
@@ -231,7 +234,7 @@ describe('NeonToggle', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const label = container.querySelector('.neon-toggle__label--disabled') as HTMLLabelElement;
+    const label = container.querySelector('.neon-toggle__label--disabled')!;
     await fireEvent.click(label);
     // then
     expect(emitted()['update:modelValue']).toBeUndefined();
@@ -252,7 +255,7 @@ describe('NeonToggle', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const label = container.querySelector('.neon-toggle__label--checked') as HTMLLabelElement;
+    const label = container.querySelector('.neon-toggle__label--checked')!;
     await fireEvent.click(label);
     // then
     expect(emitted()['update:modelValue']).toBeUndefined();
@@ -283,7 +286,7 @@ describe('NeonToggle', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const label = container.querySelector('.neon-toggle__label--disabled') as HTMLLabelElement;
+    const label = container.querySelector('.neon-toggle__label--disabled')!;
     await fireEvent.keyDown(label, { key: 'Space', code: 'Space' });
     // then
     expect(emitted()['update:modelValue']).toBeUndefined();
@@ -314,7 +317,7 @@ describe('NeonToggle', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const label = container.querySelector('.neon-toggle__label--disabled') as HTMLLabelElement;
+    const label = container.querySelector('.neon-toggle__label--disabled')!;
     await fireEvent.keyDown(label, { key: 'Enter', code: 'Enter' });
     // then
     expect(emitted()['update:modelValue']).toBeUndefined();

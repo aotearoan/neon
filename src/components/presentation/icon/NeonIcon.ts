@@ -1,6 +1,6 @@
 import { computed, defineComponent, useAttrs } from 'vue';
 import { NeonIconRegistry } from '@/utils/common/icons/NeonIconRegistry';
-import type { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 
 /**
  * <p>A component for rendering SVG images. These images are generally, but not limited to, <em>icons</em>. This
@@ -31,13 +31,9 @@ export default defineComponent({
      */
     id: { type: String, default: null },
     /**
-     * The color to render the icon. By default, it will be the current text color (light text in dark mode or dark text in light mode).
+     * The color to render the icon.
      */
-    color: { type: String as () => NeonFunctionalColor, default: null },
-    /**
-     * Set the icon color to the inverse text color
-     */
-    inverse: { type: Boolean, default: false },
+    color: { type: String as () => NeonIconColor, default: NeonIconColor.HighContrast },
     /**
      * Apply a disabled style to the icon
      */
@@ -64,7 +60,7 @@ export default defineComponent({
 
     const sanitizedAttributes = computed(() => {
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
-      const { id, ...sanitized } = attrs;
+      const { id, class: _unused, ...sanitized } = attrs;
       return sanitized;
     });
 

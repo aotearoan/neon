@@ -4,7 +4,7 @@
  * @param startIndex
  * @param endIndex
  */
-export const moveItem = <T>(items: Array<T>, startIndex: number, endIndex: number) => {
+export const moveItem = <T>(items: T[], startIndex: number, endIndex: number) => {
   const itemsCopy = [...items];
   const toMove = itemsCopy[startIndex];
 

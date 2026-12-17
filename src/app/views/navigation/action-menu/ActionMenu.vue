@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel" class="action-menu-examples">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             <strong>NeonActionMenu</strong> is designed for use in <strong>NeonSideNav</strong>. It provides a list of
             menu items which effectively act as tabs, allowing the interface to switch without necessarily updating the
@@ -16,14 +16,14 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Basic example</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-action-menu v-model="selected" :model="model" color="primary" />
           <editor v-model="basicTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">With counts</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-action-menu v-model="selected2" :model="modelWithCounts" color="primary" />
           <editor v-model="withCountsTemplate" />
         </neon-stack>

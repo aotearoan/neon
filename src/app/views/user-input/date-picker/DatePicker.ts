@@ -40,7 +40,7 @@ export default defineComponent({
     restrictedDate.setDate(restrictedDate.getDate() + 10);
     const maxDate = ref<string>(NeonDateUtils.dateToIso(restrictedDate));
 
-    const disabledDates: Array<string> = [];
+    const disabledDates: string[] = [];
     today.setDate(today.getDate() + 1);
     disabledDates.push(NeonDateUtils.dateToIso(today));
     today.setDate(today.getDate() + 1);

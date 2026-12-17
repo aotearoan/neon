@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             <strong>NeonCard</strong> is a key component for the layout of content within pages. Card consist of any
             number of <strong>NeonCardHeader</strong>, <strong>NeonCardBody</strong> and
@@ -29,7 +29,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Vertical card</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-card>
             <neon-card-header>
               <h4>Card header</h4>
@@ -59,7 +59,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Horizontal card</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-card orientation="horizontal">
             <neon-card-header>
               <h4>Header</h4>

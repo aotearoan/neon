@@ -41,6 +41,7 @@ import moon from '@/icons/moon.svg';
 import neonLogo from '@/icons/neon-logo.svg';
 import neonWordmark from '@/icons/neon-wordmark.svg';
 import palette from '@/icons/palette.svg';
+import pencil from '@/icons/pencil.svg';
 import plus from '@/icons/plus.svg';
 import send from '@/icons/send.svg';
 import search from '@/icons/search.svg';
@@ -104,6 +105,7 @@ export class RegisterIcons {
     NeonIconRegistry.addIcon('neon-logo', neonLogo);
     NeonIconRegistry.addIcon('neon-wordmark', neonWordmark);
     NeonIconRegistry.addIcon('palette', palette);
+    NeonIconRegistry.addIcon('pencil', pencil);
     NeonIconRegistry.addIcon('plus', plus);
     NeonIconRegistry.addIcon('send', send);
     NeonIconRegistry.addIcon('search', search);

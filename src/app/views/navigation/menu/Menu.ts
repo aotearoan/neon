@@ -6,8 +6,7 @@ import ComponentDocumentation from '@/app/components/component-documentation/Com
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names,vue/no-reserved-component-names
-  name: 'Menu',
+  name: 'AppMenu',
   components: {
     NeonCard,
     NeonCardBody,
@@ -70,7 +69,9 @@ export default defineComponent({
       },
     ]);
 
-    const onClick = (value: string) => console.log(value);
+    const onClick = (value: string) => {
+      console.log(value);
+    };
 
     const sizesTemplate = `<neon-menu :menu="menu" size="s" @click="onClick" />
 <neon-menu :menu="menu" size="m" @click="onClick" />

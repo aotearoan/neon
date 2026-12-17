@@ -10,13 +10,13 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3>">Examples</h2>
-        <neon-stack>
-          <neon-inline>
+        <neon-stack gap="l">
+          <neon-inline gap="l">
             <neon-expansion-indicator :expanded="false" />
             <neon-expansion-indicator :expanded="true" />
             <neon-expansion-indicator :expanded="false" color="primary" />
             <div class="example-inverse-bg">
-              <neon-expansion-indicator :expanded="false" :inverse="true" />
+              <neon-expansion-indicator :expanded="false" color="inverse" />
             </div>
             <neon-expansion-indicator :disabled="true" />
           </neon-inline>

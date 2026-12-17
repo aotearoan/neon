@@ -1,7 +1,18 @@
-@use '../includes/palettes';
 @use '../includes/svg';
 @use '../includes/layout';
 @use '../includes/gradient';
+
+$neon-label-colors: (
+        low-contrast,
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
 
 @mixin neon-label-size($neon-label-height, $neon-height-scalar, $neon-label-font-size) {
   height: calc(var(--neon-size-#{$neon-label-height}) - #{$neon-height-scalar} * var(--neon-space-4));
@@ -19,13 +30,14 @@
 
 @mixin label {
   .neon-label {
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in $neon-label-colors {
       &--#{$color} {
         @include svg.color-with-svg(var(--neon-color-#{$color}));
         background: var(--neon-background-color-#{$color});
 
-        @each $alternateColor in palettes.$neon-functional-colors {
+        @each $alternateColor in $neon-label-colors {
           &.neon-label--alternate-color-#{$alternateColor} {
+            @include svg.color-with-svg(var(--neon-color-text-primary));
             background: linear-gradient(90deg, var(--neon-background-color-#{$color}), var(--neon-background-color-#{$alternateColor}));
 
             .neon-label__label {

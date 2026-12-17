@@ -14,7 +14,8 @@
       `neon-expansion-panel--${size}`,
       `neon-expansion-panel--${color}`,
     ]"
-    class="neon-expansion-panel"
+    class="neon-expansion-panel neon-expansion-panel--outline-background"
+    tabindex="0"
   >
     <div
       :aria-controls="id"
@@ -24,11 +25,13 @@
       @click="toggleExpanded"
     >
       <div
-        class="neon-expansion-panel__label-container neon-expansion-panel__label-container--outline-text"
+        class="neon-expansion-panel__label-container"
         tabindex="0"
         @keydown.enter="toggleExpanded"
         @keydown.space.prevent="toggleExpanded"
       >
+        <!-- @slot The expansion panel header slot
+         @binding {boolean} expanded - the expanded state of the expansion panel -->
         <slot :expanded="modelValue" name="header">
           <neon-icon v-if="icon" :color="color" :disabled="disabled" :name="icon" />
           <span class="neon-expansion-panel__label">{{ label }}</span>

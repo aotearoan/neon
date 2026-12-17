@@ -24,29 +24,31 @@ export default defineComponent({
       {
         key: 'mobile-menu',
         label: 'Payments',
-        icon: 'currency-dollar-circle',
+        icon: 'moon',
         href: '/navigation/mobile-menu',
       },
       {
         key: 'transfer',
         label: 'Transfers',
-        icon: 'data-transfer-horizontal',
+        icon: 'sun',
         href: '/navigation/link',
       },
       {
         key: 'mail',
         label: 'Mail',
-        icon: 'envelope',
+        icon: 'contrast',
         href: '/navigation/menu',
       },
     ]);
 
     const menuWithDisabledItem = menu.value.map((item, index) => ({ ...item, disabled: index === 2 }));
 
-    const onClick = (value: string) => console.log(value);
+    const onClick = (value: string) => {
+      console.log(value);
+    };
 
     const template = `<neon-mobile-menu :menu="menu" color="primary"/>
-<neon-mobile-menu :menu="menuWithDisabledItem" color="high-contrast"/>`;
+<neon-mobile-menu :menu="menuWithDisabledItem" color="primary"/>`;
 
     return {
       menuModel,

@@ -32,6 +32,7 @@
 
       .neon-swiper__container {
         overflow-x: auto;
+        overflow-y: hidden;
         flex-direction: row;
         @include scrollbars.hide-scrollbars();
       }
@@ -61,13 +62,13 @@
       &.neon-swiper--overflowing.neon-swiper--fade {
         &:not(.neon-swiper--start) {
           .neon-swiper__fade-out:before {
-            width: var(--neon-space-24);
+            width: 24rem;
           }
         }
 
         &:not(.neon-swiper--end) {
           .neon-swiper__fade-out:after {
-            width: var(--neon-space-24);
+            width: 24rem;
           }
         }
       }
@@ -78,6 +79,7 @@
 
       .neon-swiper__container {
         overflow-y: auto;
+        overflow-x: hidden;
       }
 
       .neon-swiper__fade-out {
@@ -105,13 +107,13 @@
       &.neon-swiper--overflowing.neon-swiper--fade {
         &:not(.neon-swiper--start) {
           .neon-swiper__fade-out:before {
-            height: var(--neon-space-24);
+            height: 24rem;
           }
         }
 
         &:not(.neon-swiper--end) {
           .neon-swiper__fade-out:after {
-            height: var(--neon-space-24);
+            height: 24rem;
           }
         }
       }

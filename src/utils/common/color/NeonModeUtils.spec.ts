@@ -1,10 +1,12 @@
 import { NeonModeUtils } from './NeonModeUtils';
 import { NeonMode } from '@/model/common/color/NeonMode';
+import type { MockInstance } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonModeUtils', () => {
   describe('basic tests', () => {
-    let addEventListener: jest.Mock;
-    let removeEventListener: jest.Mock;
+    let addEventListener: MockInstance;
+    let removeEventListener: MockInstance;
 
     class MediaQueryListEvent extends Event {
       public matches;
@@ -18,8 +20,8 @@ describe('NeonModeUtils', () => {
     }
 
     beforeEach(() => {
-      addEventListener = jest.fn();
-      removeEventListener = jest.fn();
+      addEventListener = vi.fn();
+      removeEventListener = vi.fn();
 
       const matchMedia = () => ({
         addEventListener,
@@ -33,7 +35,7 @@ describe('NeonModeUtils', () => {
     });
 
     afterEach(() => {
-      jest.clearAllMocks();
+      vi.clearAllMocks();
     });
 
     it('gets mode, no default', () => {
@@ -48,28 +50,28 @@ describe('NeonModeUtils', () => {
     });
 
     it('triggers callback on dark change', () => {
-      const callback = jest.fn();
+      const callback = vi.fn();
       NeonModeUtils.init(NeonMode.System, callback);
       NeonModeUtils.onDarkChange(new MediaQueryListEvent(true));
       expect(callback).toHaveBeenCalledWith(true);
     });
 
     it('does not trigger callback on dark change when false', () => {
-      const callback = jest.fn();
+      const callback = vi.fn();
       NeonModeUtils.init(NeonMode.System, callback);
       NeonModeUtils.onDarkChange(new MediaQueryListEvent(false));
       expect(callback).toHaveBeenCalledWith(false);
     });
 
     it('triggers callback on light change', () => {
-      const callback = jest.fn();
+      const callback = vi.fn();
       NeonModeUtils.init(NeonMode.System, callback);
       NeonModeUtils.onLightChange(new MediaQueryListEvent(true));
       expect(callback).toHaveBeenCalledWith(false);
     });
 
     it('does not trigger callback on light change when false', () => {
-      const callback = jest.fn();
+      const callback = vi.fn();
       NeonModeUtils.init(NeonMode.System, callback);
       NeonModeUtils.onLightChange(new MediaQueryListEvent(false));
       expect(callback).toHaveBeenCalledWith(false);
@@ -90,9 +92,9 @@ describe('NeonModeUtils', () => {
 
   describe('System mode complex tests', () => {
     it('initially switches to dark mode', () => {
-      const addEventListener = jest.fn();
-      const removeEventListener = jest.fn();
-      const callback = jest.fn();
+      const addEventListener = vi.fn();
+      const removeEventListener = vi.fn();
+      const callback = vi.fn();
 
       const matchMedia = (query: string) => ({
         addEventListener,
@@ -109,13 +111,13 @@ describe('NeonModeUtils', () => {
       expect(NeonModeUtils.getMode()).toEqual(NeonMode.System);
       expect(callback).toHaveBeenCalledWith(true);
 
-      jest.resetAllMocks();
+      vi.resetAllMocks();
     });
 
     it('initially switches to light mode', () => {
-      const addEventListener = jest.fn();
-      const removeEventListener = jest.fn();
-      const callback = jest.fn();
+      const addEventListener = vi.fn();
+      const removeEventListener = vi.fn();
+      const callback = vi.fn();
 
       const matchMedia = (query: string) => ({
         addEventListener,
@@ -132,7 +134,7 @@ describe('NeonModeUtils', () => {
       expect(NeonModeUtils.getMode()).toEqual(NeonMode.System);
       expect(callback).toHaveBeenCalledWith(false);
 
-      jest.resetAllMocks();
+      vi.resetAllMocks();
     });
   });
 });

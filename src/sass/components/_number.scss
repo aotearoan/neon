@@ -1,54 +1,10 @@
+@use 'sass:list';
 @use '../includes/palettes';
 @use '../includes/svg';
 
 @mixin number {
   .neon-number {
     @each $color in palettes.$neon-functional-colors {
-      $number-component-rgb: var(--neon-rgb-#{$color});
-      &.neon-number--#{$color}.neon-number--with-buttons:not(.neon-number--disabled) {
-        .neon-input .neon-input__textfield {
-          border-top: var(--neon-border-width) var(--neon-border-style) var(--neon-color-#{$color});
-          border-bottom: var(--neon-border-width) var(--neon-border-style) var(--neon-color-#{$color});
-          border-right: var(--neon-border-width) var(--neon-border-style) var(--neon-color-#{$color});
-        }
-
-        .neon-input:not(.neon-input--disabled) .neon-input__textfield {
-          background-color: rgba($number-component-rgb, 0.125);
-
-          &:hover {
-            background-color: rgba($number-component-rgb, 0.25);
-          }
-
-          &:focus {
-            background-color: var(--neon-background-color-input);
-          }
-        }
-
-        .neon-button.neon-number__decrement:not(.neon-button--disabled),
-        .neon-button.neon-number__increment:not(.neon-button--disabled) {
-          background-color: rgba($number-component-rgb, 0.125);
-          transition: all ease-in-out var(--neon-animation-speed-fast);
-
-          @if (not index(palettes.$neon-neutral-colors, $color)) {
-            @include svg.color-with-svg(rgb($number-component-rgb));
-          } @else {
-            @include svg.color-with-svg(var(--neon-color-text-secondary));
-          }
-
-          &:hover,
-          &:focus {
-            box-shadow: none;
-            background-color: rgba($number-component-rgb, 0.25);
-
-            @if (not index(palettes.$neon-neutral-colors, $color)) {
-              @include svg.color-with-svg(rgb($number-component-rgb));
-            } @else {
-              @include svg.color-with-svg(var(--neon-color-text-secondary));
-            }
-          }
-        }
-      }
-
       &.neon-number--#{$color}:not(.neon-number--with-buttons) {
         .neon-input__textfield {
           border: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color-input);
@@ -60,16 +16,14 @@
       }
     }
 
+    .neon-button:not(.neon-button--disabled).neon-number__increment {
+      border-left: var(--neon-border);
+    }
+
     .neon-button--disabled {
       &.neon-number__decrement,
       &.neon-number__increment {
         background-color: var(--neon-color-disabled-background);
-
-        .neon-svg--fill {
-          fill: var(--neon-color-disabled-text);
-          transition: fill ease-in-out var(--neon-animation-speed-fast);
-        }
-
         border: none;
       }
     }

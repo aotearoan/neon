@@ -3,7 +3,7 @@
     v-if="href"
     ref="button"
     :class="classes"
-    :disabled="disabled || state !== 'ready'"
+    :disabled="disabled || state !== NeonState.Ready"
     :href="disabled ? void 0 : href"
     :tabindex="!disabled ? 0 : -1"
     class="neon-button"
@@ -14,10 +14,15 @@
     @keydown.space.prevent="clickLink"
   >
     <neon-icon
-      v-if="icon || state !== 'ready'"
-      :color="buttonStyle !== 'solid' ? color : undefined"
+      v-if="icon || state !== NeonState.Ready"
+      :color="
+        buttonStyle === NeonButtonStyle.Solid
+          ? NeonButtonColor.Inverse
+          : buttonStyle === NeonButtonStyle.Input
+            ? NeonButtonColor.LowContrast
+            : color
+      "
       :disabled="disabled"
-      :inverse="buttonStyle === 'solid' || inverse"
       :name="iconName"
     />
     <span v-if="label" class="neon-button__label">{{ label }}</span>
@@ -26,7 +31,7 @@
     v-else
     ref="button"
     :class="classes"
-    :disabled="disabled || state !== 'ready'"
+    :disabled="disabled || state !== NeonState.Ready"
     :tabindex="!disabled ? 0 : -1"
     :type="buttonType"
     class="neon-button"
@@ -34,11 +39,16 @@
     @click="clickButton"
   >
     <neon-icon
-      v-if="icon || state !== 'ready'"
+      v-if="icon || state !== NeonState.Ready"
       :aria-label="iconAriaLabel"
-      :color="buttonStyle !== 'solid' ? color : undefined"
+      :color="
+        buttonStyle === NeonButtonStyle.Solid
+          ? NeonButtonColor.Inverse
+          : buttonStyle === NeonButtonStyle.Input
+            ? NeonButtonColor.LowContrast
+            : color
+      "
       :disabled="disabled"
-      :inverse="buttonStyle === 'solid' || inverse"
       :name="iconName"
     />
     <span v-if="label || buttonStyle === 'input'" class="neon-button__label">
@@ -46,10 +56,15 @@
     </span>
     <neon-expansion-indicator
       v-if="indicator"
-      :color="buttonStyle === 'text' ? color : 'low-contrast'"
+      :color="
+        buttonStyle === NeonButtonStyle.Text
+          ? color
+          : buttonStyle === NeonButtonStyle.Solid
+            ? NeonButtonColor.Inverse
+            : NeonButtonColor.LowContrast
+      "
       :disabled="disabled"
       :expanded="indicatorExpanded"
-      :inverse="buttonStyle === 'solid' || inverse"
       class="neon-button__indicator"
     />
   </button>

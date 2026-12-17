@@ -23,7 +23,7 @@
       :size="size"
       dropdown-style="input"
       icon="calendar"
-      @update:modelValue="toggleCalendar"
+      @update:model-value="toggleCalendar"
     >
       <div ref="calendarRef" class="neon-date-picker__calendar">
         <template v-if="yearSelectionOpen">
@@ -208,10 +208,10 @@
           </div>
           <hr />
           <div v-for="(dateRow, index) in calendar.dates" :key="index" class="neon-date-picker__calendar-dates">
-            <template v-for="(dateCol, index) in dateRow">
+            <template v-for="(dateCol, colIndex) in dateRow">
               <neon-button
                 v-if="dateCol"
-                :key="index"
+                :key="colIndex"
                 :circular="true"
                 :class="{
                   'neon-date-picker__calendar-date--selected':
@@ -235,7 +235,7 @@
               />
               <div
                 v-else
-                :key="`${index}-empty`"
+                :key="`${colIndex}-empty`"
                 class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"
               />
             </template>
@@ -277,7 +277,7 @@
       class="neon-date-picker__native-input"
       type="date"
       v-bind="attrs"
-      @update:modelValue="emitDate"
+      @update:model-value="emitDate"
     />
   </div>
 </template>

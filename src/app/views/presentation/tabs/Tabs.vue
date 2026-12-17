@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             <strong>NeonTabs</strong> can be used to present tabbed content inside or outside cards. Each tab is defined
             as a <strong>NeonTab</strong> component and can be included in the <strong>NeonTabs</strong> default slot
@@ -17,7 +17,7 @@
       </neon-card-body>
       <neon-card-body class="tabs-example">
         <h2 class="neon-h3">Tabbed content</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-tabs v-model="selected" :tabs="tabs" color="brand">
             <neon-tab v-for="(tab, index) in tabs" :key="tab.key" :selected="selected === tab.key" :tab="tab">
               <h6>Tab {{ index + 1 }}</h6>

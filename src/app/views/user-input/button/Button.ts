@@ -1,12 +1,12 @@
 import { defineComponent, onMounted, ref } from 'vue';
-import { NeonButton, NeonCard, NeonCardBody, NeonInline, NeonNote, NeonStack } from '@/neon';
+import { NeonButton, NeonButtonSize, NeonCard, NeonCardBody, NeonInline, NeonNote, NeonStack } from '@/neon';
 import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
 import Editor from '@/app/components/editor/Editor.vue';
 import type { MenuModel } from '@/app/Menu';
 import { Menu } from '@/app/Menu';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names,vue/no-reserved-component-names
+  // eslint-disable-next-line vue/no-reserved-component-names
   name: 'Button',
   components: {
     NeonCard,
@@ -22,15 +22,16 @@ export default defineComponent({
     const menuModel = ref<MenuModel | null>(null);
     const headline = ref('Styled HTML buttons');
 
-    const sizeExamples = `<neon-button size="s" label="Small button" />
+    const sizeExamples = `<neon-button :size="xs" label="Extra Small button" />
+<neon-button size="s" label="Small button" />
 <neon-button size="m" label="Medium button" />
-<neon-button size="l" label="Large button" />`;
+<neon-button size="l" label="Large button" />
+<neon-button :size="xl" label="Extra Large button" />`;
 
     const neutralColorExamples = `<neon-button color="low-contrast" label="Low contrast" />
-<neon-button color="neutral" label="Neutral" />
 <neon-button color="high-contrast" label="High contrast" />
 <div class="example--padded example--info">
-  <neon-button :inverse="true" label="Inverse" />
+  <neon-button color="inverse" label="Inverse" />
 </div>`;
 
     const brandColorExamples = `<neon-button color="brand" label="Brand" />
@@ -97,6 +98,7 @@ export default defineComponent({
     onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
 
     return {
+      NeonButtonSize,
       menuModel,
       headline,
       sizeExamples,

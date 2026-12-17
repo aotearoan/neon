@@ -257,9 +257,22 @@ export class Menu {
                 component: 'NeonFilterBar',
               },
               {
+                path: 'focus-layout',
+                page: 'FocusLayout',
+                name: 'Focus Layout',
+                component: 'NeonFocusLayout',
+              },
+              {
                 path: 'footer',
                 page: 'Footer',
                 component: 'NeonFooter',
+              },
+              {
+                path: 'form',
+                page: 'Form',
+                component: 'NeonForm',
+                keywords: 'submit form',
+                anchors: ['Examples', 'Description', 'API'],
               },
               {
                 path: 'grid',
@@ -477,6 +490,13 @@ export class Menu {
                 anchors: ['Examples', 'API'],
               },
               {
+                path: 'image-loader',
+                page: 'ImageLoader',
+                name: 'Image Loader',
+                component: 'NeonImageLoader',
+                anchors: ['Examples', 'API'],
+              },
+              {
                 path: 'label',
                 page: 'Label',
                 component: 'NeonLabel',
@@ -490,7 +510,6 @@ export class Menu {
               {
                 path: 'table',
                 page: 'Table',
-                component: 'NeonTable',
                 anchors: ['Examples'],
               },
               {
@@ -518,8 +537,15 @@ export class Menu {
               {
                 path: 'chip',
                 page: 'Chip',
-                keywords: 'tags tagging label filter clickable remove removable',
+                keywords: 'tags tagging label filter clickable remove removable chips',
                 component: 'NeonChip',
+              },
+              {
+                path: 'chip-input',
+                page: 'ChipInput',
+                name: 'Chip Input',
+                keywords: 'input multi-value chips tags validation delimiter separated',
+                component: 'NeonChipInput',
               },
               {
                 path: 'color',
@@ -613,7 +639,7 @@ export class Menu {
               },
               {
                 path: 'search',
-                page: 'Search',
+                page: 'AppSearch',
                 keywords: 'select autocomplete',
                 component: 'NeonSearch',
               },
@@ -701,7 +727,6 @@ export class Menu {
       return null;
     }
 
-    // eslint-disable-next-line @typescript-eslint/no-unused-vars
     const [head, ..._tail] = Menu.menu().flatMap((group) =>
       group.children.flatMap((item) => findComponent(item)).filter((item) => item !== null),
     );

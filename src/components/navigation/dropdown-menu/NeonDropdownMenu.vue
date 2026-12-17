@@ -5,14 +5,14 @@
     :class="`neon-dropdown-menu--${color}`"
     :color="color"
     :disabled="disabled"
-    :openOnHover="openOnHover"
+    :open-on-hover="openOnHover"
     :placement="placement"
     :size="size"
     class="neon-dropdown-menu"
     v-bind="attrs"
     @blur="onBlur()"
     @focus="onFocus()"
-    @update:modelValue="open = $event"
+    @update:model-value="open = $event"
     @dropdown-placement="onPlacement"
   >
     <ul class="no-style neon-dropdown-menu__items" role="menu">

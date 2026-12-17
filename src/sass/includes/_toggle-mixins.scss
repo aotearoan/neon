@@ -10,14 +10,14 @@
 
     &.neon-toggle__label--with-icon {
       .neon-icon {
-        width: calc(var(--neon-font-size-#{$font-size}) * var(--neon-line-height-one));
+        min-width: calc(var(--neon-font-size-#{$font-size}) * var(--neon-line-height-one));
         height: calc(var(--neon-font-size-#{$font-size}) * var(--neon-line-height-one));
       }
     }
 
     &.neon-toggle__label--with-icon:not(.neon-toggle__label--with-text) {
-      width: var(--neon-size-#{$size});
-      padding: 0;
+      min-width: var(--neon-size-#{$size});
+      // padding: 0;
     }
 
     &.neon-toggle__label--checked {
@@ -43,10 +43,10 @@
   .neon-toggle__label--checked {
     .neon-toggle__radio-button {
       &-indicator {
-        width: 0.75 * $control-size;
-        min-width: 0.75 * $control-size;
-        height: 0.75 * $control-size;
-        min-height: 0.75 * $control-size;
+        width: 0.6 * $control-size;
+        min-width: 0.6 * $control-size;
+        height: 0.6 * $control-size;
+        min-height: 0.6 * $control-size;
       }
     }
   }

@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             <strong>NeonNote</strong> is designed to display notes, hints or quotes to the user. Notes are available in
             all colors and they can also be configured with a close button.
@@ -14,7 +14,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Blockquote</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <blockquote>
             <p>
               Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue bottle activated charcoal
@@ -26,7 +26,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Default note</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-note title="Note title">
             <p>
               Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue bottle activated charcoal
@@ -38,7 +38,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Note with close</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-note v-if="noteOpen" :closable="true" @close-note="closeNote()">
             <p>
               Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue bottle activated charcoal
@@ -50,7 +50,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Colored notes</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-note :icon="false" color="info" title="Note title">
             <p>
               Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue bottle activated charcoal

@@ -1,6 +1,7 @@
 import { render } from '@testing-library/vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import NeonInputIndicator from './NeonInputIndicator.vue';
+import { describe, expect, it } from 'vitest';
 
 describe('NeonInputIndicator', () => {
   it('renders label', () => {

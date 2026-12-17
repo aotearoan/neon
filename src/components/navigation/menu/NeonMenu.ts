@@ -28,9 +28,9 @@ export default defineComponent({
      * The menu configuration. This can have two levels, i.e. a top level horizontal menu and, if required, a dropdown
      * menu containing the second level. The highlighted 'active' menu is determined by the current Vue route.
      */
-    menu: { type: Array as () => Array<NeonMenuModel>, required: true },
+    menu: { type: Array as () => NeonMenuModel[], required: true },
     /**
-     * The menu highlight color (excludes low-contrast and neutral).
+     * The menu highlight color.
      */
     color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Brand },
     /**
@@ -53,11 +53,11 @@ export default defineComponent({
   setup(props, { emit }) {
     const route = useRoute();
     const menuWrapper = ref<HTMLElement | null>(null);
-    const menuItem = ref<Array<HTMLElement> | null>(null);
+    const menuItem = ref<HTMLElement[] | null>(null);
 
-    const menuItems = ref<Array<NeonPriorityMenuItem>>([]);
-    const responsiveMenuItems = ref<Array<NeonMenuModel>>([]);
-    const visible = ref<Array<string>>([]);
+    const menuItems = ref<NeonPriorityMenuItem[]>([]);
+    const responsiveMenuItems = ref<NeonMenuModel[]>([]);
+    const visible = ref<string[]>([]);
 
     const getWidth = (el: HTMLElement) => {
       const styles = window.getComputedStyle(el);
@@ -77,11 +77,11 @@ export default defineComponent({
       const results = props.menu.map(
         (item, index) => (menuItem.value && toPriorityMenuItem(item.key, menuItem.value[index])) || null,
       );
-      menuItems.value = results.filter((item) => item !== null) as NeonPriorityMenuItem[];
+      menuItems.value = results.filter((item) => item !== null);
     };
 
     const routeMatches = (path?: string) => {
-      return path && route?.path.indexOf(path) >= 0;
+      return !!path && route.path.includes(path);
     };
 
     const onClick = (key: string) => {
@@ -131,14 +131,14 @@ export default defineComponent({
       visible.value = determineVisibleMenuItems(menuWidth, responsiveMenuWidth, menuItems.value);
 
       responsiveMenuItems.value = props.menu
-        .filter((item) => visible.value.indexOf(item.key) < 0)
+        .filter((item) => !visible.value.includes(item.key))
         .flatMap((item) => [
           { ...item, isGroup: item.children && item.children.length > 0 },
           ...(item.children || []).map((item) => ({ ...item, grouped: true })),
         ]);
 
       menuItems.value.forEach((item) => {
-        item.element.hidden = visible.value.indexOf(item.key) < 0;
+        item.element.hidden = !visible.value.includes(item.key);
       });
 
       if (responsiveDropdown) {

@@ -60,7 +60,7 @@ export default defineComponent({
 
     const sanitizedAttributes = computed(() => {
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
-      const { onClick, type, tabindex, ...sanitized } = attrs;
+      const { onClick, type, tabindex, class: _unused, ...sanitized } = attrs;
       return { ...sanitized };
     });
 

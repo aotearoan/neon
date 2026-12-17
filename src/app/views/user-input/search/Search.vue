@@ -2,7 +2,7 @@
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel" class="search-examples">
     <neon-card>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             The <strong>NeonSearch</strong> component is equivalent to an HTML &lt;input type="search"&gt; element. It
             is useful as an alternative to <em>NeonSelect</em> to provide filtered results when the universe of results
@@ -13,8 +13,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Multiple selection</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-search
               v-model="searchMulti"
               :multiple="true"
@@ -28,8 +28,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Colored chips</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-search
               v-model="searchColored"
               :multiple="true"
@@ -43,8 +43,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Search sizes</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-search
               v-model="searchSmall"
               :options="filterOptions(model, searchSmall, filterSmall)"
@@ -72,8 +72,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Search with colors and icons</h2>
-        <neon-stack>
-          <neon-stack>
+        <neon-stack gap="l">
+          <neon-stack gap="m">
             <neon-search
               v-model="searchBrand"
               :options="filterOptions(modelWithIcons, searchBrand, filterBrand)"

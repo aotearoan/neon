@@ -2,12 +2,13 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonButton from './NeonButton.vue';
 import { NeonButtonSize } from '@/model/user-input/button/NeonButtonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
 import { NeonButtonStyle } from '@/model/user-input/button/NeonButtonStyle';
 import { NeonState } from '@/model/common/state/NeonState';
 import { router } from '@/../test/unit/test-router';
 import { NeonButtonType } from '@/model/user-input/button/NeonButtonType';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonButton', () => {
   const label = 'test label';
@@ -101,7 +102,7 @@ describe('NeonButton', () => {
 
   it('renders inverse', async () => {
     const { html, rerender } = harness;
-    await rerender({ inverse: true });
+    await rerender({ color: NeonButtonColor.Inverse });
     expect(html()).toMatch('neon-button--inverse');
   });
 
@@ -112,13 +113,13 @@ describe('NeonButton', () => {
 
   it('renders color', async () => {
     const { html, rerender } = harness;
-    await rerender({ icon, color: NeonFunctionalColor.Brand });
+    await rerender({ icon, color: NeonButtonColor.Brand });
     expect(html()).toMatch('neon-button--brand');
   });
 
   it('renders alternate color', async () => {
     const { html, rerender } = harness;
-    await rerender({ icon, alternateColor: NeonFunctionalColor.Brand });
+    await rerender({ icon, alternateColor: NeonButtonColor.Brand });
     expect(html()).toMatch('neon-button--alternate-color-brand');
   });
 
@@ -211,7 +212,7 @@ describe('NeonButton', () => {
     const { getByText } = harness;
     const button = getByText(label).parentElement as HTMLButtonElement;
     expect(button).toBeDefined();
-    button.blur = jest.fn();
+    button.blur = vi.fn();
     await fireEvent.click(getByText(label));
     expect(button.blur).toHaveBeenCalled();
   });

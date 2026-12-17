@@ -5,10 +5,10 @@ export class CssVariablesService {
   private static readonly jsonLightModeUrl = `${import.meta.env.VITE_RESOURCE_URL}docs/sass/variables-light.json`;
   private static readonly jsonDarkModeUrl = `${import.meta.env.VITE_RESOURCE_URL}docs/sass/variables-dark.json`;
 
-  private static variables: null | Array<CssVariable> = null;
-  private static componentVariables: Record<string, Array<CssVariable>> = {};
+  private static variables: null | CssVariable[] = null;
+  private static componentVariables: Record<string, CssVariable[]> = {};
 
-  public static async getVariables(): Promise<Array<CssVariable>> {
+  public static async getVariables(): Promise<CssVariable[]> {
     if (!CssVariablesService.variables) {
       await CssVariablesService.init();
     }
@@ -16,7 +16,7 @@ export class CssVariablesService {
     return CssVariablesService.variables || [];
   }
 
-  public static async getComponentVariables(componentName: string): Promise<Array<CssVariable> | undefined> {
+  public static async getComponentVariables(componentName: string): Promise<CssVariable[] | undefined> {
     if (!CssVariablesService.variables) {
       await CssVariablesService.init();
     }
@@ -26,8 +26,8 @@ export class CssVariablesService {
 
   private static async readGlobals() {
     return await fetch(CssVariablesService.jsonGlobalUrl).then(async (response) => {
-      return await response.json().then((blocks: Array<CssBlock>) => {
-        const variables: Array<CssVariable> = [];
+      return await response.json().then((blocks: CssBlock[]) => {
+        const variables: CssVariable[] = [];
 
         // global variables
         blocks.forEach((block) => {
@@ -53,8 +53,8 @@ export class CssVariablesService {
 
     // add light mode variables
     await fetch(CssVariablesService.jsonLightModeUrl).then(async (response) => {
-      await response.json().then((blocks: Array<CssBlock>) => {
-        blocks.forEach((block) =>
+      await response.json().then((blocks: CssBlock[]) => {
+        blocks.forEach((block) => {
           block.properties.forEach(
             (property) =>
               (variables[property.name] = {
@@ -65,17 +65,17 @@ export class CssVariablesService {
                 description: property.comment.text,
                 annotations: property.comment.annotations,
               }),
-          ),
-        );
+          );
+        });
       });
     });
 
     // add dark mode default values to light mode variables
     await fetch(CssVariablesService.jsonDarkModeUrl).then(async (response) => {
-      await response.json().then((blocks: Array<CssBlock>) => {
-        blocks.forEach((block) =>
-          block.properties.forEach((property) => (variables[property.name].defaultValueAlt = property.value)),
-        );
+      await response.json().then((blocks: CssBlock[]) => {
+        blocks.forEach((block) => {
+          block.properties.forEach((property) => (variables[property.name].defaultValueAlt = property.value));
+        });
       });
     });
 

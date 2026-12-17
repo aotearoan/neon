@@ -1,10 +1,11 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonToastContainer from './NeonToastContainer.vue';
-import { NeonAlertPlacement } from '@/model/feedback/alert/NeonAlertPlacement';
 import { NeonAlertLevel } from '@/model/feedback/alert/NeonAlertLevel';
 import { nextTick } from 'vue';
 import { NeonToastService } from '@/utils/feedback/toast/NeonToastService';
+import { beforeEach, describe, expect, it } from 'vitest';
+import { NeonVerticalPosition } from '@/model/common/position/NeonVerticalPosition';
 
 describe('NeonToastContainer', () => {
   const msg = { id: 42, level: NeonAlertLevel.Info, title: 'test', dismissible: true };
@@ -12,7 +13,7 @@ describe('NeonToastContainer', () => {
 
   beforeEach(() => {
     harness = render(NeonToastContainer, {
-      props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
+      props: { modelValue: [msg], placement: NeonVerticalPosition.Top },
     });
   });
 
@@ -33,7 +34,7 @@ describe('NeonToastContainer', () => {
     await nextTick();
 
     const { html } = render(NeonToastContainer, {
-      props: { modelValue: [], placement: NeonAlertPlacement.TopLeft },
+      props: { modelValue: [], placement: NeonVerticalPosition.Top },
     });
     // then
     expect(html()).toMatchSnapshot();

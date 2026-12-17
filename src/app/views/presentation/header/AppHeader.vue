@@ -8,7 +8,7 @@
         </p>
       </neon-card-body>
       <neon-card-body>
-        <neon-stack>
+        <neon-stack gap="l">
           <h2 class="neon-h3">Header level examples</h2>
           <neon-header :back-button="true" :breadcrumbs="breadcrumbs" subtitle="This is a subtitle" title="Page title">
             <template #labels>

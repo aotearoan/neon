@@ -1,25 +1,30 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NeonBadge renders editable 1`] = `
-<div class="neon-badge--primary neon-badge--m neon-badge--with-image neon-badge--editable neon-badge--square neon-badge"><img alt="Badge" src="/test.jpg" class="neon-badge__image">
+exports[`NeonBadge > renders editable 1`] = `
+"<div class="neon-badge--primary neon-badge--m neon-badge--with-image neon-badge--editable neon-badge--square neon-badge"><img alt="Badge" src="/test.jpg" class="neon-badge__image">
   <div aria-disabled="false" class="neon-file--primary neon-file--m neon-file--single neon-file--direct-upload neon-file neon-badge__upload">
     <!--v-if-->
-    <div class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-file__input" accept="image/*" multiple="false"><input aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="file" class="neon-input__textfield neon-input__text neon-file__input" accept="image/*" value="">
+    <div class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-file__input" accept="image/*" multiple="false"><input aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="file" class="neon-input__textfield neon-input__text" accept="image/*" value="">
       <!--v-if-->
     </div>
     <div class="neon-button-group neon-file__actions">
       <!--v-if--><button class="neon-button--m neon-button--primary neon-button--solid neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button" tabindex="0" type="button" title="Edit">
-        <!--v-if-->
+        <div class="neon-icon--name-pencil neon-icon--inverse neon-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" height="100%" width="100%">
+            <path d="M22.19,1.81a3.639,3.639,0,0,0-5.17.035l-14.5,14.5L.75,23.25l6.905-1.771,14.5-14.5A3.637,3.637,0,0,0,22.19,1.81Z" fill="none" class="neon-svg--stroke" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M16.606 2.26L21.74 7.394" fill="none" class="neon-svg--stroke" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M2.521 16.344L7.66 21.474" fill="none" class="neon-svg--stroke" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
         <!--v-if-->
         <!--v-if-->
       </button>
     </div>
   </div>
-</div>
+</div>"
 `;
 
-exports[`NeonBadge renders jazzicon 1`] = `
-<div class="neon-badge--primary neon-badge--m neon-badge--square neon-badge">
+exports[`NeonBadge > renders jazzicon 1`] = `
+"<div class="neon-badge--primary neon-badge--m neon-badge--square neon-badge">
   <div class="neon-badge__image"><svg xmlns="http://www.w3.org/2000/svg" x="0" y="0" width="40" height="40">
       <rect x="0" y="0" width="40" height="40" transform="translate(0 0) rotate(0.0 20 20)" fill="#000000"></rect>
       <rect x="0" y="0" width="40" height="40" transform="translate(2.650148400696 8.247754092555605) rotate(190.1 20 20)" fill="#000000"></rect>
@@ -27,5 +32,5 @@ exports[`NeonBadge renders jazzicon 1`] = `
       <rect x="0" y="0" width="40" height="40" transform="translate(25.82597178845803 -20.278135901172035) rotate(402.3 20 20)" fill="#000000"></rect>
     </svg></div>
   <!--v-if-->
-</div>
+</div>"
 `;

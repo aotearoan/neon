@@ -9,4 +9,6 @@ export enum NeonToggleStyle {
   RadioButtons = 'radio-buttons',
   /** Card style radio buttons for more detailed content */
   Card = 'card',
+  /** Table style radio buttons for single select table support */
+  Table = 'table',
 }

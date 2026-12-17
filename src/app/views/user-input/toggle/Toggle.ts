@@ -1,16 +1,16 @@
 import { defineComponent, onMounted, ref } from 'vue';
-import { NeonCard, NeonCardBody, NeonFunctionalColor, NeonSize, NeonStack, NeonToggle } from '@/neon';
+import { NeonCard, NeonCardBody, NeonFunctionalColor, NeonInline, NeonSize, NeonStack, NeonToggle } from '@/neon';
 import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
 import Editor from '@/app/components/editor/Editor.vue';
 import type { MenuModel } from '@/app/Menu';
 import { Menu } from '@/app/Menu';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
   name: 'Toggle',
   components: {
     NeonCard,
     NeonCardBody,
+    NeonInline,
     NeonToggle,
     NeonStack,
     ComponentDocumentation,
@@ -84,6 +84,7 @@ export default defineComponent({
     const selected9 = ref('key-2');
     const selected10 = ref('key-2');
     const selected11 = ref('key-1');
+    const selected12 = ref('key-1');
     const iconSelected = ref('centered');
     const colors = ref(Object.values(NeonFunctionalColor));
     const sizes = ref(Object.values(NeonSize));
@@ -114,7 +115,7 @@ export default defineComponent({
   <template #option="{ option, index }">
     <neon-stack gap="s">
       <span v-if="option.label">{{ option.label }}</span>
-      <span v-if="option.description" class="neon-color-low-contrast">
+      <span v-if="option.description" class="neon-color-text-tertiary">
         {{ option.description }}
       </span>
     </neon-stack>
@@ -129,7 +130,7 @@ export default defineComponent({
   <template #option="{ option, index }">
     <neon-stack gap="s">
       <span v-if="option.label">{{ option.label }}</span>
-      <span v-if="option.description" class="neon-color-low-contrast">
+      <span v-if="option.description" className="neon-color-text-tertiary">
         {{ option.description }}
       </span>
     </neon-stack>
@@ -148,10 +149,25 @@ export default defineComponent({
   <template #option="{ option, index }">
     <neon-stack gap="s">
       <span v-if="option.label">{{ option.label }}</span>
-      <span v-if="option.description" class="neon-color-low-contrast">
+      <span v-if="option.description" class="neon-color-text-tertiary">
         {{ option.description }}
       </span>
     </neon-stack>
+  </template>
+</neon-toggle>`;
+
+    const tableRadioButtons = `<neon-toggle v-model="selected12"
+             :model="modelCard"
+             name="toggle-12"
+             toggle-style="table"
+>
+  <template #option="{ option, index }">
+    <neon-inline gap="l">
+      <span v-if="option.label">{{ option.label }}</span>
+      <span v-if="option.description" class="neon-color-text-tertiary">
+        {{ option.description }}
+      </span>
+    </neon-inline>
   </template>
 </neon-toggle>`;
 
@@ -175,6 +191,7 @@ export default defineComponent({
       selected9,
       selected10,
       selected11,
+      selected12,
       iconSelected,
       colors,
       sizes,
@@ -185,6 +202,7 @@ export default defineComponent({
       radioButtonsWithDescriptions,
       radioButtonsWithAdditionalContent,
       cardRadioButtons,
+      tableRadioButtons,
     };
   },
 });

@@ -26,7 +26,7 @@
       -moz-backface-visibility: hidden;
       -webkit-transform: translate3d(0, 0, 0);
       -moz-transform: translate3d(0, 0, 0);
-      background-color: var(--neon-color-loading-1);
+      background: var(--neon-color-loading-1);
 
       &:after {
         content: '';
@@ -38,11 +38,11 @@
         transform: translateX(-100%);
         animation: neon-shimmer 2.5s infinite;
         background-image: linear-gradient(
-                        90deg,
-                        var(--neon-color-loading-1) 0,
-                        var(--neon-color-loading-2) 33%,
-                        var(--neon-color-loading-3) 66%,
-                        var(--neon-color-loading-1)
+                90deg,
+                var(--neon-color-loading-1) 0,
+                var(--neon-color-loading-2) 33%,
+                var(--neon-color-loading-3) 66%,
+                var(--neon-color-loading-1)
         );
       }
     }

@@ -25,9 +25,9 @@
           &.neon-linear-progress--alternate-color-#{$alternateColor} {
             .neon-linear-progress__indicator {
               background: linear-gradient(
-                              90deg,
-                              var(--neon-color-#{$alternateColor}) 0%,
-                              rgb($progress-rgb) 100%
+                      90deg,
+                      var(--neon-color-#{$alternateColor}) 0%,
+                      rgb($progress-rgb) 100%
               );
             }
           }
@@ -57,21 +57,21 @@
     &--s {
       .neon-linear-progress__bar,
       .neon-linear-progress__indicator {
-        height: var(--neon-space-4);
+        height: 4rem;
       }
     }
 
     &--m {
       .neon-linear-progress__bar,
       .neon-linear-progress__indicator {
-        height: var(--neon-space-8);
+        height: 8rem;
       }
     }
 
     &--l {
       .neon-linear-progress__bar,
       .neon-linear-progress__indicator {
-        height: var(--neon-space-12);
+        height: 12rem;
       }
     }
 

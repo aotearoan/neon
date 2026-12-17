@@ -1,5 +1,6 @@
 @use '../../../sass/includes/layout';
 @use '../../../sass/includes/responsive';
+@use '../../../sass/includes/svg';
 
 .editor__wrapper {
   border-radius: 0;
@@ -34,7 +35,7 @@
     }
 
     .punctuation {
-      color: var(--neon-color-neutral-l3);
+      color: var(--neon-color-text-secondary-dark);
     }
 
     &.prism-editor-wrapper .prism-editor {
@@ -65,24 +66,7 @@
 
     &__container {
       background-color: var(--neon-background-color-pre);
-      scrollbar-color: rgba(var(--neon-rgb-low-contrast), 0.25) transparent;
-      scrollbar-width: thin;
-      scroll-behavior: smooth;
-
-      &::-webkit-scrollbar {
-        width: var(--neon-width-scrollbar);
-        height: var(--neon-width-scrollbar);
-
-        &-thumb {
-          background: rgba(var(--neon-rgb-low-contrast), 0.25);
-          border-radius: var(--neon-border-radius-scrollbar);
-        }
-
-        &-track-piece {
-          background: transparent;
-        }
-      }
-
+      border: var(--neon-border);
       max-height: 400rem;
       overflow: auto;
     }
@@ -117,14 +101,12 @@
     }
 
     &__copy.neon-button {
+      @include svg.color-with-svg(var(--neon-color-text-primary-dark));
       transition: opacity ease-in-out var(--neon-animation-speed-fast);
 
-      &:focus {
-        background-color: rgba(var(--neon-rgb-neutral-d3), 0.2);
-      }
-
+      &:focus,
       &:hover:not(:disabled) {
-        background-color: rgba(var(--neon-rgb-neutral-d2), 0.5);
+        background-color: var(--neon-color-neutral-d3);
         cursor: pointer;
       }
 

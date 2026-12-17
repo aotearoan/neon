@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NeonMobileMenu renders mobile menu 1`] = `
-<nav class="neon-mobile-menu__wrapper">
+exports[`NeonMobileMenu > renders mobile menu 1`] = `
+"<nav class="neon-mobile-menu__wrapper">
   <ul class="neon-mobile-menu--brand neon-mobile-menu no-style" role="menubar">
     <li class="neon-mobile-menu__item" role="menuitem" tabindex="-1"><a href="/navigation/mobile-menu" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0">
         <!-- @slot the content of the link -->
@@ -22,5 +22,5 @@ exports[`NeonMobileMenu renders mobile menu 1`] = `
         </div>
       </a></li>
   </ul>
-</nav>
+</nav>"
 `;

@@ -1,0 +1,44 @@
+@use '../includes/scrollbars';
+
+@mixin form {
+  .neon-form {
+    overflow: auto;
+    position: relative;
+
+    @include scrollbars.scrollbars;
+
+    &--full-height {
+      height: 100%;
+
+      .neon-form__wrapper {
+        &.neon-stack {
+          height: 100%;
+        }
+      }
+
+      .neon-form__content {
+        height: 100%;
+      }
+    }
+
+    &__actions-container {
+      &--sticky {
+        position: sticky;
+        bottom: 0;
+        background-color: var(--neon-background-color-sticky-buttons);
+
+        &:before {
+          content: '';
+          position: absolute;
+          top: calc(-1 * var(--neon-space-16));
+          left: 0;
+          background: linear-gradient(to bottom, transparent, var(--neon-background-color));
+          width: 100%;
+          height: var(--neon-space-16);
+          pointer-events: none;
+          touch-action: none;
+        }
+      }
+    }
+  }
+}

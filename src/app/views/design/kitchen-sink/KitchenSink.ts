@@ -82,13 +82,13 @@ export default defineComponent({
   },
   setup() {
     const disabled = ref<boolean>(false);
-    const selectedPalette = ref<NeonFunctionalColor>(NeonFunctionalColor.LowContrast);
-    const paletteOptions: Array<NeonSelectOption> = Object.entries(NeonFunctionalColor).map(([label, key]) => ({
+    const selectedPalette = ref<NeonFunctionalColor>(NeonFunctionalColor.Primary);
+    const paletteOptions: NeonSelectOption[] = Object.entries(NeonFunctionalColor).map(([label, key]) => ({
       key,
-      label: label === 'LowContrast' ? 'Low contrast' : label === 'HighContrast' ? 'High contrast' : label,
+      label,
     }));
 
-    const toggleModel: Array<NeonToggleModel> = [
+    const toggleModel: NeonToggleModel[] = [
       {
         key: 'opt-1',
         icon: 'align-left',
@@ -103,7 +103,7 @@ export default defineComponent({
       },
     ];
 
-    const radioButtonModel: Array<NeonToggleModel> = [
+    const radioButtonModel: NeonToggleModel[] = [
       {
         key: 'opt-1',
         label: 'Option 1',
@@ -387,17 +387,17 @@ export default defineComponent({
     const filteredSearchOptions = computed(() =>
       searchOptions.value
         .filter((option) => !testSearch.value.includes(option))
-        .filter((option) => option.label.toLowerCase().indexOf(searchFilter.value.toLowerCase()) >= 0),
+        .filter((option) => option.label.toLowerCase().includes(searchFilter.value.toLowerCase())),
     );
 
     const testNumber = ref<number>(42);
-    const testRangeSlider = ref<Array<number>>([22, 86]);
+    const testRangeSlider = ref<number[]>([22, 86]);
     const testSlider = ref<number>(42);
     const testProgress = ref<number>(0.42);
     const testSelect = ref<string>('');
     const testSwitch = ref<boolean>(true);
     const testSelectableCard = ref<boolean>(true);
-    const testSearch = ref<Array<NeonSearchOption>>([searchOptions.value[0]]);
+    const testSearch = ref<NeonSearchOption[]>([searchOptions.value[0]]);
     const searchFilter = ref<string>('');
 
     const testToggleChip = ref<boolean>(true);
@@ -409,7 +409,7 @@ export default defineComponent({
     const testDatePicker = ref<string>('2023-03-16');
     const testToggle = ref<string>(toggleModel[0].key);
     const testRadioButtons = ref<string>(toggleModel[0].key);
-    const filterListModel = ref<Array<string>>([filterListItems[0].key]);
+    const filterListModel = ref<string[]>([filterListItems[0].key]);
     const selectedTab = ref<string>('tab1');
 
     return {

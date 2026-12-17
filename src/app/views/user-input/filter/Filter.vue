@@ -10,7 +10,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Filter sizes</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <h4>Small</h4>
             <neon-filter v-model="items" :label="label" size="s" />
@@ -24,7 +24,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Filter colors</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-stack gap="m">
             <h4>Default (High contrast)</h4>
             <neon-filter v-model="items" :label="label" />

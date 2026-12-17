@@ -78,8 +78,8 @@ export default defineComponent({
       () => props.open,
       () => {
         if (actions.value) {
-          const button = actions.value.querySelector('.neon-dialog__confirm-button') as HTMLButtonElement;
-          button?.focus();
+          const button = actions.value.querySelector<HTMLButtonElement>('.neon-dialog__confirm-button')!;
+          button.focus();
         }
       },
     );

@@ -11,11 +11,11 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Drawer examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-inline gap="m">
-            <!-- Left -->
+            <!-- Left (CloseIcon - true) -->
             <neon-button color="low-contrast" label="Open left" @click="onOpenLeft(true)"></neon-button>
-            <neon-drawer :open="openLeft" position="left" @close="onOpenLeft(false)">
+            <neon-drawer :open="openLeft" close-icon position="left" @close="onOpenLeft(false)">
               <div v-html="contents"></div>
             </neon-drawer>
             <!-- Right -->
@@ -39,6 +39,30 @@
                 style="align-self: flex-end"
                 @click="onOpenBottom(false)"
               />
+            </neon-drawer>
+            <!-- Drawer with form - If you want to force the form to have the button on the bottom use "full-height" -->
+            <neon-button
+              color="low-contrast"
+              label="Open drawer with form"
+              @click="onOpenFormDrawer(true)"
+            ></neon-button>
+            <neon-drawer :open="openFormDrawer" close-icon position="right" @close="onOpenFormDrawer(false)">
+              <neon-form button-position-type="sticky" full-height gap="m" @submitted="onOpenFormDrawer(false)">
+                <template #content>
+                  <neon-stack gap="m">
+                    <h6>Registration</h6>
+                    <neon-input placeholder="First name" />
+                    <neon-input placeholder="Last name" />
+                    <neon-input placeholder="Email" />
+                  </neon-stack>
+                </template>
+                <template #actions>
+                  <neon-inline gap="m">
+                    <neon-button color="low-contrast" label="Cancel" @click="onOpenFormDrawer(false)" />
+                    <neon-button button-type="submit" label="Save" />
+                  </neon-inline>
+                </template>
+              </neon-form>
             </neon-drawer>
           </neon-inline>
           <editor v-model="template" />

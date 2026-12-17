@@ -3,17 +3,18 @@ import {
   NeonCard,
   NeonCardBody,
   NeonCardHeader,
-  NeonFunctionalColor,
   NeonIcon,
+  NeonIconColor,
   NeonIconRegistry,
   NeonInline,
   NeonInput,
   NeonSelect,
   type NeonSelectOption,
+  NeonStack,
+  NeonSwitch,
 } from '@/neon';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
   name: 'Icons',
   components: {
     NeonCard,
@@ -23,33 +24,33 @@ export default defineComponent({
     NeonInline,
     NeonInput,
     NeonSelect,
+    NeonStack,
+    NeonSwitch,
   },
   setup() {
     const icons = NeonIconRegistry.list();
 
     const filter = ref<string>('');
 
-    const selectedPalette = ref<NeonFunctionalColor | string>('text');
-    const paletteOptions: Array<NeonSelectOption> = Object.entries(NeonFunctionalColor).map(([label, key]) => ({
+    const selectedPalette = ref<NeonIconColor | string>('high-contrast');
+    const paletteOptions: NeonSelectOption[] = Object.entries(NeonIconColor).map(([label, key]) => ({
       key,
       label: label === 'LowContrast' ? 'Low contrast' : label === 'HighContrast' ? 'High contrast' : label,
     }));
     paletteOptions.unshift({ key: 'text', label: 'Text color (default)' });
 
-    const filteredIcons = computed(() => {
-      const colorFilterIndex = icons.findIndex((icon) => icon === 'astrology-moon');
-      return icons
-        .filter((icon, index) => {
-          return index < colorFilterIndex && icon.toLowerCase().includes(filter.value.toLowerCase());
-        })
-        .sort();
-    });
+    const disabled = ref<boolean>(false);
+    const filteredIcons = computed(() =>
+      icons.filter((icon) => icon.toLowerCase().includes(filter.value.toLowerCase())).sort(),
+    );
 
     return {
       filteredIcons,
       filter,
       selectedPalette,
       paletteOptions,
+      NeonIconColor,
+      disabled,
     };
   },
 });

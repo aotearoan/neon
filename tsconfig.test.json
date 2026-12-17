@@ -1,57 +1,36 @@
 {
   "extends": "./tsconfig.json",
-  "include": [
-    "env.d.ts",
-    "**/*.d.ts",
-    "src/**/*",
-    "src/*.ts",
-    "src/**/*.vue",
-    "test/**/*"
-  ],
-  "exclude": [
-    "dist",
-    "node_modules",
-    "src/app/**/*"
-  ],
+  "include": ["env.d.ts", "**/*.d.ts", "src/**/*", "src/*.ts", "src/**/*.vue", "test/**/*"],
+  "exclude": ["dist", "node_modules", "src/app/**/*"],
   "compilerOptions": {
-    "target": "es2020",
-    "module": "es2020",
-    "lib": [
-      "dom",
-      "es2020"
-    ],
-    "baseUrl": ".",
+    "rootDir": ".",
+    "ignoreDeprecations": "6.0",
+    "target": "es2022",
+    "module": "es2022",
+    "lib": ["dom", "es2022"],
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
+      "@/*": ["./src/*"]
     },
-    "rootDirs": [
-      "src"
-    ],
+    "rootDirs": ["src"],
     "outDir": "dist/",
     "strict": true,
     "jsx": "react-jsx",
     "importHelpers": true,
     "isolatedModules": true,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
+    // workaround for https://github.com/vuejs/tsconfig/issues/6
+    "preserveValueImports": false,
+    "importsNotUsedAsValues": "remove",
     "verbatimModuleSyntax": true,
+    // end workaround
     "experimentalDecorators": true,
     "esModuleInterop": true,
+    "composite": true,
+    "noEmit": false,
     "allowSyntheticDefaultImports": true,
     "sourceMap": true,
     "declaration": true,
     "declarationDir": "./dist/",
-    "types": [
-      "jest",
-      "node",
-      "vue",
-      "jsdom-global"
-    ]
-  },
-  "references": [
-    {
-      "path": "./tsconfig.json"
-    }
-  ]
+    "types": ["vitest/globals", "node", "vue"]
+  }
 }

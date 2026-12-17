@@ -1,6 +1,5 @@
 <template>
   <div
-    class="neon-drawer"
     :class="[
       `neon-drawer--${position}`,
       {
@@ -8,16 +7,26 @@
         'neon-drawer--with-overlay': overlay,
       },
     ]"
-    role="dialog"
     aria-describedby="neonDrawerDesc"
+    class="neon-drawer"
+    role="dialog"
   >
     <div class="neon-drawer__overlay"></div>
     <div
       id="neonDrawerDesc"
       ref="drawer"
-      class="neon-drawer__container"
       :class="{ 'neon-drawer__container--full-width': fullWidth }"
+      class="neon-drawer__container"
     >
+      <neon-button
+        v-if="closeIcon"
+        :icon-aria-label="closeLabel"
+        button-style="outline"
+        class="neon-drawer__close"
+        icon="close"
+        size="xs"
+        @click="onClose"
+      />
       <!-- @slot the contents of the drawer -->
       <slot></slot>
     </div>

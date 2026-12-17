@@ -1,5 +1,4 @@
 @use '../includes/responsive';
-@use '../includes/palettes';
 @use '../includes/outline';
 @use '../includes/svg';
 
@@ -8,9 +7,9 @@
   --neon-gradient-button-c2: var(--neon-color-#{$to-color});
 
   background: linear-gradient(
-                  var(--neon-background-gradient-angle),
-                  var(--neon-gradient-button-c1) var(--neon-background-gradient-offset),
-                  var(--neon-gradient-button-c2) 100%
+          var(--neon-background-gradient-angle),
+          var(--neon-gradient-button-c1) var(--neon-background-gradient-offset),
+          var(--neon-gradient-button-c2) 100%
   );
   transition: all ease-in-out var(--neon-animation-speed-fast);
   transition: background ease-in-out 0ms;
@@ -18,14 +17,14 @@
   &:active:not(.neon-button--disabled),
   &:hover:not(.neon-button--disabled) {
     background: linear-gradient(
-                    var(--neon-background-gradient-angle),
-                    var(--neon-gradient-button-c1) var(--neon-background-gradient-offset-hover),
-                    var(--neon-gradient-button-c2) 100%
+            var(--neon-background-gradient-angle),
+            var(--neon-gradient-button-c1) var(--neon-background-gradient-offset-hover),
+            var(--neon-gradient-button-c2) 100%
     );
   }
 
   &:focus-visible:not(.neon-button--disabled):not(.neon-button--no-outline) {
-    @include outline.box-shadow-outline(var(--neon-rgb-#{$from-color}));
+    @include outline.box-shadow-outline(var(--neon-color-outline-#{$from-color}));
   }
 }
 
@@ -33,14 +32,14 @@
   transition: all ease-in-out var(--neon-animation-speed-fast);
   transition: background ease-in-out 0ms;
   background: linear-gradient(
-                  var(--neon-background-solid-button-light-#{$color}),
-                  var(--neon-background-solid-button-dark-#{$color})
+          var(--neon-background-solid-button-light-#{$color}),
+          var(--neon-background-solid-button-dark-#{$color})
   );
 
   &:hover:not(.neon-button--disabled) {
     background: linear-gradient(
-                    var(--neon-background-solid-button-light-#{$color}),
-                    var(--neon-background-solid-button-light-#{$color})
+            var(--neon-background-solid-button-light-#{$color}),
+            var(--neon-background-solid-button-light-#{$color})
     );
   }
 
@@ -50,7 +49,7 @@
   }
 
   &:focus-visible:not(.neon-button--disabled):not(.neon-button--no-outline) {
-    @include outline.box-shadow-outline(var(--neon-background-rgb-solid-button-dark-#{$color}));
+    @include outline.box-shadow-outline(var(--neon-color-outline-#{$color}));
   }
 }
 
@@ -59,14 +58,22 @@
   border: var(--neon-border-width-outline-button) var(--neon-border-style) var(--neon-border-color-outline-button-inactive-#{$color});
 
   &:not(.neon-button--disabled) {
-    color: var(--neon-background-outline-button-active-#{$color});
-    @include svg.svg-colors(var(--neon-background-outline-button-active-#{$color}));
+    $text-color: var(--neon-background-outline-button-active-#{$color});
+    @if ($color == 'high-contrast') {
+      $text-color: var(--neon-color-text-primary);
+    } @else if ($color == 'low-contrast') {
+      $text-color: var(--neon-color-text-tertiary);
+    } @else if ($color == 'inverse') {
+      $text-color: var(--neon-color-inverse);
+    }
+
+    @include svg.color-with-svg($text-color);
   }
 
   &:hover:not(.neon-button--disabled),
   &:active:not(.neon-button--disabled) {
     @if ($color == 'inverse') {
-      @include svg.color-with-svg(var(--neon-color-text-secondary));
+      @include svg.color-with-svg(var(--neon-color-text-primary));
     } @else {
       @include svg.color-with-svg(var(--neon-color-inverse));
     }
@@ -83,13 +90,19 @@
   }
 
   &:focus-visible:not(.neon-button--disabled):not(.neon-button--no-outline) {
-    @include outline.box-shadow-outline(var(--neon-rgb-#{$color}));
+    @include outline.box-shadow-outline(var(--neon-color-outline-#{$color}));
   }
 }
 
 @mixin text-button($color) {
   transition: all ease-in-out var(--neon-animation-speed-fast);
   color: var(--neon-color-#{$color});
+
+  @if ($color == 'high-contrast') {
+    @include svg.color-with-svg(var(--neon-color-text-primary));
+  } @else if ($color == 'low-contrast') {
+    @include svg.color-with-svg(var(--neon-color-text-tertiary));
+  }
 
   &:not(.neon-button--text-transparent) {
     background: var(--neon-background-color-text-button);
@@ -110,6 +123,34 @@
   &:focus-visible:not(.neon-button--disabled) {
     background-color: rgba(var(--neon-rgb-#{$color}), var(--neon-opacity-input-background-active));
     border: var(--neon-border-width-input) var(--neon-border-style) var(--neon-color-#{$color});
+  }
+}
+
+@mixin button-extra-small {
+  height: var(--neon-size-xs);
+  min-height: var(--neon-size-xs);
+  font-size: var(--neon-font-size-xs);
+  font-weight: var(--neon-font-weight-bold);
+  line-height: var(--neon-line-height-one);
+  padding: 0 calc(0.75 * (var(--neon-size-xs) - var(--neon-font-size-xs)));
+
+  .neon-icon {
+    width: calc(var(--neon-font-size-xs) * var(--neon-line-height-one));
+    height: calc(var(--neon-font-size-xs) * var(--neon-line-height-one));
+  }
+
+  &.neon-button--icon-only {
+    min-width: var(--neon-size-xs);
+    padding: 0;
+
+    &.neon-button--circular {
+      border-radius: 50%;
+    }
+
+    .neon-icon {
+      width: var(--neon-font-size-m);
+      height: var(--neon-font-size-m);
+    }
   }
 }
 
@@ -161,8 +202,8 @@
     }
 
     .neon-icon {
-      width: var(--neon-h6-size);
-      height: var(--neon-h6-size);
+      width: var(--neon-font-size-xl);
+      height: var(--neon-font-size-xl);
     }
   }
 }
@@ -188,14 +229,51 @@
     }
 
     .neon-icon {
-      width: var(--neon-h4-size);
-      height: var(--neon-h4-size);
+      width: var(--neon-font-size-xxl);
+      height: var(--neon-font-size-xxl);
     }
   }
 }
 
+@mixin button-extra-large {
+  height: var(--neon-size-xl);
+  font-size: var(--neon-h5-size);
+  line-height: var(--neon-line-height-one);
+  padding: 0 calc(0.75 * (var(--neon-size-xl) - var(--neon-h5-size)));
+
+  .neon-icon {
+    width: calc(var(--neon-h5-size) * var(--neon-line-height-one));
+    height: calc(var(--neon-h5-size) * var(--neon-line-height-one));
+  }
+
+  &.neon-button--icon-only {
+    min-width: var(--neon-size-xl);
+    padding: 0;
+
+    &.neon-button--circular {
+      border-radius: 50%;
+    }
+
+    .neon-icon {
+      width: var(--neon-font-size-xxl);
+      height: var(--neon-font-size-xxl);
+    }
+  }
+
+  border-radius: var(--neon-border-radius-button-xl);
+
+  @include responsive.responsive(tablet) {
+    @include button-large;
+  }
+}
+
 @mixin neon-full-width-button {
-  @include neon-full-width-button;
+  width: 100%;
+  justify-content: center;
+
+  .neon-button__label {
+    text-align: center;
+  }
 }
 
 @mixin button {
@@ -205,6 +283,10 @@
     cursor: pointer;
     text-decoration: none;
     font-family: var(--neon-font-family-button);
+
+    &--xs {
+      @include button-extra-small;
+    }
 
     &--s {
       @include button-small;
@@ -219,35 +301,7 @@
     }
 
     &--xl {
-      height: var(--neon-size-xl);
-      font-size: var(--neon-h5-size);
-      line-height: var(--neon-line-height-one);
-      padding: 0 calc(0.75 * (var(--neon-size-xl) - var(--neon-h5-size)));
-
-      .neon-icon {
-        width: calc(var(--neon-h5-size) * var(--neon-line-height-one));
-        height: calc(var(--neon-h5-size) * var(--neon-line-height-one));
-      }
-
-      &.neon-button--icon-only {
-        min-width: var(--neon-size-xl);
-        padding: 0;
-
-        &.neon-button--circular {
-          border-radius: 50%;
-        }
-
-        .neon-icon {
-          width: var(--neon-h3-size);
-          height: var(--neon-h3-size);
-        }
-      }
-
-      border-radius: var(--neon-border-radius-button-xl);
-
-      @include responsive.responsive(tablet) {
-        @include button-large;
-      }
+      @include button-extra-large;
     }
 
     border-radius: var(--neon-border-radius-button);
@@ -300,29 +354,33 @@
       }
     }
 
-    @each $color in palettes.$neon-button-colors {
+    $neon-button-colors: (
+            low-contrast,
+            high-contrast,
+            brand,
+            accent,
+            primary,
+            info,
+            success,
+            warn,
+            error,
+            inverse,
+    );
+
+    @each $color in $neon-button-colors {
       &--#{$color} {
         &.neon-button--solid:not(.neon-button--disabled) {
           @if ($color == 'inverse') {
-            .neon-button__label {
-              color: var(--neon-color-solid-button-inverse);
-            }
             @include svg.color-with-svg(var(--neon-color-solid-button-inverse));
           } @else if ($color == 'low-contrast') {
-            .neon-button__label {
-              color: var(--neon-color-solid-button-inverse);
-            }
             @include svg.color-with-svg(var(--neon-color-solid-button-inverse));
           } @else {
-            .neon-button__label {
-              color: var(--neon-color-solid-button);
-            }
             @include svg.color-with-svg(var(--neon-color-solid-button));
           }
 
           @include solid-button($color);
 
-          @each $alternateColor in palettes.$neon-button-colors {
+          @each $alternateColor in $neon-button-colors {
             &.neon-button--alternate-color-#{$alternateColor}:not(.neon-button--disabled) {
               @include gradient-button($color, $alternateColor);
             }

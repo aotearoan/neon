@@ -7,6 +7,7 @@ import { NeonSize } from '@/model/common/size/NeonSize';
 import { nextTick } from 'vue';
 import { NeonDropdownPlacement } from '@/model/presentation/dropdown/NeonDropdownPlacement';
 import { NeonDropdownPlacementUtils } from '@/utils/presentation/dropdown/NeonDropdownPlacementUtils';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonSearch', () => {
   const modelValue = null;
@@ -29,11 +30,19 @@ describe('NeonSearch', () => {
   let harness: RenderResult;
 
   beforeEach(() => {
-    harness = render(NeonSearch, { props: { modelValue, placeholder, options, debounce: 0 } });
+    harness = render(NeonSearch, {
+      props: {
+        // @ts-expect-error: modelValue is a passthrough prop for NeonInput
+        modelValue,
+        placeholder,
+        options,
+        debounce: 0,
+      },
+    });
   });
 
   afterEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it('renders default color', () => {
@@ -70,7 +79,7 @@ describe('NeonSearch', () => {
     // given
     const { container } = harness;
     // when / then
-    expect((container.querySelector('.neon-input__text') as HTMLInputElement).autocomplete).toEqual('on');
+    expect(container.querySelector<HTMLInputElement>('.neon-input__text')!.autocomplete).toEqual('on');
   });
 
   it('renders autocomplete mode', async () => {
@@ -79,7 +88,7 @@ describe('NeonSearch', () => {
     const { container, rerender } = harness;
     await rerender({ autocomplete });
     // when / then
-    expect((container.querySelector('.neon-input__text') as HTMLInputElement).autocomplete).toEqual(autocomplete);
+    expect(container.querySelector<HTMLInputElement>('.neon-input__text')!.autocomplete).toEqual(autocomplete);
   });
 
   it('renders single', async () => {
@@ -175,7 +184,7 @@ describe('NeonSearch', () => {
     // given
     const { container, emitted } = harness;
     // when
-    await fireEvent.click(container.querySelector('.neon-search__option') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-search__option')!);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([options[0]]);
   });
@@ -193,7 +202,7 @@ describe('NeonSearch', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue, multiple: true });
     // when
-    await fireEvent.click(container.querySelector('.neon-search__option:last-child') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-search__option:last-child')!);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([[]]);
   });
@@ -203,7 +212,7 @@ describe('NeonSearch', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue: [], multiple: true });
     // when
-    await fireEvent.click(container.querySelector('.neon-search__option:last-child') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-search__option:last-child')!);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([[options[1]]]);
   });
@@ -212,7 +221,7 @@ describe('NeonSearch', () => {
     // given
     const { container, emitted } = harness;
     // when
-    const el = container.querySelector('.neon-search__input .neon-input__text') as HTMLInputElement;
+    const el = container.querySelector<HTMLInputElement>('.neon-search__input .neon-input__text')!;
     el.value = 'xdd';
     await fireEvent.input(el);
     // then
@@ -223,7 +232,7 @@ describe('NeonSearch', () => {
     // given
     const { container } = harness;
     // when
-    const el = container.querySelector('.neon-search__input .neon-input__text') as HTMLInputElement;
+    const el = container.querySelector('.neon-search__input .neon-input__text')!;
     await fireEvent.focus(el);
     await nextTick();
     // then
@@ -234,9 +243,10 @@ describe('NeonSearch', () => {
 
   it('triggers isReverse placement TopLeft', async () => {
     // given
-    jest.spyOn(NeonDropdownPlacementUtils, 'calculatePlacement').mockReturnValue(NeonDropdownPlacement.TopLeft);
+    vi.spyOn(NeonDropdownPlacementUtils, 'calculatePlacement').mockReturnValue(NeonDropdownPlacement.TopLeft);
     const { container } = render(NeonSearch, {
       props: {
+        // @ts-expect-error: modelValue is a passthrough prop for NeonInput
         modelValue,
         placeholder,
         options,
@@ -245,21 +255,22 @@ describe('NeonSearch', () => {
       },
     });
     // when
-    const el = container.querySelector('.neon-search__input .neon-input__text') as HTMLInputElement;
+    const el = container.querySelector('.neon-search__input .neon-input__text')!;
     await fireEvent.focus(el);
     await nextTick();
     await fireEvent.keyDown(el, { key: 'ArrowDown', code: 'ArrowDown' });
     await nextTick();
     // then
-    const contentEl = container.querySelector('.neon-dropdown__content') as HTMLElement;
+    const contentEl = container.querySelector('.neon-dropdown__content')!;
     expect(contentEl.classList.contains('neon-dropdown__content--top-left')).toEqual(true);
   });
 
   it('triggers isReverse placement TopRight', async () => {
     // given
-    jest.spyOn(NeonDropdownPlacementUtils, 'calculatePlacement').mockReturnValue(NeonDropdownPlacement.TopRight);
+    vi.spyOn(NeonDropdownPlacementUtils, 'calculatePlacement').mockReturnValue(NeonDropdownPlacement.TopRight);
     const { container } = render(NeonSearch, {
       props: {
+        // @ts-expect-error: modelValue is a passthrough prop for NeonInput
         modelValue,
         placeholder,
         options,
@@ -268,13 +279,13 @@ describe('NeonSearch', () => {
       },
     });
     // when
-    const el = container.querySelector('.neon-search__input .neon-input__text') as HTMLInputElement;
+    const el = container.querySelector('.neon-search__input .neon-input__text')!;
     await fireEvent.focus(el);
     await nextTick();
     await fireEvent.keyDown(el, { key: 'ArrowDown', code: 'ArrowDown' });
     await nextTick();
     // then
-    const contentEl = container.querySelector('.neon-dropdown__content') as HTMLElement;
+    const contentEl = container.querySelector('.neon-dropdown__content')!;
     expect(contentEl.classList.contains('neon-dropdown__content--top-right')).toEqual(true);
   });
 
@@ -282,7 +293,7 @@ describe('NeonSearch', () => {
     // given
     const { container } = harness;
     // when
-    const el = container.querySelector('.neon-search__input .neon-input__text') as HTMLInputElement;
+    const el = container.querySelector('.neon-search__input .neon-input__text')!;
     await fireEvent.focus(el);
     await nextTick();
     await fireEvent.keyDown(el, { key: 'ArrowDown', code: 'ArrowDown' });
@@ -327,7 +338,7 @@ describe('NeonSearch', () => {
     const { container, emitted, rerender } = harness;
     await rerender({ modelValue, multiple: true });
     // when
-    await fireEvent.click(container.querySelector('.neon-chip') as HTMLElement);
+    await fireEvent.click(container.querySelector('.neon-chip')!);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([[]]);
   });

@@ -20,12 +20,12 @@ export default defineComponent({
     /**
      * The list if items to display
      */
-    items: { type: Array as () => Array<NeonFilterListItem>, required: true },
+    items: { type: Array as () => NeonFilterListItem[], required: true },
     /**
      * Either a single string, indicating the key of the selected item or an array of selected keys in the case
      * multiple = true.
      */
-    modelValue: { type: [String, Array as () => Array<string>], required: true },
+    modelValue: { type: [String, Array as () => string[]], required: true },
     /**
      * Allow multi-select of items.
      */
@@ -35,9 +35,9 @@ export default defineComponent({
      */
     size: { type: String as () => NeonSize, default: NeonSize.Medium },
     /**
-     * The color of the selected list items..
+     * The color of the selected list items.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.LowContrast },
+    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
     /**
      * The number of visible items. If there are more items they will be placed behind an expansion
      * button which toggles displaying displayCount items and all items.

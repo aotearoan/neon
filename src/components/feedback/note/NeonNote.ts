@@ -25,7 +25,7 @@ export default defineComponent({
      * The color of the note. In the case of the colors info, success, warn and error an icon will also be displayed to
      * further enhance user comprehension.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.LowContrast },
+    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
     /**
      * Whether the note has a close button
      */

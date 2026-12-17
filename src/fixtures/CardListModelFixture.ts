@@ -11,7 +11,7 @@ export const CardListModelFixture = (
   href?: string,
   offset = 0,
   selectable = false,
-): Array<NeonCardListModel<CardListModel>> => {
+): NeonCardListModel<CardListModel>[] => {
   const result = [];
 
   for (let i = offset; i < count + offset; i++) {

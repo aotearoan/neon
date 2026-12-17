@@ -13,7 +13,7 @@
         :transparent="true"
         button-style="text"
         class="neon-modal__close"
-        color="low-contrast"
+        color="high-contrast"
         icon="times"
         size="s"
         tabindex="0"

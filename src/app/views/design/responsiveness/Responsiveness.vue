@@ -1,5 +1,5 @@
 <template>
-  <neon-stack>
+  <neon-stack gap="l">
     <neon-card>
       <neon-card-header>
         <h1>Responsiveness</h1>
@@ -9,7 +9,7 @@
       <neon-card-body>
         <neon-anchor id="breakpoints" />
         <h2 class="neon-h4">Breakpoints</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             Neon comes with a predefined set of breakpoints both in SASS and Typescript. Breakpoints are defined in both
             directions e.g. <em>tablet</em> and <em>larger-than-tablet</em>.
@@ -28,6 +28,14 @@
             </ul>
           </neon-stack>
         </neon-stack>
+        <br />
+        <h2 class="neon-h4">Minimum width</h2>
+        <neon-stack gap="l">
+          <p>
+            The minimum content width supported on mobile is 360px AKA 360rem. This <em>includes</em> the 16px
+            horizontal gutter. All components support this minimum size.
+          </p>
+        </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <neon-anchor id="sass-mixins" />
@@ -40,7 +48,7 @@
       <neon-card-body>
         <neon-anchor id="typescript" />
         <h2 class="neon-h4">Typescript</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <p>
             <neon-link href="/utils/common/responsive/NeonResponsiveUtils">NeonResponsiveUtils</neon-link>
             also defines the same breakpoints for use in Typescript/Javascript.
@@ -53,24 +61,6 @@
             </p>
             <editor v-model="typescriptExample" language="typescript" />
           </neon-stack>
-        </neon-stack>
-      </neon-card-body>
-      <neon-card-body>
-        <neon-anchor id="page-content" />
-        <h2 class="neon-h4">Page content</h2>
-        <neon-stack>
-          <p>
-            Neon's approach to page content layout is to use CSS Grid via the
-            <neon-link href="/layout/grid">NeonGrid</neon-link>
-            component.
-            <neon-link href="/layout/grid">NeonGrid</neon-link>
-            is a CSS Grid based container designed to help simplify page application layout and responsiveness by
-            abstracting CSS Grid and allowing applications to define this programmatically in Typescript.
-          </p>
-          <p>
-            This provides developers with the benefits of using CSS Grid without dealing with the steep learning curve
-            and complexities of using it directly.
-          </p>
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -2,6 +2,8 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonImageCarousel from './NeonImageCarousel.vue';
 import { router } from '@/../test/unit/test-router';
+import type { MockInstance } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonImageCarousel', () => {
   const images = [
@@ -15,14 +17,24 @@ describe('NeonImageCarousel', () => {
       alt: 'Pic 2 alt',
       title: 'Pic 2 title',
     },
+    {
+      src: '/images/image-carousel/video-01.mp4',
+      alt: 'Video 1 alt',
+      title: 'Video 1 title',
+    },
+    {
+      src: '',
+      alt: 'Video 1 alt',
+      title: 'Video 1 title',
+    },
   ];
 
   let harness: RenderResult;
-  let scrollToMock: jest.Mock;
+  let scrollToMock: MockInstance;
 
   beforeEach(() => {
-    scrollToMock = jest.fn();
-    HTMLUListElement.prototype.scrollTo = scrollToMock;
+    scrollToMock = vi.fn();
+    HTMLUListElement.prototype.scrollTo = scrollToMock as unknown as typeof HTMLUListElement.prototype.scrollTo;
 
     harness = render(NeonImageCarousel, {
       props: { images },
@@ -45,15 +57,17 @@ describe('NeonImageCarousel', () => {
 
   it(`renders previous disabled when first element`, () => {
     const { getByTitle } = harness;
-    expect((getByTitle('Previous') as HTMLButtonElement).disabled).toEqual(true);
-    expect((getByTitle('Next') as HTMLButtonElement).disabled).toEqual(false);
+    expect(getByTitle<HTMLButtonElement>('Previous').disabled).toEqual(true);
+    expect(getByTitle<HTMLButtonElement>('Next').disabled).toEqual(false);
   });
 
   it(`renders next disabled when last element`, async () => {
     const { getByTitle } = harness;
     await fireEvent.click(getByTitle('Next'));
-    expect((getByTitle('Previous') as HTMLButtonElement).disabled).toEqual(false);
-    expect((getByTitle('Next') as HTMLButtonElement).disabled).toEqual(true);
+    await fireEvent.click(getByTitle('Next'));
+    await fireEvent.click(getByTitle('Next'));
+    expect(getByTitle<HTMLButtonElement>('Previous').disabled).toEqual(false);
+    expect(getByTitle<HTMLButtonElement>('Next').disabled).toEqual(true);
   });
 
   it(`updates image styles when next is clicked`, async () => {
@@ -160,6 +174,22 @@ describe('NeonImageCarousel', () => {
     expect(container.querySelector('.neon-image-carousel--expanded'));
   });
 
+  it('expanded when clicking on a video', async () => {
+    const { container } = harness;
+    await fireEvent.click(container.querySelectorAll<HTMLVideoElement>('.neon-image-carousel__video')[0]);
+    expect(container.querySelector('.neon-image-carousel--expanded'));
+  });
+
+  it('renders a video for an *.mp4', async () => {
+    const { container } = harness;
+    const firstVideoIndex = images.findIndex((item) => item.src.includes('.mp4'));
+    const videoElement = container.querySelector(
+      '.neon-image-carousel__item:nth-child(' + (firstVideoIndex + 1) + ') video',
+    );
+    expect(videoElement).toBeTruthy();
+    expect(videoElement.classList.contains('neon-image-carousel__video')).toBe(true);
+  });
+
   it('closes when clicking the close button', async () => {
     const { container, getByTitle } = harness;
     await fireEvent.click(container.querySelectorAll<HTMLImageElement>('.neon-image-carousel__image')[0]);
@@ -181,5 +211,22 @@ describe('NeonImageCarousel', () => {
     await fireEvent.click(getByTitle('Close'));
 
     expect(emitted()['update:expanded']).toEqual([[true], [false]]);
+  });
+
+  it('pauses a video when leaving the slide', async () => {
+    const { container, getByTitle } = harness;
+    await fireEvent.click(getByTitle('Next'));
+    await fireEvent.click(getByTitle('Next'));
+
+    const video: HTMLVideoElement | null = container.querySelector(
+      '.neon-image-carousel__item--active .neon-image-carousel__video',
+    );
+
+    expect(video).toBeTruthy();
+    video.play();
+
+    await fireEvent.click(getByTitle('Previous'));
+
+    expect(video.paused).toBe(true);
   });
 });

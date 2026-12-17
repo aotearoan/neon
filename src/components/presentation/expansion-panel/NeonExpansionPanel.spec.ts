@@ -5,6 +5,7 @@ import { NeonVerticalPosition } from '@/model/common/position/NeonVerticalPositi
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonExpansionPanel from './NeonExpansionPanel.vue';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 describe('NeonExpansionPanel', () => {
   const content = 'lol';
@@ -13,7 +14,7 @@ describe('NeonExpansionPanel', () => {
 
   describe('invalid cases', () => {
     it('should log an error when label or header is not provided', () => {
-      const spy = jest.spyOn(console, 'error');
+      const spy = vi.spyOn(console, 'error');
       harness = render(NeonExpansionPanel, {
         props: { modelValue: false },
         slots: { default: `<p>${content}</p>` },
@@ -70,7 +71,7 @@ describe('NeonExpansionPanel', () => {
       // when / then
       expect(container.querySelector('.neon-expansion-panel--expanded')).toBeDefined();
       expect(container.querySelector('.neon-expansion-panel--expanded')?.getAttribute('aria-expanded')).toEqual('true');
-      expect(container.querySelector('.neon-expansion-panel__content')?.getAttribute('style')).toEqual('');
+      expect(container.querySelector('.neon-expansion-panel__content')?.getAttribute('style')).toBeFalsy();
       expect(container.querySelector('.neon-expansion-indicator--expanded')).toBeDefined();
     });
 
@@ -178,9 +179,9 @@ describe('NeonExpansionPanel', () => {
       const { container, rerender } = harness;
       await rerender({ icon });
       // when / then
-      expect(container.querySelector('.neon-expansion-panel--neutral')).toBeDefined();
-      expect(container.querySelector('.neon-expansion-indicator--neutral')).toBeDefined();
-      expect(container.querySelector('.neon-expansion-panel__label-container .neon-icon--neutral')).toBeDefined();
+      expect(container.querySelector('.neon-expansion-panel--low-contrast')).toBeDefined();
+      expect(container.querySelector('.neon-expansion-indicator--low-contrast')).toBeDefined();
+      expect(container.querySelector('.neon-expansion-panel__label-container .neon-icon--low-contrast')).toBeDefined();
     });
 
     it('renders color', async () => {

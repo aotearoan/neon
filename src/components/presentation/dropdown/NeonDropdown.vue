@@ -22,7 +22,7 @@
             :alternate-color="alternateColor"
             :aria-expanded="modelValue"
             :button-style="dropdownStyle"
-            :color="dropdownStyle === 'input' ? 'low-contrast' : color"
+            :color="color"
             :disabled="disabled"
             :icon="icon"
             :icon-aria-label="iconAriaLabel"
@@ -58,7 +58,7 @@
             :disabled="disabled"
             :icon="icon"
             :image="image"
-            :imageAlt="imageAlt"
+            :image-alt="imageAlt"
             :label="label"
             :size="size"
           />

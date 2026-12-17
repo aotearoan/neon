@@ -1,5 +1,5 @@
 .layout-example {
-  border: 2rem solid var(--neon-color-neutral);
+  border: 2rem solid var(--neon-border-color);
   border-radius: var(--neon-border-radius);
   padding: var(--neon-space-16);
   margin: var(--neon-space-8);
@@ -7,7 +7,7 @@
 
   .layout-example__label,
   .layout-example__link {
-    color: var(--neon-color-neutral) !important;
+    color: var(--neon-color-text-tertiary) !important;
   }
 
   .layout-example__label {

@@ -7,8 +7,7 @@ import ComponentDocumentation from '@/app/components/component-documentation/Com
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
-  name: 'List',
+  name: 'AppList',
   components: {
     NeonCard,
     NeonCardBody,
@@ -22,7 +21,7 @@ export default defineComponent({
     const menuModel = ref<MenuModel | null>(null);
     const headline = ref('A vertical list of removable items');
 
-    const items = ref<Array<NeonListItem>>([
+    const items = ref<NeonListItem[]>([
       {
         key: 'key1',
         label: 'Item 1',

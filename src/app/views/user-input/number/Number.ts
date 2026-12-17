@@ -14,7 +14,6 @@ import ComponentDocumentation from '@/app/components/component-documentation/Com
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-  // eslint-disable-next-line vue/multi-word-component-names
   name: 'Number',
   components: {
     ComponentDocumentation,
@@ -34,7 +33,6 @@ export default defineComponent({
     const smallNumber = ref(null);
     const mediumNumber = ref(null);
     const largeNumber = ref(0);
-    const hcNumber = ref(-45);
     const primaryNumber = ref(1);
     const brandNumber = ref(2.5);
     const infoNumber = ref(2.5);
@@ -51,8 +49,7 @@ export default defineComponent({
 <neon-number v-model="mediumNumber" placeholder="Value" size="m" />
 <neon-number v-model="largeNumber" placeholder="Value" size="l" />`;
 
-    const numberColorExamples = `<neon-number v-model="hcNumber" color="high-contrast" placeholder="Value" />
-<neon-number v-model="primaryNumber" color="primary" placeholder="Value" />
+    const numberColorExamples = `<neon-number v-model="primaryNumber" color="primary" placeholder="Value" />
 <neon-number v-model="brandNumber" :spin-buttons="true" color="brand" placeholder="Value" />
 <neon-number v-model="infoNumber" :editable="false" :spin-buttons="true" color="info" placeholder="Value" />`;
 
@@ -97,7 +94,6 @@ export default defineComponent({
       smallNumber,
       mediumNumber,
       largeNumber,
-      hcNumber,
       primaryNumber,
       brandNumber,
       infoNumber,

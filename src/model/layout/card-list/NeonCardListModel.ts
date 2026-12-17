@@ -15,4 +15,5 @@ export interface NeonCardListModel<T extends NeonIdentifiable> extends NeonSelec
    * Disable the card so it cannot be interacted with.
    */
   disabled?: boolean;
+  hasMoreChildren?: boolean;
 }

@@ -13,7 +13,7 @@
         :key="cta.label || cta.icon"
         :button-style="cta.style || (index === ctas.length - 1 ? NeonButtonStyle.Solid : NeonButtonStyle.Outline)"
         :color="
-          cta.color || (index === ctas.length - 1 ? NeonFunctionalColor.Primary : NeonFunctionalColor.HighContrast)
+          cta.color || (index === ctas.length - 1 ? NeonEmptyStateColor.Primary : NeonEmptyStateColor.HighContrast)
         "
         :disabled="!!cta.disabled"
         :href="cta.href"

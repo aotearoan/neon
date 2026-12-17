@@ -1,6 +1,5 @@
 /**
- * Debounce utility used for debouncing user input. This has the benefit of also providing a global default which can
- * also be set to 0 for improving test code (no need to wait for input). The default debounce timeout is set to 0ms.
+ * Debounce utility used for debouncing user input. The default debounce timeout is set to 0ms.
  */
 export class NeonDebounceUtils {
   private static debounceTimeout = 0;
@@ -26,7 +25,7 @@ export class NeonDebounceUtils {
    */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   public static debounce(fn: (...args: any[]) => void, timeout = NeonDebounceUtils.debounceTimeout) {
-    let timer: number;
+    let timer: NodeJS.Timeout;
 
     if (timeout > 0) {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -34,7 +33,9 @@ export class NeonDebounceUtils {
         if (timer) {
           clearTimeout(timer);
         }
-        timer = window.setTimeout(() => fn(...args), timeout);
+        timer = setTimeout(() => {
+          fn(...args);
+        }, timeout);
       };
     }
 

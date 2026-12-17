@@ -9,8 +9,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Notification counters</h2>
-        <neon-stack>
-          <neon-inline class="example--margin-top">
+        <neon-stack gap="l">
+          <neon-inline class="example--margin-top" gap="l">
             <span class="positioned-element">No value<neon-notification-counter :active="active" /></span>
             <span class="positioned-element">With value<neon-notification-counter :active="active" :count="9" /></span>
             <span class="positioned-element"

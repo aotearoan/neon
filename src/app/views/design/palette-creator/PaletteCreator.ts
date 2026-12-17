@@ -188,7 +188,7 @@ export default defineComponent({
       const result: Record<string, Record<string, string | number | null>> = {};
 
       Object.entries(palette.value).forEach(([key, value]) => {
-        if (key.indexOf('text') === -1) {
+        if (!key.includes('text')) {
           const isDark = key[key.length - 2] === 'd';
           const accessibleNormal = NeonColorUtils.isAccessible(
             palette.value[isDark ? '--neon-rgb-text-secondary-dark' : '--neon-rgb-text-secondary-light'],

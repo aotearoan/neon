@@ -1,6 +1,6 @@
 import { computed, defineComponent, ref, useAttrs } from 'vue';
 import { NeonButtonSize } from '@/model/user-input/button/NeonButtonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import { NeonButtonStyle } from '@/model/user-input/button/NeonButtonStyle';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
@@ -36,20 +36,14 @@ export default defineComponent({
     /**
      * The button color
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
-    /**
-     * Display the button as high-contrast with inverted colors. This is useful for placing a button on a colored background.
-     * NOTE: Supports Solid & Outline button styles only (gradient & text buttons are not supported)
-     */
-    inverse: { type: Boolean, default: false },
+    color: { type: String as () => NeonButtonColor, default: NeonButtonColor.Primary },
     /**
      * Solid buttons ONLY. Alternate color for creating a gradient buttons. NOTE: can also be the same color as 'color'.
      */
-    alternateColor: { type: String as () => NeonFunctionalColor, default: null },
+    alternateColor: { type: String as () => NeonButtonColor, default: null },
     /**
      * Optional icon to display
-     */
-    icon: { type: String, default: null },
+     */ icon: { type: String, default: null },
     /**
      * The aria label of the icon button
      */
@@ -129,13 +123,12 @@ export default defineComponent({
     const classes = computed(() => {
       return [
         `neon-button--${props.size}`,
-        !props.inverse && `neon-button--${props.color}`,
+        `neon-button--${props.color}`,
         `neon-button--${props.buttonStyle}`,
         `neon-button--state-${props.state}`,
         {
           'neon-button--text-transparent': props.transparent && props.buttonStyle === NeonButtonStyle.Text,
           'neon-button--disabled': props.disabled,
-          'neon-button--inverse': props.inverse,
           'neon-button--circular': props.circular,
           'neon-button--no-outline': !props.outline,
           'neon-button--full-width': props.fullWidth,
@@ -155,7 +148,7 @@ export default defineComponent({
 
     const sanitizedAttributes = computed(() => {
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
-      const { onClick, ...sanitized } = attrs;
+      const { onClick, class: _unused, ...sanitized } = attrs;
       return sanitized;
     });
 
@@ -167,6 +160,7 @@ export default defineComponent({
     };
 
     return {
+      NeonState,
       iconName,
       classes,
       button,
@@ -174,6 +168,8 @@ export default defineComponent({
       sanitizedAttributes,
       clickLink,
       clickButton,
+      NeonButtonColor,
+      NeonButtonStyle,
     };
   },
 });

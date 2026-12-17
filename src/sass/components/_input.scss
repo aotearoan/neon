@@ -1,4 +1,13 @@
-@use '../includes/palettes';
+$neon-input-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
 
 @mixin input-size($size) {
   .neon-input__text,
@@ -35,19 +44,28 @@
           padding: var(--neon-base-space);
         }
       } @else {
-        width: calc(var(--neon-size-#{$size}) - 3 * var(--neon-base-space));
-        height: calc(var(--neon-size-#{$size}) - 3 * var(--neon-base-space));
+        @if ($size == 'xl') {
+          width: calc(var(--neon-size-#{$size}) - 3.5 * var(--neon-base-space));
+          height: calc(var(--neon-size-#{$size}) - 3.5 * var(--neon-base-space));
+        } @else {
+          width: calc(var(--neon-size-#{$size}) - 3 * var(--neon-base-space));
+          height: calc(var(--neon-size-#{$size}) - 3 * var(--neon-base-space));
+        }
         top: calc(1.5 * var(--neon-base-space));
         right: calc(1.5 * var(--neon-base-space));
 
-        @if ($size == 'l') {
+        @if ($size == 'xl') {
+          padding: calc(3 * var(--neon-base-space));
+        } @else if ($size == 'l') {
           padding: calc(2.25 * var(--neon-base-space));
         } @else {
           padding: calc(1 * var(--neon-base-space));
         }
 
         &.neon-icon--name-close {
-          @if ($size == 'l') {
+          @if ($size == 'xl') {
+            padding: calc(3 * var(--neon-base-space));
+          } @else if ($size == 'l') {
             padding: calc(2.25 * var(--neon-base-space));
           } @else {
             padding: calc(1.5 * var(--neon-base-space));
@@ -60,6 +78,24 @@
 
       &:focus {
         outline: none;
+      }
+    }
+  }
+
+  &.neon-input--state-success {
+    .neon-input__textfield {
+      &,
+      &:focus {
+        border-color: var(--neon-color-success);
+      }
+    }
+  }
+
+  &.neon-input--state-error {
+    .neon-input__textfield {
+      &,
+      &:focus {
+        border-color: var(--neon-color-error);
       }
     }
   }
@@ -81,7 +117,7 @@
       position: relative;
     }
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in $neon-input-colors {
       &.neon-input--#{$color} {
         &.neon-input--focused {
           .neon-input__text,
@@ -94,8 +130,8 @@
     }
 
     .neon-icon:focus {
-      background-color: rgba(var(--neon-rgb-low-contrast), 0.125);
-      box-shadow: 0 0 0 2rem rgba(var(--neon-rgb-low-contrast), 0.125);
+      background-color: var(--neon--color-hover);
+      box-shadow: 0 0 0 2rem var(--neon-color-hover);
     }
 
     &.neon-input--with-state-highlight.neon-input--state-success {
@@ -133,6 +169,10 @@
 
     &--l {
       @include input-size('l');
+    }
+
+    &--xl {
+      @include input-size('xl');
     }
 
     &__text,

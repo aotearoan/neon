@@ -3,16 +3,6 @@
 
 @mixin dropdown-menu {
   .neon-dropdown-menu {
-    @each $color in palettes.$neon-functional-colors {
-      &--#{$color} {
-        .neon-dropdown-menu__item {
-          &--highlighted:not(.neon-dropdown-menu__item--disabled):not(.neon-dropdown-menu__item--selected):not(.neon-dropdown-menu__item--group-title) {
-            background-color: rgba(var(--neon-rgb-low-contrast), 0.125);
-          }
-        }
-      }
-    }
-
     &__items {
       max-height: var(--neon-max-height-dropdown);
       overflow-y: auto;
@@ -103,6 +93,12 @@
         .neon-link {
           color: var(--neon-color-disabled-text);
         }
+      }
+    }
+
+    .neon-dropdown-menu__item {
+      &--highlighted:not(.neon-dropdown-menu__item--disabled):not(.neon-dropdown-menu__item--selected):not(.neon-dropdown-menu__item--group-title) {
+        background-color: var(--neon-color-hover);
       }
     }
   }

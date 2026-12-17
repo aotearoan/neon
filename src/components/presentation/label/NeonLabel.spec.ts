@@ -4,6 +4,7 @@ import NeonLabel from './NeonLabel.vue';
 import { NeonLabelSize } from '@/model/presentation/label/NeonLabelSize';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonLabel', () => {
   const label = 'test label';
@@ -51,7 +52,7 @@ describe('NeonLabel', () => {
 
   it('renders default color', () => {
     const { html } = harness;
-    expect(html()).toMatch('neon-label--neutral');
+    expect(html()).toMatch('neon-label--high-contrast');
   });
 
   it('renders color', async () => {

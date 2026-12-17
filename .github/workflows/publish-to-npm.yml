@@ -9,25 +9,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
-          node-version: ~18.17.1
-      - run: npm install
+          node-version: ~24.14.1
+      - run: pnpm install --frozen-lockfile
   publish-npm:
     needs: build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
-          node-version: ~18.17.1
+          node-version: ~24.14.1
           registry-url: https://registry.npmjs.org/
-      - run: npm install
-      - run: npm run build
-      - run: npm pack
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run build
+      - run: pnpm pack
       - run: |
           VERSION=$(jq -r .version package.json)
-          npm publish aotearoan-neon-${VERSION}.tgz --access public
+          pnpm publish aotearoan-neon-${VERSION}.tgz --access public
         env:
           NODE_AUTH_TOKEN: ${{secrets.NPM_AUTH_TOKEN}}
   publish-gpr:
@@ -35,16 +35,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
-          node-version: ~18.17.1
+          node-version: ~24.14.1
           registry-url: https://npm.pkg.github.com/
-      - run: npm install
-      - run: npm run build
-      - run: npm pack
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run build
+      - run: pnpm pack
       - run: |
           VERSION=$(jq -r .version package.json)
-          npm publish aotearoan-neon-${VERSION}.tgz --access public
+          pnpm publish aotearoan-neon-${VERSION}.tgz --access public
         env:
           NODE_AUTH_TOKEN: ${{secrets.GITHUB_TOKEN}}
   publish-gh-pages:
@@ -52,12 +52,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
-          node-version: ~18.17.1
+          node-version: ~24.14.1
           registry-url: https://npm.pkg.github.com/
       - run: |
           git config user.name "aotearoan"
           git config user.email "andrew@aotearoan.com"
-      - run: npm install
-      - run: npm run gh-pages-deploy
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run gh-pages-deploy

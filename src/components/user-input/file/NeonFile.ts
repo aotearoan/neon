@@ -83,8 +83,15 @@ export default defineComponent({
   ],
   setup(props, { emit }) {
     const fileInput = ref<InstanceType<typeof NeonInput> | null>(null);
-    const files = ref<Array<File>>([]);
+    const files = ref<File[]>([]);
     const fileInputModel = ref('');
+
+    const clearInputValue = () => {
+      fileInputModel.value = '';
+      if (fileInput.value?.neonInput) {
+        fileInput.value.neonInput.value = '';
+      }
+    };
 
     const fileList = computed(() => {
       return files.value.map((file) => ({ key: file.name, label: file.name }));
@@ -92,8 +99,10 @@ export default defineComponent({
 
     const emitFiles = () => {
       emit('update:modelValue', props.multiple ? files.value : files.value[0]);
+
       if (props.directUpload) {
         files.value = [];
+        clearInputValue();
       }
     };
 
@@ -116,12 +125,12 @@ export default defineComponent({
     };
 
     const onInput = (event: Event) => {
-      if (event?.target) {
-        const theFiles = (event.target as HTMLInputElement).files;
+      if (event.target) {
+        const theFiles = (event.target as unknown as HTMLInputElement).files;
         const newFiles = theFiles
           ? Array.from(theFiles).filter((file) => !files.value.find((f) => f.name === file.name))
           : [];
-        files.value = props.multiple ? [...files.value, ...newFiles] : newFiles;
+        files.value = props.multiple ? [...(files.value as File[]), ...newFiles] : newFiles;
         emitFiles();
       }
     };

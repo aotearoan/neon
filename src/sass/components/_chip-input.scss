@@ -1,0 +1,160 @@
+@use '../includes/palettes';
+@use '../includes/svg';
+
+@mixin chip-input {
+  .neon-chip-input {
+    @each $color in palettes.$neon-functional-colors {
+      &--#{$color} {
+        .neon-chip-input__container {
+          &--focused {
+            border-color: var(--neon-color-#{$color});
+            background-color: rgba(var(--neon-rgb-#{$color}), var(--neon-opacity-input-background-active));
+
+            .neon-chip-input__input .neon-input__textfield {
+              background-color: transparent;
+            }
+          }
+        }
+      }
+    }
+
+    &__wrapper {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    &__container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      border-radius: var(--neon-border-radius-input);
+      padding-left: calc(3 * var(--neon-base-space));
+      padding-right: calc(3 * var(--neon-base-space));
+      padding-top: calc(0.5 * var(--neon-base-space));
+      padding-bottom: calc(0.5 * var(--neon-base-space));
+      border: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color-input);
+      background-color: var(--neon-background-color-input);
+      box-shadow: var(--neon-inset-shadow);
+      cursor: text;
+      transition: border-color var(--neon-animation-speed-fast) ease-in-out,
+      background-color var(--neon-animation-speed-fast) ease-in-out;
+
+      .neon-chip-input__input {
+        flex: 1;
+        min-width: var(--neon-min-width-chip-input);
+
+        .neon-input__textfield {
+          background-color: transparent;
+          border: none;
+          box-shadow: none;
+          padding: 0;
+        }
+      }
+
+      &--disabled {
+        cursor: not-allowed;
+        box-shadow: none;
+        border-color: var(--neon-color-disabled-border);
+        background-color: var(--neon-color-disabled-background);
+        @include svg.color-with-svg(var(--neon-color-disabled-text));
+
+        &::placeholder {
+          color: var(--neon-color-disabled-text);
+        }
+      }
+
+      &--error {
+        border-color: var(--neon-color-error);
+      }
+
+      .neon-chip {
+        margin: calc(0.5 * var(--neon-base-space));
+
+        & + .neon-chip-input__input {
+          margin-left: var(--neon-base-space);
+        }
+      }
+
+      &--xxs {
+        min-height: var(--neon-size-xxs);
+
+        .neon-chip-input__input {
+          max-height: calc(var(--neon-size-xxs) - 2 * var(--neon-border-width));
+        }
+
+        .neon-chip--xxs {
+          height: calc(var(--neon-size-xxs) - 3 * var(--neon-base-space));
+        }
+      }
+
+      &--xs {
+        min-height: var(--neon-size-xs);
+
+        .neon-chip-input__input {
+          max-height: calc(var(--neon-size-xs) - 2 * var(--neon-border-width));
+        }
+
+        .neon-chip--xs {
+          height: calc(var(--neon-size-xs) - 3 * var(--neon-base-space));
+        }
+      }
+
+      &--s {
+        min-height: var(--neon-size-s);
+
+        .neon-chip-input__input {
+          max-height: calc(var(--neon-size-s) - 2 * var(--neon-border-width));
+        }
+
+        .neon-chip--s {
+          height: calc(var(--neon-size-s) - 3 * var(--neon-base-space));
+        }
+      }
+
+      &--m {
+        min-height: var(--neon-size-m);
+
+        .neon-chip-input__input {
+          max-height: calc(var(--neon-size-m) - 2 * var(--neon-border-width));
+        }
+
+        .neon-chip--m {
+          height: calc(var(--neon-size-m) - 3 * var(--neon-base-space));
+        }
+      }
+
+      &--l {
+        min-height: var(--neon-size-l);
+
+        .neon-chip-input__input {
+          max-height: calc(var(--neon-size-l) - 2 * var(--neon-border-width));
+        }
+
+        .neon-chip--l {
+          height: calc(var(--neon-size-l) - 3 * var(--neon-base-space));
+        }
+      }
+    }
+
+    &__error {
+      margin-top: calc(0.5 * var(--neon-base-space));
+      font-size: var(--neon-font-size-xs);
+      min-height: calc(var(--neon-font-size-xs) + var(--neon-base-space));
+    }
+
+    &__container .neon-chip-input__input.neon-input--state-error {
+      .neon-input__text,
+      .neon-input__textarea {
+        background-color: transparent;
+      }
+
+      &.neon-input--focused .neon-input__text,
+      &.neon-input--focused .neon-input__textarea {
+        background-color: transparent;
+      }
+    }
+  }
+}

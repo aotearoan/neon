@@ -9,7 +9,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-field label="Default label" label-for="input1">
             <neon-input id="input1" v-model="inputValue" />
           </neon-field>
@@ -24,7 +24,7 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Message Examples</h2>
-        <neon-stack>
+        <neon-stack gap="l">
           <neon-field label="Default label" label-for="input1" message="Pig doner tri-tip tongue pork">
             <neon-input id="input1" v-model="inputValue" />
           </neon-field>

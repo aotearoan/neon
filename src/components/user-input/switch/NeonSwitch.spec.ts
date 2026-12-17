@@ -4,6 +4,7 @@ import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonSwitchStyle } from '@/model/user-input/switch/NeonSwitchStyle';
 import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import NeonSwitch from './NeonSwitch.vue';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonSwitch', () => {
   const modelValue = true;
@@ -59,9 +60,9 @@ describe('NeonSwitch', () => {
     // given
     const { html, rerender } = harness;
     // when
-    await rerender({ ...props, color: NeonFunctionalColor.LowContrast });
+    await rerender({ ...props, color: NeonFunctionalColor.Warn });
     // then
-    expect(html()).toMatch('neon-switch--low-contrast');
+    expect(html()).toMatch('neon-switch--warn');
   });
 
   it('renders default disabled', () => {
@@ -85,7 +86,7 @@ describe('NeonSwitch', () => {
     // given
     const { container, html } = harness;
     // when / then
-    const checkbox = container.querySelector('.neon-switch__input') as HTMLInputElement;
+    const checkbox = container.querySelector<HTMLInputElement>('.neon-switch__input')!;
     expect(checkbox.checked).toEqual(true);
     const result = html();
     expect(result).toMatch('neon-switch--checked');
@@ -127,21 +128,21 @@ describe('NeonSwitch', () => {
 
   it('emits false when clicking checked checkbox', async () => {
     const { container, emitted } = harness;
-    await fireEvent.click(container.querySelector('.neon-switch__input') as HTMLInputElement);
+    await fireEvent.click(container.querySelector('.neon-switch__input')!);
     expect(emitted()['update:modelValue']).toEqual([[false]]);
   });
 
   it('emits true when clicking unchecked checkbox', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ ...props, modelValue: false });
-    await fireEvent.click(container.querySelector('.neon-switch__input') as HTMLInputElement);
+    await fireEvent.click(container.querySelector('.neon-switch__input')!);
     expect(emitted()['update:modelValue']).toEqual([[true]]);
   });
 
   it('emits true when clicking indeterminate checkbox', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ ...props, modelValue: false, indeterminate: true });
-    await fireEvent.click(container.querySelector('.neon-switch__input') as HTMLInputElement);
+    await fireEvent.click(container.querySelector('.neon-switch__input')!);
     expect(emitted()['update:modelValue']).toEqual([[true]]);
     expect(emitted()['indeterminate-change']).toEqual([[false]]);
   });
@@ -149,13 +150,13 @@ describe('NeonSwitch', () => {
   it('emits nothing when clicking disabled checkbox', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ ...props, disabled: true });
-    await fireEvent.click(container.querySelector('.neon-switch__input') as HTMLInputElement);
+    await fireEvent.click(container.querySelector('.neon-switch__input')!);
     expect(emitted()['update:modelValue']).toBeUndefined();
   });
 
   it('emits false when keypress enter', async () => {
     const { container, emitted } = harness;
-    await fireEvent.keyDown(container.querySelector('.neon-switch') as HTMLLabelElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-switch')!, {
       key: 'Enter',
       code: 'Enter',
     });
@@ -165,7 +166,7 @@ describe('NeonSwitch', () => {
   it('emits nothing when keypress enter & disabled', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ ...props, disabled: true });
-    await fireEvent.keyDown(container.querySelector('.neon-switch') as HTMLLabelElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-switch')!, {
       key: 'Enter',
       code: 'Enter',
     });
@@ -174,7 +175,7 @@ describe('NeonSwitch', () => {
 
   it('emits false when keypress space', async () => {
     const { container, emitted } = harness;
-    await fireEvent.keyDown(container.querySelector('.neon-switch') as HTMLLabelElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-switch')!, {
       key: 'Space',
       code: 'Space',
     });
@@ -184,7 +185,7 @@ describe('NeonSwitch', () => {
   it('emits nothing when keypress space & disabled', async () => {
     const { container, emitted, rerender } = harness;
     await rerender({ ...props, disabled: true });
-    await fireEvent.keyDown(container.querySelector('.neon-switch') as HTMLLabelElement, {
+    await fireEvent.keyDown(container.querySelector('.neon-switch')!, {
       key: 'Space',
       code: 'Space',
     });
