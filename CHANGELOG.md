@@ -1,5 +1,16 @@
 # Changelog
 
+## [30.0.0](https://github.com/aotearoan/neon/compare/v29.0.0...v30.0.0) (2026-12-21)
+
+
+### ⚠ BREAKING CHANGES
+
+* remove neon svg styles, NeonIcon scoped CSS ([#434](https://github.com/aotearoan/neon/issues/434))
+
+### Code Refactoring
+
+* remove neon svg styles, NeonIcon scoped CSS ([#434](https://github.com/aotearoan/neon/issues/434)) ([4d161ea](https://github.com/aotearoan/neon/commit/4d161ea5ba372b2f62e7c8818c7dfe7793159f63))
+
 ## [29.0.0](https://github.com/aotearoan/neon/compare/v28.7.6...v29.0.0) (2026-12-17)
 
 
