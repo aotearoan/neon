@@ -1,5 +1,4 @@
 @use '../includes/palettes';
-@use '../includes/svg';
 
 @mixin filter-list {
   .neon-filter-list {
@@ -12,12 +11,12 @@
 
         .neon-filter-list__item--selected:not(.neon-filter-list__item--disabled) {
           background-color: rgba($list-rgb, 0.09375);
-          @include svg.color-with-svg($list-foreground-color);
+          color: $list-foreground-color;
 
           &:hover,
           &:focus {
             background-color: rgba($list-rgb, 0.25);
-            @include svg.color-with-svg(rgb($list-rgb));
+            color: rgb($list-rgb);
           }
         }
 

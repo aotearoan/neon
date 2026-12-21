@@ -1,7 +1,6 @@
 @use '../includes/palettes';
 @use '../includes/outline';
 @use '../includes/toggle-mixins';
-@use '../includes/svg';
 
 @mixin toggle {
   .neon-toggle {
@@ -39,7 +38,7 @@
 
       @each $color in palettes.$neon-functional-colors {
         &.neon-toggle--#{$color} {
-          @include svg.color-with-svg(var(--neon-color-#{$color}));
+          color: var(--neon-color-#{$color});
 
           .neon-toggle__label:not(.neon-toggle__label--disabled) {
             &.neon-toggle__label--checked {
@@ -54,12 +53,12 @@
 
           &.neon-toggle--disabled .neon-toggle__label,
           .neon-toggle__label--disabled {
-            @include svg.color-with-svg(var(--neon-color-disabled-text));
+            color: var(--neon-color-disabled-text);
           }
 
           &.neon-toggle--disabled .neon-toggle__label--checked,
           .neon-toggle__label--disabled.neon-toggle__label--checked {
-            @include svg.color-with-svg(var(--neon-color-disabled-text));
+            color: var(--neon-color-disabled-text);
             border: var(--neon-border-toggle-checked);
           }
         }
@@ -116,26 +115,26 @@
               }
             }
           }
-        }
 
-        &.neon-toggle--card {
-          .neon-toggle__label {
-            &.neon-toggle__label--checked,
-            &.neon-toggle__label:hover,
-            &.neon-toggle__label:focus-visible {
-              border-color: var(--neon-color-#{$color});
-            }
-          }
-
-          &.neon-toggle--table {
-            .neon-toggle__label:not(.neon-toggle__label--disabled) {
+          &.neon-toggle--card {
+            .neon-toggle__label {
+              &.neon-toggle__label--checked,
               &.neon-toggle__label:hover,
               &.neon-toggle__label:focus-visible {
-                background-color: rgba(var(--neon-rgb-#{$color}), 0.03125);
-                border-bottom-color: var(--neon-border-color);
+                border-color: var(--neon-color-#{$color});
+              }
+            }
 
-                .neon-toggle__radio-button {
-                  box-shadow: none;
+            &.neon-toggle--table {
+              .neon-toggle__label:not(.neon-toggle__label--disabled) {
+                &.neon-toggle__label:hover,
+                &.neon-toggle__label:focus-visible {
+                  background-color: rgba(var(--neon-rgb-#{$color}), 0.03125);
+                  border-bottom-color: var(--neon-border-color);
+
+                  .neon-toggle__radio-button {
+                    box-shadow: none;
+                  }
                 }
               }
             }

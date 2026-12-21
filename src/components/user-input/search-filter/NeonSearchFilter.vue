@@ -17,7 +17,7 @@
           :size="size"
           :title="clearTitle"
           button-style="solid"
-          icon="close"
+          icon="times"
           @click="updateSearch('')"
         />
       </neon-field-group>

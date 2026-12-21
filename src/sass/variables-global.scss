@@ -235,7 +235,7 @@
   /**
    * The default border radius used in the majority of components.
    */
-  --neon-border-radius: var(--neon-border-radius-2);
+  --neon-border-radius: var(--neon-border-radius-4);
   /**
    * The default border width.
    */
@@ -490,7 +490,7 @@
   /**
    * XXXL component size (buttons & badges only)
    */
-  --neon-size-xxxl: calc(72 * var(--neon-base-space));
+  --neon-size-xxxl: calc(24 * var(--neon-base-space));
 
   /* box shadows */
   /** Default box shadow */

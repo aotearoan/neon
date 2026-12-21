@@ -2,7 +2,6 @@
 @use '../includes/layout';
 @use '../includes/responsive';
 @use '../includes/scrollbars';
-@use '../includes/svg';
 
 @mixin alert-container {
   .neon-alert__wrapper .neon-alert {
@@ -81,7 +80,6 @@
 
         &.neon-alert__message--#{$color} {
           background-color: var(--neon-background-color-alert-#{$color});
-          @include svg.color-with-svg(var(--neon-color-alert-#{$color}));
           color: var(--neon-color-inverse);
 
           .neon-alert__title {

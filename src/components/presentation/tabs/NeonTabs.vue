@@ -29,7 +29,12 @@
           @keydown.right="onClick(tabs[index + 1 === tabs.length ? 0 : index + 1].key, true)"
           @keydown.left="onClick(tabs[index === 0 ? tabs.length - 1 : index - 1].key, true)"
         >
-          <neon-icon v-if="tab.icon" :name="tab.icon" class="neon-tabs__menu-icon" />
+          <neon-icon
+            v-if="tab.icon"
+            :color="tab.key === modelValue ? color : null"
+            :name="tab.icon"
+            class="neon-tabs__menu-icon"
+          />
           <span v-if="tab.label" class="neon-tabs__menu-label">{{ tab.label }}</span>
         </div>
       </neon-link>

@@ -1,5 +1,4 @@
 @use '../includes/layout';
-@use '../includes/svg';
 
 @mixin input-indicator {
   .neon-input-indicator {
@@ -13,6 +12,10 @@
     &:not(.neon-input-indicator--disabled) {
       border: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color-input);
       background-color: var(--neon-background-color-input-indicator);
+      color: var(--neon-color-input-indicator);
+    }
+
+    .neon-input-indicator__icon {
       color: var(--neon-color-input-indicator);
     }
 

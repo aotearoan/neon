@@ -1,5 +1,4 @@
 @use '../includes/palettes';
-@use '../includes/svg';
 
 @mixin list {
   .neon-list {
@@ -11,7 +10,7 @@
 
         .neon-list__item {
           background-color: rgba($list-color-rgb, 0.125);
-          @include svg.color-with-svg(var(--neon-color-#{$color}));
+          color: var(--neon-color-#{$color});
 
           &:hover,
           &:focus {
@@ -24,7 +23,7 @@
     &--high-contrast {
       .neon-list__item {
         background-color: var(--neon-background-color-list-high-contrast);
-        @include svg.color-with-svg(var(--neon-color-text-primary));
+        color: var(--neon-color-text-primary);
 
         &:hover,
         &:focus {
@@ -36,7 +35,7 @@
     &--low-contrast {
       .neon-list__item {
         background-color: var(--neon-background-color-list-low-contrast);
-        @include svg.color-with-svg(var(--neon-color-text-tertiary));
+        color: var(--neon-color-text-tertiary);
 
         &:hover,
         &:focus {

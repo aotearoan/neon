@@ -184,7 +184,7 @@
 
       & > * {
         max-width: calc(100% + var(--neon-border-width-card));
-        width: calc(100% + var(--neon-border-width-card));
+        width: 100%;
       }
 
       &:first-child {

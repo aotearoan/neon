@@ -59,6 +59,13 @@
         <neon-stack gap="l">
           <neon-stack gap="m">
             <neon-select
+              v-model="selectHighContrast"
+              :options="modelWithIcons"
+              button-style="solid"
+              color="high-contrast"
+              placeholder="Select item(s)"
+            />
+            <neon-select
               v-model="selectSolid"
               :options="modelWithIcons"
               button-style="solid"

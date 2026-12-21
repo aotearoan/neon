@@ -1,5 +1,4 @@
 @use '../includes/palettes';
-@use '../includes/svg';
 
 @mixin draggable-card {
   .neon-draggable-card {
@@ -25,7 +24,7 @@
 
       &:hover {
         .neon-draggable-card__handle-icon {
-          @include svg.color-with-svg(var(--neon-color-high-contrast));
+          color: var(--neon-color-high-contrast);
         }
       }
 

@@ -18,7 +18,13 @@
     @keydown.enter="toggleChip"
     @keydown.space.prevent="toggleChip"
   >
-    <neon-icon v-if="modelValue && showCheck" :disabled="disabled" class="neon-toggle-chip__checked" name="check" />
+    <neon-icon
+      v-if="modelValue && showCheck"
+      :disabled="disabled"
+      class="neon-toggle-chip__checked"
+      color="inverse"
+      name="check"
+    />
     <!-- @slot override the label with custom contents -->
     <slot>
       <span class="neon-toggle-chip__label">{{ label }}</span>

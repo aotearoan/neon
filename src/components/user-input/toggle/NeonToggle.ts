@@ -1,7 +1,7 @@
 import { computed, defineComponent, useAttrs } from 'vue';
 import type { NeonToggleModel } from '@/model/user-input/toggle/NeonToggleModel';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 import { NeonToggleStyle } from '@/model/user-input/toggle/NeonToggleStyle';
 import { NeonOrientation } from '@/model/common/layout/NeonOrientation';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
@@ -42,7 +42,7 @@ export default defineComponent({
     /**
      * The color of the toggle.
      */
-    color: { type: String as () => NeonFunctionalColor, default: () => NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonIconColor, default: () => NeonIconColor.Primary },
     /**
      * Whether the toggle is disabled.
      */
@@ -85,6 +85,7 @@ export default defineComponent({
       sanitizedAttributes,
       slots,
       NeonToggleStyle,
+      NeonIconColor,
     };
   },
 });

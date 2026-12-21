@@ -65,7 +65,7 @@
         <h2 class="neon-h3">Badge colors</h2>
         <neon-stack gap="l">
           <neon-inline gap="l">
-            <neon-badge color="brand" label="LB" />
+            <neon-badge color="low-contrast" label="LB" />
             <div class="color-example-inverse-bg">
               <neon-badge color="inverse" label="IV" />
             </div>

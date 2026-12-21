@@ -9,7 +9,7 @@
               :transparent="true"
               aria-label="Open menu"
               button-style="text"
-              color="primary"
+              color="high-contrast"
               icon="menu"
               @click="menuOpen = true"
             />

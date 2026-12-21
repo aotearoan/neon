@@ -1,4 +1,3 @@
-@use '../includes/svg';
 @use '../includes/palettes';
 
 @mixin expansion-indicator {
@@ -22,18 +21,12 @@
 
     &__line1 {
       transform: rotate(35deg);
-
-      &.neon-svg--stroke {
-        transition: all ease-in-out var(--neon-animation-speed-fast) !important;
-      }
+      transition: all ease-in-out var(--neon-animation-speed-fast) !important;
     }
 
     &__line2 {
       transform: rotate(-35deg);
-
-      &.neon-svg--stroke {
-        transition: all ease-in-out var(--neon-animation-speed-fast) !important;
-      }
+      transition: all ease-in-out var(--neon-animation-speed-fast) !important;
     }
 
     &--expanded {
@@ -50,52 +43,28 @@
       }
     }
 
-    @include svg.svg-colors(var(--neon-color-inverse));
+    color: var(--neon-color-inverse);
 
     @each $color in palettes.$neon-functional-colors {
       &--#{$color} {
-        @include svg.svg-colors(var(--neon-color-#{$color}));
+        color: var(--neon-color-#{$color});
       }
     }
 
     &--disabled {
-      .neon-svg--fill {
-        fill: var(--neon-color-disabled-text);
-      }
-
-      .neon-svg--stroke {
-        stroke: var(--neon-color-disabled-text);
-      }
+      color: var(--neon-color-disabled-text);
     }
 
     &--low-contrast {
-      .neon-svg--fill {
-        fill: var(--neon-color-low-contrast);
-      }
-
-      .neon-svg--stroke {
-        stroke: var(--neon-color-low-contrast);
-      }
+      color: var(--neon-color-low-contrast);
     }
 
     &--high-contrast {
-      .neon-svg--fill {
-        fill: var(--neon-color-high-contrast);
-      }
-
-      .neon-svg--stroke {
-        stroke: var(--neon-color-high-contrast);
-      }
+      color: var(--neon-color-high-contrast);
     }
 
     &--inverse {
-      .neon-svg--fill {
-        fill: var(--neon-color-inverse);
-      }
-
-      .neon-svg--stroke {
-        stroke: var(--neon-color-inverse);
-      }
+      color: var(--neon-color-inverse);
     }
   }
 }

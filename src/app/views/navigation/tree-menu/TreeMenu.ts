@@ -100,7 +100,7 @@ export default defineComponent({
       },
     ]);
 
-    const template = '<neon-tree-menu v-model="modelValue" />';
+    const template = '<neon-tree-menu id="treeMenu" v-model="modelValue" />';
 
     onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonTreeMenu')));
 

@@ -1,18 +1,22 @@
 import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonIcon from './NeonIcon.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 
 describe('NeonIcon', () => {
   const name = 'check';
-  const color = NeonFunctionalColor.Warn;
+  const color = NeonIconColor.Warn;
 
   let harness: RenderResult;
 
   beforeEach(() => {
     harness = render(NeonIcon, { props: { name, color } });
+  });
+
+  it('renders default color', () => {
+    const { html } = render(NeonIcon, { props: { name } });
+    expect(html()).toMatch(`neon-icon--high-contrast`);
   });
 
   it('renders color', () => {

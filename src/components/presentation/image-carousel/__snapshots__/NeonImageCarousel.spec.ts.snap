@@ -5,8 +5,8 @@ exports[`NeonImageCarousel > renders carousel 1`] = `
   <div class="neon-image-carousel" tabindex="0">
     <div class="neon-image-carousel__container" tabindex="-1">
       <!--v-if--><button class="neon-button--l neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-image-carousel__previous" disabled="" tabindex="-1" type="button" title="Previous">
-        <div class="neon-icon--name-chevron-left neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
-            <path class="neon-svg--fill" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
+        <div data-v-1e93cb2e="" class="neon-icon--name-chevron-left neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
+            <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
           </svg>
         </div>
         <!--v-if-->
@@ -28,8 +28,8 @@ exports[`NeonImageCarousel > renders carousel 1`] = `
           <!--v-if-->
         </li>
       </ul><button class="neon-button--l neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--with-icon neon-button--icon-only neon-button neon-image-carousel__next" tabindex="0" type="button" title="Next">
-        <div class="neon-icon--name-chevron-right neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
-            <path class="neon-svg--fill" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
+        <div data-v-1e93cb2e="" class="neon-icon--name-chevron-right neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
+            <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
           </svg>
         </div>
         <!--v-if-->
@@ -71,8 +71,8 @@ exports[`NeonImageCarousel > renders carousel without label 1`] = `
   <div class="neon-image-carousel" tabindex="0">
     <div class="neon-image-carousel__container" tabindex="-1">
       <!--v-if--><button class="neon-button--l neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-image-carousel__previous" disabled="" tabindex="-1" type="button" title="Previous">
-        <div class="neon-icon--name-chevron-left neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
-            <path class="neon-svg--fill" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
+        <div data-v-1e93cb2e="" class="neon-icon--name-chevron-left neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
+            <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
           </svg>
         </div>
         <!--v-if-->
@@ -94,8 +94,8 @@ exports[`NeonImageCarousel > renders carousel without label 1`] = `
           <!--v-if-->
         </li>
       </ul><button class="neon-button--l neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--with-icon neon-button--icon-only neon-button neon-image-carousel__next" tabindex="0" type="button" title="Next">
-        <div class="neon-icon--name-chevron-right neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
-            <path class="neon-svg--fill" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
+        <div data-v-1e93cb2e="" class="neon-icon--name-chevron-right neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
+            <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
           </svg>
         </div>
         <!--v-if-->

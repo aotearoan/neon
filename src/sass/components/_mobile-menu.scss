@@ -1,5 +1,4 @@
 @use '../includes/palettes';
-@use '../includes/svg';
 
 @mixin mobile-menu {
   .neon-mobile-menu {
@@ -26,13 +25,8 @@
           font-size: var(--neon-font-size-mobile-menu);
           line-height: var(--neon-line-height-mobile-menu);
           font-weight: var(--neon-font-weight-mobile-menu);
-          @include svg.color-with-svg(var(--neon-color-mobile-menu));
-
-          &,
-          .neon-svg--stroke,
-          .neon-svg--fill {
-            transition: all ease-in-out var(--neon-animation-speed-fastest);
-          }
+          color: var(--neon-color-mobile-menu);
+          transition: all ease-in-out var(--neon-animation-speed-fastest);
 
           &:before {
             content: '';
@@ -51,7 +45,7 @@
         .neon-link {
           &:hover {
             .neon-mobile-menu__link-container {
-              @include svg.color-with-svg(var(--neon-color-mobile-menu-active));
+              color: var(--neon-color-mobile-menu-active);
 
               &:before {
                 opacity: 1;
@@ -61,13 +55,13 @@
 
           &:focus {
             .neon-mobile-menu__link-container {
-              @include svg.color-with-svg(var(--neon-color-mobile-menu-active));
+              color: var(--neon-color-mobile-menu-active);
             }
           }
 
           &.router-link-active {
             .neon-mobile-menu__link-container {
-              @include svg.color-with-svg(var(--neon-color-mobile-menu-active));
+              color: var(--neon-color-mobile-menu-active);
 
               &:before {
                 opacity: 1;
@@ -93,7 +87,7 @@
           .neon-mobile-menu__link-container {
             opacity: 1;
             cursor: not-allowed;
-            @include svg.color-with-svg(var(--neon-color-disabled-text));
+            color: var(--neon-color-disabled-text);
           }
         }
       }
