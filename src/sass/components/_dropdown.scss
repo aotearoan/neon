@@ -31,7 +31,19 @@
     position: relative;
     width: fit-content;
 
-    @each $color in palettes.$neon-functional-colors {
+    $neon-dropdown-colors: (
+            low-contrast,
+            high-contrast,
+            brand,
+            accent,
+            primary,
+            info,
+            success,
+            warn,
+            error,
+    );
+
+    @each $color in $neon-dropdown-colors {
       &--#{$color}:not(.neon-dropdown--disabled) {
         .neon-dropdown__badge {
           &:focus {

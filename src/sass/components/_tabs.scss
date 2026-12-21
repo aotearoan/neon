@@ -1,7 +1,6 @@
 @use '../includes/palettes';
 @use '../includes/layout';
 @use '../includes/responsive';
-@use '../includes/svg';
 
 @mixin tabs {
   .neon-tabs {
@@ -13,7 +12,7 @@
         .neon-tabs__menu-item {
           &.neon-tabs__menu-item--selected {
             .neon-tabs__menu-item-container {
-              @include svg.color-with-svg($tab-selected-color);
+              color: $tab-selected-color;
               transition: all ease-in-out var(--neon-animation-speed-fast);
 
               &:before {
@@ -25,7 +24,7 @@
           &:hover,
           &:active {
             .neon-tabs__menu-item-container {
-              @include svg.color-with-svg($tab-hover-color);
+              color: $tab-hover-color;
 
               &:before {
                 background-color: $tab-hover-color;
@@ -65,7 +64,7 @@
       user-select: none;
       cursor: pointer;
       transition: color ease-in-out var(--neon-animation-speed-fast);
-      @include svg.color-with-svg(var(--neon-color-tab));
+      color: var(--neon-color-tab);
 
       font-weight: var(--neon-font-weight-tabs);
 
@@ -84,16 +83,6 @@
         height: 100%;
         align-items: center;
         color: var(--neon-color-tab);
-
-        .neon-svg--stroke {
-          stroke: var(--neon-color-tab);
-          transition: stroke ease-in-out var(--neon-animation-speed-fast);
-        }
-
-        .neon-svg--fill {
-          fill: var(--neon-color-tab);
-          transition: fill ease-in-out var(--neon-animation-speed-fast);
-        }
 
         &:before {
           content: '';

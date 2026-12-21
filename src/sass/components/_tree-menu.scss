@@ -1,6 +1,5 @@
 @use '../includes/outline';
 @use '../includes/palettes';
-@use '../includes/svg';
 
 @mixin tree-menu {
   .neon-tree-menu {
@@ -138,12 +137,12 @@
         .neon-tree-menu__item .neon-tree-menu__item-link,
         .neon-tree-menu__sub-menu-item .neon-tree-menu__sub-menu-item-link {
           &.neon-link--exact-active {
-            @include svg.color-with-svg(var(--neon-color-#{$color}));
+            color: var(--neon-color-#{$color});
           }
 
           &:active,
           &:hover {
-            @include svg.color-with-svg(var(--neon-color-#{$color}));
+            color: var(--neon-color-#{$color});
           }
 
           &-label {
@@ -159,7 +158,7 @@
           .neon-tree-menu__item .neon-tree-menu__item-link,
           .neon-tree-menu__sub-menu-item .neon-tree-menu__sub-menu-item-link {
             &.neon-link--exact-active {
-              @include svg.color-with-svg(var(--neon-color-#{$color}));
+              color: var(--neon-color-#{$color});
             }
           }
         }
@@ -169,7 +168,7 @@
           .neon-tree-menu__item .neon-tree-menu__item-link,
           .neon-tree-menu__sub-menu-item .neon-tree-menu__sub-menu-item-link {
             &.neon-link--active {
-              @include svg.color-with-svg(var(--neon-color-#{$color}));
+              color: var(--neon-color-#{$color});
             }
           }
         }
@@ -183,7 +182,7 @@
       &:visited,
       &:hover,
       &:active {
-        @include svg.color-with-svg(var(--neon-color-disabled-text));
+        color: var(--neon-color-disabled-text);
       }
     }
   }

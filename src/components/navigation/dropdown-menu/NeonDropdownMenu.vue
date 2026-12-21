@@ -5,6 +5,7 @@
     :class="`neon-dropdown-menu--${color}`"
     :color="color"
     :disabled="disabled"
+    :indicator="indicator"
     :open-on-hover="openOnHover"
     :placement="placement"
     :size="size"

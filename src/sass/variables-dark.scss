@@ -80,7 +80,7 @@
   /**
    * base low contrast color variable
    */
-  --neon-color-low-contrast: var(--neon-color-neutral-d3);
+  --neon-color-low-contrast: var(--neon-color-neutral-d2);
   /**
    * base high contrast color variable
    */
@@ -802,7 +802,7 @@
    * @component NeonAlert
    * Alert and toast box shadow.
    */
-  --neon-box-shadow-alert: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d2);
+  --neon-box-shadow-alert: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d4);
 
 
   /**

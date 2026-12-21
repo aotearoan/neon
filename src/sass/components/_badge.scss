@@ -1,19 +1,32 @@
 @use '../includes/palettes';
-@use '../includes/svg';
 
 @mixin badge {
   .neon-badge {
     position: relative;
-    @include svg.color-with-svg(var(--neon-color-inverse));
+    color: var(--neon-color-inverse);
 
     &--with-icon,
     &--with-label {
-      @each $color in palettes.$neon-functional-colors {
+
+      $neon-badge-colors: (
+              low-contrast,
+              high-contrast,
+              inverse,
+              brand,
+              accent,
+              primary,
+              info,
+              success,
+              warn,
+              error,
+      );
+
+      @each $color in $neon-badge-colors {
         &.neon-badge--#{$color}:not(.neon-badge--disabled) {
           $neon-badge-color: var(--neon-background-color-badge-#{$color});
           background: $neon-badge-color;
 
-          @each $alternateColor in palettes.$neon-functional-colors {
+          @each $alternateColor in $neon-badge-colors {
             &.neon-badge--alternate-color-#{$alternateColor} {
               background: linear-gradient(
                       var(--neon-background-gradient-angle-badge),
@@ -25,14 +38,8 @@
         }
       }
 
-      &.neon-badge--high-contrast:not(.neon-badge--disabled) {
-        background-color: var(--neon-background-color-badge-high-contrast);
-        @include svg.color-with-svg(var(--neon-color-inverse));
-      }
-
       &.neon-badge--inverse:not(.neon-badge--disabled) {
-        background-color: var(--neon-background-color-badge-inverse);
-        @include svg.color-with-svg(var(--neon-color-text-primary));
+        color: var(--neon-color-text-primary);
       }
     }
 

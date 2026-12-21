@@ -33,9 +33,6 @@
             <neon-expansion-panel v-model="expanded4" icon="contrast" label="With icon">
               <p>{{ content }}</p>
             </neon-expansion-panel>
-            <neon-expansion-panel v-model="expanded5" color="success" icon="contrast" label="Colored label">
-              <p>{{ content }}</p>
-            </neon-expansion-panel>
             <neon-expansion-panel v-model="expanded6" :full-width="true" label="Full width">
               <p>{{ content }}</p>
             </neon-expansion-panel>

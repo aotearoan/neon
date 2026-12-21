@@ -27,6 +27,7 @@ export default defineComponent({
     const selectMulti = ref([]);
     const selectGrouped = ref('');
     const selectGroupedMulti = ref([]);
+    const selectHighContrast = ref('');
     const selectBrand = ref('');
     const selectInfo = ref('');
     const selectSuccess = ref('');
@@ -233,6 +234,13 @@ export default defineComponent({
 />`;
 
     const solidTemplate = `<neon-select
+  v-model="selectHighContrast"
+  :options="modelWithIcons"
+  button-style="solid"
+  color="high-contrast"
+  placeholder="Select item(s)"
+/>
+<neon-select
   v-model="selectSolid"
   :options="modelWithIcons"
   button-style="solid"
@@ -261,6 +269,7 @@ export default defineComponent({
       selectMulti,
       selectGrouped,
       selectGroupedMulti,
+      selectHighContrast,
       selectBrand,
       selectInfo,
       selectSuccess,

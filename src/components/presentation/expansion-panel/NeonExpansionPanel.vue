@@ -12,7 +12,6 @@
       },
       `neon-expansion-panel--${position}`,
       `neon-expansion-panel--${size}`,
-      `neon-expansion-panel--${color}`,
     ]"
     class="neon-expansion-panel neon-expansion-panel--outline-background"
     tabindex="0"
@@ -33,11 +32,11 @@
         <!-- @slot The expansion panel header slot
          @binding {boolean} expanded - the expanded state of the expansion panel -->
         <slot :expanded="modelValue" name="header">
-          <neon-icon v-if="icon" :color="color" :disabled="disabled" :name="icon" />
+          <neon-icon v-if="icon" :disabled="disabled" :name="icon" />
           <span class="neon-expansion-panel__label">{{ label }}</span>
         </slot>
       </div>
-      <neon-expansion-indicator :color="color" :disabled="disabled" :expanded="modelValue" />
+      <neon-expansion-indicator :disabled="disabled" :expanded="modelValue" />
     </div>
     <div v-show="modelValue" :id="id" class="neon-expansion-panel__content">
       <!-- @slot The expansion panel contents -->

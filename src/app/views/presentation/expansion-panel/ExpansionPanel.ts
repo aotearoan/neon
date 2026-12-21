@@ -23,7 +23,6 @@ export default defineComponent({
     const expanded2 = ref(false);
     const expanded3 = ref(false);
     const expanded4 = ref(false);
-    const expanded5 = ref(false);
     const expanded6 = ref(false);
     const expanded7 = ref(false);
     const expanded8 = ref(false);
@@ -55,13 +54,6 @@ brisket, kielbasa ham hock sirloin ground round strip steak jowl jerky short rib
     const moreTemplate = `<neon-expansion-panel v-model="expanded4"
                       icon="contrast"
                       label="With icon"
->
-  <p>{{ content }}</p>
-</neon-expansion-panel>
-<neon-expansion-panel v-model="expanded5"
-                      color="success"
-                      icon="contrast"
-                      label="Colored label"
 >
   <p>{{ content }}</p>
 </neon-expansion-panel>
@@ -110,7 +102,6 @@ brisket, kielbasa ham hock sirloin ground round strip steak jowl jerky short rib
       expanded2,
       expanded3,
       expanded4,
-      expanded5,
       expanded6,
       expanded7,
       expanded8,

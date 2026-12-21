@@ -44,7 +44,12 @@
   @binding {NeonToggleModel} option - the option for which to render additional content.
   @binding {number} index - the index of the option in the list. -->
         <slot :index="index" :option="option" name="option">
-          <neon-icon v-if="option.icon" :disabled="disabled || option.disabled" :name="option.icon" />
+          <neon-icon
+            v-if="option.icon"
+            :color="toggleStyle === NeonToggleStyle.Toggle ? color : NeonIconColor.HighContrast"
+            :disabled="disabled || option.disabled"
+            :name="option.icon"
+          />
           <span v-if="option.label">{{ option.label }}</span>
         </slot>
       </label>

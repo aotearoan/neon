@@ -1,4 +1,3 @@
-import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonVerticalPosition } from '@/model/common/position/NeonVerticalPosition';
@@ -48,10 +47,6 @@ export default defineComponent({
      * The size of the expansion panel button.
      */
     size: { type: String as () => NeonSize, default: NeonSize.Medium },
-    /**
-     * The color of the expansion panel button.
-     */
-    color: { type: String as () => NeonIconColor, default: NeonIconColor.LowContrast },
     /**
      * Whether the label and expansion indicator should be flush with the width of the container.
      */

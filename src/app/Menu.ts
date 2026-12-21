@@ -639,7 +639,7 @@ export class Menu {
               },
               {
                 path: 'search',
-                page: 'AppSearch',
+                page: 'Search',
                 keywords: 'select autocomplete',
                 component: 'NeonSearch',
               },

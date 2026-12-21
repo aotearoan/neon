@@ -13,9 +13,10 @@
         <div v-if="message.title" :id="`toastTitle${index}`" class="neon-toast__title">{{ message.title }}</div>
         <neon-icon
           v-if="message.dismissible"
-          :role="message.dismissible ? 'button' : undefined"
           class="neon-toast__close"
+          color="inverse"
           name="times"
+          role="button"
           tabindex="0"
           @click="message.dismissible && closeMessage(message.id)"
           @keydown.space.prevent="message.dismissible && closeMessage(message.id)"

@@ -1,5 +1,4 @@
 @use '../includes/palettes';
-@use '../includes/svg';
 
 @mixin switch-style($neon-switch-size, $spacing-multiplier) {
   --neon-switch-height: calc(var(--neon-size-#{$neon-switch-size}) - #{$spacing-multiplier} * var(--neon-space-4));
@@ -235,7 +234,7 @@
         box-shadow: none;
         border: none;
         background-color: var(--neon-color-disabled-background);
-        @include svg.color-with-svg(var(--neon-color-disabled-text));
+        color: var(--neon-color-disabled-text);
       }
 
       .neon-switch__label {

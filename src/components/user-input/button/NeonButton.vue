@@ -43,7 +43,9 @@
       :aria-label="iconAriaLabel"
       :color="
         buttonStyle === NeonButtonStyle.Solid
-          ? NeonButtonColor.Inverse
+          ? color === NeonButtonColor.LowContrast
+            ? NeonButtonColor.HighContrast
+            : NeonButtonColor.Inverse
           : buttonStyle === NeonButtonStyle.Input
             ? NeonButtonColor.LowContrast
             : color
@@ -59,9 +61,9 @@
       :color="
         buttonStyle === NeonButtonStyle.Text
           ? color
-          : buttonStyle === NeonButtonStyle.Solid
-            ? NeonButtonColor.Inverse
-            : NeonButtonColor.LowContrast
+          : buttonStyle === NeonButtonStyle.Solid && color === NeonButtonColor.LowContrast
+            ? NeonButtonColor.HighContrast
+            : NeonButtonColor.Inverse
       "
       :disabled="disabled"
       :expanded="indicatorExpanded"

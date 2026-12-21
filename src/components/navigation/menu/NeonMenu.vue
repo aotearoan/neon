@@ -16,6 +16,7 @@
           :color="color"
           :disabled="item.disabled"
           :icon="item.icon"
+          :indicator="false"
           :label="item.label"
           :model="item.children"
           :open-on-hover="!item.disabled"

@@ -68,6 +68,17 @@
             <span class="neon-alert__action-label">{{ message.secondaryAction.label }}</span>
           </neon-link>
         </div>
+        <neon-icon
+          v-else-if="message.dismissible"
+          class="neon-alert__close"
+          color="inverse"
+          name="times"
+          role="button"
+          tabindex="0"
+          @click="closeMessage(message.id)"
+          @keydown.space.prevent="closeMessage(message.id)"
+          @keydown.enter="closeMessage(message.id)"
+        />
       </div>
     </transition-group>
   </div>

@@ -23,7 +23,7 @@
         :icon-aria-label="closeLabel"
         button-style="outline"
         class="neon-drawer__close"
-        icon="close"
+        icon="times"
         size="xs"
         @click="onClose"
       />

@@ -160,47 +160,47 @@
           background: none;
         }
       }
+    }
 
-      &--top {
+    &--top {
+      border-top: var(--neon-border-width-expansion-panel) var(--neon-border-style) var(--neon-border-color);
+
+      &:last-of-type {
+        border-bottom: var(--neon-border-width-expansion-panel) var(--neon-border-style) var(--neon-border-color);
+      }
+    }
+
+    &--bottom {
+      .neon-expansion-panel__header {
+        order: 1;
+        justify-content: center;
         border-top: var(--neon-border-width-expansion-panel) var(--neon-border-style) var(--neon-border-color);
 
-        &:last-of-type {
-          border-bottom: var(--neon-border-width-expansion-panel) var(--neon-border-style) var(--neon-border-color);
+        .neon-expansion-panel__label-container {
+          margin-right: var(--neon-space-8);
         }
       }
 
-      &--bottom {
-        .neon-expansion-panel__header {
-          order: 1;
-          justify-content: center;
-          border-top: var(--neon-border-width-expansion-panel) var(--neon-border-style) var(--neon-border-color);
-
-          .neon-expansion-panel__label-container {
-            margin-right: var(--neon-space-8);
-          }
-        }
-
-        .neon-expansion-panel__content {
-          @include layout.padding-vertical(0.75, 0.75);
-        }
+      .neon-expansion-panel__content {
+        @include layout.padding-vertical(0.75, 0.75);
       }
+    }
 
-      &--indented {
-        .neon-expansion-panel__content {
-          padding-left: var(--neon-space-40);
-        }
+    &--indented {
+      .neon-expansion-panel__content {
+        padding-left: var(--neon-space-40);
       }
+    }
 
-      .neon-expansion-indicator {
-        margin-right: -2rem;
-      }
+    .neon-expansion-indicator {
+      margin-right: -2rem;
+    }
 
-      &--full-width {
-        .neon-expansion-panel__header,
-        .neon-expansion-panel__content {
-          padding-left: 0;
-          padding-right: 0;
-        }
+    &--full-width {
+      .neon-expansion-panel__header,
+      .neon-expansion-panel__content {
+        padding-left: 0;
+        padding-right: 0;
       }
     }
   }

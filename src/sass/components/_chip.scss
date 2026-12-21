@@ -1,5 +1,4 @@
 @use '../includes/palettes';
-@use '../includes/svg';
 
 @mixin chip-size($size, $font-size, $icon-size, $padding) {
   height: calc(var(--neon-size-#{$size}) - var(--neon-space-8));
@@ -47,7 +46,7 @@
           $neon-chip-rgb: var(--neon-rgb-#{$color});
           $neon-chip-color: var(--neon-color-#{$color});
           background-color: rgba($neon-chip-rgb, var(--neon-opacity-chip));
-          @include svg.color-with-svg($neon-chip-color);
+          color: $neon-chip-color;
 
           &:focus,
           &:hover {
@@ -59,7 +58,7 @@
 
     &.neon-chip--low-contrast {
       background-color: var(--neon-background-color-low-contrast-chip);
-      @include svg.color-with-svg(var(--neon-color-text-tertiary));
+      color: var(--neon-color-text-tertiary);
 
       &:focus,
       &:hover {
@@ -69,7 +68,7 @@
 
     &.neon-chip--high-contrast {
       background-color: var(--neon-background-color-high-contrast-chip);
-      @include svg.color-with-svg(var(--neon-color-text-primary));
+      color: var(--neon-color-text-primary);
 
       &:focus,
       &:hover {

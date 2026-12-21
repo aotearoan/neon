@@ -29,8 +29,7 @@
               </p>
               <p>
                 There is an icon registry where strings containing SVGs can be registered with a name and that name can
-                be used with the NeonIcon component to render the image. Use the classes <em>neon-svg--fill</em> and
-                <em>neon-svg--stroke</em> in the SVG elements to automatically apply the functional colors.
+                be used with the NeonIcon component to render the image.
               </p>
               <p>
                 This provides the advantage of only registering the icons you actually need, dynamically switching
@@ -53,8 +52,7 @@
             <p>
               Use the utility class
               <neon-link href="/utils/common/icons/NeonIconRegistry">NeonIconRegistry</neon-link>
-              to register new icons or overwrite the provided icons. For examples of usage (including adding the
-              neon-svg--* classes) please see
+              to register new icons or overwrite the provided icons. For examples of usage please see
               <neon-link href="/utils/common/icons/RegisterIcons">RegisterIcons</neon-link>
               .
             </p>
@@ -71,14 +69,6 @@
                   <p>
                     Change the width and height attributes to <em>100%</em>. The <em>viewbox</em> can remain the same
                     size.
-                  </p>
-                </li>
-                <li>
-                  <p>
-                    Everywhere defined with the stroke="currentColor" attribute add <em>class="neon-svg--stroke"</em>.
-                    <br />Similarly for fills, everywhere defined with the fill="currentColor" attribute add
-                    <em>class="neon-svg--fill"</em>. <br />These take care of disabled and other style variations
-                    automatically.
                   </p>
                 </li>
                 <li>

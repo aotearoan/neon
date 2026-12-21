@@ -7,7 +7,7 @@
     flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
-    width: 100%;
+    max-width: 100%;
 
     @each $color in palettes.$neon-functional-colors {
       &.neon-linear-progress--#{$color} {

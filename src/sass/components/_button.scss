@@ -1,6 +1,5 @@
 @use '../includes/responsive';
 @use '../includes/outline';
-@use '../includes/svg';
 
 @mixin gradient-button($from-color, $to-color) {
   --neon-gradient-button-c1: var(--neon-color-#{$from-color});
@@ -67,15 +66,15 @@
       $text-color: var(--neon-color-inverse);
     }
 
-    @include svg.color-with-svg($text-color);
+    color: $text-color;
   }
 
   &:hover:not(.neon-button--disabled),
   &:active:not(.neon-button--disabled) {
     @if ($color == 'inverse') {
-      @include svg.color-with-svg(var(--neon-color-text-primary));
+      color: var(--neon-color-text-primary);
     } @else {
-      @include svg.color-with-svg(var(--neon-color-inverse));
+      color: var(--neon-color-inverse);
     }
   }
 
@@ -99,9 +98,9 @@
   color: var(--neon-color-#{$color});
 
   @if ($color == 'high-contrast') {
-    @include svg.color-with-svg(var(--neon-color-text-primary));
+    color: var(--neon-color-text-primary);
   } @else if ($color == 'low-contrast') {
-    @include svg.color-with-svg(var(--neon-color-text-tertiary));
+    color: var(--neon-color-text-tertiary);
   }
 
   &:not(.neon-button--text-transparent) {
@@ -371,11 +370,11 @@
       &--#{$color} {
         &.neon-button--solid:not(.neon-button--disabled) {
           @if ($color == 'inverse') {
-            @include svg.color-with-svg(var(--neon-color-solid-button-inverse));
+            color: var(--neon-color-solid-button-inverse);
           } @else if ($color == 'low-contrast') {
-            @include svg.color-with-svg(var(--neon-color-solid-button-inverse));
+            color: var(--neon-color-solid-button-inverse);
           } @else {
-            @include svg.color-with-svg(var(--neon-color-solid-button));
+            color: var(--neon-color-solid-button);
           }
 
           @include solid-button($color);

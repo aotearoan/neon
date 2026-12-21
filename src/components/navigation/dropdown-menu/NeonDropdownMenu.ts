@@ -47,6 +47,10 @@ export default defineComponent({
      * Instead of opening on click (default), open on hover.
      */
     openOnHover: { type: Boolean, default: false },
+    /**
+     * Show the dropdown button's indicator (chevron).
+     */
+    indicator: { type: Boolean, default: true },
   },
   emits: [
     /**

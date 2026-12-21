@@ -50,7 +50,6 @@ $neon-components: null !default;
   @include components.badge;
   @include components.note;
   @include components.link;
-  @include components.icon;
   @include components.tree-menu;
   @include components.action-menu;
   @include components.field-group;

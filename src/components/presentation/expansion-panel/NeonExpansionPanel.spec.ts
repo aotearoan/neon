@@ -1,4 +1,3 @@
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonVerticalPosition } from '@/model/common/position/NeonVerticalPosition';
@@ -171,29 +170,6 @@ describe('NeonExpansionPanel', () => {
       await rerender({ fullWidth });
       // when / then
       expect(container.querySelector('.neon-expansion-panel--full-width')).toBeDefined();
-    });
-
-    it('renders default color', async () => {
-      // given
-      const icon = 'close';
-      const { container, rerender } = harness;
-      await rerender({ icon });
-      // when / then
-      expect(container.querySelector('.neon-expansion-panel--low-contrast')).toBeDefined();
-      expect(container.querySelector('.neon-expansion-indicator--low-contrast')).toBeDefined();
-      expect(container.querySelector('.neon-expansion-panel__label-container .neon-icon--low-contrast')).toBeDefined();
-    });
-
-    it('renders color', async () => {
-      // given
-      const icon = 'close';
-      const color = NeonFunctionalColor.Primary;
-      const { container, rerender } = harness;
-      await rerender({ icon, color });
-      // when / then
-      expect(container.querySelector('.neon-expansion-panel--primary')).toBeDefined();
-      expect(container.querySelector('.neon-expansion-indicator--primary')).toBeDefined();
-      expect(container.querySelector('.neon-expansion-panel__label-container .neon-icon--primary')).toBeDefined();
     });
 
     it('renders not disabled', async () => {

@@ -1,5 +1,4 @@
 @use '../includes/palettes';
-@use '../includes/svg';
 
 @mixin neon-toggle-chip-size($neon-toggle-chip-size, $neon-toggle-chip-font-size, $neon-toggle-chip-padding) {
   height: var(--neon-size-#{$neon-toggle-chip-size});
@@ -41,7 +40,7 @@
         &.neon-toggle-chip--checked {
           border-color: var(--neon-color-#{$color});
           background-color: var(--neon-color-#{$color});
-          @include svg.color-with-svg(var(--neon-color-toggle-chip-text-checked));
+          color: var(--neon-color-toggle-chip-text-checked);
         }
 
         &.neon-toggle-chip--checked {
