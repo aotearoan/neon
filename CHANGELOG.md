@@ -1,5 +1,16 @@
 # Changelog
 
+## [29.0.0](https://github.com/aotearoan/neon/compare/v28.7.6...v29.0.0) (2026-12-17)
+
+
+### ⚠ BREAKING CHANGES
+
+* upgrade to latest vue, node & ts ([#432](https://github.com/aotearoan/neon/issues/432))
+
+### Code Refactoring
+
+* upgrade to latest vue, node & ts ([#432](https://github.com/aotearoan/neon/issues/432)) ([7b05538](https://github.com/aotearoan/neon/commit/7b055380effa572068afb747c1f262882546a404))
+
 ## [28.7.6](https://github.com/aotearoan/neon/compare/v28.7.5...v28.7.6) (2026-04-04)
 
 
