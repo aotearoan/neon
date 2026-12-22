@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.note;
   @include components.link;
   @include components.tree-menu;
   @include components.field-group;

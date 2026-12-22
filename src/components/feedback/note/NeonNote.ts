@@ -2,7 +2,6 @@ import { defineComponent } from 'vue';
 import { NeonNoteColor } from '@/model/feedback/note/NeonNoteColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
-import NeonInline from '@/components/layout/inline/NeonInline.vue';
 import NeonStack from '@/components/layout/stack/NeonStack.vue';
 
 /**
@@ -13,7 +12,6 @@ export default defineComponent({
   components: {
     NeonButton,
     NeonIcon,
-    NeonInline,
     NeonStack,
   },
   props: {
