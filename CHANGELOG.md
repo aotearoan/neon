@@ -1,5 +1,12 @@
 # Changelog
 
+## [31.0.1](https://github.com/aotearoan/neon/compare/v31.0.0...v31.0.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* button active state fix ([#439](https://github.com/aotearoan/neon/issues/439)) ([1a833fc](https://github.com/aotearoan/neon/commit/1a833fc10d2ad6e4563eec0f28cdb4cf6bd40c97))
+
 ## [31.0.0](https://github.com/aotearoan/neon/compare/v30.0.0...v31.0.0) (2026-12-22)
 
 
