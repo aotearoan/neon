@@ -24,9 +24,9 @@ exports[`NeonAlert > matches snapshot 1`] = `
     <div class="neon-modal--breakpoint-mobile neon-modal neon-dialog" role="dialog">
       <div class="neon-modal__container">
         <!-- @slot modal contents -->
-        <div class="neon-card--vertical neon-card--m neon-card--horizontal-breakpoint-mobile-large neon-card">
+        <div data-v-d46eebfc="" class="neon-card--vertical neon-card--m neon-card--horizontal-breakpoint-mobile-large neon-card">
           <!-- @slot card contents -->
-          <div class="neon-card-body">
+          <div data-v-15637d5a="" class="neon-card-body">
             <!-- @slot card body content -->
             <div>
               <h6 class="neon-dialog__title"></h6>

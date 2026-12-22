@@ -54,7 +54,7 @@
 
 <script lang="ts" src="./ComponentDocumentation.ts"></script>
 
-<style lang="scss" scoped>
+<style lang="scss">
 @use '../../../sass/includes/layout';
 @use '../../../sass/includes/responsive';
 @use '../../../sass/includes/scrollbars';
@@ -143,92 +143,90 @@ $fixed-content-height: 348rem;
     margin-top: var(--neon-space-32);
   }
 
-  :deep {
-    .component-documentation__tab > .neon-card {
-      & > .neon-card-header,
-      & > .neon-card-body,
-      & > .neon-card-footer {
-        padding-left: 0;
-        padding-right: 0;
+  .component-documentation__tab > .neon-card {
+    & > .neon-card-header,
+    & > .neon-card-body,
+    & > .neon-card-footer {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  .example {
+    &__output {
+      border-radius: var(--neon-border-radius) !important;
+      margin-bottom: var(--neon-space-16) !important;
+      position: relative;
+
+      &--fixed-content {
+        z-index: var(--neon-z-index-default);
+        height: $fixed-content-height;
+        margin-bottom: 0 !important;
+        overflow-y: auto;
+
+        @include scrollbars.scrollbars;
       }
     }
 
-    .example {
-      &__output {
-        border-radius: var(--neon-border-radius) !important;
-        margin-bottom: var(--neon-space-16) !important;
-        position: relative;
+    &__code {
+      &--fixed-content {
+        @include layout.margin;
+        margin-top: 0 !important;
+      }
+    }
 
-        &--fixed-content {
-          z-index: var(--neon-z-index-default);
-          height: $fixed-content-height;
-          margin-bottom: 0 !important;
-          overflow-y: auto;
+    &--no-card {
+      h3 {
+        margin-bottom: var(--neon-space-16);
+      }
+    }
 
-          @include scrollbars.scrollbars;
-        }
+    &__title {
+      h3 {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    &--vertical {
+      display: flex;
+      flex-direction: column;
+
+      & > *:not(:last-child) {
+        margin-right: 0;
+        margin-bottom: var(--neon-space-12);
+      }
+    }
+
+    &--horizontal {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+
+      & > *:not(:last-child) {
+        margin-right: var(--neon-space-16);
       }
 
-      &__code {
-        &--fixed-content {
-          @include layout.margin;
-          margin-top: 0 !important;
-        }
-      }
-
-      &--no-card {
-        h3 {
-          margin-bottom: var(--neon-space-16);
-        }
-      }
-
-      &__title {
-        h3 {
-          margin-bottom: 0 !important;
-        }
-      }
-
-      &--vertical {
-        display: flex;
+      @include responsive.responsive(mobile-large) {
         flex-direction: column;
+        align-items: flex-start;
 
         & > *:not(:last-child) {
           margin-right: 0;
           margin-bottom: var(--neon-space-12);
         }
       }
+    }
 
-      &--horizontal {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
+    &--padded {
+      padding: var(--neon-space-16);
+    }
 
-        & > *:not(:last-child) {
-          margin-right: var(--neon-space-16);
-        }
+    &--info {
+      background-color: var(--neon-color-info);
+    }
 
-        @include responsive.responsive(mobile-large) {
-          flex-direction: column;
-          align-items: flex-start;
-
-          & > *:not(:last-child) {
-            margin-right: 0;
-            margin-bottom: var(--neon-space-12);
-          }
-        }
-      }
-
-      &--padded {
-        padding: var(--neon-space-16);
-      }
-
-      &--info {
-        background-color: var(--neon-color-info);
-      }
-
-      &--margin-top {
-        margin-top: var(--neon-space-8);
-      }
+    &--margin-top {
+      margin-top: var(--neon-space-8);
     }
   }
 }
