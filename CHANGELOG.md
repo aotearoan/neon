@@ -1,5 +1,12 @@
 # Changelog
 
+## [31.0.3](https://github.com/aotearoan/neon/compare/v31.0.2...v31.0.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* add missing images to fix GH pages deploy ([#443](https://github.com/aotearoan/neon/issues/443)) ([4250a5e](https://github.com/aotearoan/neon/commit/4250a5ec4b154bc96a318258717f1eabc0e5ff61))
+
 ## [31.0.2](https://github.com/aotearoan/neon/compare/v31.0.1...v31.0.2) (2026-12-22)
 
 
