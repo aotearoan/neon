@@ -21,7 +21,7 @@
       margin-right: var(--neon-space-24);
     }
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-selectable-card-colors {
       &--#{$color} {
         &:focus-visible {
           border: var(--neon-border-width) var(--neon-border-style) var(--neon-color-#{$color});

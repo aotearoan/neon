@@ -93,7 +93,7 @@
       }
     }
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-menu-colors {
       &.neon-mobile-menu--#{$color} {
         .neon-mobile-menu__item:not(.neon-mobile-menu__item--disabled) {
           .neon-link {

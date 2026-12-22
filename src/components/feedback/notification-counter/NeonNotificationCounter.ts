@@ -1,5 +1,5 @@
 import { defineComponent } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonNotificationCounterColor } from '@/model/feedback/notification-counter/NeonNotificationCounterColor';
 
 /**
  * A component for displaying notification counts to the user.
@@ -14,7 +14,7 @@ export default defineComponent({
     /**
      * The notification color
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Error },
+    color: { type: String as () => NeonNotificationCounterColor, default: NeonNotificationCounterColor.Error },
     /**
      * The count of notifications to display, if greater than 9 <em>9+</em> is displayed
      */

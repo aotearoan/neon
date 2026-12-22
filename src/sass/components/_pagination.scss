@@ -47,7 +47,7 @@
       display: none;
     }
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-card-list-colors {
       &.neon-pagination--#{$color} {
         .neon-pagination__link--selected {
           border-color: var(--neon-color-#{$color});

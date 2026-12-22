@@ -4,7 +4,7 @@ import { CardListModelFixture } from '@/fixtures/CardListModelFixture';
 import { PaginationFixture, PaginationFixtureNoUrl } from '@/fixtures/PaginationFixture';
 import { router } from '@/../test/unit/test-router';
 import { breadcrumbsFixture } from '@/fixtures/navigation/breadcrumbs/BreadcrumbsFixture';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonCardListColor } from '@/model/layout/card-list/NeonCardListColor';
 import { LoadOnDemandWithLabelsFixture } from '@/fixtures/LoadOnDemandFixture';
 import { flushPromises } from '@vue/test-utils';
 import { nextTick } from 'vue';
@@ -76,7 +76,7 @@ describe('NeonListLayout', () => {
         title,
         items,
         pagination,
-        color: NeonFunctionalColor.Warn,
+        color: NeonCardListColor.Warn,
       },
       global: {
         plugins: [router],

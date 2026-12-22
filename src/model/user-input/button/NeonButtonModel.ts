@@ -1,4 +1,4 @@
-import type { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import type { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import type { NeonButtonStyle } from './NeonButtonStyle';
 
 /**
@@ -14,7 +14,7 @@ export interface NeonButtonModel {
   /** Button icon */
   icon?: string;
   /** Button color */
-  color?: NeonFunctionalColor;
+  color?: NeonButtonColor;
   /** Button style */
   style?: NeonButtonStyle;
 }

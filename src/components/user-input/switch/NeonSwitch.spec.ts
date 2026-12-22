@@ -2,7 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonSwitchStyle } from '@/model/user-input/switch/NeonSwitchStyle';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import NeonSwitch from './NeonSwitch.vue';
 import { beforeEach, describe, expect, it } from 'vitest';
 
@@ -60,7 +60,7 @@ describe('NeonSwitch', () => {
     // given
     const { html, rerender } = harness;
     // when
-    await rerender({ ...props, color: NeonFunctionalColor.Warn });
+    await rerender({ ...props, color: NeonInputColor.Warn });
     // then
     expect(html()).toMatch('neon-switch--warn');
   });

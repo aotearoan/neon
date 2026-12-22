@@ -2,7 +2,7 @@
 
 @mixin chip-input {
   .neon-chip-input {
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-chip-colors {
       &--#{$color} {
         .neon-chip-input__container {
           &--focused {

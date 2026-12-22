@@ -6,7 +6,6 @@ import { NeonCard, NeonCardBody, NeonNote, NeonStack } from '@/neon';
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-   
   name: 'Note',
   components: {
     NeonNote,
@@ -24,34 +23,29 @@ export default defineComponent({
     const closeNote = () => (noteOpen.value = false);
 
     const blockQuoteTemplate = `<blockquote>
-  <p><strong>Note:</strong> Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue
+  <p><strong>Note:</strong> Shoreditch swag neutral, sriracha vinyl af tacos viral photo booth pinterest blue
     bottle activated charcoal bicycle rights adaptogen.</p>
 </blockquote>`;
 
     const defaultNoteTemplate = `<neon-note title="Note title">
-  <p><strong>Note:</strong> Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue
+  <p><strong>Note:</strong> Shoreditch swag neutral, sriracha vinyl af tacos viral photo booth pinterest blue
     bottle activated charcoal bicycle rights adaptogen.</p>
 </neon-note>`;
 
     const withCloseTemplate = `<neon-note v-if="noteOpen" :closable="true" @close-note="closeNote()">
-  <p><strong>Note:</strong> Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue
+  <p><strong>Note:</strong> Shoreditch swag neutral, sriracha vinyl af tacos viral photo booth pinterest blue
     bottle activated charcoal bicycle rights adaptogen.</p>
 </neon-note>`;
 
-    const coloredTemplate = `<neon-note :icon="false" color="info" title="Note title">
-  <p>Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue
+    const coloredTemplate = `<neon-note color="info" title="Note title">
+  <p>Shoreditch swag neutral, sriracha vinyl af tacos viral photo booth pinterest blue
     bottle activated charcoal bicycle rights adaptogen.</p>
 </neon-note>
-<neon-note :icon="false" color="success" title="Note title">
-  <p>Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue
+<neon-note color="success" title="Note title">
+  <p>Shoreditch swag neutral, sriracha vinyl af tacos viral photo booth pinterest blue
     bottle activated charcoal bicycle rights adaptogen.</p>
 </neon-note>
-<neon-note color="warn" title="Note with icon">
-  <p>Shoreditch swag neutra, sriracha vinyl af tacos viral photo booth pinterest blue
-    bottle activated charcoal bicycle rights adaptogen.</p>
-</neon-note>
-<neon-note color="error" title="Note title and icon"></neon-note>
-<neon-note :icon="false" color="brand" title="Note title only"></neon-note>`;
+<neon-note color="brand" title="Note title only"></neon-note>`;
 
     onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNote')));
 

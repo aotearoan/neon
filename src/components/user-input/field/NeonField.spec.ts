@@ -1,6 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonField from './NeonField.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { describe, expect, it } from 'vitest';
 
 describe('NeonField', () => {
@@ -83,7 +83,7 @@ describe('NeonField', () => {
         label,
         optional: true,
         message,
-        messageColor: NeonFunctionalColor.Error,
+        messageColor: NeonInputColor.Error,
       },
     });
     getByText(message);

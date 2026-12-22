@@ -1,3 +1,4 @@
+@use '../includes/palettes';
 @use '../includes/responsive';
 @use '../includes/outline';
 
@@ -353,20 +354,7 @@
       }
     }
 
-    $neon-button-colors: (
-            low-contrast,
-            high-contrast,
-            brand,
-            accent,
-            primary,
-            info,
-            success,
-            warn,
-            error,
-            inverse,
-    );
-
-    @each $color in $neon-button-colors {
+    @each $color in palettes.$neon-button-colors {
       &--#{$color} {
         &.neon-button--solid:not(.neon-button--disabled) {
           @if ($color == 'inverse') {
@@ -379,7 +367,7 @@
 
           @include solid-button($color);
 
-          @each $alternateColor in $neon-button-colors {
+          @each $alternateColor in palettes.$neon-button-colors {
             &.neon-button--alternate-color-#{$alternateColor}:not(.neon-button--disabled) {
               @include gradient-button($color, $alternateColor);
             }

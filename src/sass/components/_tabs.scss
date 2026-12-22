@@ -4,7 +4,7 @@
 
 @mixin tabs {
   .neon-tabs {
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-menu-colors {
       &.neon-tabs--#{$color} {
         $tab-selected-color: var(--neon-color-tab-selected-#{$color});
         $tab-hover-color: var(--neon-color-tab-hover-#{$color});

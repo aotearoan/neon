@@ -137,7 +137,7 @@
     align-items: center;
     height: 100%;
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-menu-colors {
       &.neon-menu--#{$color},
       &__responsive-menu.neon-dropdown-menu--#{$color} {
         .neon-menu__item:not(.neon-menu__item--disabled) {

@@ -23,7 +23,7 @@
     height: 64rem;
 
     .neon-range-slider__lower {
-      @each $color in palettes.$neon-functional-colors {
+      @each $color in palettes.$neon-input-colors {
         &.neon-slider--#{$color} {
           .neon-slider__input {
             &::-webkit-slider-runnable-track {

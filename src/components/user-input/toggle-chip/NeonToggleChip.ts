@@ -1,6 +1,6 @@
 import { computed, defineComponent, ref, useAttrs } from 'vue';
 import { NeonToggleChipSize } from '@/model/user-input/toggle/NeonToggleChipSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 
 /**
@@ -31,7 +31,7 @@ export default defineComponent({
     /**
      * The toggle chip color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * Whether to display a checked icon on the toggle chip when it is 'on'.
      */

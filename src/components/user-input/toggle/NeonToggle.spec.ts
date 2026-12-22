@@ -3,7 +3,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonToggle from './NeonToggle.vue';
 import { NeonToggleStyle } from '@/model/user-input/toggle/NeonToggleStyle';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonOrientation } from '@/model/common/layout/NeonOrientation';
 import { beforeEach, describe, expect, it } from 'vitest';
 
@@ -123,7 +123,7 @@ describe('NeonToggle', () => {
     // given
     const { html, rerender } = harness;
     // when
-    await rerender({ ...props, color: NeonFunctionalColor.Brand });
+    await rerender({ ...props, color: NeonInputColor.Brand });
     // then
     expect(html()).toMatch('neon-toggle--brand');
   });

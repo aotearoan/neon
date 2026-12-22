@@ -1,5 +1,5 @@
 import { defineComponent } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonInputIndicatorStyle } from '@/model/user-input/input-indicator/NeonInputIndicatorStyle';
 
 /**
@@ -17,7 +17,7 @@ export default defineComponent({
     /**
      * The border highlight color when the indicator style is <em>internal</em>.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * Use the disabled color styles when the indicator style is <em>internal</em>.
      */

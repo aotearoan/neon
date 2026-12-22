@@ -9,6 +9,8 @@ export enum NeonBadgeColor {
    * NOTE: Supports Solid & Outline button styles only (gradient & text buttons are not supported)
    */
   Inverse = 'inverse',
+  /** High Contrast is the high contrast neutral color. */
+  HighContrast = 'high-contrast',
   /** Brand is the main brand color palette, this is useful for branded CTAs, text & controls. */
   Brand = 'brand',
   /** Accent is an alternative brand accent palette used when multiple brand colors are required */

@@ -52,7 +52,7 @@ $neon-width-slider-tooltip: 201rem;
     --sx: calc(0.5 * var(--neon-width-slider-thumb) + var(--ratio) * (100% - var(--neon-width-slider-thumb)));
     position: relative;
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-input-colors {
       &.neon-slider--#{$color} {
         $neon-color-slider-fill: var(--neon-color-#{$color});
         /* create a transparent fixed width container to position centered above the thumb, that way we can center the

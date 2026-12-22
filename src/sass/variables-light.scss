@@ -1114,6 +1114,11 @@
   /* chips */
   /**
   * @component NeonChip
+  * High contrast chip color
+  */
+  --neon-color-high-contrast-chip: var(--neon-color-text-primary);
+  /**
+  * @component NeonChip
   * High contrast chip background color
   */
   --neon-background-color-high-contrast-chip: var(--neon-color-neutral-l4);
@@ -1122,6 +1127,12 @@
   * High contrast chip hover background color
   */
   --neon-background-color-high-contrast-chip-hover: var(--neon-color-neutral-l3);
+
+  /**
+  * @component NeonChip
+  * Low contrast chip background color
+  */
+  --neon-color-low-contrast-chip: var(--neon-color-text-tertiary);
   /**
   * @component NeonChip
   * Low contrast chip background color
@@ -1132,6 +1143,118 @@
   * Low contrast chip hover background color
   */
   --neon-background-color-low-contrast-chip-hover: var(--neon-color-neutral-l2);
+
+  /**
+  * @component NeonChip
+  * Brand chip background color
+  */
+  --neon-color-brand-chip: var(--neon-color-brand);
+  /**
+  * @component NeonChip
+  * Brand chip background color
+  */
+  --neon-background-color-brand-chip: var(--neon-color-brand-l4);
+  /**
+  * @component NeonChip
+  * Brand chip hover background color
+  */
+  --neon-background-color-brand-chip-hover: var(--neon-color-brand-l3);
+
+  /**
+  * @component NeonChip
+  * Accent chip background color
+  */
+  --neon-color-accent-chip: var(--neon-color-accent);
+  /**
+  * @component NeonChip
+  * Accent chip background color
+  */
+  --neon-background-color-accent-chip: var(--neon-color-accent-l4);
+  /**
+  * @component NeonChip
+  * Accent chip hover background color
+  */
+  --neon-background-color-accent-chip-hover: var(--neon-color-accent-l3);
+
+  /**
+  * @component NeonChip
+  * Primary chip background color
+  */
+  --neon-color-primary-chip: var(--neon-color-primary);
+  /**
+  * @component NeonChip
+  * Primary chip background color
+  */
+  --neon-background-color-primary-chip: var(--neon-color-primary-l4);
+  /**
+  * @component NeonChip
+  * Primary chip hover background color
+  */
+  --neon-background-color-primary-chip-hover: var(--neon-color-primary-l3);
+
+  /**
+  * @component NeonChip
+  * Info chip background color
+  */
+  --neon-color-info-chip: var(--neon-color-info);
+  /**
+  * @component NeonChip
+  * Info chip background color
+  */
+  --neon-background-color-info-chip: var(--neon-color-info-l4);
+  /**
+  * @component NeonChip
+  * Info chip hover background color
+  */
+  --neon-background-color-info-chip-hover: var(--neon-color-info-l3);
+
+  /**
+  * @component NeonChip
+  * Success chip background color
+  */
+  --neon-color-success-chip: var(--neon-color-success);
+  /**
+  * @component NeonChip
+  * Success chip background color
+  */
+  --neon-background-color-success-chip: var(--neon-color-success-l4);
+  /**
+  * @component NeonChip
+  * Success chip hover background color
+  */
+  --neon-background-color-success-chip-hover: var(--neon-color-success-l3);
+
+  /**
+  * @component NeonChip
+  * Warn chip background color
+  */
+  --neon-color-warn-chip: var(--neon-color-warn);
+  /**
+  * @component NeonChip
+  * Warn chip background color
+  */
+  --neon-background-color-warn-chip: var(--neon-color-warn-l4);
+  /**
+  * @component NeonChip
+  * Warn chip hover background color
+  */
+  --neon-background-color-warn-chip-hover: var(--neon-color-warn-l3);
+
+  /**
+  * @component NeonChip
+  * Error chip background color
+  */
+  --neon-color-error-chip: var(--neon-color-error);
+  /**
+  * @component NeonChip
+  * Error chip background color
+  */
+  --neon-background-color-error-chip: var(--neon-color-error-l4);
+  /**
+  * @component NeonChip
+  * Error chip hover background color
+  */
+  --neon-background-color-error-chip-hover: var(--neon-color-error-l3);
 
 
   /* toggle chips */

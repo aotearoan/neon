@@ -75,7 +75,7 @@
       box-shadow: var(--neon-box-shadow-alert);
       overflow: hidden;
 
-      @each $color in palettes.$alert-colors {
+      @each $color in palettes.$neon-alert-colors {
         $alert-rgb: var(--neon-rgb-alert-#{$color});
 
         &.neon-alert__message--#{$color} {

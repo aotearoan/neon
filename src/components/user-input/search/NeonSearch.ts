@@ -1,6 +1,6 @@
 import { computed, defineComponent, onMounted, onUnmounted, ref, useAttrs, watch } from 'vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import NeonDropdown from '@/components/presentation/dropdown/NeonDropdown.vue';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import type { NeonSearchOption } from '@/model/user-input/search/NeonSearchOption';
@@ -56,7 +56,7 @@ export default defineComponent({
     /**
      * The color of the search.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * The HTML autocomplete mode as specified <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete#values">here</a>.
      * NOTE: No enum is provided in Neon as some values can be used in combination, please refer to the full list of values in the preceding link.

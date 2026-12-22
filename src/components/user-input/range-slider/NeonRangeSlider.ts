@@ -1,7 +1,7 @@
 import { computed, defineComponent } from 'vue';
 import { NeonNumberUtils } from '@/utils/common/number/NeonNumberUtils';
 import NeonSlider from '@/components/user-input/slider/NeonSlider.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 
 /**
  *
@@ -24,7 +24,7 @@ export default defineComponent({
     /**
      * Slider color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * Disable output display if set to false
      */

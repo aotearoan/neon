@@ -3,11 +3,11 @@ import {
   NeonAlertPlacement,
   NeonAlertService,
   NeonButton,
+  NeonButtonColor,
   NeonCard,
   NeonCardBody,
   NeonCardHeader,
   NeonDialogService,
-  NeonFunctionalColor,
   NeonInline,
   NeonLink,
   NeonStack,
@@ -20,7 +20,6 @@ import { Menu } from '@/app/Menu';
 import Editor from '@/app/components/editor/Editor.vue';
 
 export default defineComponent({
-   
   name: 'Alert',
   components: {
     NeonButton,
@@ -125,7 +124,7 @@ export default defineComponent({
         question: 'Are you sure you want to accept wait for user input?',
         cancelLabel: 'Reject',
         confirmLabel: 'Accept',
-        color: NeonFunctionalColor.Success,
+        color: NeonButtonColor.Success,
         opaque,
       });
 

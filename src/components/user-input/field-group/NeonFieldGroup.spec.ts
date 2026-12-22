@@ -1,7 +1,7 @@
 import { render } from '@testing-library/vue';
 import NeonFieldGroup from './NeonFieldGroup.vue';
 import { NeonInputIndicatorStyle } from '@/model/user-input/input-indicator/NeonInputIndicatorStyle';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { describe, expect, it } from 'vitest';
 
 describe('NeonFieldGroup', () => {
@@ -41,7 +41,7 @@ describe('NeonFieldGroup', () => {
   it('renders color', async () => {
     // given
     const { container, rerender } = render(NeonFieldGroup);
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonInputColor.Brand });
     // when / then
     expect(container.querySelector('.neon-field-group--brand')).toBeDefined();
   });

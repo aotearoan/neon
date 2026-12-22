@@ -1,6 +1,6 @@
 import { render } from '@testing-library/vue';
 import NeonLinearProgress from './NeonLinearProgress.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
@@ -63,14 +63,14 @@ describe('NeonLinearProgress', () => {
 
   it('renders color override', () => {
     const { html } = render(NeonLinearProgress, {
-      props: { modelValue: 0.4, color: NeonFunctionalColor.Brand },
+      props: { modelValue: 0.4, color: NeonInputColor.Brand },
     });
     expect(html()).toMatch('neon-linear-progress--brand');
   });
 
   it('renders alternate color override', () => {
     const { html } = render(NeonLinearProgress, {
-      props: { modelValue: 0.4, alternateColor: NeonFunctionalColor.Brand },
+      props: { modelValue: 0.4, alternateColor: NeonInputColor.Brand },
     });
     expect(html()).toMatch('neon-linear-progress--alternate-color-brand');
   });
@@ -97,7 +97,7 @@ describe('NeonLinearProgress', () => {
         modelValue: 1,
         decimals: 2,
         completedIcon: 'check',
-        completedIconColor: NeonFunctionalColor.Warn,
+        completedIconColor: NeonInputColor.Warn,
       },
     });
     await vi.advanceTimersByTimeAsync(4000);
@@ -106,7 +106,7 @@ describe('NeonLinearProgress', () => {
 
   it('renders completed icon alternate color override', async () => {
     const { html } = render(NeonLinearProgress, {
-      props: { modelValue: 1, decimals: 2, completedIcon: 'check', alternateColor: NeonFunctionalColor.Warn },
+      props: { modelValue: 1, decimals: 2, completedIcon: 'check', alternateColor: NeonInputColor.Warn },
     });
     await vi.advanceTimersByTimeAsync(4000);
     expect(html()).toMatch('neon-icon--warn');

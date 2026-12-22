@@ -2,7 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonDatePicker from './NeonDatePicker.vue';
 import { NeonDateUtils } from '@/utils/common/date/NeonDateUtils';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
@@ -305,7 +305,7 @@ describe('NeonDatePicker', () => {
   it('renders color', async () => {
     const { container, rerender } = harness;
 
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonInputColor.Brand });
     expect(container.querySelector('.neon-date-picker--brand')).toBeDefined();
   });
 

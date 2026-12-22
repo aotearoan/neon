@@ -1,7 +1,7 @@
 import { defineComponent } from 'vue';
 import type { NeonActionMenuModel } from '@/model/navigation/action-menu/NeonActionMenuModel';
 import NeonLink from '@/components/navigation/link/NeonLink.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonMenuColor } from '@/model/navigation/menu/NeonMenuColor';
 
 /**
  * An action menu is designed for the NeonSideNav component and is designed to behave like tabs where selecting a different item switches the contents in the main page.
@@ -21,9 +21,9 @@ export default defineComponent({
      */
     modelValue: { type: String, required: true },
     /**
-     * The toggle chip color.
+     * The action menu highlight color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonMenuColor, default: NeonMenuColor.Primary },
   },
   emits: [
     /**

@@ -95,7 +95,7 @@
         }
       }
 
-      @each $color in palettes.$neon-functional-colors {
+      @each $color in palettes.$neon-input-colors {
         &.neon-field-group--#{$color} {
           &:focus-within {
             border-color: var(--neon-color-#{$color});

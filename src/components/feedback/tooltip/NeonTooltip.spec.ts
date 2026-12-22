@@ -3,7 +3,7 @@ import { render } from '@testing-library/vue';
 import NeonTooltip from './NeonTooltip.vue';
 import { NeonTooltipStyle } from '@/model/feedback/tooltip/NeonTooltipStyle';
 import { NeonOutlineStyle } from '@/model/common/accessibility/NeonOutlineStyle';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonTooltipColor } from '@/model/feedback/tooltip/NeonTooltipColor';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonTooltip', () => {
@@ -106,7 +106,7 @@ describe('NeonTooltip', () => {
   it('renders outline color', async () => {
     // given
     const { html, rerender } = harness;
-    await rerender({ outlineColor: NeonFunctionalColor.Info });
+    await rerender({ outlineColor: NeonTooltipColor.Info });
     // when / then
     expect(html()).toMatch('neon-tooltip--outline-color-info');
   });

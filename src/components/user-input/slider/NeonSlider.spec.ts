@@ -1,7 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonSlider from './NeonSlider.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonSlider', () => {
@@ -26,7 +26,7 @@ describe('NeonSlider', () => {
   it('renders color', async () => {
     // given
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonInputColor.Brand });
     // when / then
     expect(container.querySelector('.neon-slider--brand')).toBeDefined();
   });

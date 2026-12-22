@@ -131,7 +131,7 @@
       }
     }
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-menu-colors {
       &--#{$color} {
         .neon-tree-menu__section .neon-tree-menu__section-link,
         .neon-tree-menu__item .neon-tree-menu__item-link,

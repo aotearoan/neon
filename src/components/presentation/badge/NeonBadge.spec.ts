@@ -1,5 +1,5 @@
 import NeonBadge from './NeonBadge.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonBadgeColor } from '@/model/presentation/badge/NeonBadgeColor';
 import { fireEvent, render } from '@testing-library/vue';
 import { NeonBadgeSize } from '@/model/presentation/badge/NeonBadgeSize';
 import user from '@testing-library/user-event';
@@ -122,13 +122,13 @@ describe('NeonBadge', () => {
 
   it('renders color', () => {
     const icon = 'check';
-    const { container } = render(NeonBadge, { props: { icon, color: NeonFunctionalColor.Primary } });
+    const { container } = render(NeonBadge, { props: { icon, color: NeonBadgeColor.Primary } });
     expect(container.getElementsByClassName('neon-badge--primary')[0]).toBeDefined();
   });
 
   it('renders alternateColor', () => {
     const icon = 'check';
-    const { container } = render(NeonBadge, { props: { icon, alternateColor: NeonFunctionalColor.Primary } });
+    const { container } = render(NeonBadge, { props: { icon, alternateColor: NeonBadgeColor.Primary } });
     expect(container.getElementsByClassName('neon-badge--alternate-color-primary')[0]).toBeDefined();
   });
 

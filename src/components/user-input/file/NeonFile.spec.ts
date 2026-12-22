@@ -1,6 +1,6 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonState } from '@/model/common/state/NeonState';
 import NeonFile from './NeonFile.vue';
@@ -21,7 +21,7 @@ describe('NeonFile', () => {
 
   it('renders color', async () => {
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Info });
+    await rerender({ color: NeonInputColor.Info });
     expect(container.querySelector('.neon-file--info')).toBeDefined();
   });
 

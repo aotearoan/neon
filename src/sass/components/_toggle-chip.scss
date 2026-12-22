@@ -28,7 +28,7 @@
     background-color: var(--neon-background-color-toggle-chip);
     font-weight: var(--neon-font-weight-toggle-chip);
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-input-colors {
       &--#{$color}:not(.neon-toggle-chip--disabled) {
         color: var(--neon-color-#{$color});
 

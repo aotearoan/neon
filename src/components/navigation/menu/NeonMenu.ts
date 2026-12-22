@@ -2,7 +2,7 @@ import { defineComponent, nextTick, onMounted, onUnmounted, ref } from 'vue';
 import type { NeonMenuModel } from '@/model/navigation/menu/NeonMenuModel';
 import NeonLink from '@/components/navigation/link/NeonLink.vue';
 import NeonDropdownMenu from '@/components/navigation/dropdown-menu/NeonDropdownMenu.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonMenuColor } from '@/model/navigation/menu/NeonMenuColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import type { NeonPriorityMenuItem } from '@/model/navigation/menu/NeonPriorityMenuItem';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
@@ -32,7 +32,7 @@ export default defineComponent({
     /**
      * The menu highlight color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Brand },
+    color: { type: String as () => NeonMenuColor, default: NeonMenuColor.Brand },
     /**
      * The menu size.
      */

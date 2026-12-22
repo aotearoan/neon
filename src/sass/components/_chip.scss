@@ -40,39 +40,17 @@
     font-weight: var(--neon-font-weight-normal);
     letter-spacing: var(--neon-letter-spacing-m);
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-chip-colors {
       &.neon-chip--#{$color} {
         &:not(.neon-chip--disabled) {
-          $neon-chip-rgb: var(--neon-rgb-#{$color});
-          $neon-chip-color: var(--neon-color-#{$color});
-          background-color: rgba($neon-chip-rgb, var(--neon-opacity-chip));
-          color: $neon-chip-color;
+          background-color: var(--neon-background-color-#{$color}-chip);
+          color: var(--neon-color-#{$color}-chip);
 
           &:focus,
           &:hover {
-            background-color: rgba($neon-chip-rgb, calc(2 * var(--neon-opacity-chip)));
+            background-color: var(--neon-background-color-#{$color}-hover);
           }
         }
-      }
-    }
-
-    &.neon-chip--low-contrast {
-      background-color: var(--neon-background-color-low-contrast-chip);
-      color: var(--neon-color-text-tertiary);
-
-      &:focus,
-      &:hover {
-        background-color: var(--neon-background-color-low-contrast-chip-hover);
-      }
-    }
-
-    &.neon-chip--high-contrast {
-      background-color: var(--neon-background-color-high-contrast-chip);
-      color: var(--neon-color-text-primary);
-
-      &:focus,
-      &:hover {
-        background-color: var(--neon-background-color-high-contrast-chip-hover);
       }
     }
 

@@ -2,7 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonToggleChip from './NeonToggleChip.vue';
 import { NeonToggleChipSize } from '@/model/user-input/toggle/NeonToggleChipSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonToggleChip', () => {
@@ -113,7 +113,7 @@ describe('NeonToggleChip', () => {
   it('renders color', async () => {
     const { html, rerender } = harness;
 
-    await rerender({ modelValue: true, size: NeonFunctionalColor.Info });
+    await rerender({ modelValue: true, size: NeonInputColor.Info });
     const result = html();
     expect(result).toMatch('neon-toggle-chip--info');
   });

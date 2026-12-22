@@ -1,4 +1,4 @@
-import type { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import type { NeonChipColor } from '@/model/user-input/chip/NeonChipColor';
 
 /**
  * Model describing a chip input item. See <a href="/user-input/chip-input">NeonChipInput</a>.
@@ -14,7 +14,7 @@ export interface NeonChipInputItem {
   /** Display label for the chip. */
   label: string;
   /** Color of the chip. */
-  chipColor?: NeonFunctionalColor;
+  chipColor?: NeonChipColor;
   /** Icon to be displayed on the chip. */
   icon?: string;
 }

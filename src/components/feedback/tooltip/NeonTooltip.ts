@@ -3,7 +3,7 @@ import { NeonPosition } from '@/model/common/position/NeonPosition';
 import { NeonTooltipStyle } from '@/model/feedback/tooltip/NeonTooltipStyle';
 import { NeonTooltipPlacementUtils } from '@/utils/feedback/tooltip/NeonTooltipPlacementUtils';
 import { NeonOutlineStyle } from '@/model/common/accessibility/NeonOutlineStyle';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonTooltipColor } from '@/model/feedback/tooltip/NeonTooltipColor';
 
 /**
  * <p>
@@ -36,7 +36,7 @@ export default defineComponent({
     /**
      * Color of the tooltip target when it is focussed.
      */
-    outlineColor: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    outlineColor: { type: String as () => NeonTooltipColor, default: NeonTooltipColor.Primary },
     /**
      * Restrict placement to within this container.
      */

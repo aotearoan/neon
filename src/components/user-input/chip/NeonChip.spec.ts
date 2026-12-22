@@ -2,7 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonChip from './NeonChip.vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonChipColor } from '@/model/user-input/chip/NeonChipColor';
 import { NeonChipAction } from '@/model/user-input/chip/NeonChipAction';
 import { beforeEach, describe, expect, it } from 'vitest';
 
@@ -55,7 +55,7 @@ describe('NeonChip', () => {
   it('renders color', async () => {
     // given
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonChipColor.Brand });
     // when / then
     expect(container.querySelector('.neon-chip--brand')).toBeDefined();
   });
@@ -63,7 +63,7 @@ describe('NeonChip', () => {
   it('renders icon with color', async () => {
     // given
     const { container, rerender } = harness;
-    await rerender({ icon: 'check', color: NeonFunctionalColor.Brand });
+    await rerender({ icon: 'check', color: NeonChipColor.Brand });
     // when / then
     expect(container.querySelector('.neon-chip__icon')).toBeDefined();
     expect(container.querySelector('.neon-icon--brand')).toBeDefined();

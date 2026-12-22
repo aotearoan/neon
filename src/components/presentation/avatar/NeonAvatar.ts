@@ -1,6 +1,6 @@
 import { computed, defineComponent } from 'vue';
 import NeonBadge from '@/components/presentation/badge/NeonBadge.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonBadgeColor } from '@/model/presentation/badge/NeonBadgeColor';
 import { NeonBadgeSize } from '@/model/presentation/badge/NeonBadgeSize';
 
 /**
@@ -32,17 +32,18 @@ export default defineComponent({
     /**
      * The color of the avatar
      */
-    color: { type: String as () => NeonFunctionalColor, default: undefined },
+    color: { type: String as () => NeonBadgeColor, default: undefined },
   },
   setup(props) {
     const colors = [
-      NeonFunctionalColor.Brand,
-      NeonFunctionalColor.Accent,
-      NeonFunctionalColor.Primary,
-      NeonFunctionalColor.Info,
-      NeonFunctionalColor.Success,
-      NeonFunctionalColor.Warn,
-      NeonFunctionalColor.Error,
+      NeonBadgeColor.HighContrast,
+      NeonBadgeColor.Brand,
+      NeonBadgeColor.Accent,
+      NeonBadgeColor.Primary,
+      NeonBadgeColor.Info,
+      NeonBadgeColor.Success,
+      NeonBadgeColor.Warn,
+      NeonBadgeColor.Error,
     ];
 
     const initials = computed(() => {

@@ -1,5 +1,5 @@
 import { defineComponent, ref, watch } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
 import NeonCard from '@/components/layout/card/NeonCard.vue';
 import NeonCardBody from '@/components/layout/card/body/NeonCardBody.vue';
@@ -21,11 +21,11 @@ export default defineComponent({
     /**
      * The color of the button for the confirm (positive) action.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonButtonColor, default: NeonButtonColor.Primary },
     /**
      * Alternate confirm button color for creating a gradient button. NOTE: can also be the same color as 'color'.
      */
-    alternateColor: { type: String as () => NeonFunctionalColor, default: null },
+    alternateColor: { type: String as () => NeonButtonColor, default: null },
     /**
      * The label of the button for the cancel (negative) action.
      */

@@ -10,7 +10,6 @@
     <div class="neon-note__container">
       <neon-stack gap="s">
         <neon-inline gap="s">
-          <neon-icon v-if="iconName" :color="color" :name="iconName" class="neon-note__icon" />
           <span v-if="title" class="neon-note__title">{{ title }}</span>
         </neon-inline>
         <!-- @slot the contents of the note description -->

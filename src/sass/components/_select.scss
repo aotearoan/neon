@@ -37,7 +37,7 @@
       }
     }
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-input-colors {
       &--#{$color} {
         .neon-select__option {
           &--selected {

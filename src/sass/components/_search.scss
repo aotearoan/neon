@@ -3,7 +3,7 @@
 
 @mixin search {
   .neon-search {
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-input-colors {
       &--#{$color} {
         .neon-search__option {
           &--selected {
@@ -61,7 +61,7 @@
         box-shadow: none;
       }
 
-      @each $color in palettes.$neon-functional-colors {
+      @each $color in palettes.$neon-input-colors {
         &--#{$color} {
           &:focus-within {
             border-color: var(--neon-color-#{$color});

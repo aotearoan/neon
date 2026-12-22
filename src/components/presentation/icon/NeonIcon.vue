@@ -19,9 +19,7 @@
   align-items: center;
   justify-content: center;
 
-  $neon-icon-colors: (low-contrast, high-contrast, inverse, brand, accent, primary, info, success, warn, error);
-
-  @each $color in $neon-icon-colors {
+  @each $color in palettes.$neon-icon-colors {
     &--#{$color}:not(.neon-icon--disabled) {
       color: var(--neon-color-#{$color});
       transition: color ease-in-out var(--neon-animation-speed-fast);

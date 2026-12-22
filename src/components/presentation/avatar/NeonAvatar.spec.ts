@@ -1,7 +1,7 @@
 import { render } from '@testing-library/vue';
 import NeonAvatar from './NeonAvatar.vue';
 import { NeonBadgeSize } from '@/model/presentation/badge/NeonBadgeSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonBadgeColor } from '@/model/presentation/badge/NeonBadgeColor';
 import { describe, expect, it } from 'vitest';
 
 describe('NeonAvatar', () => {
@@ -58,7 +58,7 @@ describe('NeonAvatar', () => {
 
   it('renders with custom color', () => {
     const { container } = render(NeonAvatar, {
-      props: { name: 'John Doe', color: NeonFunctionalColor.Brand },
+      props: { name: 'John Doe', color: NeonBadgeColor.Brand },
     });
     const badge = container.querySelector('.neon-badge');
     expect(badge?.className).toContain('neon-badge--brand');

@@ -1,5 +1,5 @@
 import { defineComponent } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 
 /**
  * An HTML label implementation supporting optional labels. Use in the same way as an HTML label either wrapping the input
@@ -40,6 +40,6 @@ export default defineComponent({
     /**
      * The color of message displayed under input. Can be any functional color. The default is the tertiary text color.
      */
-    messageColor: { type: String as () => NeonFunctionalColor, default: null },
+    messageColor: { type: String as () => NeonInputColor, default: null },
   },
 });

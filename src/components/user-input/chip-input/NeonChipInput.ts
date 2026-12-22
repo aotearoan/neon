@@ -1,6 +1,7 @@
 import { computed, defineComponent, nextTick, type PropType, ref, useAttrs } from 'vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonChipColor } from '@/model/user-input/chip/NeonChipColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonState } from '@/model/common/state/NeonState';
 import type { NeonChipInputItem } from '@/model/user-input/chip-input/NeonChipInputItem';
 import type { NeonChipInputMessages } from '@/model/user-input/chip-input/NeonChipInputMessages';
@@ -54,7 +55,7 @@ export default defineComponent({
     /**
      * The color of the input.
      */
-    color: { type: String as PropType<NeonFunctionalColor>, default: NeonFunctionalColor.Primary },
+    color: { type: String as PropType<NeonInputColor>, default: NeonInputColor.Primary },
     /**
      * The state of the input
      */
@@ -94,7 +95,7 @@ export default defineComponent({
     /**
      * Color for chips in the input
      */
-    chipColor: { type: String as PropType<NeonFunctionalColor>, default: NeonFunctionalColor.Primary },
+    chipColor: { type: String as PropType<NeonChipColor>, default: NeonChipColor.Primary },
   },
   emits: [
     /**

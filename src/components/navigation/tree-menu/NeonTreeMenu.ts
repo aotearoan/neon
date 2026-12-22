@@ -3,7 +3,7 @@ import type { NeonTreeMenuSectionModel } from '@/model/navigation/tree-menu/Neon
 import NeonIcon from '../../presentation/icon/NeonIcon.vue';
 import NeonLink from '../link/NeonLink.vue';
 import { useRoute } from 'vue-router';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonMenuColor } from '@/model/navigation/menu/NeonMenuColor';
 
 /**
  * Three level tree menu. This is useful for displaying a hierarchical navigation in NeonSideNav.The top level of the
@@ -30,7 +30,7 @@ export default defineComponent({
     /**
      * The menu highlight color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Brand },
+    color: { type: String as () => NeonMenuColor, default: NeonMenuColor.Brand },
     /**
      * Expand all nodes in the tree, this is useful for providing filtering (e.g. the Neon showcase side navigation menu).
      */

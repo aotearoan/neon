@@ -9,7 +9,7 @@
     justify-content: center;
     max-width: 100%;
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-linear-progress-colors {
       &.neon-linear-progress--#{$color} {
         $progress-rgb: var(--neon-rgb-#{$color});
 
@@ -21,7 +21,7 @@
           background: rgb($progress-rgb);
         }
 
-        @each $alternateColor in palettes.$neon-functional-colors {
+        @each $alternateColor in palettes.$neon-linear-progress-colors {
           &.neon-linear-progress--alternate-color-#{$alternateColor} {
             .neon-linear-progress__indicator {
               background: linear-gradient(

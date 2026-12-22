@@ -1,5 +1,5 @@
 import NeonFilterList from './NeonFilterList.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
@@ -141,7 +141,7 @@ describe('NeonFilterList', () => {
 
   it('renders color', async () => {
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonInputColor.Brand });
     expect(container.querySelector('.neon-filter-list--brand')).toBeDefined();
     expect(container.querySelector('.neon-filter-list__item-close.neon-icon--brand')).toBeDefined();
   });

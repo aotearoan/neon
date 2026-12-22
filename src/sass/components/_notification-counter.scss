@@ -17,7 +17,7 @@
     user-select: none;
     font-weight: var(--neon-font-weight-medium);
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-notification-counter-colors {
       &--#{$color} {
         color: var(--neon-color-inverse);
         background-color: var(--neon-color-#{$color});

@@ -45,7 +45,7 @@
 
     color: var(--neon-color-inverse);
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-icon-colors {
       &--#{$color} {
         color: var(--neon-color-#{$color});
       }
@@ -53,18 +53,6 @@
 
     &--disabled {
       color: var(--neon-color-disabled-text);
-    }
-
-    &--low-contrast {
-      color: var(--neon-color-low-contrast);
-    }
-
-    &--high-contrast {
-      color: var(--neon-color-high-contrast);
-    }
-
-    &--inverse {
-      color: var(--neon-color-inverse);
     }
   }
 }

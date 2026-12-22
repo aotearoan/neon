@@ -1,6 +1,6 @@
 import { defineComponent, onMounted, ref } from 'vue';
 import type { NeonTabModel } from '@/model/presentation/tabs/NeonTabModel';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonMenuColor } from '@/model/navigation/menu/NeonMenuColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import NeonLink from '@/components/navigation/link/NeonLink.vue';
@@ -28,7 +28,7 @@ export default defineComponent({
     /**
      * The tab highlight color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonMenuColor, default: NeonMenuColor.Primary },
     /**
      * The tab size
      */

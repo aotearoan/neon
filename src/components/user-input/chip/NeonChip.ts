@@ -1,6 +1,6 @@
 import { computed, defineComponent, ref, useAttrs } from 'vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonChipColor } from '@/model/user-input/chip/NeonChipColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import { NeonChipAction } from '@/model/user-input/chip/NeonChipAction';
 
@@ -33,7 +33,7 @@ export default defineComponent({
     /**
      * The chip color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonChipColor, default: NeonChipColor.Primary },
     /**
      * The action when clicking on a chip. Can be click or remove.
      */

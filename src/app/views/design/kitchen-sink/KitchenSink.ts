@@ -14,8 +14,8 @@ import {
   NeonFieldGroup,
   NeonFile,
   NeonFilterList,
-  NeonFunctionalColor,
   NeonInput,
+  NeonInputColor,
   NeonInputIndicator,
   NeonLabel,
   NeonLinearProgress,
@@ -82,8 +82,8 @@ export default defineComponent({
   },
   setup() {
     const disabled = ref<boolean>(false);
-    const selectedPalette = ref<NeonFunctionalColor>(NeonFunctionalColor.Primary);
-    const paletteOptions: NeonSelectOption[] = Object.entries(NeonFunctionalColor).map(([label, key]) => ({
+    const selectedPalette = ref<NeonInputColor>(NeonInputColor.Primary);
+    const paletteOptions: NeonSelectOption[] = Object.entries(NeonInputColor).map(([label, key]) => ({
       key,
       label,
     }));
@@ -380,7 +380,7 @@ export default defineComponent({
 
     const selectedActionMenu = ref('option-1');
 
-    const onPalette = (palette: NeonFunctionalColor) => {
+    const onPalette = (palette: NeonInputColor) => {
       testSearch.value = testSearch.value.map((value) => ({ ...value, chipColor: palette }));
     };
 

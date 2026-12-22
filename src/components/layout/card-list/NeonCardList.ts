@@ -6,7 +6,7 @@ import NeonLink from '@/components/navigation/link/NeonLink.vue';
 import NeonPagination from '@/components/navigation/pagination/NeonPagination.vue';
 import { NeonButtonStyle } from '@/model/user-input/button/NeonButtonStyle';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonCardListColor } from '@/model/layout/card-list/NeonCardListColor';
 import type { NeonCardListModel } from '@/model/layout/card-list/NeonCardListModel';
 import { NeonNumberUtils } from '@/utils/common/number/NeonNumberUtils';
 import type { NeonLoadOnDemandModel } from '@/model/layout/card-list/NeonLoadOnDemandModel';
@@ -60,7 +60,7 @@ export default defineComponent({
     /**
      * * Specify a selection, hover & pagination accent color for the cards.
      */
-    color: { type: String as () => NeonFunctionalColor, default: null },
+    color: { type: String as () => NeonCardListColor, default: null },
     /**
      * Specify the card list layout, either a 'List' of cards with 100% width or a responsive 'Grid' of cards.
      */
@@ -204,7 +204,7 @@ export default defineComponent({
       emit,
       n: NeonNumberUtils.formatNumber,
       NeonButtonStyle,
-      NeonFunctionalColor,
+      NeonCardListColor,
       NeonSize,
       showMoreLabel,
       resultCountLabel,

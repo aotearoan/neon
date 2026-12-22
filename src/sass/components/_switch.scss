@@ -89,7 +89,7 @@
     }
 
     &--switch {
-      @each $color in palettes.$neon-functional-colors {
+      @each $color in palettes.$neon-input-colors {
         &.neon-switch--#{$color} {
           &.neon-switch--checked:not(.neon-switch--disabled) {
             .neon-switch__switch {
@@ -162,7 +162,7 @@
     }
 
     &--checkbox {
-      @each $color in palettes.$neon-functional-colors {
+      @each $color in palettes.$neon-input-colors {
         &.neon-switch--#{$color}:not(.neon-switch--disabled) {
           .neon-switch__checkbox {
             border-color: var(--neon-border-color-input);

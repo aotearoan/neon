@@ -1,5 +1,5 @@
 import { computed, defineComponent, useAttrs } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonNumberUtils } from '@/utils/common/number/NeonNumberUtils';
 
 /**
@@ -24,7 +24,7 @@ export default defineComponent({
     /**
      * Slider color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * The locale used for display purposes. This defaults to the browser's locale if none is provided.
      */

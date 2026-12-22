@@ -2,7 +2,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonCardList from './NeonCardList.vue';
 import { type CardListModel, CardListModelFixture } from '@/fixtures/CardListModelFixture';
 import { router } from '@/../test/unit/test-router';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonCardListColor } from '@/model/layout/card-list/NeonCardListColor';
 import { PaginationFixture, PaginationFixtureNoUrl } from '@/fixtures/PaginationFixture';
 import { LoadOnDemandWithLabelsFixture } from '@/fixtures/LoadOnDemandFixture';
 import type { NeonCardListModel } from '@/model/layout/card-list/NeonCardListModel';
@@ -403,7 +403,7 @@ describe('NeonCardList', () => {
       props: {
         items: modelWithLinks,
         pagination: PaginationFixture(modelWithLinks.length),
-        color: NeonFunctionalColor.Info,
+        color: NeonCardListColor.Info,
       },
       slots: { card: '<p>test</p>' },
       global: { plugins: [router] },

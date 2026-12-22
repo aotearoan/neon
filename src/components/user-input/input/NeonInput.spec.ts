@@ -3,7 +3,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonInput from './NeonInput.vue';
 import { NeonInputType } from '@/model/user-input/input/NeonInputType';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonState } from '@/model/common/state/NeonState';
 import { NeonInputMode } from '@/model/user-input/input/NeonInputMode';
 import { beforeEach, describe, expect, it } from 'vitest';
@@ -110,7 +110,7 @@ describe('NeonInput', () => {
 
   it('renders color', async () => {
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Info });
+    await rerender({ color: NeonInputColor.Info });
     expect(container.querySelector('.neon-input--info')).toBeDefined();
   });
 
