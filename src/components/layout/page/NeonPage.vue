@@ -28,3 +28,79 @@
 </template>
 
 <script lang="ts" src="./NeonPage.ts"></script>
+
+<style lang="scss" scoped>
+@use '../../../sass/includes/layout';
+@use '../../../sass/includes/responsive';
+
+.neon-page {
+  position: relative;
+  left: 0;
+  width: 100%;
+  @include layout.min-height(100);
+
+  .neon-page__content-wrapper {
+    flex-direction: row;
+  }
+
+  .neon-page__container {
+    @include layout.min-height(100);
+    overflow: hidden;
+    padding-left: var(--neon-gutter);
+    padding-right: var(--neon-gutter);
+    max-width: 100vw;
+    width: 100%;
+  }
+
+  &--with-top-nav .neon-page__container {
+    @include layout.min-height(100, 'var(--neon-top-nav-height)');
+  }
+
+  &.neon-page--center {
+    .neon-page__container {
+      padding-left: 0;
+      padding-right: 0;
+    }
+
+    .neon-page__container > * {
+      @include responsive.responsive(larger-than-tablet) {
+        --neon-gutter: var(--neon-space-80);
+      }
+
+      @include responsive.responsive(tablet) {
+        --neon-gutter: var(--neon-space-48);
+      }
+
+      @include responsive.responsive(mobile-large) {
+        --neon-gutter: var(--neon-space-32);
+      }
+      @include responsive.responsive(mobile) {
+        --neon-gutter: var(--neon-space-16);
+      }
+    }
+
+    :deep(.neon-top-nav) {
+      .neon-top-nav__container {
+        @include responsive.responsive(larger-than-tablet) {
+          --neon-gutter: var(--neon-space-80);
+        }
+
+        @include responsive.responsive(tablet) {
+          --neon-gutter: var(--neon-space-48);
+        }
+
+        @include responsive.responsive(mobile-large) {
+          --neon-gutter: var(--neon-space-32);
+        }
+
+        @include responsive.responsive(mobile) {
+          --neon-gutter: var(--neon-space-16);
+        }
+
+        max-width: calc(var(--neon-max-width-page) + 2 * var(--neon-gutter));
+        margin: 0 auto;
+      }
+    }
+  }
+}
+</style>
