@@ -1,5 +1,5 @@
 import { defineComponent, onMounted, ref } from 'vue';
-import { NeonCard, NeonCardBody, NeonFunctionalColor, NeonInline, NeonSize, NeonStack, NeonToggle } from '@/neon';
+import { NeonCard, NeonCardBody, NeonInline, NeonInputColor, NeonSize, NeonStack, NeonToggle } from '@/neon';
 import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
 import Editor from '@/app/components/editor/Editor.vue';
 import type { MenuModel } from '@/app/Menu';
@@ -86,7 +86,7 @@ export default defineComponent({
     const selected11 = ref('key-1');
     const selected12 = ref('key-1');
     const iconSelected = ref('centered');
-    const colors = ref(Object.values(NeonFunctionalColor));
+    const colors = ref(Object.values(NeonInputColor));
     const sizes = ref(Object.values(NeonSize));
 
     const toggleSizes = `<neon-toggle v-model="selected1" :model="model" name="toggle-1" size="s" />

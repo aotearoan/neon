@@ -1,5 +1,5 @@
 import { defineComponent, ref } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonSelectableCardColor } from '@/model/layout/card-list/NeonSelectableCardColor';
 import NeonCard from '@/components/layout/card/NeonCard.vue';
 import NeonCardHeader from '@/components/layout/card/header/NeonCardHeader.vue';
 import NeonSwitch from '@/components/user-input/switch/NeonSwitch.vue';
@@ -27,7 +27,7 @@ export default defineComponent({
     /**
      * The selection color. This will be used for the checkbox as well as borders & the background color
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Brand },
+    color: { type: String as () => NeonSelectableCardColor, default: NeonSelectableCardColor.Brand },
     /**
      * The disabled state of the card.
      */

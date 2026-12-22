@@ -1,4 +1,4 @@
-import type { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import type { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 
 /**
  * A confirmation 'Dialog' style message. These are more complex than an alert and return a promise.
@@ -7,11 +7,11 @@ export interface NeonDialogMessage {
   /**
    * The color of the button for the confirm (positive) action.
    */
-  color?: NeonFunctionalColor;
+  color?: NeonButtonColor;
   /**
    * Alternate confirm button color for creating a gradient button. NOTE: can also be the same color as 'color'.
    */
-  alternateColor?: NeonFunctionalColor;
+  alternateColor?: NeonButtonColor;
   /**
    * The label of the button for the cancel (negative) action.
    */

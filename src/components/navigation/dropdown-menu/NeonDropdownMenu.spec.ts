@@ -1,6 +1,6 @@
 import { fireEvent, render } from '@testing-library/vue';
 import NeonDropdownMenu from './NeonDropdownMenu.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { router } from '@/../test/unit/test-router';
 import { nextTick } from 'vue';
@@ -82,7 +82,7 @@ describe('NeonDropdownMenu', () => {
     const { container } = render(NeonDropdownMenu, {
       props: {
         model,
-        color: NeonFunctionalColor.Primary,
+        color: NeonButtonColor.Primary,
       },
       global: { plugins: [router] },
     });

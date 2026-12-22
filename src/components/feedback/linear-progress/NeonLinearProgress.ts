@@ -1,5 +1,5 @@
 import { computed, defineComponent, ref, watch } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonLinearProgressColor } from '@/model/feedback/linear-progress/NeonLinearProgressColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import { NeonNumberUtils } from '@/utils/common/number/NeonNumberUtils';
@@ -30,11 +30,11 @@ export default defineComponent({
     /**
      * The progress bar color
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonLinearProgressColor, default: NeonLinearProgressColor.Primary },
     /**
      * The alternate color for displaying the progress as a gradient
      */
-    alternateColor: { type: String as () => NeonFunctionalColor, default: null },
+    alternateColor: { type: String as () => NeonLinearProgressColor, default: null },
     /**
      * The component size, NeonSize.Small or NeonSize.Medium
      */
@@ -54,7 +54,7 @@ export default defineComponent({
     /**
      * Specify the icon color (default = alternate-color || color)
      */
-    completedIconColor: { type: String as () => NeonFunctionalColor, default: null },
+    completedIconColor: { type: String as () => NeonLinearProgressColor, default: null },
     /**
      * The decimals to use for rounding
      */

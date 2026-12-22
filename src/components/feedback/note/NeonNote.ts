@@ -1,5 +1,5 @@
-import { computed, defineComponent } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { defineComponent } from 'vue';
+import { NeonNoteColor } from '@/model/feedback/note/NeonNoteColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
 import NeonInline from '@/components/layout/inline/NeonInline.vue';
@@ -22,18 +22,13 @@ export default defineComponent({
      */
     title: { type: String },
     /**
-     * The color of the note. In the case of the colors info, success, warn and error an icon will also be displayed to
-     * further enhance user comprehension.
+     * The color of the note.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonNoteColor, default: NeonNoteColor.Primary },
     /**
      * Whether the note has a close button
      */
     closable: { type: Boolean, default: false },
-    /**
-     * Display the associated icon for info, success, warn and error colors.
-     */
-    icon: { type: Boolean, default: true },
     /**
      * Note close button aria label.
      */
@@ -47,31 +42,11 @@ export default defineComponent({
     'close-note',
   ],
   setup(props, { emit, slots }) {
-    const iconName = computed(() => {
-      if (props.icon) {
-        switch (props.color) {
-          case NeonFunctionalColor.Info:
-            return 'info-circle';
-          case NeonFunctionalColor.Success:
-            return 'check-circle';
-          case NeonFunctionalColor.Warn:
-            return 'exclamation-circle';
-          case NeonFunctionalColor.Error:
-            return 'times-circle';
-          default:
-            return undefined;
-        }
-      }
-
-      return undefined;
-    });
-
     const closeNote = () => {
       emit('close-note');
     };
 
     return {
-      iconName,
       slots,
       closeNote,
     };

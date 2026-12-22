@@ -2,7 +2,7 @@ import { defineComponent, watch } from 'vue';
 import type { NeonBreadcrumbLink } from '@/model/navigation/breadcrumbs/NeonBreadcrumbLink';
 import NeonCardList from '@/components/layout/card-list/NeonCardList.vue';
 import NeonHeader from '@/components/presentation/header/NeonHeader.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonCardListColor } from '@/model/layout/card-list/NeonCardListColor';
 import type { NeonLoadOnDemandModel } from '@/model/layout/card-list/NeonLoadOnDemandModel';
 import type { NeonPaginationModel } from '@/model/navigation/pagination/NeonPaginationModel';
 import type { NeonCardListModel } from '@/model/layout/card-list/NeonCardListModel';
@@ -63,7 +63,7 @@ export default defineComponent({
     /**
      * Specify a selection/loading/hover color for the cards.
      */
-    color: { type: String as () => NeonFunctionalColor, default: () => NeonFunctionalColor.Brand },
+    color: { type: String as () => NeonCardListColor, default: () => NeonCardListColor.Brand },
     /**
      * Make cards selectable.
      */

@@ -1,5 +1,5 @@
 import NeonSplashLoader from './NeonSplashLoader.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 import { render } from '@testing-library/vue';
 import { describe, expect, it } from 'vitest';
 import { NeonSplashLoaderSize } from '@/model/feedback/splash-loader/NeonSplashLoaderSize';
@@ -8,11 +8,11 @@ describe('NeonSplashLoader', () => {
   it('renders default color', async () => {
     const { html } = render(NeonSplashLoader, { props: {} });
     await new Promise((resolve) => setTimeout(resolve));
-    expect(html()).toMatch('neon-icon--brand');
+    expect(html()).toMatch('neon-icon--high-contrast');
   });
 
   it('renders color', async () => {
-    const { html } = render(NeonSplashLoader, { props: { color: NeonFunctionalColor.Primary } });
+    const { html } = render(NeonSplashLoader, { props: { color: NeonIconColor.Primary } });
     await new Promise((resolve) => setTimeout(resolve));
     expect(html()).toMatch('neon-icon--primary');
   });

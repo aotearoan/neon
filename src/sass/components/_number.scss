@@ -3,7 +3,7 @@
 
 @mixin number {
   .neon-number {
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-input-colors {
       &.neon-number--#{$color}:not(.neon-number--with-buttons) {
         .neon-input__textfield {
           border: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color-input);

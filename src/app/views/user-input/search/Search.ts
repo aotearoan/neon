@@ -1,7 +1,7 @@
 import type { Ref } from 'vue';
 import { defineComponent, onMounted, ref } from 'vue';
 import type { NeonSearchOption } from '@/neon';
-import { NeonCard, NeonCardBody, NeonFunctionalColor, NeonSearch, NeonStack } from '@/neon';
+import { NeonCard, NeonCardBody, NeonInputColor, NeonSearch, NeonStack } from '@/neon';
 import type { MenuModel } from '@/app/Menu';
 import { Menu } from '@/app/Menu';
 import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
@@ -134,37 +134,37 @@ export default defineComponent({
         key: 'k1',
         label: 'Item 1',
         separatorBefore: true,
-        chipColor: NeonFunctionalColor.Primary,
+        chipColor: NeonInputColor.Primary,
       },
       {
         key: 'k2',
         label: 'Item 2',
         separatorBefore: true,
-        chipColor: NeonFunctionalColor.Primary,
+        chipColor: NeonInputColor.Primary,
       },
       {
         key: 'k3',
         label: 'Item 3',
         separatorBefore: true,
-        chipColor: NeonFunctionalColor.Primary,
+        chipColor: NeonInputColor.Primary,
       },
       {
         key: 'k4',
         label: 'Item 4',
         separatorBefore: true,
-        chipColor: NeonFunctionalColor.Primary,
+        chipColor: NeonInputColor.Primary,
       },
       {
         key: 'k5',
         label: 'Item 5',
         separatorBefore: true,
-        chipColor: NeonFunctionalColor.Primary,
+        chipColor: NeonInputColor.Primary,
       },
       {
         key: 'k6',
         label: 'Item 6',
         separatorBefore: true,
-        chipColor: NeonFunctionalColor.Primary,
+        chipColor: NeonInputColor.Primary,
       },
     ]);
 

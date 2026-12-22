@@ -46,7 +46,7 @@
         <slot :index="index" :option="option" name="option">
           <neon-icon
             v-if="option.icon"
-            :color="toggleStyle === NeonToggleStyle.Toggle ? color : NeonIconColor.HighContrast"
+            :color="toggleStyle === NeonToggleStyle.Toggle ? color : NeonInputColor.HighContrast"
             :disabled="disabled || option.disabled"
             :name="option.icon"
           />

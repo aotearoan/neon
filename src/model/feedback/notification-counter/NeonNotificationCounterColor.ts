@@ -1,9 +1,11 @@
 /**
- * The core color palettes available for styling components in Neon. See the design section
+ * The available color palettes for styling the note component. See the design section
  * <a href="/design/color">Color</a> page for more details on color palettes.
  * @enum
  */
-export enum NeonFunctionalColor {
+export enum NeonNotificationCounterColor {
+  /** High Contrast is the neutral palette with high visibility. */
+  HighContrast = 'high-contrast',
   /** Brand is the main brand color palette, this is useful for branded CTAs, text & controls. */
   Brand = 'brand',
   /** Accent is an alternative brand accent palette used when multiple brand colors are required */

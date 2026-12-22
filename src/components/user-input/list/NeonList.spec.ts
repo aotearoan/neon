@@ -1,7 +1,7 @@
 import NeonList from './NeonList.vue';
 import type { NeonListItem } from '@/model/user-input/list/NeonListItem';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import { beforeEach, describe, expect, it } from 'vitest';
@@ -61,7 +61,7 @@ describe('NeonList', () => {
 
   it('renders size', async () => {
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Primary });
+    await rerender({ color: NeonInputColor.Primary });
     expect(container.querySelector('.neon-list--primary')).toBeDefined();
   });
 

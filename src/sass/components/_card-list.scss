@@ -81,7 +81,8 @@
     .neon-card-list__link {
       width: 100%;
       min-width: 100%;
-      @each $color in palettes.$neon-functional-colors {
+
+      @each $color in palettes.$neon-card-list-colors {
         &--#{$color} {
           &:hover {
             background-color: rgba(var(--neon-rgb-#{$color}), 0.03125);

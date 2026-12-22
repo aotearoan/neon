@@ -1,7 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonSelectableCard from './NeonSelectableCard.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonSelectableCardColor } from '@/model/layout/card-list/NeonSelectableCardColor';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonSelectableCard', () => {
@@ -75,7 +75,7 @@ describe('NeonSelectableCard', () => {
     // given
     const { container, rerender } = harness;
     // when / then
-    await rerender({ color: NeonFunctionalColor.Info });
+    await rerender({ color: NeonSelectableCardColor.Info });
     expect(container.querySelector('.neon-selectable-card--info')).toBeDefined();
   });
 

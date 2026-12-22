@@ -7,7 +7,7 @@
     position: relative;
     width: fit-content;
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-input-colors {
       &--#{$color} {
         &:not(.neon-select--disabled):focus-within {
           .neon-dropdown__button.neon-button--input {
@@ -179,7 +179,7 @@
       font-weight: var(--neon-font-weight-medium);
     }
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-input-colors {
       &--#{$color} {
         .neon-date-picker__calendar-date--today,
         .neon-date-picker__calendar-options .neon-date-picker__calendar-option--today {

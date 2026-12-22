@@ -1,6 +1,6 @@
 import { computed, defineComponent, ref } from 'vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import type { NeonFilterListItem } from '@/model/user-input/filter-list/NeonFilterListItem';
 import NeonLink from '@/components/navigation/link/NeonLink.vue';
@@ -37,7 +37,7 @@ export default defineComponent({
     /**
      * The color of the selected list items.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * The number of visible items. If there are more items they will be placed behind an expansion
      * button which toggles displaying displayCount items and all items.

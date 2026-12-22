@@ -36,7 +36,7 @@
 
       @include toggle-mixins.toggle-layout;
 
-      @each $color in palettes.$neon-functional-colors {
+      @each $color in palettes.$neon-input-colors {
         &.neon-toggle--#{$color} {
           color: var(--neon-color-#{$color});
 
@@ -80,7 +80,7 @@
 
       @include toggle-mixins.radio-button-layout;
 
-      @each $color in palettes.$neon-functional-colors {
+      @each $color in palettes.$neon-input-colors {
         &.neon-toggle--#{$color}:not(.neon-toggle--disabled) {
 
           .neon-toggle__label:not(.neon-toggle__label--disabled) {

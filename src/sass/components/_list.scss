@@ -4,7 +4,7 @@
   .neon-list {
     gap: var(--neon-space-4);
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-input-colors {
       &--#{$color} {
         $list-color-rgb: var(--neon-rgb-#{$color});
 

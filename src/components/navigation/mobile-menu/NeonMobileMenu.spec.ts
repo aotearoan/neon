@@ -1,7 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonMobileMenu from './NeonMobileMenu.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonMenuColor } from '@/model/navigation/menu/NeonMenuColor';
 import { router } from '@/../test/unit/test-router';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
@@ -60,7 +60,7 @@ describe('NeonMobileMenu', () => {
   it('renders color', async () => {
     // given
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonMenuColor.Brand });
     // when / then
     expect(container.querySelector('.neon-mobile-menu--brand')).toBeDefined();
   });

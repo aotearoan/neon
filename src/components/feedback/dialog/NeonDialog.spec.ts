@@ -1,7 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonDialog from './NeonDialog.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonDialog', () => {
@@ -87,7 +87,7 @@ describe('NeonDialog', () => {
   it('renders default color', async () => {
     // given
     const { html, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonButtonColor.Brand });
     // when / then
     expect(html()).toMatch('neon-button--brand');
   });
@@ -95,7 +95,7 @@ describe('NeonDialog', () => {
   it('renders alternate color', async () => {
     // given
     const { html, rerender } = harness;
-    await rerender({ alternateColor: NeonFunctionalColor.Brand });
+    await rerender({ alternateColor: NeonButtonColor.Brand });
     // when / then
     expect(html()).toMatch('neon-button--alternate-color-brand');
   });

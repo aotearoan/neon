@@ -1,6 +1,6 @@
 import { defineComponent } from 'vue';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonStepperColor } from '@/model/navigation/stepper/NeonStepperColor';
 
 /**
  * A stepper component for assisting users in navigating through complex flows.
@@ -25,7 +25,7 @@ export default defineComponent({
     /**
      * The color of the Stepper component.
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonStepperColor, default: NeonStepperColor.Primary },
   },
   emits: [
     /**

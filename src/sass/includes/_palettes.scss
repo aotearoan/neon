@@ -1,4 +1,14 @@
-$neon-functional-colors: (
+$neon-alert-colors: (
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-badge-colors: (
+        low-contrast,
+        high-contrast,
+        inverse,
         brand,
         accent,
         primary,
@@ -8,7 +18,149 @@ $neon-functional-colors: (
         error,
 );
 
-$alert-colors: (
+$neon-button-colors: (
+        low-contrast,
+        high-contrast,
+        inverse,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-card-list-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-chip-colors: (
+        low-contrast,
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-icon-colors: (
+        low-contrast,
+        high-contrast,
+        inverse,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-input-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-label-colors: (
+        low-contrast,
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-linear-progress-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-menu-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-note-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-notification-counter-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-selectable-card-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-stepper-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
+        info,
+        success,
+        warn,
+        error,
+);
+
+$neon-tooltip-colors: (
+        high-contrast,
+        brand,
+        accent,
+        primary,
         info,
         success,
         warn,

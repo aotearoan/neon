@@ -2,7 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonTreeMenu from './NeonTreeMenu.vue';
 import { router } from '@/../test/unit/test-router';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonMenuColor } from '@/model/navigation/menu/NeonMenuColor';
 import type { NeonTreeMenuSectionModel } from '@/model/navigation/tree-menu/NeonTreeMenuSectionModel';
 import { beforeEach, describe, expect, it } from 'vitest';
 
@@ -209,7 +209,7 @@ describe('NeonTreeMenu', () => {
   it('renders provided color', async () => {
     // given
     const { html, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Primary });
+    await rerender({ color: NeonMenuColor.Primary });
     // when / then
     expect(html()).toMatch('neon-tree-menu--primary');
   });

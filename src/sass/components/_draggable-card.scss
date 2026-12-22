@@ -14,7 +14,7 @@
       cursor: grab;
       transition: var(--neon-animation-speed-fast) all ease;
 
-      @each $color in palettes.$neon-functional-colors {
+      @each $color in palettes.$neon-card-list-colors {
         &.neon-draggable-card--#{$color} {
           &:hover {
             background-color: rgba(var(--neon-rgb-#{$color}), 0.03125);

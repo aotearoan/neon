@@ -95,6 +95,7 @@ export default defineComponent({
     const palette = computed(() => [
       '#000000',
       getColor(NeonBadgeColor.Brand),
+      getColor(NeonBadgeColor.Accent),
       getColor(NeonBadgeColor.Primary),
       getColor(NeonBadgeColor.Info),
       getColor(NeonBadgeColor.Success),

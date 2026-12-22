@@ -1,4 +1,4 @@
-import type { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import type { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 
 /**
  * Model describing a search option. See <a href="/user-input/search">NeonSearch</a>.
@@ -14,7 +14,7 @@ export interface NeonSearchOption {
   /** Display label for the option. */
   label: string;
   /** Color of the input chip when the option is selected if NeonSearch multiple=true. */
-  chipColor?: NeonFunctionalColor;
+  chipColor?: NeonInputColor;
   /** Icon to be displayed before the label. */
   icon?: string;
   /** Display a separator before the search option in the dropdown. */

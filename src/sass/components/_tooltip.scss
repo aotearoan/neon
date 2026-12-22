@@ -10,7 +10,7 @@
     cursor: pointer;
     width: fit-content;
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-tooltip-colors {
       &--outline-color-#{$color} {
         &.neon-tooltip {
           @include outline.focus-outline-styles(var(--neon-rgb-#{$color}));

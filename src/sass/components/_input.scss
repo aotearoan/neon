@@ -1,13 +1,4 @@
-$neon-input-colors: (
-        high-contrast,
-        brand,
-        accent,
-        primary,
-        info,
-        success,
-        warn,
-        error,
-);
+@use '../includes/palettes';
 
 @mixin input-size($size) {
   .neon-input__text,
@@ -117,7 +108,7 @@ $neon-input-colors: (
       position: relative;
     }
 
-    @each $color in $neon-input-colors {
+    @each $color in palettes.$neon-input-colors {
       &.neon-input--#{$color} {
         &.neon-input--focused {
           .neon-input__text,

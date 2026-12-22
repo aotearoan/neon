@@ -34,7 +34,7 @@
       padding: var(--neon-padding-toast);
       box-shadow: var(--neon-box-shadow-alert);
 
-      @each $color in palettes.$alert-colors {
+      @each $color in palettes.$neon-alert-colors {
         &.neon-toast__message--#{$color} {
           background-color: var(--neon-background-color-toast-#{$color});
           color: var(--neon-color-toast-#{$color});

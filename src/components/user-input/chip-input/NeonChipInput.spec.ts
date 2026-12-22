@@ -1,7 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonChipInput from './NeonChipInput.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonChipColor } from '@/model/user-input/chip/NeonChipColor';
 import type { NeonChipInputItem } from '@/model/user-input/chip-input/NeonChipInputItem';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { NeonState } from '@/model/common/state/NeonState';
@@ -33,7 +33,7 @@ describe('NeonChipInput', () => {
   it('renders with color', async () => {
     // given
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonChipColor.Brand });
     // when / then
     expect(container.querySelector('.neon-chip-input__container--brand')).toBeDefined();
   });
@@ -59,7 +59,7 @@ describe('NeonChipInput', () => {
     // given
     const modelValue: NeonChipInputItem[] = [
       { key: 'chip1', label: 'test@example.com' },
-      { key: 'chip2', label: 'user@domain.com', chipColor: NeonFunctionalColor.Brand },
+      { key: 'chip2', label: 'user@domain.com', chipColor: NeonChipColor.Brand },
     ];
     const { container, rerender } = harness;
     await rerender({ modelValue });
@@ -84,7 +84,7 @@ describe('NeonChipInput', () => {
   it('adds chip with chipColor prop', async () => {
     // given
     const { container, emitted, rerender } = harness;
-    await rerender({ chipColor: NeonFunctionalColor.Success });
+    await rerender({ chipColor: NeonChipColor.Success });
     const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
     // when
     input.value = 'test@example.com,';
@@ -92,7 +92,7 @@ describe('NeonChipInput', () => {
     // then
     expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
     expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
-    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonFunctionalColor.Success);
+    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonChipColor.Success);
   });
 
   it('adds chip with default primary color when chipColor prop is not provided', async () => {
@@ -105,7 +105,7 @@ describe('NeonChipInput', () => {
     // then
     expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
     expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
-    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonFunctionalColor.Primary);
+    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonChipColor.Primary);
   });
 
   it('adds chip on Enter when enterSeparated is true', async () => {
@@ -125,7 +125,7 @@ describe('NeonChipInput', () => {
   it('adds chip with chipColor on Enter when enterSeparated is true', async () => {
     // given
     const { container, emitted, rerender } = harness;
-    await rerender({ enterSeparated: true, chipColor: NeonFunctionalColor.Warn });
+    await rerender({ enterSeparated: true, chipColor: NeonChipColor.Warn });
     const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
     // when
     input.value = 'test@example.com';
@@ -134,7 +134,7 @@ describe('NeonChipInput', () => {
     // then
     expect(emitted()['update:modelValue'][0][0]).toHaveLength(1);
     expect(emitted()['update:modelValue'][0][0][0].label).toBe('test@example.com');
-    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonFunctionalColor.Warn);
+    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonChipColor.Warn);
   });
 
   it('does not add chip on delimiter when delimiterSeparated is false', async () => {
@@ -165,7 +165,7 @@ describe('NeonChipInput', () => {
   it('processes multiple delimiter-separated values with chipColor', async () => {
     // given
     const { container, emitted, rerender } = harness;
-    await rerender({ chipColor: NeonFunctionalColor.Error });
+    await rerender({ chipColor: NeonChipColor.Error });
     const input = container.querySelector('.neon-chip-input__input input') as HTMLInputElement;
     // when
     input.value = 'test1@example.com, test2@example.net, test3@example.org';
@@ -173,9 +173,9 @@ describe('NeonChipInput', () => {
     // then
     expect(emitted()['update:modelValue'][0][0]).toHaveLength(2);
     expect(emitted()['update:modelValue'][0][0][0].label).toBe('test1@example.com');
-    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonFunctionalColor.Error);
+    expect(emitted()['update:modelValue'][0][0][0].chipColor).toBe(NeonChipColor.Error);
     expect(emitted()['update:modelValue'][0][0][1].label).toBe('test2@example.net');
-    expect(emitted()['update:modelValue'][0][0][1].chipColor).toBe(NeonFunctionalColor.Error);
+    expect(emitted()['update:modelValue'][0][0][1].chipColor).toBe(NeonChipColor.Error);
   });
 
   it('uses custom delimiter', async () => {

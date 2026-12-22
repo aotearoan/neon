@@ -1,7 +1,7 @@
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import { computed, defineComponent } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonCardListColor } from '@/model/layout/card-list/NeonCardListColor';
 
 /**
  * A pagination component that displays a list of page numbers and allows the user to navigate between pages. Typically,
@@ -38,7 +38,7 @@ export default defineComponent({
     /**
      * The accent color of the component.
      */
-    color: { type: String as () => NeonFunctionalColor, default: () => NeonFunctionalColor.Brand },
+    color: { type: String as () => NeonCardListColor, default: () => NeonCardListColor.Brand },
   },
   emits: [
     /**

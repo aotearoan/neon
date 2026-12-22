@@ -1,5 +1,5 @@
 /**
- * The available color palettes to use with the NeonInput component.
+ * The available color palettes to use with the user input components.
  * @enum
  */
 export enum NeonInputColor {

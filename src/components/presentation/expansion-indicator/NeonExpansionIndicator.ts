@@ -1,5 +1,5 @@
 import { defineComponent } from 'vue';
-import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 
 /**
  * Custom animated chevron component which is used in dropdowns and expansion panels. This may be useful in creating
@@ -19,6 +19,6 @@ export default defineComponent({
     /**
      * The color of the chevron.
      */
-    color: { type: String as () => NeonButtonColor, default: NeonButtonColor.LowContrast },
+    color: { type: String as () => NeonIconColor, default: NeonIconColor.LowContrast },
   },
 });

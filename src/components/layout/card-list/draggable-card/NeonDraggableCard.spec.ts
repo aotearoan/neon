@@ -1,6 +1,6 @@
 import NeonDraggableCard from './NeonDraggableCard.vue';
 import { fireEvent, render } from '@testing-library/vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 import { describe, expect, it } from 'vitest';
 
 describe('NeonDraggableCard', () => {
@@ -9,7 +9,7 @@ describe('NeonDraggableCard', () => {
       props: {
         index,
         draggable,
-        color: NeonFunctionalColor.Primary,
+        color: NeonIconColor.Primary,
         dragIndex,
       },
     });

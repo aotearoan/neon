@@ -1,6 +1,6 @@
 import { computed, defineComponent, ref, useAttrs } from 'vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import NeonDropdown from '@/components/presentation/dropdown/NeonDropdown.vue';
 import NeonButton from '@/components/user-input/button/NeonButton.vue';
 import NeonInput from '@/components/user-input/input/NeonInput.vue';
@@ -51,7 +51,7 @@ export default defineComponent({
     /**
      * Color of the date picker
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * Minimum allowed date value in the <a href="https://en.wikipedia.org/wiki/ISO_8601" target="_blank">ISO 8601</a> format.
      */

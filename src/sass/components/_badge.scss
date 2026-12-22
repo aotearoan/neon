@@ -8,25 +8,12 @@
     &--with-icon,
     &--with-label {
 
-      $neon-badge-colors: (
-              low-contrast,
-              high-contrast,
-              inverse,
-              brand,
-              accent,
-              primary,
-              info,
-              success,
-              warn,
-              error,
-      );
-
-      @each $color in $neon-badge-colors {
+      @each $color in palettes.$neon-badge-colors {
         &.neon-badge--#{$color}:not(.neon-badge--disabled) {
           $neon-badge-color: var(--neon-background-color-badge-#{$color});
           background: $neon-badge-color;
 
-          @each $alternateColor in $neon-badge-colors {
+          @each $alternateColor in palettes.$neon-badge-colors {
             &.neon-badge--alternate-color-#{$alternateColor} {
               background: linear-gradient(
                       var(--neon-background-gradient-angle-badge),

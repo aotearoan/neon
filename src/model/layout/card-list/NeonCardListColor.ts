@@ -1,15 +1,10 @@
 /**
- * An extension of the functional colors to include neutral palettes for styling lists. See the
- * design section <a href="/design/color">Color</a> page for more details on color palettes.
+ * The available color palettes for styling the card list links, accessibility & hover state. See the design section
+ * <a href="/design/color">Color</a> page for more details on color palettes.
  * @enum
  */
-export enum NeonListColor {
-  /** Low contrast is a more subtle neutral palette which can be used for secondary actions & supporting text. */
-  LowContrast = 'low-contrast',
-  /**
-   * High contrast is a higher contrast palette than can be used for increased accessibility or for a stronger black &
-   * white application.
-   * */
+export enum NeonCardListColor {
+  /** High Contrast is the neutral palette with high visibility. */
   HighContrast = 'high-contrast',
   /** Brand is the main brand color palette, this is useful for branded CTAs, text & controls. */
   Brand = 'brand',

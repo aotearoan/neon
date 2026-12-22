@@ -35,7 +35,7 @@
       }
     }
 
-    @each $color in palettes.$neon-functional-colors {
+    @each $color in palettes.$neon-note-colors {
       &--#{$color} {
         background-color: var(--neon-background-color-note);
         border-left: var(--neon-border-width-note) var(--neon-border-style) var(--neon-color-#{$color});
@@ -66,13 +66,6 @@
 
     span {
       display: inline;
-    }
-
-    &__icon.neon-icon {
-      width: calc(1.5 * var(--neon-font-size-s));
-      min-width: calc(1.5 * var(--neon-font-size-s));
-      height: calc(1.5 * var(--neon-font-size-s));
-      min-height: calc(1.5 * var(--neon-font-size-s));
     }
 
     &__container {

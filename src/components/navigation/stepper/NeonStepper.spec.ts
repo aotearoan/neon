@@ -1,7 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonStepper from './NeonStepper.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonStepperColor } from '@/model/navigation/stepper/NeonStepperColor';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonStepper.vue', () => {
@@ -46,7 +46,7 @@ describe('NeonStepper.vue', () => {
 
   it('renders alternative color', async () => {
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Error });
+    await rerender({ color: NeonStepperColor.Error });
     expect(container.querySelector('.neon-stepper--error')).toBeDefined();
   });
 

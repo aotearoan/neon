@@ -1,6 +1,6 @@
 import { computed, defineComponent, ref, useAttrs, watch } from 'vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonSwitchStyle } from '@/model/user-input/switch/NeonSwitchStyle';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
@@ -36,7 +36,7 @@ export default defineComponent({
     /**
      * The switch color.
      */
-    color: { type: String as () => NeonFunctionalColor, default: () => NeonFunctionalColor.Primary },
+    color: { type: String as () => NeonInputColor, default: () => NeonInputColor.Primary },
     /**
      * Style the switch as a <em>Switch</em> or a <em>Checkbox</em>.
      */

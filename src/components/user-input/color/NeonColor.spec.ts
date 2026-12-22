@@ -2,7 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonColor from './NeonColor.vue';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('NeonColor', () => {
@@ -36,7 +36,7 @@ describe('NeonColor', () => {
 
   it('renders color', async () => {
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonInputColor.Brand });
     expect(container.querySelector('.neon-color--brand')).toBeDefined();
     expect(container.querySelectorAll('.neon-input--brand').length).toEqual(2);
   });

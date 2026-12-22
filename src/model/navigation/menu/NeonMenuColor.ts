@@ -1,12 +1,10 @@
 /**
- * The available color palettes to use with the NeonFilter component.
+ * The available color palettes for styling the Menu component. See the design section
+ * <a href="/design/color">Color</a> page for more details on color palettes.
  * @enum
  */
-export enum NeonFilterColor {
-  /**
-   * High contrast is a higher contrast palette than can be used for increased accessibility or for a stronger black &
-   * white application.
-   * */
+export enum NeonMenuColor {
+  /** High Contrast is the neutral palette with high visibility. */
   HighContrast = 'high-contrast',
   /** Brand is the main brand color palette, this is useful for branded CTAs, text & controls. */
   Brand = 'brand',

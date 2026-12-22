@@ -2,7 +2,7 @@ import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
 import NeonLabel from './NeonLabel.vue';
 import { NeonLabelSize } from '@/model/presentation/label/NeonLabelSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonLabelColor } from '@/model/presentation/label/NeonLabelColor';
 import { NeonHorizontalPosition } from '@/model/common/position/NeonHorizontalPosition';
 import { beforeEach, describe, expect, it } from 'vitest';
 
@@ -57,14 +57,14 @@ describe('NeonLabel', () => {
 
   it('renders color', async () => {
     const { html, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Primary });
+    await rerender({ color: NeonLabelColor.Primary });
 
     expect(html()).toMatch('neon-label--primary');
   });
 
   it('renders alternate color', async () => {
     const { html, rerender } = harness;
-    await rerender({ alternateColor: NeonFunctionalColor.Primary });
+    await rerender({ alternateColor: NeonLabelColor.Primary });
 
     expect(html()).toMatch('neon-label--alternate-color-primary');
   });

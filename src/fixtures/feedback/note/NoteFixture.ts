@@ -1,7 +1,7 @@
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonNoteColor } from '@/model/feedback/note/NeonNoteColor';
 
 export const noteFixture = () => ({
   title: 'Note title',
   description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
-  color: NeonFunctionalColor.Info,
+  color: NeonNoteColor.Info,
 });

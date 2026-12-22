@@ -1,5 +1,5 @@
 import { defineComponent, onMounted, ref } from 'vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonIconColor } from '@/model/presentation/icon/NeonIconColor';
 import { NeonSplashLoaderSize } from '@/model/feedback/splash-loader/NeonSplashLoaderSize';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 
@@ -16,7 +16,7 @@ export default defineComponent({
     /**
      * Color of the loading icon
      */
-    color: { type: String as () => NeonFunctionalColor, default: NeonFunctionalColor.Brand },
+    color: { type: String as () => NeonIconColor, default: NeonIconColor.HighContrast },
     /**
      * Loading icon size
      */

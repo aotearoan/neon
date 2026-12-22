@@ -1,5 +1,5 @@
 import NeonSelect from './NeonSelect.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
@@ -197,7 +197,7 @@ describe('NeonSelect', () => {
     it('renders color', async () => {
       // given
       const { container, rerender } = harness;
-      await rerender({ color: NeonFunctionalColor.Brand });
+      await rerender({ color: NeonInputColor.Brand });
       // when / then
       expect(container.querySelector('.neon-select--brand')).toBeDefined();
       expect(container.querySelector('.neon-dropdown--brand')).toBeDefined();

@@ -2,7 +2,7 @@ import { computed, defineComponent, onMounted, onUnmounted, ref, useAttrs, watch
 import { NeonSize } from '@/model/common/size/NeonSize';
 import type { NeonSelectGroup } from '@/model/user-input/select/NeonSelectGroup';
 import type { NeonSelectOption } from '@/model/user-input/select/NeonSelectOption';
-import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import NeonDropdown from '@/components/presentation/dropdown/NeonDropdown.vue';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import NeonSwitch from '@/components/user-input/switch/NeonSwitch.vue';
@@ -72,7 +72,7 @@ export default defineComponent({
     /**
      * The color of the select.
      */
-    color: { type: String as () => NeonButtonColor, default: NeonButtonColor.Primary },
+    color: { type: String as () => NeonInputColor, default: NeonInputColor.Primary },
     /**
      * The button style of the select.
      */

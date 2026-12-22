@@ -83,9 +83,9 @@
         <h2 class="neon-h3">Custom Color</h2>
         <neon-stack gap="l">
           <neon-inline gap="m">
-            <neon-avatar :color="NeonFunctionalColor.Brand" name="John Doe" />
-            <neon-avatar :color="NeonFunctionalColor.Accent" name="John Doe" />
-            <neon-avatar :color="NeonFunctionalColor.Primary" name="John Doe" />
+            <neon-avatar :color="NeonBadgeColor.Brand" name="John Doe" />
+            <neon-avatar :color="NeonBadgeColor.Accent" name="John Doe" />
+            <neon-avatar :color="NeonBadgeColor.Primary" name="John Doe" />
           </neon-inline>
           <editor v-model="colorExample" />
         </neon-stack>

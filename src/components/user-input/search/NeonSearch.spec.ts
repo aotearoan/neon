@@ -1,7 +1,7 @@
 import type { RenderResult } from '@testing-library/vue';
 import { fireEvent, render } from '@testing-library/vue';
 import NeonSearch from './NeonSearch.vue';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import type { NeonSearchOption } from '@/model/user-input/search/NeonSearchOption';
 import { NeonSize } from '@/model/common/size/NeonSize';
 import { nextTick } from 'vue';
@@ -68,7 +68,7 @@ describe('NeonSearch', () => {
   it('renders color', async () => {
     // given
     const { container, rerender } = harness;
-    await rerender({ color: NeonFunctionalColor.Brand });
+    await rerender({ color: NeonInputColor.Brand });
     // when / then
     expect(container.querySelector('.neon-search--brand')).toBeDefined();
     expect(container.querySelector('.neon-dropdown--brand')).toBeDefined();
@@ -312,7 +312,7 @@ describe('NeonSearch', () => {
         label: 'Label 1',
         separatorBefore: true,
         icon: 'check',
-        chipColor: NeonFunctionalColor.Brand,
+        chipColor: NeonInputColor.Brand,
       },
     ];
     const { container, rerender } = harness;

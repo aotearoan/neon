@@ -2,7 +2,7 @@ import { fireEvent, render } from '@testing-library/vue';
 import NeonDropdown from './NeonDropdown.vue';
 import { NeonDropdownStyle } from '@/model/presentation/dropdown/NeonDropdownStyle';
 import { NeonSize } from '@/model/common/size/NeonSize';
-import { NeonFunctionalColor } from '@/model/common/color/NeonFunctionalColor';
+import { NeonButtonColor } from '@/model/user-input/button/NeonButtonColor';
 import { NeonDropdownPlacement } from '@/model/presentation/dropdown/NeonDropdownPlacement';
 import { beforeAll, describe, expect, it } from 'vitest';
 
@@ -196,7 +196,7 @@ describe('NeonDropdown', () => {
   it('renders color, button', () => {
     // given
     const { container } = render(NeonDropdown, {
-      props: { modelValue: false, label, color: NeonFunctionalColor.Primary },
+      props: { modelValue: false, label, color: NeonButtonColor.Primary },
     });
     // when / then
     expect(container.getElementsByClassName('neon-dropdown--primary')[0]).toBeDefined();
@@ -218,7 +218,7 @@ describe('NeonDropdown', () => {
     // given
     const dropdownStyle = NeonDropdownStyle.CircularBadge;
     const { container } = render(NeonDropdown, {
-      props: { modelValue: false, label, dropdownStyle, color: NeonFunctionalColor.Primary },
+      props: { modelValue: false, label, dropdownStyle, color: NeonButtonColor.Primary },
     });
     // when / then
     expect(container.getElementsByClassName('neon-badge--primary')[0]).toBeDefined();
@@ -268,7 +268,7 @@ describe('NeonDropdown', () => {
   it('renders alternate color, button', () => {
     // given
     const { container } = render(NeonDropdown, {
-      props: { modelValue: false, label, alternateColor: NeonFunctionalColor.Primary },
+      props: { modelValue: false, label, alternateColor: NeonButtonColor.Primary },
     });
     // when / then
     expect(container.getElementsByClassName('neon-button--alternate-color-primary')[0]).toBeDefined();
@@ -281,7 +281,7 @@ describe('NeonDropdown', () => {
         modelValue: false,
         label,
         dropdownStyle: NeonDropdownStyle.SquareBadge,
-        alternateColor: NeonFunctionalColor.Primary,
+        alternateColor: NeonButtonColor.Primary,
       },
     });
     // when / then

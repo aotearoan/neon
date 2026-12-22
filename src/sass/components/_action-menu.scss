@@ -25,7 +25,7 @@
       }
 
       &.neon-action-menu__link--selected {
-        @each $color in palettes.$neon-functional-colors {
+        @each $color in palettes.$neon-menu-colors {
           &.neon-action-menu__link--#{$color} {
             background-color: var(--neon-color-#{$color});
           }
