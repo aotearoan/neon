@@ -12,6 +12,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: ~24.14.1
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.28.0
+
       - run: pnpm install --frozen-lockfile
   publish-npm:
     needs: build
@@ -22,6 +28,12 @@ jobs:
         with:
           node-version: ~24.14.1
           registry-url: https://registry.npmjs.org/
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.28.0
+
       - run: pnpm install --frozen-lockfile
       - run: pnpm run build
       - run: pnpm pack
@@ -39,6 +51,12 @@ jobs:
         with:
           node-version: ~24.14.1
           registry-url: https://npm.pkg.github.com/
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.28.0
+
       - run: pnpm install --frozen-lockfile
       - run: pnpm run build
       - run: pnpm pack
@@ -59,5 +77,11 @@ jobs:
       - run: |
           git config user.name "aotearoan"
           git config user.email "andrew@aotearoan.com"
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.28.0
+
       - run: pnpm install --frozen-lockfile
       - run: pnpm run gh-pages-deploy
