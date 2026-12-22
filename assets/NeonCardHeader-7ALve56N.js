@@ -1,0 +1,1 @@
+import{A as r,St as a,ht as t,t as n,x as o}from"./_plugin-vue_export-helper-Dl-1MJI-.js";var d=r({name:"NeonCardHeader"}),_={class:"neon-card-header"};function s(e,l,p,c,u,f){return t(),o("div",_,[a(e.$slots,"default")])}var v=n(d,[["render",s]]);export{v as t};

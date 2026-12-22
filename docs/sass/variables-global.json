@@ -1,0 +1,2947 @@
+[
+  {
+    "selector": ".neon",
+    "properties": [
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The base space unit all spacings in neon are calculated from"
+        },
+        "name": "--neon-base-space",
+        "value": "4rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The maximum paragraph width applied to <em>p</em> elements and list items"
+        },
+        "name": "--neon-max-paragraph-width",
+        "value": "70ch"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonPage,NeonTopNav,NeonFooter,NeonBasicLayout,NeonListLayout"
+          },
+          "text": "The maximum page width - topnav, footer and page content will be limited to this width for better layout and usability (does not include side nav)."
+        },
+        "name": "--neon-max-width-page",
+        "value": "1600rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFocusLayout"
+          },
+          "text": "The maximum page width for the NeonFocusLayout component. This can be used for login/registration forms and other places where user focus is required."
+        },
+        "name": "--neon-max-width-page-narrow",
+        "value": "382rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "1rem spacing"
+        },
+        "name": "--neon-space-1",
+        "value": "calc(0.25 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "2rem spacing"
+        },
+        "name": "--neon-space-2",
+        "value": "calc(0.5 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "4rem spacing (=base spacing)"
+        },
+        "name": "--neon-space-4",
+        "value": "var(--neon-base-space)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "6rem spacing"
+        },
+        "name": "--neon-space-6",
+        "value": "calc(1.5 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "8rem spacing"
+        },
+        "name": "--neon-space-8",
+        "value": "calc(2 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "10rem spacing"
+        },
+        "name": "--neon-space-10",
+        "value": "calc(2.5 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "12rem spacing"
+        },
+        "name": "--neon-space-12",
+        "value": "calc(3 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "14rem spacing"
+        },
+        "name": "--neon-space-14",
+        "value": "calc(3.5 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "16rem spacing"
+        },
+        "name": "--neon-space-16",
+        "value": "calc(4 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "20rem spacing"
+        },
+        "name": "--neon-space-20",
+        "value": "calc(5 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "24rem spacing"
+        },
+        "name": "--neon-space-24",
+        "value": "calc(6 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "32rem spacing"
+        },
+        "name": "--neon-space-32",
+        "value": "calc(8 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "40rem spacing"
+        },
+        "name": "--neon-space-40",
+        "value": "calc(10 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "48rem spacing"
+        },
+        "name": "--neon-space-48",
+        "value": "calc(12 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "52rem spacing"
+        },
+        "name": "--neon-space-52",
+        "value": "calc(13 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "56rem spacing"
+        },
+        "name": "--neon-space-56",
+        "value": "calc(14 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "64rem spacing"
+        },
+        "name": "--neon-space-64",
+        "value": "calc(16 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "72rem spacing"
+        },
+        "name": "--neon-space-72",
+        "value": "calc(18 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "80rem spacing"
+        },
+        "name": "--neon-space-80",
+        "value": "calc(20 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "84rem spacing"
+        },
+        "name": "--neon-space-84",
+        "value": "calc(21 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "96rem spacing"
+        },
+        "name": "--neon-space-96",
+        "value": "calc(24 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "120rem spacing"
+        },
+        "name": "--neon-space-120",
+        "value": "calc(30 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "128rem spacing"
+        },
+        "name": "--neon-space-128",
+        "value": "calc(32 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "144rem spacing"
+        },
+        "name": "--neon-space-144",
+        "value": "calc(36 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "192rem spacing"
+        },
+        "name": "--neon-space-192",
+        "value": "calc(48 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "None - 0rem"
+        },
+        "name": "--neon-space-none",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "XXS - 1rem"
+        },
+        "name": "--neon-space-xxs",
+        "value": "var(--neon-space-1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "XS - 2rem"
+        },
+        "name": "--neon-space-xs",
+        "value": "var(--neon-space-2)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "S - 4rem"
+        },
+        "name": "--neon-space-s",
+        "value": "var(--neon-space-4)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "M - 8rem"
+        },
+        "name": "--neon-space-m",
+        "value": "var(--neon-space-8)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "L - 16rem"
+        },
+        "name": "--neon-space-l",
+        "value": "var(--neon-space-16)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "XL - 24rem"
+        },
+        "name": "--neon-space-xl",
+        "value": "var(--neon-space-24)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "XXL - 32rem"
+        },
+        "name": "--neon-space-xxl",
+        "value": "var(--neon-space-32)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Desktop gutter spacing, used as the basis for layout component spacings."
+        },
+        "name": "--neon-gutter-desktop",
+        "value": "var(--neon-space-32)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Tablet gutter spacing, used as the basis for layout component spacings."
+        },
+        "name": "--neon-gutter-tablet",
+        "value": "var(--neon-space-24)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Mobile gutter spacing, used as the basis for layout component spacings."
+        },
+        "name": "--neon-gutter-mobile",
+        "value": "var(--neon-space-16)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Responsive gutter spacing variable (automatically adjusts to responsive gutter sizes)."
+        },
+        "name": "--neon-gutter",
+        "value": "var(--neon-gutter-desktop)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStack,NeonInline"
+          },
+          "text": "Desktop stack & inline component (gap size = small)"
+        },
+        "name": "--neon-gap-desktop-s",
+        "value": "var(--neon-base-space)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStack,NeonInline"
+          },
+          "text": "Tablet stack & inline component (gap size = small)"
+        },
+        "name": "--neon-gap-tablet-s",
+        "value": "var(--neon-base-space)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStack,NeonInline"
+          },
+          "text": "Mobile stack & inline component (gap size = small)"
+        },
+        "name": "--neon-gap-mobile-s",
+        "value": "var(--neon-base-space)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStack,NeonInline"
+          },
+          "text": "Desktop stack & inline component (gap size = medium)"
+        },
+        "name": "--neon-gap-desktop-m",
+        "value": "calc(4 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStack,NeonInline"
+          },
+          "text": "Desktop stack & inline component (gap size = medium)"
+        },
+        "name": "--neon-gap-tablet-m",
+        "value": "calc(3 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStack,NeonInline"
+          },
+          "text": "Desktop stack & inline component (gap size = medium)"
+        },
+        "name": "--neon-gap-mobile-m",
+        "value": "calc(2 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStack,NeonInline"
+          },
+          "text": "Desktop stack & inline component (gap size = large)"
+        },
+        "name": "--neon-gap-desktop-l",
+        "value": "calc(6 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStack,NeonInline"
+          },
+          "text": "Desktop stack & inline component (gap size = large)"
+        },
+        "name": "--neon-gap-tablet-l",
+        "value": "calc(5 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStack,NeonInline"
+          },
+          "text": "Desktop stack & inline component (gap size = large)"
+        },
+        "name": "--neon-gap-mobile-l",
+        "value": "calc(4 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "TODO: refactor spacing vars to remove the usage of these spacings in src/sass/includes/_layout.scss, replace with gutter vars"
+        },
+        "name": "--neon-spacing-horizontal-multiplier",
+        "value": "1"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Slowest animation speed used with animations and transitions."
+        },
+        "name": "--neon-animation-speed-slowest",
+        "value": "0.5s"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Slow animation speed used with animations and transitions."
+        },
+        "name": "--neon-animation-speed-slow",
+        "value": "0.3s"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Fast animation speed used with animations and transitions."
+        },
+        "name": "--neon-animation-speed-fast",
+        "value": "0.225s"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Fastest animation speed used with animations and transitions."
+        },
+        "name": "--neon-animation-speed-fastest",
+        "value": "0.05s"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Remove the border radius."
+        },
+        "name": "--neon-border-radius-0",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Border radius 2rem."
+        },
+        "name": "--neon-border-radius-2",
+        "value": "2rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Border radius 4rem."
+        },
+        "name": "--neon-border-radius-4",
+        "value": "4rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Border radius 8rem."
+        },
+        "name": "--neon-border-radius-8",
+        "value": "8rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Border radius 10rem."
+        },
+        "name": "--neon-border-radius-10",
+        "value": "10rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Border radius 12rem."
+        },
+        "name": "--neon-border-radius-12",
+        "value": "12rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Border radius 16rem."
+        },
+        "name": "--neon-border-radius-16",
+        "value": "16rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Border radius 40rem."
+        },
+        "name": "--neon-border-radius-40",
+        "value": "40rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The default border radius used in the majority of components."
+        },
+        "name": "--neon-border-radius",
+        "value": "var(--neon-border-radius-4)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The default border width."
+        },
+        "name": "--neon-border-width",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSelect,NeonDropdownMenu,NeonSearch"
+          },
+          "text": "The size of the border width for separating a list of options in select, search & dropdown menu components."
+        },
+        "name": "--neon-border-width-separator-before",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The default border style."
+        },
+        "name": "--neon-border-style",
+        "value": "solid"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "z-index below the default"
+        },
+        "name": "--neon-z-index-below",
+        "value": "-1"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The default z-index"
+        },
+        "name": "--neon-z-index-default",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "One step above the default z-index"
+        },
+        "name": "--neon-z-index-above",
+        "value": "1"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Two steps above the default z-index"
+        },
+        "name": "--neon-z-index-above-2",
+        "value": "2"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Three steps above the default z-index"
+        },
+        "name": "--neon-z-index-above-3",
+        "value": "3"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The z-index just below the very top"
+        },
+        "name": "--neon-z-index-below-top",
+        "value": "9998"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The very top z-index"
+        },
+        "name": "--neon-z-index-top",
+        "value": "9999"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The default font size for the page."
+        },
+        "name": "--neon-base-font-size",
+        "value": "16rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Typography scale multiplier (See <a href=\"https://type-scale.com/\">Major second</a>)"
+        },
+        "name": "--neon-typography-scale",
+        "value": "1.15"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The base typography bottom margin unit used in the typography scale (H*)"
+        },
+        "name": "--neon-typography-margin-unit",
+        "value": "calc(2 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The extra extra extra small (smallest) font size"
+        },
+        "name": "--neon-font-size-xxxs",
+        "value": "calc(var(--neon-font-size-xxs) / var(--neon-typography-scale))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The extra extra small font size"
+        },
+        "name": "--neon-font-size-xxs",
+        "value": "calc(var(--neon-font-size-xs) / var(--neon-typography-scale))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The extra small font size"
+        },
+        "name": "--neon-font-size-xs",
+        "value": "calc(var(--neon-font-size-s) / var(--neon-typography-scale))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The small font size"
+        },
+        "name": "--neon-font-size-s",
+        "value": "calc(var(--neon-font-size-m) / var(--neon-typography-scale))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The medium font size"
+        },
+        "name": "--neon-font-size-m",
+        "value": "var(--neon-base-font-size)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The large font size"
+        },
+        "name": "--neon-font-size-l",
+        "value": "calc(var(--neon-font-size-m) * var(--neon-typography-scale))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The extra large font size"
+        },
+        "name": "--neon-font-size-xl",
+        "value": "calc(var(--neon-font-size-l) * var(--neon-typography-scale))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The extra extra large font size"
+        },
+        "name": "--neon-font-size-xxl",
+        "value": "calc(var(--neon-font-size-xl) * var(--neon-typography-scale))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The extra extra extra large font size"
+        },
+        "name": "--neon-font-size-xxxl",
+        "value": "calc(var(--neon-font-size-xxl) * var(--neon-typography-scale))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The extra extra extra extra large font size"
+        },
+        "name": "--neon-font-size-xxxxl",
+        "value": "calc(var(--neon-font-size-xxxl) * var(--neon-typography-scale))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The small letter spacing"
+        },
+        "name": "--neon-letter-spacing-s",
+        "value": "0.25rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The medium letter spacing"
+        },
+        "name": "--neon-letter-spacing-m",
+        "value": "0.5rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The large letter spacing"
+        },
+        "name": "--neon-letter-spacing-l",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H6 font size"
+        },
+        "name": "--neon-h6-size",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H5 font size"
+        },
+        "name": "--neon-h5-size",
+        "value": "var(--neon-font-size-l)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H4 font size"
+        },
+        "name": "--neon-h4-size",
+        "value": "var(--neon-font-size-xl)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H3 font size"
+        },
+        "name": "--neon-h3-size",
+        "value": "var(--neon-font-size-xxl)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H2 font size"
+        },
+        "name": "--neon-h2-size",
+        "value": "27rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H1 font size"
+        },
+        "name": "--neon-h1-size",
+        "value": "30rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H0 font size AKA over-sized branding font size, used for landing page & banners etc..."
+        },
+        "name": "--neon-h0-size",
+        "value": "64rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The extra light font weight"
+        },
+        "name": "--neon-font-weight-extra-light",
+        "value": "200"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The normal (default) font weight"
+        },
+        "name": "--neon-font-weight-normal",
+        "value": "400"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The medium font weight"
+        },
+        "name": "--neon-font-weight-medium",
+        "value": "500"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The semi bold font weight"
+        },
+        "name": "--neon-font-weight-semi-bold",
+        "value": "600"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The bold font weight"
+        },
+        "name": "--neon-font-weight-bold",
+        "value": "700"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H6 font weight"
+        },
+        "name": "--neon-h6-weight",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H5 font weight"
+        },
+        "name": "--neon-h5-weight",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H4 font weight"
+        },
+        "name": "--neon-h4-weight",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H3 font weight"
+        },
+        "name": "--neon-h3-weight",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H2 font weight"
+        },
+        "name": "--neon-h2-weight",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H1 font weight"
+        },
+        "name": "--neon-h1-weight",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The H0 font weight"
+        },
+        "name": "--neon-h0-weight",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The font weight for <em>em</em> elements"
+        },
+        "name": "--neon-font-weight-em",
+        "value": "inherit"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The font weight for <em>strong</em> elements"
+        },
+        "name": "--neon-font-weight-strong",
+        "value": "var(--neon-font-weight-medium)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The letter spacing for headings"
+        },
+        "name": "--neon-letter-spacing-headings",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The line height ratio for headings"
+        },
+        "name": "--neon-line-height-headings-ratio",
+        "value": "1.25"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The standard line height ratio"
+        },
+        "name": "--neon-line-height-ratio",
+        "value": "1.333"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The large line height ratio"
+        },
+        "name": "--neon-line-height-ratio-large",
+        "value": "1.42"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The extra large line height ratio"
+        },
+        "name": "--neon-line-height-ratio-extra-large",
+        "value": "1.6"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The <em>1</em> line height ratio - depending on the font, a strict line-height: 1 can result in cropping of content below the baseline e.g. 'g'"
+        },
+        "name": "--neon-line-height-one",
+        "value": "1.25"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The system font stack, this is a list of OS wide system fonts what allows users to experience a familiar font that renders well in their specific browser."
+        },
+        "name": "--neon-system-font-stack",
+        "value": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,\n  'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The font family to use in headings"
+        },
+        "name": "--neon-font-family-heading",
+        "value": "var(--neon-font-family-body)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The default body font family"
+        },
+        "name": "--neon-font-family-body",
+        "value": "var(--neon-system-font-stack)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The (default) body font weight"
+        },
+        "name": "--neon-font-weight-body",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The font style for headings"
+        },
+        "name": "--neon-font-style-headings",
+        "value": "normal"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The paragraph (<em>p</em>) font family, typically this would be the body font family"
+        },
+        "name": "--neon-font-family-paragraph",
+        "value": "var(--neon-font-family-body)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "The monospaced font family used for monospaced content. NOTE: Don;t use this for numeric content, prefer the <em>neon-number</em> class which supports the tabular-nums styling."
+        },
+        "name": "--neon-font-family-monospaced",
+        "value": "Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', Courier, monospace"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "HTML label font size"
+        },
+        "name": "--neon-font-size-label",
+        "value": "var(--neon-font-size-s)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "HTML label font weight"
+        },
+        "name": "--neon-font-weight-label",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton,NeonBadge"
+          },
+          "text": "Button and badge components support gradient styling, this variable controls the angle of the gradient."
+        },
+        "name": "--neon-background-gradient-angle",
+        "value": "90deg"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton,NeonBadge"
+          },
+          "text": "Button and badge components support gradient styling, this variable controls the % offset where background gradient switches to the alternate-color."
+        },
+        "name": "--neon-background-gradient-offset",
+        "value": "33%"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Button and badge components support gradient styling, this variable controls the % offset where background gradient switches to the alternate-color on hover."
+        },
+        "name": "--neon-background-gradient-offset-hover",
+        "value": "50%"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "XXS (smallest) component size used for labels only."
+        },
+        "name": "--neon-size-xxs",
+        "value": "calc(4 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "XS component size used for labels only."
+        },
+        "name": "--neon-size-xs",
+        "value": "calc(6 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Small component size."
+        },
+        "name": "--neon-size-s",
+        "value": "calc(8 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Medium component size (usually the default)."
+        },
+        "name": "--neon-size-m",
+        "value": "calc(10 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Large component size."
+        },
+        "name": "--neon-size-l",
+        "value": "calc(12 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "XL component size (buttons & badges only)"
+        },
+        "name": "--neon-size-xl",
+        "value": "calc(16 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "XXL component size (buttons & badges only)"
+        },
+        "name": "--neon-size-xxl",
+        "value": "calc(20 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "XXXL component size (buttons & badges only)"
+        },
+        "name": "--neon-size-xxxl",
+        "value": "calc(24 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Default box shadow"
+        },
+        "name": "--neon-box-shadow",
+        "value": "0 0 0 0 rgba(#000, 0)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Strong box shadow"
+        },
+        "name": "--neon-box-shadow-strong",
+        "value": "0 0 0 0 rgba(#000, 0)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Inset box shadow"
+        },
+        "name": "--neon-inset-shadow",
+        "value": "inset 0 0 0 0 rgba(#000, 0)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "gap between <ol> list items"
+        },
+        "name": "--neon-gap-ol",
+        "value": "var(--neon-space-2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTopNav"
+          },
+          "text": "The height of the top-nav on mobile."
+        },
+        "name": "--neon-top-nav-height-mobile",
+        "value": "calc(var(--neon-size-s) + var(--neon-space-16))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTopNav"
+          },
+          "text": "The height of the top-nav on tablet."
+        },
+        "name": "--neon-top-nav-height-tablet",
+        "value": "calc(var(--neon-size-m) + var(--neon-space-24))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTopNav"
+          },
+          "text": "The height of the top-nav on desktop."
+        },
+        "name": "--neon-top-nav-height-desktop",
+        "value": "calc(var(--neon-size-l) + var(--neon-space-32))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTopNav"
+          },
+          "text": "The height of the top-nav across all device sizes taking into account responsiveness."
+        },
+        "name": "--neon-top-nav-height",
+        "value": "var(--neon-top-nav-height-desktop)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTopNav"
+          },
+          "text": "The border width of the top-nav."
+        },
+        "name": "--neon-border-width-top-nav",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFooter"
+          },
+          "text": "Footer height mobile"
+        },
+        "name": "--neon-footer-height-mobile",
+        "value": "calc(var(--neon-font-size-s) + var(--neon-space-32))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFooter"
+          },
+          "text": "Footer height tablet"
+        },
+        "name": "--neon-footer-height-tablet",
+        "value": "calc(var(--neon-font-size-s) + var(--neon-space-32))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFooter"
+          },
+          "text": "Footer height desktop"
+        },
+        "name": "--neon-footer-height-desktop",
+        "value": "calc(var(--neon-base-font-size) + var(--neon-space-48))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFooter"
+          },
+          "text": "Footer height across all device sizes taking into account responsiveness."
+        },
+        "name": "--neon-footer-height",
+        "value": "var(--neon-footer-height-desktop)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFooter"
+          },
+          "text": "Footer border width"
+        },
+        "name": "--neon-border-width-footer",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSideNav"
+          },
+          "text": "Side nav width"
+        },
+        "name": "--neon-side-nav-width",
+        "value": "calc(80 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonCard"
+          },
+          "text": "Card border radius"
+        },
+        "name": "--neon-border-radius-card",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonCard"
+          },
+          "text": "Card border width"
+        },
+        "name": "--neon-border-width-card",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonCard"
+          },
+          "text": "Card box shadow"
+        },
+        "name": "--neon-box-shadow-card",
+        "value": "none"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSwitch"
+          },
+          "text": "Border width of the switch component in the checkbox style"
+        },
+        "name": "--neon-border-width-checkbox",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSwitch"
+          },
+          "text": "Border radius of the switch component in the checkbox style"
+        },
+        "name": "--neon-border-radius-checkbox",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert width"
+        },
+        "name": "--neon-width-alert",
+        "value": "415rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert padding"
+        },
+        "name": "--neon-padding-alert",
+        "value": "var(--neon-space-20)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert gap"
+        },
+        "name": "--neon-gap-alert",
+        "value": "var(--neon-space-16)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert border radius"
+        },
+        "name": "--neon-border-radius-alert",
+        "value": "var(--neon-border-radius-0)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert icon size"
+        },
+        "name": "--neon-size-alert-icon",
+        "value": "24rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert close icon size"
+        },
+        "name": "--neon-size-alert-close-icon",
+        "value": "24rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert title line height"
+        },
+        "name": "--neon-line-height-alert-title",
+        "value": "var(--neon-line-height-one)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert title font size"
+        },
+        "name": "--neon-font-size-alert-title",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert title font weight"
+        },
+        "name": "--neon-font-weight-alert-title",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert title font family"
+        },
+        "name": "--neon-font-family-alert-title",
+        "value": "var(--neon-font-family-body)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert title letter spacing"
+        },
+        "name": "--neon-letter-spacing-alert-title",
+        "value": "var(--neon-letter-spacing-s)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert body line height"
+        },
+        "name": "--neon-line-height-alert-body",
+        "value": "var(--neon-line-height-one)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert body font size"
+        },
+        "name": "--neon-font-size-alert-body",
+        "value": "var(--neon-font-size-s)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert body font weight"
+        },
+        "name": "--neon-font-weight-alert-body",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert body font family"
+        },
+        "name": "--neon-font-family-alert-body",
+        "value": "var(--neon-font-family-body)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert body letter spacing"
+        },
+        "name": "--neon-letter-spacing-alert-body",
+        "value": "var(--neon-letter-spacing-s)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert action font size"
+        },
+        "name": "--neon-font-size-alert-action",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert action font weight"
+        },
+        "name": "--neon-font-weight-alert-action",
+        "value": "var(--neon-font-weight-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert action letter spacing"
+        },
+        "name": "--neon-letter-spacing-alert-action",
+        "value": "var(--neon-letter-spacing-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast display width"
+        },
+        "name": "--neon-width-toast",
+        "value": "250rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast padding"
+        },
+        "name": "--neon-padding-toast",
+        "value": "var(--neon-space-16)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast gap"
+        },
+        "name": "--neon-gap-toast",
+        "value": "var(--neon-space-8)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast border radius"
+        },
+        "name": "--neon-border-radius-toast",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast close icon size"
+        },
+        "name": "--neon-size-toast-close-icon",
+        "value": "24rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast line height"
+        },
+        "name": "--neon-line-height-toast",
+        "value": "var(--neon-line-height-one)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast font size"
+        },
+        "name": "--neon-font-size-toast",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast font weight"
+        },
+        "name": "--neon-font-weight-toast",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast font family"
+        },
+        "name": "--neon-font-family-toast",
+        "value": "var(--neon-font-family-body)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Toast letter spacing"
+        },
+        "name": "--neon-letter-spacing-toast",
+        "value": "var(--neon-letter-spacing-s)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMenu"
+          },
+          "text": "Menu font family"
+        },
+        "name": "--neon-font-family-menu",
+        "value": "var(--neon-font-family-body)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMenu"
+          },
+          "text": "Menu font weight"
+        },
+        "name": "--neon-font-weight-menu",
+        "value": "var(--neon-font-weight-medium)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMenu"
+          },
+          "text": "Menu text transformation"
+        },
+        "name": "--neon-text-transform-menu",
+        "value": "none"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMenu"
+          },
+          "text": "Height of menu indicator. This is the line that appears under the active menu item."
+        },
+        "name": "--neon-height-menu-indicator",
+        "value": "4rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMenu"
+          },
+          "text": "Font size of the size=small menu"
+        },
+        "name": "--neon-font-size-menu-s",
+        "value": "var(--neon-font-size-s)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMenu"
+          },
+          "text": "Font size of the size=medium menu"
+        },
+        "name": "--neon-font-size-menu-m",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMenu"
+          },
+          "text": "Font size of the size=large menu"
+        },
+        "name": "--neon-font-size-menu-l",
+        "value": "var(--neon-font-size-l)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Font family of the mobile menu"
+        },
+        "name": "--neon-font-family-mobile-menu",
+        "value": "var(--neon-font-family-body)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Font size of the mobile menu"
+        },
+        "name": "--neon-font-size-mobile-menu",
+        "value": "var(--neon-font-size-s)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Line height of the mobile menu"
+        },
+        "name": "--neon-line-height-mobile-menu",
+        "value": "var(--neon-line-height-ratio)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Font weight of the mobile menu"
+        },
+        "name": "--neon-font-weight-mobile-menu",
+        "value": "var(--neon-font-weight-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Height of the mobile menu indicator. This is the line that appears above the active menu item."
+        },
+        "name": "--neon-height-mobile-menu-indicator",
+        "value": "2rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Opacity of the mobile menu focus state."
+        },
+        "name": "--neon-opacity-mobile-menu-focus",
+        "value": "0.125"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Height of the mobile menu."
+        },
+        "name": "--neon-height-mobile-menu",
+        "value": "66rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonModal"
+          },
+          "text": "Offset of the modal from the center of the screen when closed."
+        },
+        "name": "--neon-margin-top-modal-closed",
+        "value": "-30vh"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonModal"
+          },
+          "text": "Offset of the modal from the center of the screen when open. This ensures that modals open closer to the natural line of sight on desktop devices."
+        },
+        "name": "--neon-margin-top-modal-open",
+        "value": "-20vh"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDropdown,NeonSelect,NeonSearch,NeonDropdownMenu"
+          },
+          "text": "Max height of the dropdown container when open."
+        },
+        "name": "--neon-max-height-dropdown",
+        "value": "280rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDropdown,NeonSelect,NeonSearch,NeonDropdownMenu"
+          },
+          "text": "Min width of the dropdown container when open."
+        },
+        "name": "--neon-min-width-dropdown",
+        "value": "200rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Default button border radius"
+        },
+        "name": "--neon-border-radius-button",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Button border radius for XL buttons"
+        },
+        "name": "--neon-border-radius-button-xl",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Outline style button border width"
+        },
+        "name": "--neon-border-width-outline-button",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Button text transformation"
+        },
+        "name": "--neon-text-transform-button",
+        "value": "none"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Button font family"
+        },
+        "name": "--neon-font-family-button",
+        "value": "var(--neon-font-family-body)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Button font weight"
+        },
+        "name": "--neon-font-weight-button",
+        "value": "var(--neon-font-weight-medium)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Button letter spacing"
+        },
+        "name": "--neon-letter-spacing-button",
+        "value": "var(--neon-letter-spacing-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Gap between buttons when using the .neon-button-group class"
+        },
+        "name": "--neon-gap-button-group",
+        "value": "var(--neon-space-8)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "Tab height"
+        },
+        "name": "--neon-height-tabs",
+        "value": "48rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "Border width of the tabs"
+        },
+        "name": "--neon-border-width-tabs",
+        "value": "2rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "Border radius of the tabs"
+        },
+        "name": "--neon-border-radius-tabs",
+        "value": "var(--neon-border-radius-0)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "Font weight of the tabs"
+        },
+        "name": "--neon-font-weight-tabs",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "Font weight of a tab when selected. NOTE: This causes reflow of the text if it is different to the default font weight."
+        },
+        "name": "--neon-font-weight-tabs-selected",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "Opacity of a tab when focussed style is applied."
+        },
+        "name": "--neon-opacity-tab-focus",
+        "value": "0.125"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Chip border radius."
+        },
+        "name": "--neon-border-radius-chip",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggleChip"
+          },
+          "text": "Font weight of the toggle chip."
+        },
+        "name": "--neon-font-weight-toggle-chip",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggleChip"
+          },
+          "text": "Border width of the toggle chip."
+        },
+        "name": "--neon-border-width-toggle-chip",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggleChip"
+          },
+          "text": "Border radius of the toggle chip."
+        },
+        "name": "--neon-border-radius-toggle-chip",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggleChip"
+          },
+          "text": "Opacity of the toggle chip in the hover state."
+        },
+        "name": "--neon-opacity-toggle-chip-hover",
+        "value": "0.125"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggleChip"
+          },
+          "text": "Opacity of the toggle chip in the hover state when checked."
+        },
+        "name": "--neon-opacity-toggle-chip-hover-checked",
+        "value": "0.85"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Scrollbar width"
+        },
+        "name": "--neon-width-scrollbar",
+        "value": "8rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Scrollbar thumb border radius"
+        },
+        "name": "--neon-border-radius-scrollbar",
+        "value": "var(--neon-border-radius-8)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTooltip"
+          },
+          "text": "Tooltip max width tooltip style"
+        },
+        "name": "--neon-tooltip-max-width",
+        "value": "144rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTooltip"
+          },
+          "text": "Tooltip max height tooltip style"
+        },
+        "name": "--neon-tooltip-max-height",
+        "value": "calc(3 * var(--neon-tooltip-max-width))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTooltip"
+          },
+          "text": "Tooltip max width popover style"
+        },
+        "name": "--neon-popover-max-width",
+        "value": "480rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTooltip"
+          },
+          "text": "Tooltip max height popover style"
+        },
+        "name": "--neon-popover-max-height",
+        "value": "calc(3 * var(--neon-tooltip-max-width))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTooltip"
+          },
+          "text": "Tooltip border width"
+        },
+        "name": "--neon-border-width-tooltip",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDrawer"
+          },
+          "text": "Drawer border width"
+        },
+        "name": "--neon-border-width-drawer",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDrawer"
+          },
+          "text": "Drawer border radius"
+        },
+        "name": "--neon-border-radius-drawer",
+        "value": "var(--neon-border-radius-0)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDrawer"
+          },
+          "text": "Drawer height"
+        },
+        "name": "--neon-height-drawer",
+        "value": "auto"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDrawer"
+          },
+          "text": "Drawer width"
+        },
+        "name": "--neon-width-drawer",
+        "value": "var(--neon-side-nav-width)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChipInput"
+          },
+          "text": "Minimum width of the chip input field."
+        },
+        "name": "--neon-min-width-chip-input",
+        "value": "10ch"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggle"
+          },
+          "text": "Toggle option margin"
+        },
+        "name": "--neon-margin-toggle-option",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggle"
+          },
+          "text": "Toggle border radius"
+        },
+        "name": "--neon-border-radius-toggle",
+        "value": "var(--neon-border-radius-0)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggle"
+          },
+          "text": "Toggle option border radius"
+        },
+        "name": "--neon-border-radius-toggle-option",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggle"
+          },
+          "text": "Border radius in the radio button style"
+        },
+        "name": "--neon-border-radius-radio-button",
+        "value": "50%"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggle"
+          },
+          "text": "Border width in the radio button style"
+        },
+        "name": "--neon-border-width-radio-button",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSwitch"
+          },
+          "text": "Border radius of the switch component"
+        },
+        "name": "--neon-border-radius-switch",
+        "value": "calc(4 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSwitch"
+          },
+          "text": "Border radius of the switch indicator"
+        },
+        "name": "--neon-border-radius-switch-indicator",
+        "value": "50%"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Note padding"
+        },
+        "name": "--neon-padding-note",
+        "value": "var(--neon-space-12)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Width of the note border for a full note border"
+        },
+        "name": "--neon-border-width-note",
+        "value": "8rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Font size of the note text"
+        },
+        "name": "--neon-font-size-note-text",
+        "value": "var(--neon-font-size-s)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Font weight of the note text"
+        },
+        "name": "--neon-font-weight-note-text",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Font size of the note title"
+        },
+        "name": "--neon-font-size-note-title",
+        "value": "var(--neon-font-size-xl)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Font weight of the note title"
+        },
+        "name": "--neon-font-weight-note-title",
+        "value": "var(--neon-font-weight-semi-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Font size of the note text on mobile"
+        },
+        "name": "--neon-font-size-note-text-mobile",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Font size of the note title on mobile"
+        },
+        "name": "--neon-font-size-note-title-mobile",
+        "value": "var(--neon-font-size-xl)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Max width of the note"
+        },
+        "name": "--neon-max-width-note",
+        "value": "100%"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Border width of the outline focus style for text elements (i.e. the underline)"
+        },
+        "name": "--neon-border-width-outline",
+        "value": "1.5rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLink"
+          },
+          "text": "Default underline thickness of the link"
+        },
+        "name": "--neon-text-decoration-thickness-link",
+        "value": "1.5rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLink"
+          },
+          "text": "Default underline thickness of the link when hovered"
+        },
+        "name": "--neon-text-decoration-thickness-link-hover",
+        "value": "1.5rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLink"
+          },
+          "text": "Offset of the link underline from the text"
+        },
+        "name": "--neon-text-underline-offset-link",
+        "value": "2rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider track height"
+        },
+        "name": "--neon-height-slider-track",
+        "value": "8rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider thumb height"
+        },
+        "name": "--neon-height-slider-thumb",
+        "value": "calc(3 * var(--neon-height-slider-track))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider thumb width"
+        },
+        "name": "--neon-width-slider-thumb",
+        "value": "var(--neon-height-slider-thumb)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider thumb border radius"
+        },
+        "name": "--neon-border-radius-slider-thumb",
+        "value": "50%"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider track border radius"
+        },
+        "name": "--neon-border-radius-slider-track",
+        "value": "var(--neon-height-slider-track)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider tooltip border radius"
+        },
+        "name": "--neon-border-radius-slider-tooltip",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Input border radius"
+        },
+        "name": "--neon-border-radius-input",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Input border width"
+        },
+        "name": "--neon-border-width-input",
+        "value": "var(--neon-border-width)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Placeholder font size"
+        },
+        "name": "--neon-font-size-placeholder",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Placeholder font style"
+        },
+        "name": "--neon-font-style-placeholder",
+        "value": "italic"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Placeholder font weight"
+        },
+        "name": "--neon-font-weight-placeholder",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Input text font weight"
+        },
+        "name": "--neon-font-weight-input",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Input text line height"
+        },
+        "name": "--neon-line-height-input",
+        "value": "var(--neon-line-height-ratio-large)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Background color opacity when input is active"
+        },
+        "name": "--neon-opacity-input-background-active",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Input font size for component size=extra-small"
+        },
+        "name": "--neon-font-size-input-xs",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Input font size for component size=small"
+        },
+        "name": "--neon-font-size-input-s",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Input font size for component size=medium"
+        },
+        "name": "--neon-font-size-input-m",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput,NeonTextarea,NeonNumber,NeonPassword"
+          },
+          "text": "Input font size for component size=large"
+        },
+        "name": "--neon-font-size-input-l",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInputIndicator"
+          },
+          "text": "Input indicator font size for component size=small"
+        },
+        "name": "--neon-font-size-input-indicator-s",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInputIndicator"
+          },
+          "text": "Input indicator font size for component size=medium"
+        },
+        "name": "--neon-font-size-input-indicator-m",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInputIndicator"
+          },
+          "text": "Input indicator font size for component size=large"
+        },
+        "name": "--neon-font-size-input-indicator-l",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInputIndicator"
+          },
+          "text": "Input indicator font weight"
+        },
+        "name": "--neon-font-weight-input-indicator",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSkeletonLoader"
+          },
+          "text": "Skeleton loader border radius"
+        },
+        "name": "--neon-border-radius-skeleton-loader",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSkeletonLoader"
+          },
+          "text": "Skeleton loader width"
+        },
+        "name": "--neon-width-skeleton-loader",
+        "value": "100%"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSkeletonLoader"
+          },
+          "text": "Skeleton loader item height"
+        },
+        "name": "--neon-height-skeleton-loader",
+        "value": "var(--neon-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSkeletonLoader"
+          },
+          "text": "Skeleton loader gap between items"
+        },
+        "name": "--neon-gap-skeleton-loader",
+        "value": "var(--neon-space-4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonExpansionPanel"
+          },
+          "text": "Expansion panel border width"
+        },
+        "name": "--neon-border-width-expansion-panel",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "HTML table border width"
+        },
+        "name": "--neon-border-width-table",
+        "value": "1rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLabel"
+          },
+          "text": "Label component border radius"
+        },
+        "name": "--neon-border-radius-label",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLabel"
+          },
+          "text": "Label component text transformation"
+        },
+        "name": "--neon-text-transform-label",
+        "value": "none"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge,NeonAvatar"
+          },
+          "text": "Badge border radius for square badges"
+        },
+        "name": "--neon-border-radius-badge",
+        "value": "var(--neon-border-radius)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge,NeonAvatar"
+          },
+          "text": "Badge image object fit property"
+        },
+        "name": "--neon-object-fit-badge-image",
+        "value": "cover"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Background gradient angle for a multicolored badge"
+        },
+        "name": "--neon-background-gradient-angle-badge",
+        "value": "45deg"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Badge icon size multiplier. This is relative to the size of the badge."
+        },
+        "name": "--neon-icon-size-multiplier-badge",
+        "value": "0.667"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Size (height) of a small Badge"
+        },
+        "name": "--neon-size-s-badge",
+        "value": "var(--neon-size-s)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Size (height) of a medium Badge"
+        },
+        "name": "--neon-size-m-badge",
+        "value": "var(--neon-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Size (height) of a large Badge"
+        },
+        "name": "--neon-size-l-badge",
+        "value": "var(--neon-size-l)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Size (height) of an XL Badge"
+        },
+        "name": "--neon-size-xl-badge",
+        "value": "var(--neon-size-xl)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Size (height) of an XXL Badge"
+        },
+        "name": "--neon-size-xxl-badge",
+        "value": "var(--neon-size-xxl)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge,NeonAvatar"
+          },
+          "text": "Size (height) of an XXXL Badge"
+        },
+        "name": "--neon-size-xxxl-badge",
+        "value": "var(--neon-size-xxxl)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonColor"
+          },
+          "text": "Color input border radius"
+        },
+        "name": "--neon-border-radius-input-color",
+        "value": "50%"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDialog"
+          },
+          "text": "Dialog max width"
+        },
+        "name": "--neon-max-width-dialog",
+        "value": "250rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDialog"
+          },
+          "text": "Dialog min height"
+        },
+        "name": "--neon-min-height-dialog",
+        "value": "275rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDialog"
+          },
+          "text": "Dialog font style"
+        },
+        "name": "--neon-font-style-dialog",
+        "value": "italic"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLinearProgress"
+          },
+          "text": "Opacity of the linear progress background"
+        },
+        "name": "--neon-opacity-background-progress",
+        "value": "0.0625"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLinearProgress"
+          },
+          "text": "Border radius of the linear progress indicator"
+        },
+        "name": "--neon-border-radius-progress-indicator",
+        "value": "calc(2 * var(--neon-base-space))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonImageCarousel"
+          },
+          "text": "Image carousel background blur radius when opened full screen"
+        },
+        "name": "--neon-blur-radius-image-carousel",
+        "value": "0"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFocusLayout"
+          },
+          "text": "Focus layout container fixed height for sticky buttons"
+        },
+        "name": "--neon-height-focus-layout-sticky-buttons",
+        "value": "72rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Tree menu section font size (top level)"
+        },
+        "name": "--neon-font-size-tree-menu-section",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Tree menu section font weight (top level)"
+        },
+        "name": "--neon-font-weight-tree-menu-section",
+        "value": "var(--neon-font-weight-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Tree menu item font size (2nd level)"
+        },
+        "name": "--neon-font-size-tree-menu-item",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Tree menu item font weight (2nd level)"
+        },
+        "name": "--neon-font-weight-tree-menu-item",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Tree menu sub menu item font size (3nd level)"
+        },
+        "name": "--neon-font-size-tree-menu-sub-menu-item",
+        "value": "var(--neon-font-size-s)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Tree menu sub menu item font weight (3nd level)"
+        },
+        "name": "--neon-font-weight-tree-menu-sub-menu-item",
+        "value": "var(--neon-font-weight-normal)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Tree menu font weight selected"
+        },
+        "name": "--neon-font-weight-tree-menu-selected",
+        "value": "var(--neon-font-weight-bold)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Tree menu padding left for items (indent)"
+        },
+        "name": "--neon-padding-left-tree-menu-items",
+        "value": "calc(var(--neon-space-24) + var(--neon-space-4))"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStickyButtons"
+          },
+          "text": "Min height of the sticky buttons container"
+        },
+        "name": "--neon-min-height-sticky-buttons",
+        "value": "72rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFilter"
+          },
+          "text": "Width of the filter content when open"
+        },
+        "name": "--neon-width-filter-content",
+        "value": "250rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonEmptyState"
+          },
+          "text": "Max width of the empty state content"
+        },
+        "name": "--neon-max-width-empty-state",
+        "value": "416rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLoadingStateCard,NeonCardList"
+          },
+          "text": "Border radius on the thumbnail placeholder in the loading state card. Set to 50% for a circular thumbnail."
+        },
+        "name": "--neon-border-radius-loading-state-card-thumbnail",
+        "value": "var(--neon-border-radius-skeleton-loader)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonHeader,NeonBasicLayout"
+          },
+          "text": "Font size of the header component subtitle"
+        },
+        "name": "--neon-font-size-header-subtitle",
+        "value": "var(--neon-font-size-m)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonCardList"
+          },
+          "text": "Set the min width of the card list grid card"
+        },
+        "name": "--neon-min-width-card-list-grid-card",
+        "value": "288rem"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonField"
+          },
+          "text": "Set the margin below the field component"
+        },
+        "name": "--neon-margin-bottom-field",
+        "value": "var(--neon-space-8)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonImageLoader"
+          },
+          "text": "The border radius of the image loader component"
+        },
+        "name": "--neon-border-radius-image-loader",
+        "value": "var(--neon-border-radius-4)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,230 @@
+{
+  "displayName": "NeonChipInput",
+  "description": "<p>\n  The <strong>NeonChipInput</strong> component is a multi-value input field where entered values are displayed as\n  chips inside the input. Values are separated by a delimiter (comma by default) and can optionally support Enter key for adding chips.\n</p>\n<p><strong>NeonChipInput</strong> supports validation of each value before it's added as a chip and displays error messages when validation fails.</p>",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "modelValue",
+      "description": "The selected model value(s). An array of NeonChipInputItem objects or an empty array if nothing is selected.",
+      "type": {
+        "name": "NeonChipInputItem[]"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => []"
+      }
+    },
+    {
+      "name": "placeholder",
+      "description": "Placeholder to display in input when there is no text entered.",
+      "type": {
+        "name": "string"
+      },
+      "required": true
+    },
+    {
+      "name": "delimiterSeparated",
+      "description": "Allow delimiter separation for adding chips.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "true"
+      }
+    },
+    {
+      "name": "enterSeparated",
+      "description": "Allow Enter key for adding chips.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "delimiter",
+      "description": "Custom delimiter character(s) for separation. Default is comma.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "','"
+      }
+    },
+    {
+      "name": "disabled",
+      "description": "Disable the input",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "size",
+      "description": "The size of the input - Small, Medium or Large.",
+      "type": {
+        "name": "NeonSize"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonSize.Medium"
+      }
+    },
+    {
+      "name": "color",
+      "description": "The color of the input.",
+      "type": {
+        "name": "NeonInputColor"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonInputColor.Primary"
+      }
+    },
+    {
+      "name": "state",
+      "description": "The state of the input",
+      "type": {
+        "name": "NeonState"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonState.Ready"
+      }
+    },
+    {
+      "name": "stateHighlight",
+      "description": "When the state is success or error, display the field with the state color indicator, e.g. border or background\ncolor.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "true"
+      }
+    },
+    {
+      "name": "stateIcon",
+      "description": "When the state is success or error, display the state icon.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "true"
+      }
+    },
+    {
+      "name": "autocomplete",
+      "description": "The HTML autocomplete mode as specified <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete#values\">here</a>.\nNOTE: No enum is provided in Neon as some values can be used in combination, please refer to the full list of values in the preceding link.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'on'"
+      }
+    },
+    {
+      "name": "inputmode",
+      "description": "The HTML input mode as specified <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inputmode\">here</a>.",
+      "type": {
+        "name": "NeonInputMode"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonInputMode.Text"
+      }
+    },
+    {
+      "name": "validateItem",
+      "description": "Validation function to validate each value before adding as chip. Should return true if valid, string error message if invalid.",
+      "type": {
+        "name": "(value: string) => boolean | string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "null"
+      }
+    },
+    {
+      "name": "errorMessage",
+      "description": "Message to display below the input field when validation fails.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "''"
+      }
+    },
+    {
+      "name": "messages",
+      "description": "The i18n messages for the component. The default messages are defined in\n<em>NeonDefaultChipInputMessages</em>. They can be overridden by passing a subset of the messages\ndefined in <em>NeonChipInputMessages</em>.",
+      "type": {
+        "name": "NeonChipInputMessages"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => NeonDefaultChipInputMessages()"
+      }
+    },
+    {
+      "name": "chipColor",
+      "description": "Color for chips in the input",
+      "type": {
+        "name": "NeonChipColor"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonChipColor.Primary"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "emitted when the user changes the chip selection.",
+      "type": {
+        "names": [
+          "NeonChipInputItem[]"
+        ]
+      }
+    },
+    {
+      "name": "validation-error",
+      "description": "emitted when validation fails for an input value.",
+      "type": {
+        "names": [
+          "string"
+        ]
+      }
+    },
+    {
+      "name": "focus",
+      "description": "Emitted when the input has gained focus",
+      "type": {
+        "names": [
+          "void"
+        ]
+      }
+    },
+    {
+      "name": "blur",
+      "description": "Emitted when the input has lost focus",
+      "type": {
+        "names": [
+          "void"
+        ]
+      }
+    }
+  ]
+}

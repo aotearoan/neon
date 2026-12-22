@@ -1,0 +1,22 @@
+import{n as N,t as k}from"./NeonCardBody-wkjXwSMo.js";import{A as E,Ct as i,D as b,Jt as s,O as n,b as L,ht as U,lt as w,t as z,v as t,y as B,yn as a}from"./_plugin-vue_export-helper-Dl-1MJI-.js";import{t as M}from"./NeonList-Cqe93Iem.js";import{t as $}from"./NeonStack-DDf5iFl_.js";import{t as D}from"./NeonCardHeader-7ALve56N.js";import{t as A}from"./ComponentDocumentation-D4S2I8FG.js";import{t as H}from"./Editor-Bq_VCZji.js";import{_ as S}from"../index.js";var T=E({name:"AppList",components:{NeonCard:N,NeonCardBody:k,NeonCardHeader:D,NeonList:M,NeonStack:$,ComponentDocumentation:A,Editor:H},setup(){const o=a(null),e=a("A vertical list of removable items"),d=a([{key:"key1",label:"Item 1"},{key:"key2",label:"Item 2"},{key:"key3",label:"Item 3"},{key:"key4",label:"Item 4"}]),V=a([...d.value]),I=a([...d.value]),v=a([...d.value]),r=a([...d.value]),m=a([...d.value]),u=a([...d.value]),p=a([...d.value]),C=y=>console.log(`${y} removed`),f=`<neon-list v-model="smallItems"
+           size="s"
+           @close="onClose"
+/>
+<neon-list v-model="mediumItems"
+           @close="onClose"
+/>
+<neon-list v-model="largeItems"
+           size="l"
+           @close="onClose"
+/>`,l=`<neon-list v-model="hcItems"
+           color="high-contrast"
+           @close="onClose"
+/>
+<neon-list v-model="brandItems"
+           color="brand"
+           @close="onClose"
+/>
+<neon-list v-model="warnItems"
+           color="warn"
+           @close="onClose"
+/>`,g='<neon-list v-model="disabledItems" :disabled="true" />';return w(()=>o.value=S.getComponentConfig("NeonList")),{menuModel:o,headline:e,sizeExamples:f,colorExamples:l,stateExamples:g,smallItems:V,mediumItems:I,largeItems:v,hcItems:r,brandItems:m,warnItems:u,disabledItems:p,onClose:C}}});function J(o,e,d,V,I,v){const r=i("neon-card-body"),m=i("neon-list"),u=i("neon-stack"),p=i("editor"),C=i("neon-card"),f=i("component-documentation");return o.menuModel?(U(),B(f,{key:0,headline:o.headline,model:o.menuModel},{default:s(()=>[n(C,null,{default:s(()=>[n(r,null,{default:s(()=>[...e[10]||(e[10]=[t("p",null,[b(" The "),t("strong",null,"NeonList"),b(" component renders a list of removable items. This can be used as an alternative to removable chips where a vertical list is more appropriate. ")],-1)])]),_:1}),n(r,null,{default:s(()=>[e[14]||(e[14]=t("h2",{class:"neon-h3"},"List sizes",-1)),n(u,{gap:"l"},{default:s(()=>[n(u,{gap:"m"},{default:s(()=>[e[11]||(e[11]=t("h4",null,"Small",-1)),n(m,{modelValue:o.smallItems,"onUpdate:modelValue":e[0]||(e[0]=l=>o.smallItems=l),size:"s",onClose:o.onClose},null,8,["modelValue","onClose"]),e[12]||(e[12]=t("h4",null,"Medium",-1)),n(m,{modelValue:o.mediumItems,"onUpdate:modelValue":e[1]||(e[1]=l=>o.mediumItems=l),onClose:o.onClose},null,8,["modelValue","onClose"]),e[13]||(e[13]=t("h4",null,"Large",-1)),n(m,{modelValue:o.largeItems,"onUpdate:modelValue":e[2]||(e[2]=l=>o.largeItems=l),size:"l",onClose:o.onClose},null,8,["modelValue","onClose"])]),_:1}),n(p,{modelValue:o.sizeExamples,"onUpdate:modelValue":e[3]||(e[3]=l=>o.sizeExamples=l)},null,8,["modelValue"])]),_:1})]),_:1}),n(r,null,{default:s(()=>[e[18]||(e[18]=t("h2",{class:"neon-h3"},"List colors",-1)),n(u,{gap:"l"},{default:s(()=>[n(u,{gap:"m"},{default:s(()=>[e[15]||(e[15]=t("h4",null,"High contrast",-1)),n(m,{modelValue:o.hcItems,"onUpdate:modelValue":e[4]||(e[4]=l=>o.hcItems=l),color:"high-contrast",onClose:o.onClose},null,8,["modelValue","onClose"]),e[16]||(e[16]=t("h4",null,"Brand",-1)),n(m,{modelValue:o.brandItems,"onUpdate:modelValue":e[5]||(e[5]=l=>o.brandItems=l),color:"brand",onClose:o.onClose},null,8,["modelValue","onClose"]),e[17]||(e[17]=t("h4",null,"Warn",-1)),n(m,{modelValue:o.warnItems,"onUpdate:modelValue":e[6]||(e[6]=l=>o.warnItems=l),color:"warn",onClose:o.onClose},null,8,["modelValue","onClose"])]),_:1}),n(p,{modelValue:o.colorExamples,"onUpdate:modelValue":e[7]||(e[7]=l=>o.colorExamples=l)},null,8,["modelValue"])]),_:1})]),_:1}),n(r,null,{default:s(()=>[e[20]||(e[20]=t("h2",{class:"neon-h3"},"List states",-1)),n(u,{gap:"l"},{default:s(()=>[n(u,{gap:"m"},{default:s(()=>[e[19]||(e[19]=t("h4",null,"Disabled",-1)),n(m,{modelValue:o.disabledItems,"onUpdate:modelValue":e[8]||(e[8]=l=>o.disabledItems=l),disabled:!0},null,8,["modelValue"])]),_:1}),n(p,{modelValue:o.stateExamples,"onUpdate:modelValue":e[9]||(e[9]=l=>o.stateExamples=l)},null,8,["modelValue"])]),_:1})]),_:1})]),_:1})]),_:1},8,["headline","model"])):L("",!0)}var Q=z(T,[["render",J]]);export{Q as default};

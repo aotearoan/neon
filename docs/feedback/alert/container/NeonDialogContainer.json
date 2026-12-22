@@ -1,0 +1,25 @@
+{
+  "displayName": "NeonDialogContainer",
+  "description": "This is an internal component for rendering alerts.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "modelValue",
+      "type": {
+        "name": "Object as () => NeonDialogMessage"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "Emitted when the user closes the dialog.",
+      "type": {
+        "names": [
+          "NeonDialogMessage"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "displayName": "NeonFilter",
+  "description": "A filtering component consisting of a button and a dropdown with a list of options. The button either displayed the\nlabel or information about the selected items (the selected item or the count of selected items).",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "modelValue",
+      "description": "The list of filter items.",
+      "type": {
+        "name": "Array as () => NeonFilterItem[]"
+      },
+      "required": true
+    },
+    {
+      "name": "label",
+      "description": "The button label. This should conform to an i18n pluralization format,\ne.g. 'Artists | {itemLabel} | {count} artists'.\nThere are two placeholders: {itemLabel} - the name of the item and {count} the count of selected items.\nNOTE: In the case nothing is selected the label should just be the filter label, e.g. 'Artists' instead of '0 Artists'.",
+      "type": {
+        "name": "string"
+      },
+      "required": true
+    },
+    {
+      "name": "color",
+      "description": "The color of the component.",
+      "type": {
+        "name": "String as () => NeonInputColor"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonInputColor.HighContrast"
+      }
+    },
+    {
+      "name": "size",
+      "description": "The size of the dropdown button.",
+      "type": {
+        "name": "String as () => NeonSize"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => NeonSize.Small"
+      }
+    },
+    {
+      "name": "disabled",
+      "description": "The disabled state of the filter buttons",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "editTitle",
+      "description": "Button title when items are selected.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Edit'"
+      }
+    },
+    {
+      "name": "clearTitle",
+      "description": "Clear button title.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Clear'"
+      }
+    },
+    {
+      "name": "resetLabel",
+      "description": "The reset filter CTA label.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Reset filter'"
+      }
+    },
+    {
+      "name": "placeholder",
+      "description": "The checkbox list filter placeholder text.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Search'"
+      }
+    },
+    {
+      "name": "closeLabel",
+      "description": "The close CTA label.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Close'"
+      }
+    },
+    {
+      "name": "showLabel",
+      "description": "The show 'n' items CTA label. This should adhere to the vue-i18n pluralization format\ne.g. 'Show {count} items | Show {count} item | Show {count} items'.\nThere is one placeholder: {count} - the count of items matching this filter.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Show {count} items | Show {count} item | Show {count} items'"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "close",
+      "description": "Emitted when the close CTA is clicked."
+    },
+    {
+      "name": "update:modelValue",
+      "description": "Emitted when the selection is changed & the 'Show' CTA is triggered.",
+      "type": {
+        "names": [
+          "Array<NeonFilterItem>"
+        ]
+      }
+    }
+  ]
+}

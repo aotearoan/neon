@@ -1,0 +1,66 @@
+{
+  "exportName": "default",
+  "displayName": "NeonDraggableCard",
+  "description": "",
+  "tags": {},
+  "props": [
+    {
+      "name": "draggable",
+      "description": "Whether the card is draggable.",
+      "required": true,
+      "type": {
+        "name": "boolean"
+      }
+    },
+    {
+      "name": "color",
+      "description": "The color used for the card hover states.",
+      "required": false,
+      "type": {
+        "name": "NeonIconColor"
+      }
+    },
+    {
+      "name": "dragIndex",
+      "description": "The index of the card currently being dragged.",
+      "required": false,
+      "type": {
+        "name": "number"
+      }
+    },
+    {
+      "name": "index",
+      "description": "The index of this card.",
+      "required": true,
+      "type": {
+        "name": "number"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "drop",
+      "description": "Emitted when a card is dropped on this card.",
+      "type": {
+        "names": [
+          "number, number"
+        ]
+      }
+    },
+    {
+      "name": "on-drag",
+      "description": "Emitted when the card is dragged or dragging stops.",
+      "type": {
+        "names": [
+          "number | undefined"
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "Default slot for displaying the card contents"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "displayName": "NeonLabelledContent",
+  "description": "A component for rendering a piece of content with a label.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "label",
+      "description": "The label to render.",
+      "type": {
+        "name": "string"
+      },
+      "required": true
+    },
+    {
+      "name": "value",
+      "description": "A single line value to render. NOTE: for more complex content use the default slot instead.",
+      "type": {
+        "name": "string"
+      }
+    },
+    {
+      "name": "important",
+      "description": "Apply an \"important\" style to the label.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "numeric",
+      "description": "Apply the \"neon-number\" style to the value.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "slot for adding labelled content. NOTE: for a single line value use the value property instead"
+    }
+  ]
+}

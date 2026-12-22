@@ -1,0 +1,1 @@
+var s=(t,l,i=0,d=!1)=>{const r=[];for(let e=i;e<t+i;e++)r.push({model:{id:`${e+1}`,title:`Title ${e+1}`,description:`Description ${e+1}`},href:l,disabled:e===t+i-1,selected:d&&e<2});return r};export{s as t};

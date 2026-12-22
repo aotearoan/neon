@@ -1,0 +1,183 @@
+{
+  "displayName": "NeonCardList",
+  "description": "TODO: consider refactoring since it's no longer just a layout component when selectable.\nRepresent lists of objects as cards. This is intended to be a more responsive replacement for tables. This component\nwill display a list of items as cards with a count (Showing x of y) and a <em>Load more</em> button to load more results.\nThere is also a slot for adding filtering or other content above the list. A slot is provided with card model & index\nparameters for customising how to display the model for each card.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "items",
+      "description": "Items to display as cards. Each item should be a NeonCardListModel.",
+      "type": {
+        "name": "Array as () => NeonCardListModel<\n  (NeonIdentifiable | (NeonIdentifiable & NeonSelectable)) & {\n    children?: NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>[];\n  }\n>[]"
+      },
+      "required": true
+    },
+    {
+      "name": "color",
+      "description": "* Specify a selection, hover & pagination accent color for the cards.",
+      "type": {
+        "name": "String as () => NeonCardListColor"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "null"
+      }
+    },
+    {
+      "name": "listStyle",
+      "description": "Specify the card list layout, either a 'List' of cards with 100% width or a responsive 'Grid' of cards.",
+      "type": {
+        "name": "String as () => NeonCardListStyle"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => NeonCardListStyle.List"
+      }
+    },
+    {
+      "name": "sortable",
+      "description": "Make cards sortable, i.e. draggable. This will add a drag handle to the card, and when there is a change in the\nsort order, this triggers a 'sort' event with the new order.\n\nNOTE: Sorting is modal, i.e. if cards are sortable then the cards cannot act as links at the same time. Use a\ntoggle switch to enable/disable sorting.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "selectable",
+      "description": "Make cards selectable.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "multiple",
+      "description": "Support selecting multiple cards.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "true"
+      }
+    },
+    {
+      "name": "loadOnDemand",
+      "description": "Model for configuring the on-demand loading layout.",
+      "type": {
+        "name": "Object as () => NeonLoadOnDemandModel"
+      }
+    },
+    {
+      "name": "pagination",
+      "description": "Model for configuring pagination, either pagination or loadOnDemand should be provided.",
+      "type": {
+        "name": "Object as () => NeonPaginationModel"
+      }
+    },
+    {
+      "name": "loading",
+      "description": "Show loading state when loading new items.",
+      "type": {
+        "name": "boolean"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "page-change",
+      "description": "Emitted when pagination is enabled and the user clicks on a page link (useful for paginated lists which are not\nthe main focus of the page, i.e. should not be deep linked).",
+      "type": {
+        "names": [
+          "number"
+        ]
+      }
+    },
+    {
+      "name": "show-more",
+      "description": "Emitted when the 'Load more' button is clicked in \"on demand\" mode.",
+      "type": {
+        "names": [
+          "void"
+        ]
+      }
+    },
+    {
+      "name": "toggle-selected",
+      "description": "Emitted when in selectable mode and the selected state of a card is toggled.",
+      "type": {
+        "names": [
+          "string, boolean"
+        ]
+      }
+    },
+    {
+      "name": "sort",
+      "description": "Emitted when the sort order of cards changes.",
+      "type": {
+        "names": [
+          "Array<NeonCardListModel<T>>",
+          "number",
+          "number"
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "filters",
+      "description": "slot for providing a filter bar component"
+    },
+    {
+      "name": "header",
+      "description": "slot for providing titles for the card list"
+    },
+    {
+      "name": "card",
+      "scoped": true,
+      "description": "slot for rendering card contents, two parameters are available:",
+      "bindings": [
+        {
+          "title": "binding",
+          "type": {
+            "name": "T"
+          },
+          "name": "model",
+          "description": "the model item to be rendered"
+        },
+        {
+          "title": "binding",
+          "type": {
+            "name": "number"
+          },
+          "name": "index",
+          "description": "the index of the item in the list"
+        }
+      ]
+    },
+    {
+      "name": "loadingStateCard",
+      "description": "override the default loading state card"
+    },
+    {
+      "name": "tree-card",
+      "scoped": true,
+      "bindings": [
+        {
+          "name": "model",
+          "title": "binding"
+        },
+        {
+          "name": "index",
+          "title": "binding"
+        }
+      ]
+    }
+  ]
+}

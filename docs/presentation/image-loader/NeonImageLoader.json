@@ -1,0 +1,81 @@
+{
+  "displayName": "NeonImageLoader",
+  "description": "NeonImageLoader is a component for rendering loading & error states for an image while asynchronously loading the\nimage in the background.\n<br/>\nUsage: define <em>max-width</em> CSS property on the NeonImageLoader component to control the size of the rendered\nimage in relation to the provided width & height used for calculating the aspect ratio. To use the object-fit\nproperty also define a CSS height property and therefore the width/height component properties are not required.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "src",
+      "description": "The source url of the image to load.",
+      "type": {
+        "name": "string"
+      },
+      "required": true
+    },
+    {
+      "name": "alt",
+      "description": "The image alt tag to render for accessibility.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "''"
+      }
+    },
+    {
+      "name": "objectFit",
+      "description": "The object fit to use for the image.",
+      "type": {
+        "name": "String as () => NeonImageObjectFit"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonImageObjectFit.NONE"
+      }
+    },
+    {
+      "name": "width",
+      "description": "The actual width of the image. NOTE: This is only used to calculate the aspect ratio of the image.",
+      "type": {
+        "name": "number"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "1"
+      }
+    },
+    {
+      "name": "height",
+      "description": "The actual height of the image. NOTE: This is only used to calculate the aspect ratio of the image.",
+      "type": {
+        "name": "number"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "1"
+      }
+    },
+    {
+      "name": "delay",
+      "description": "Add a delay to the image loading in milliseconds. NOTE: this is mainly for testing purposes.",
+      "type": {
+        "name": "number"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "0"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "load",
+      "description": "Emitted when the image is loaded."
+    },
+    {
+      "name": "error",
+      "description": "Emitted when the image loading failed."
+    }
+  ]
+}

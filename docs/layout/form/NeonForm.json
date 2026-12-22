@@ -1,0 +1,62 @@
+{
+  "displayName": "NeonForm",
+  "description": "A form container with content and actions slots. The actions area becomes sticky when explicitly enabled or when the\nform content would overflow the available viewport height.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "fullHeight",
+      "description": "Set the form container height to 100%. Used to force the buttons at the bottom of the form or another container.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "buttonPositionType",
+      "description": "Control whether the actions area is sticky, never sticky, or decided automatically.",
+      "type": {
+        "name": "NeonFormButtonPositionType"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonFormButtonPositionType.Auto"
+      }
+    },
+    {
+      "name": "gap",
+      "description": "Size of the gap between form content and actions.",
+      "type": {
+        "name": "NeonLayoutSize"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonLayoutSize.Large"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "submitted",
+      "description": "Emitted when the form is submitted.",
+      "type": {
+        "names": [
+          "void"
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "content",
+      "description": "form contents"
+    },
+    {
+      "name": "actions",
+      "description": "form actions"
+    }
+  ]
+}

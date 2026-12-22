@@ -1,0 +1,1 @@
+import{A as t,St as r,ht as o,t as a,x as n}from"./_plugin-vue_export-helper-Dl-1MJI-.js";var _=t({name:"NeonCardFooter"}),s={class:"neon-card-footer"};function d(e,l,p,c,u,f){return o(),n("div",s,[r(e.$slots,"default")])}var v=a(_,[["render",d]]);export{v as t};

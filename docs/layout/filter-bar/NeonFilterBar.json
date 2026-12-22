@@ -1,0 +1,16 @@
+{
+  "displayName": "NeonFilterBar",
+  "description": "A filter bar to be placed above a list of items providing search, filter and sort options.",
+  "tags": {},
+  "exportName": "default",
+  "slots": [
+    {
+      "name": "filters",
+      "description": "container for filters, e.g. search-filter & filter components"
+    },
+    {
+      "name": "sort",
+      "description": "sort component, e.g. select component"
+    }
+  ]
+}

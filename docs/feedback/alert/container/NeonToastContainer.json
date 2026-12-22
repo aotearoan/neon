@@ -1,0 +1,33 @@
+{
+  "displayName": "NeonToastContainer",
+  "description": "This is an internal component for rendering alerts.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "modelValue",
+      "type": {
+        "name": "Object as () => NeonToastModel[]"
+      },
+      "required": true
+    },
+    {
+      "name": "placement",
+      "type": {
+        "name": "String as () => NeonVerticalPosition"
+      },
+      "required": true
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "Emitted when the user closes a toast.",
+      "type": {
+        "names": [
+          "NeonToastModel"
+        ]
+      }
+    }
+  ]
+}

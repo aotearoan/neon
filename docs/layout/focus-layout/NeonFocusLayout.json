@@ -1,0 +1,25 @@
+{
+  "displayName": "NeonFocusLayout",
+  "description": "NeonFocusLayout is a component for a focussed page layout with no headers, footers or side navigation and a narrow\nwidth to support registration, login forms and other use cases where we want to restrict the user's focus to a single\ntask.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "stickyButtons",
+      "description": "Sticky button support on mobile",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "the page contents"
+    }
+  ]
+}

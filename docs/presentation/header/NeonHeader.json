@@ -1,0 +1,81 @@
+{
+  "displayName": "NeonHeader",
+  "description": "A header component consisting of a title, an optional subtitle, actions, labels and breadcrumbs. This component\nsupports different levels of headers including Page, Section & SubSection (`NeonHeaderLevel`).",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "title",
+      "description": "The title of the header.",
+      "type": {
+        "name": "string"
+      },
+      "required": true
+    },
+    {
+      "name": "subtitle",
+      "description": "The subtitle of the header.",
+      "type": {
+        "name": "string"
+      }
+    },
+    {
+      "name": "level",
+      "description": "The level of the header. Allows the header to be used in multiple contexts with different sizes.",
+      "type": {
+        "name": "String as () => NeonHeaderLevel"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => NeonHeaderLevel.Page"
+      }
+    },
+    {
+      "name": "breadcrumbs",
+      "description": "Breadcrumbs to display above the header (Page level only).",
+      "type": {
+        "name": "Array as () => NeonBreadcrumbLink[]"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => []"
+      }
+    },
+    {
+      "name": "backButton",
+      "description": "Whether to display a back button (Page level only).",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "backLabel",
+      "description": "Override the label for the back button (Page level only).",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Back'"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "labels",
+      "description": "a slot for adding labels/info popovers next to the title. NOTE: these are rendered in reverse order on mobile"
+    },
+    {
+      "name": "subtitle",
+      "description": "a slot for overriding the default subtitle styling and proving richer content"
+    },
+    {
+      "name": "actions",
+      "description": "a slot for adding contextual action buttons to the header. The wrapper is provided, just add the buttons here in order to apply the correct spacings"
+    }
+  ]
+}

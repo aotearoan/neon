@@ -1,0 +1,2499 @@
+[
+  {
+    "selector": ".neon .neon-mode--dark",
+    "properties": [
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Default background color. This is generally the background color of the page."
+        },
+        "name": "--neon-background-color",
+        "value": "var(--neon-color-neutral-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonCard"
+          },
+          "text": "Background color of the card."
+        },
+        "name": "--neon-background-color-card",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonCard"
+          },
+          "text": "Card border."
+        },
+        "name": "--neon-border-card",
+        "value": "none"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "primary text color variable"
+        },
+        "name": "--neon-color-text-primary",
+        "value": "var(--neon-color-text-primary-dark)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "secondary text color variable"
+        },
+        "name": "--neon-color-text-secondary",
+        "value": "var(--neon-color-text-secondary-dark)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "tertiary text color variable"
+        },
+        "name": "--neon-color-text-tertiary",
+        "value": "var(--neon-color-text-tertiary-dark)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "inverse text color variable"
+        },
+        "name": "--neon-rgb-inverse",
+        "value": "var(--neon-rgb-inverse-dark)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base high contrast color RGB values (derived from primary text color)"
+        },
+        "name": "--neon-rgb-high-contrast",
+        "value": "16, 16, 16"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base low contrast color RGB values (derived from neutral-d3 color)"
+        },
+        "name": "--neon-rgb-low-contrast",
+        "value": "45, 45, 45"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base brand color RGB values"
+        },
+        "name": "--neon-rgb-brand",
+        "value": "var(--neon-rgb-brand-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base brand accent color RGB values"
+        },
+        "name": "--neon-rgb-accent",
+        "value": "var(--neon-rgb-accent-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base primary color RGB values"
+        },
+        "name": "--neon-rgb-primary",
+        "value": "var(--neon-rgb-primary-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base info color RGB values"
+        },
+        "name": "--neon-rgb-info",
+        "value": "var(--neon-rgb-info-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base success color RGB values"
+        },
+        "name": "--neon-rgb-success",
+        "value": "var(--neon-rgb-success-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base warning color RGB values"
+        },
+        "name": "--neon-rgb-warn",
+        "value": "var(--neon-rgb-warn-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base error color RGB values"
+        },
+        "name": "--neon-rgb-error",
+        "value": "var(--neon-rgb-error-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base low contrast color variable"
+        },
+        "name": "--neon-color-low-contrast",
+        "value": "var(--neon-color-neutral-d2)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base high contrast color variable"
+        },
+        "name": "--neon-color-high-contrast",
+        "value": "var(--neon-color-text-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base brand color variable"
+        },
+        "name": "--neon-color-brand",
+        "value": "var(--neon-color-brand-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base accent color variable"
+        },
+        "name": "--neon-color-accent",
+        "value": "var(--neon-color-accent-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base primary color variable"
+        },
+        "name": "--neon-color-primary",
+        "value": "var(--neon-color-primary-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base info color variable"
+        },
+        "name": "--neon-color-info",
+        "value": "var(--neon-color-info-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base success color variable"
+        },
+        "name": "--neon-color-success",
+        "value": "var(--neon-color-success-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base warning color variable"
+        },
+        "name": "--neon-color-warn",
+        "value": "var(--neon-color-warn-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "base error color variable"
+        },
+        "name": "--neon-color-error",
+        "value": "var(--neon-color-error-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "background low contrast color variable"
+        },
+        "name": "--neon-background-color-low-contrast",
+        "value": "var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "background high contrast color variable"
+        },
+        "name": "--neon-background-color-high-contrast",
+        "value": "var(--neon-color-neutral-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "background brand color variable"
+        },
+        "name": "--neon-background-color-brand",
+        "value": "var(--neon-color-brand-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "background accent color variable"
+        },
+        "name": "--neon-background-color-accent",
+        "value": "var(--neon-color-accent-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "background primary color variable"
+        },
+        "name": "--neon-background-color-primary",
+        "value": "var(--neon-color-primary-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "background info color variable"
+        },
+        "name": "--neon-background-color-info",
+        "value": "var(--neon-color-info-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "background success color variable"
+        },
+        "name": "--neon-background-color-success",
+        "value": "var(--neon-color-success-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "background warning color variable"
+        },
+        "name": "--neon-background-color-warn",
+        "value": "var(--neon-color-warn-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "background error color variable"
+        },
+        "name": "--neon-background-color-error",
+        "value": "var(--neon-color-error-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color low contrast"
+        },
+        "name": "--neon-color-outline-low-contrast",
+        "value": "rgba(var(--neon-rgb-neutral-d2), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color high contrast"
+        },
+        "name": "--neon-color-outline-high-contrast",
+        "value": "rgba(var(--neon-rgb-neutral-l5), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color inverse"
+        },
+        "name": "--neon-color-outline-inverse",
+        "value": "rgba(var(--neon-rgb-neutral-d5), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color brand"
+        },
+        "name": "--neon-color-outline-brand",
+        "value": "rgba(var(--neon-rgb-brand), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color accent"
+        },
+        "name": "--neon-color-outline-accent",
+        "value": "rgba(var(--neon-rgb-accent), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color primary"
+        },
+        "name": "--neon-color-outline-primary",
+        "value": "rgba(var(--neon-rgb-primary), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color info"
+        },
+        "name": "--neon-color-outline-info",
+        "value": "rgba(var(--neon-rgb-info), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color success"
+        },
+        "name": "--neon-color-outline-success",
+        "value": "rgba(var(--neon-rgb-success), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color warn"
+        },
+        "name": "--neon-color-outline-warn",
+        "value": "rgba(var(--neon-rgb-warn), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Outline color error"
+        },
+        "name": "--neon-color-outline-error",
+        "value": "rgba(var(--neon-rgb-error), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "default border color"
+        },
+        "name": "--neon-border-color",
+        "value": "var(--neon-color-neutral-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "default border"
+        },
+        "name": "--neon-border",
+        "value": "var(--neon-border-width) var(--neon-border-style) var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "default HR element border"
+        },
+        "name": "--neon-border-hr",
+        "value": "1rem var(--neon-border-style) var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDropdownMenu"
+          },
+          "text": "Global hover color"
+        },
+        "name": "--neon-color-hover",
+        "value": "var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "HTML label element color"
+        },
+        "name": "--neon-color-label",
+        "value": "var(--neon-color-text-secondary)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Disabled text color variable"
+        },
+        "name": "--neon-color-disabled-text",
+        "value": "var(--neon-color-disabled-text-dark)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Disabled border color variable"
+        },
+        "name": "--neon-color-disabled-border",
+        "value": "var(--neon-color-disabled-border-dark)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Disabled background color variable"
+        },
+        "name": "--neon-color-disabled-background",
+        "value": "var(--neon-color-disabled-background-dark)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSwitch"
+          },
+          "text": "Switch color variable in off state."
+        },
+        "name": "--neon-color-switch-off",
+        "value": "var(--neon-color-neutral-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSwitch"
+          },
+          "text": "Switch indicator color"
+        },
+        "name": "--neon-color-switch-indicator",
+        "value": "var(--neon-color-neutral-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSwitch"
+          },
+          "text": "Switch inset shadow"
+        },
+        "name": "--neon-inset-shadow-switch",
+        "value": "inset 0 2rem 2rem rgba(0, 0, 0, 0.014), inset 0 4rem 4rem rgba(0, 0, 0, 0.028),\n  inset 0 12rem 12rem rgba(0, 0, 0, 0.03)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid button text color"
+        },
+        "name": "--neon-color-solid-button",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Inverse button text color"
+        },
+        "name": "--neon-color-solid-button-inverse",
+        "value": "var(--neon-color-text-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the high-contrast button top color."
+        },
+        "name": "--neon-background-solid-button-light-high-contrast",
+        "value": "var(--neon-color-text-secondary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the high-contrast button bottom color."
+        },
+        "name": "--neon-background-solid-button-dark-high-contrast",
+        "value": "var(--neon-color-text-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the inverse button top color."
+        },
+        "name": "--neon-background-solid-button-light-inverse",
+        "value": "var(--neon-color-text-secondary-light)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the inverse button bottom color value."
+        },
+        "name": "--neon-background-solid-button-dark-inverse",
+        "value": "var(--neon-color-text-primary-light)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the low-contrast button top color."
+        },
+        "name": "--neon-background-solid-button-light-low-contrast",
+        "value": "var(--neon-color-neutral-d2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the low-contrast button bottom color value."
+        },
+        "name": "--neon-background-solid-button-dark-low-contrast",
+        "value": "var(--neon-color-neutral-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the brand button top color."
+        },
+        "name": "--neon-background-solid-button-light-brand",
+        "value": "var(--neon-color-brand-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the brand button bottom color value."
+        },
+        "name": "--neon-background-solid-button-dark-brand",
+        "value": "var(--neon-color-brand-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the accent button top color."
+        },
+        "name": "--neon-background-solid-button-light-accent",
+        "value": "var(--neon-color-accent-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the accent button bottom color value."
+        },
+        "name": "--neon-background-solid-button-dark-accent",
+        "value": "var(--neon-color-accent-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the primary button top color."
+        },
+        "name": "--neon-background-solid-button-light-primary",
+        "value": "var(--neon-color-primary-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the primary button bottom color value."
+        },
+        "name": "--neon-background-solid-button-dark-primary",
+        "value": "var(--neon-color-primary-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the info button top color."
+        },
+        "name": "--neon-background-solid-button-light-info",
+        "value": "var(--neon-color-info-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the info button bottom color value."
+        },
+        "name": "--neon-background-solid-button-dark-info",
+        "value": "var(--neon-color-info-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the success button top color."
+        },
+        "name": "--neon-background-solid-button-light-success",
+        "value": "var(--neon-color-success-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the success button bottom color value."
+        },
+        "name": "--neon-background-solid-button-dark-success",
+        "value": "var(--neon-color-success-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the warn button top color."
+        },
+        "name": "--neon-background-solid-button-light-warn",
+        "value": "var(--neon-color-warn-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the warn button bottom color value."
+        },
+        "name": "--neon-background-solid-button-dark-warn",
+        "value": "var(--neon-color-warn-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the error button top color."
+        },
+        "name": "--neon-background-solid-button-light-error",
+        "value": "var(--neon-color-error-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Solid buttons support a gradient from top to bottom. This is the error button bottom color value."
+        },
+        "name": "--neon-background-solid-button-dark-error",
+        "value": "var(--neon-color-error-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Outline button background color. Generally this is transparent so it works on all backgrounds. But this variable is here if an override is ever needed."
+        },
+        "name": "--neon-background-color-outline-button",
+        "value": "transparent"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "high-contrast outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-high-contrast",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "high-contrast outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-high-contrast",
+        "value": "var(--neon-color-neutral-l5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "high-contrast outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-high-contrast",
+        "value": "var(--neon-color-neutral-l5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "inverse outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-inverse",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "inverse outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-inverse",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "inverse outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-inverse",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "low-contrast outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-low-contrast",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "low-contrast outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-low-contrast",
+        "value": "var(--neon-color-high-contrast)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "low-contrast outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-low-contrast",
+        "value": "var(--neon-color-high-contrast)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "brand outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-brand",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "brand outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-brand",
+        "value": "var(--neon-color-brand-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "brand outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-brand",
+        "value": "var(--neon-color-brand-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "accent outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-accent",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "accent outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-accent",
+        "value": "var(--neon-color-accent-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "accent outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-accent",
+        "value": "var(--neon-color-accent-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "primary outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-primary",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "primary outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-primary",
+        "value": "var(--neon-color-primary-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "primary outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-primary",
+        "value": "var(--neon-color-primary-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "info outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-info",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "info outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-info",
+        "value": "var(--neon-color-info-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "info outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-info",
+        "value": "var(--neon-color-info-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "success outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-success",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "success outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-success",
+        "value": "var(--neon-color-success-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "success outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-success",
+        "value": "var(--neon-color-success-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "warn outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-warn",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "warn outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-warn",
+        "value": "var(--neon-color-warn-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "warn outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-warn",
+        "value": "var(--neon-color-warn-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "error outline button border color."
+        },
+        "name": "--neon-border-color-outline-button-inactive-error",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "error outline button background color in hover state."
+        },
+        "name": "--neon-background-outline-button-hover-error",
+        "value": "var(--neon-color-error-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "error outline button background color in active state."
+        },
+        "name": "--neon-background-outline-button-active-error",
+        "value": "var(--neon-color-error-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Text style button background color."
+        },
+        "name": "--neon-background-color-text-button",
+        "value": "var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Text style button background color in hover state."
+        },
+        "name": "--neon-background-color-text-button-hover",
+        "value": "var(--neon-color-neutral-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonButton"
+          },
+          "text": "Text style button background color in active state."
+        },
+        "name": "--neon-background-color-text-button-active",
+        "value": "var(--neon-color-neutral-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "low-contrast note background color."
+        },
+        "name": "--neon-background-color-note",
+        "value": "var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonNote"
+          },
+          "text": "Note text color."
+        },
+        "name": "--neon-color-note",
+        "value": "var(--neon-color-text-secondary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLink"
+          },
+          "text": "Text link color (e.g. HTML anchor tag)."
+        },
+        "name": "--neon-color-link",
+        "value": "var(--neon-color-primary-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLink"
+          },
+          "text": "Text link RGB color variable. Should match the --neon-color-link color"
+        },
+        "name": "--neon-rgb-link",
+        "value": "var(--neon-rgb-primary-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLink"
+          },
+          "text": "Text link color in hover & active states."
+        },
+        "name": "--neon-color-link-hover",
+        "value": "var(--neon-color-primary-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonLink"
+          },
+          "text": "Text link color in visited state."
+        },
+        "name": "--neon-color-link-visited",
+        "value": "rgba(var(--neon-rgb-primary-l1), 0.6)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonList"
+          },
+          "text": "High contrast background color"
+        },
+        "name": "--neon-background-color-list-high-contrast",
+        "value": "var(--neon-color-neutral-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonList"
+          },
+          "text": "High contrast background hover color"
+        },
+        "name": "--neon-background-color-list-high-contrast-hover",
+        "value": "var(--neon-color-neutral-d2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonList"
+          },
+          "text": "Low contrast background color"
+        },
+        "name": "--neon-background-color-list-low-contrast",
+        "value": "var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonList"
+          },
+          "text": "Low contrast background hover color"
+        },
+        "name": "--neon-background-color-list-low-contrast-hover",
+        "value": "var(--neon-color-neutral-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonActionMenu"
+          },
+          "text": "Action menu hover color."
+        },
+        "name": "--neon-color-action-menu-hover",
+        "value": "var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMenu"
+          },
+          "text": "Default menu item color."
+        },
+        "name": "--neon-color-menu",
+        "value": "var(--neon-color-text-tertiary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMenu"
+          },
+          "text": "Selected menu item color."
+        },
+        "name": "--neon-color-menu-active",
+        "value": "var(--neon-color-text-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Mobile menu top border color."
+        },
+        "name": "--neon-border-color-top-mobile-menu",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Mobile menu background color."
+        },
+        "name": "--neon-background-color-mobile-menu",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Mobile menu item color"
+        },
+        "name": "--neon-color-mobile-menu",
+        "value": "var(--neon-color-text-tertiary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonMobileMenu"
+          },
+          "text": "Mobile menu selected item color."
+        },
+        "name": "--neon-color-mobile-menu-active",
+        "value": "var(--neon-color-text-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Page text selection background RGB color variable."
+        },
+        "name": "--neon-background-rgb-selection",
+        "value": "var(--neon-rgb-info-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "Page text selection text color."
+        },
+        "name": "--neon-color-selection",
+        "value": "black"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "HTML pre element text color."
+        },
+        "name": "--neon-color-pre",
+        "value": "var(--neon-color-primary-l3)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "HTML pre element background color."
+        },
+        "name": "--neon-background-color-pre",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggle"
+          },
+          "text": "Toggle (style=toggle) border."
+        },
+        "name": "--neon-border-toggle",
+        "value": "var(--neon-border-width) var(--neon-border-style) transparent"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggle"
+          },
+          "text": "Toggle (style=toggle) border in the checked state."
+        },
+        "name": "--neon-border-toggle-checked",
+        "value": "var(--neon-border-width) var(--neon-border-style) var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDrawer"
+          },
+          "text": "Drawer background color."
+        },
+        "name": "--neon-background-color-drawer",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggle"
+          },
+          "text": "Background color of the toggle component in the radio button style."
+        },
+        "name": "--neon-background-radio-button",
+        "value": "none"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggle"
+          },
+          "text": "Color of the radio button labels of the toggle component in the radio button style."
+        },
+        "name": "--neon-color-radio-button-label",
+        "value": "var(--neon-color-label)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput"
+          },
+          "text": "Text color of input."
+        },
+        "name": "--neon-color-input",
+        "value": "var(--neon-color-text-secondary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput"
+          },
+          "text": "Border color of input when not active."
+        },
+        "name": "--neon-border-color-input",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput"
+          },
+          "text": "Border of the input."
+        },
+        "name": "--neon-border-input",
+        "value": "var(--neon-border-width-input) var(--neon-border-style) var(--neon-border-color-input)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput"
+          },
+          "text": "Border of the input when it's in the disabled state."
+        },
+        "name": "--neon-border-input-disabled",
+        "value": "var(--neon-border-width-input) var(--neon-border-style) var(--neon-color-disabled-border)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput"
+          },
+          "text": "Background color of the input."
+        },
+        "name": "--neon-background-color-input",
+        "value": "var(--neon-color-neutral-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput"
+          },
+          "text": "Input placeholder color value."
+        },
+        "name": "--neon-color-placeholder",
+        "value": "var(--neon-color-disabled-text)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput"
+          },
+          "text": "Input background color when autofill is active."
+        },
+        "name": "--neon-background-color-autofill",
+        "value": "var(--neon-color-primary-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInput"
+          },
+          "text": "Input color when autofill is active."
+        },
+        "name": "--neon-color-autofill",
+        "value": "var(--neon-color-text-secondary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDropZone"
+          },
+          "text": "Drop zone background color."
+        },
+        "name": "--neon-background-color-drop-zone",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDropZone"
+          },
+          "text": "Drop zone color."
+        },
+        "name": "--neon-color-drop-zone",
+        "value": "var(--neon-color-text-secondary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDropZone"
+          },
+          "text": "Drop zone border."
+        },
+        "name": "--neon-border-drop-zone",
+        "value": "1rem dashed var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "Alert and toast box shadow."
+        },
+        "name": "--neon-box-shadow-alert",
+        "value": "calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "info alert background color."
+        },
+        "name": "--neon-background-color-alert-info",
+        "value": "var(--neon-color-info)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "success alert background color."
+        },
+        "name": "--neon-background-color-alert-success",
+        "value": "var(--neon-color-success)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "warn alert background color."
+        },
+        "name": "--neon-background-color-alert-warn",
+        "value": "var(--neon-color-warn)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "error alert background color."
+        },
+        "name": "--neon-background-color-alert-error",
+        "value": "var(--neon-color-error)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "info alert color."
+        },
+        "name": "--neon-color-alert-info",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "success alert color."
+        },
+        "name": "--neon-color-alert-success",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "warn alert color."
+        },
+        "name": "--neon-color-alert-warn",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "error alert color."
+        },
+        "name": "--neon-color-alert-error",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "info toast background color."
+        },
+        "name": "--neon-background-color-toast-info",
+        "value": "var(--neon-color-info)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "success toast background color."
+        },
+        "name": "--neon-background-color-toast-success",
+        "value": "var(--neon-color-success)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "warn toast background color."
+        },
+        "name": "--neon-background-color-toast-warn",
+        "value": "var(--neon-color-warn)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "error toast background color."
+        },
+        "name": "--neon-background-color-toast-error",
+        "value": "var(--neon-color-error)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "info toast color."
+        },
+        "name": "--neon-color-toast-info",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "success toast color."
+        },
+        "name": "--neon-color-toast-success",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "warn toast color."
+        },
+        "name": "--neon-color-toast-warn",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonAlert"
+          },
+          "text": "error toast color."
+        },
+        "name": "--neon-color-toast-error",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDropdown,NeonDropdownMenu,NeonSelect"
+          },
+          "text": "Border color of the dropdown component used for the separator."
+        },
+        "name": "--neon-border-color-dropdown",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDropdown,NeonDropdownMenu,NeonSelect"
+          },
+          "text": "Shadow of the dropdown component content when open."
+        },
+        "name": "--neon-box-shadow-dropdown",
+        "value": "calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDropdown,NeonDropdownMenu,NeonSelect"
+          },
+          "text": "Background color of the dropdown component content."
+        },
+        "name": "--neon-background-color-dropdown-content",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Editable badge background color"
+        },
+        "name": "--neon-background-color-editable-badge",
+        "value": "rgba(var(--neon-rgb-neutral-l3), 0.5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Editable badge background color hover"
+        },
+        "name": "--neon-background-color-editable-badge-hover",
+        "value": "rgba(var(--neon-rgb-neutral-l3), 0.25)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "High contrast badge color"
+        },
+        "name": "--neon-background-color-badge-high-contrast",
+        "value": "var(--neon-color-high-contrast)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Low contrast badge color"
+        },
+        "name": "--neon-background-color-badge-low-contrast",
+        "value": "var(--neon-color-low-contrast)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Inverse badge color"
+        },
+        "name": "--neon-background-color-badge-inverse",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Brand badge color"
+        },
+        "name": "--neon-background-color-badge-brand",
+        "value": "var(--neon-color-brand)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Accent badge color"
+        },
+        "name": "--neon-background-color-badge-accent",
+        "value": "var(--neon-color-accent)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Primary badge color"
+        },
+        "name": "--neon-background-color-badge-primary",
+        "value": "var(--neon-color-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Info badge color"
+        },
+        "name": "--neon-background-color-badge-info",
+        "value": "var(--neon-color-info)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Success badge color"
+        },
+        "name": "--neon-background-color-badge-success",
+        "value": "var(--neon-color-success)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Warning badge color"
+        },
+        "name": "--neon-background-color-badge-warn",
+        "value": "var(--neon-color-warn)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonBadge"
+          },
+          "text": "Error badge color"
+        },
+        "name": "--neon-background-color-badge-error",
+        "value": "var(--neon-color-error)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTooltip"
+          },
+          "text": "Box shadow of the tooltip."
+        },
+        "name": "--neon-box-shadow-tooltip",
+        "value": "calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTooltip"
+          },
+          "text": "Border color of the tooltip."
+        },
+        "name": "--neon-tooltip-border-color",
+        "value": "var(--neon-color-neutral-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "brand tab selected color."
+        },
+        "name": "--neon-color-tab-selected-brand",
+        "value": "var(--neon-color-brand-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "accent tab selected color."
+        },
+        "name": "--neon-color-tab-selected-accent",
+        "value": "var(--neon-color-accent-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "primary tab selected color."
+        },
+        "name": "--neon-color-tab-selected-primary",
+        "value": "var(--neon-color-primary-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "info tab selected color."
+        },
+        "name": "--neon-color-tab-selected-info",
+        "value": "var(--neon-color-info-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "success tab selected color."
+        },
+        "name": "--neon-color-tab-selected-success",
+        "value": "var(--neon-color-success-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "warn tab selected color."
+        },
+        "name": "--neon-color-tab-selected-warn",
+        "value": "var(--neon-color-warn-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "error tab selected color."
+        },
+        "name": "--neon-color-tab-selected-error",
+        "value": "var(--neon-color-error-l1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "brand tab color in the hover state."
+        },
+        "name": "--neon-color-tab-hover-brand",
+        "value": "var(--neon-color-brand-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "accent tab color in the hover state."
+        },
+        "name": "--neon-color-tab-hover-accent",
+        "value": "var(--neon-color-accent-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "primary tab color in the hover state."
+        },
+        "name": "--neon-color-tab-hover-primary",
+        "value": "var(--neon-color-primary-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "info tab color in the hover state."
+        },
+        "name": "--neon-color-tab-hover-info",
+        "value": "var(--neon-color-info-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "success tab color in the hover state."
+        },
+        "name": "--neon-color-tab-hover-success",
+        "value": "var(--neon-color-success-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "warn tab color in the hover state."
+        },
+        "name": "--neon-color-tab-hover-warn",
+        "value": "var(--neon-color-warn-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTabs"
+          },
+          "text": "error tab color in the hover state."
+        },
+        "name": "--neon-color-tab-hover-error",
+        "value": "var(--neon-color-error-l2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFooter"
+          },
+          "text": "Footer background color."
+        },
+        "name": "--neon-background-color-footer",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonFooter"
+          },
+          "text": "Border above the footer."
+        },
+        "name": "--neon-border-top-footer",
+        "value": "var(--neon-border-width-footer) var(--neon-border-color) var(--neon-border-style)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSkeletonLoader"
+          },
+          "text": "1st loading color."
+        },
+        "name": "--neon-color-loading-1",
+        "value": "#191919"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSkeletonLoader"
+          },
+          "text": "2nd loading color."
+        },
+        "name": "--neon-color-loading-2",
+        "value": "rgba(255, 255, 255, 0.02)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSkeletonLoader"
+          },
+          "text": "3rd loading color."
+        },
+        "name": "--neon-color-loading-3",
+        "value": "rgba(255, 255, 255, 0.025)"
+      },
+      {
+        "comment": {
+          "annotations": {},
+          "text": "scrollbar color."
+        },
+        "name": "--neon-color-scrollbar",
+        "value": "rgba(255, 255, 255, 0.125)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDrawer,NeonModal,NeonDialog,"
+          },
+          "text": "NeonImageCarousel Overlay background color when focussed content is open."
+        },
+        "name": "--neon-background-color-overlay",
+        "value": "rgba(var(--neon-rgb-neutral-d4), .5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonDrawer,NeonModal,NeonDialog"
+          },
+          "text": "Opaque overlay background color when focussed content is open."
+        },
+        "name": "--neon-background-color-overlay-opaque",
+        "value": "var(--neon-color-neutral-d5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "High contrast chip color"
+        },
+        "name": "--neon-color-high-contrast-chip",
+        "value": "var(--neon-color-text-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "High contrast chip background color"
+        },
+        "name": "--neon-background-color-high-contrast-chip",
+        "value": "var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "High contrast chip hover background color"
+        },
+        "name": "--neon-background-color-high-contrast-chip-hover",
+        "value": "var(--neon-color-neutral-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Low contrast chip background color"
+        },
+        "name": "--neon-color-low-contrast-chip",
+        "value": "var(--neon-color-text-tertiary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Low contrast chip background color"
+        },
+        "name": "--neon-background-color-low-contrast-chip",
+        "value": "var(--neon-color-neutral-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Low contrast chip hover background color"
+        },
+        "name": "--neon-background-color-low-contrast-chip-hover",
+        "value": "var(--neon-color-neutral-d2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Brand chip background color"
+        },
+        "name": "--neon-color-brand-chip",
+        "value": "var(--neon-color-brand)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Brand chip background color"
+        },
+        "name": "--neon-background-color-brand-chip",
+        "value": "var(--neon-color-brand-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Brand chip hover background color"
+        },
+        "name": "--neon-background-color-brand-chip-hover",
+        "value": "var(--neon-color-brand-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Accent chip background color"
+        },
+        "name": "--neon-color-accent-chip",
+        "value": "var(--neon-color-accent)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Accent chip background color"
+        },
+        "name": "--neon-background-color-accent-chip",
+        "value": "var(--neon-color-accent-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Accent chip hover background color"
+        },
+        "name": "--neon-background-color-accent-chip-hover",
+        "value": "var(--neon-color-accent-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Primary chip background color"
+        },
+        "name": "--neon-color-primary-chip",
+        "value": "var(--neon-color-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Primary chip background color"
+        },
+        "name": "--neon-background-color-primary-chip",
+        "value": "var(--neon-color-primary-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Primary chip hover background color"
+        },
+        "name": "--neon-background-color-primary-chip-hover",
+        "value": "var(--neon-color-primary-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Info chip background color"
+        },
+        "name": "--neon-color-info-chip",
+        "value": "var(--neon-color-info)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Info chip background color"
+        },
+        "name": "--neon-background-color-info-chip",
+        "value": "var(--neon-color-info-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Info chip hover background color"
+        },
+        "name": "--neon-background-color-info-chip-hover",
+        "value": "var(--neon-color-info-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Success chip background color"
+        },
+        "name": "--neon-color-success-chip",
+        "value": "var(--neon-color-success)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Success chip background color"
+        },
+        "name": "--neon-background-color-success-chip",
+        "value": "var(--neon-color-success-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Success chip hover background color"
+        },
+        "name": "--neon-background-color-success-chip-hover",
+        "value": "var(--neon-color-success-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Warn chip background color"
+        },
+        "name": "--neon-color-warn-chip",
+        "value": "var(--neon-color-warn)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Warn chip background color"
+        },
+        "name": "--neon-background-color-warn-chip",
+        "value": "var(--neon-color-warn-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Warn chip hover background color"
+        },
+        "name": "--neon-background-color-warn-chip-hover",
+        "value": "var(--neon-color-warn-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Error chip background color"
+        },
+        "name": "--neon-color-error-chip",
+        "value": "var(--neon-color-error)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Error chip background color"
+        },
+        "name": "--neon-background-color-error-chip",
+        "value": "var(--neon-color-error-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonChip"
+          },
+          "text": "Error chip hover background color"
+        },
+        "name": "--neon-background-color-error-chip-hover",
+        "value": "var(--neon-color-error-d3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggleChip"
+          },
+          "text": "Toggle chip text color."
+        },
+        "name": "--neon-color-toggle-chip-text",
+        "value": "var(--neon-color-text)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggleChip"
+          },
+          "text": "Toggle chip border color."
+        },
+        "name": "--neon-border-color-toggle-chip",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggleChip"
+          },
+          "text": "Toggle chip background color."
+        },
+        "name": "--neon-background-color-toggle-chip",
+        "value": "transparent"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonToggleChip"
+          },
+          "text": "Toggle chip text color in the checked state."
+        },
+        "name": "--neon-color-toggle-chip-text-checked",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider track color."
+        },
+        "name": "--neon-color-slider-track",
+        "value": "var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider thumb color."
+        },
+        "name": "--neon-color-slider-thumb",
+        "value": "var(--neon-color-text-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider thumb disabled color."
+        },
+        "name": "--neon-color-slider-thumb-disabled",
+        "value": "var(--neon-color-neutral-d2)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider box shadow."
+        },
+        "name": "--neon-box-shadow-slider",
+        "value": "0 -2rem 4rem 0 rgba(0, 0, 0, 0.2), 0 2rem 4rem 0 rgba(0, 0, 0, 0.3)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSlider,NeonRangeSlider"
+          },
+          "text": "Slider thumb border."
+        },
+        "name": "--neon-border-slider-thumb",
+        "value": "none"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTopNav"
+          },
+          "text": "Background color of the top nav."
+        },
+        "name": "--neon-background-color-top-nav",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTopNav"
+          },
+          "text": "Border color of the top nav."
+        },
+        "name": "--neon-border-color-top-nav",
+        "value": "var(--neon-border-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSideNav"
+          },
+          "text": "Background color of the side nav."
+        },
+        "name": "--neon-background-color-side-nav",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInputIndicator"
+          },
+          "text": "Background color of the input indicator."
+        },
+        "name": "--neon-background-color-input-indicator",
+        "value": "var(--neon-background-color-input)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonInputIndicator"
+          },
+          "text": "Color of the input indicator."
+        },
+        "name": "--neon-color-input-indicator",
+        "value": "var(--neon-color-text-tertiary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStepper"
+          },
+          "text": "Color of the stepper indicator"
+        },
+        "name": "--neon-color-stepper-indicator",
+        "value": "var(--neon-color-inverse)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonSwiper"
+          },
+          "text": "Background color of the swiper."
+        },
+        "name": "--neon-background-color-swiper",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonImageCarousel"
+          },
+          "text": "Color of the carousel navigation indicator."
+        },
+        "name": "--neon-color-image-carousel-nav-indicator",
+        "value": "var(--neon-color-neutral-d1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonImageCarousel"
+          },
+          "text": "Color of the carousel navigation indicator when in expanded mode."
+        },
+        "name": "--neon-color-image-carousel-expanded-nav-indicator",
+        "value": "var(--neon-color-neutral-d1)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonImageCarousel"
+          },
+          "text": "Color of the buttons in expanded mode."
+        },
+        "name": "--neon-color-image-carousel-expanded-button",
+        "value": "var(--neon-color-neutral-l5)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonImageCarousel"
+          },
+          "text": "Color of the disabled buttons in expanded mode."
+        },
+        "name": "--neon-color-image-carousel-expanded-button-disabled",
+        "value": "var(--neon-color-disabled-text)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonImageCarousel"
+          },
+          "text": "Background color of the buttons in expanded mode."
+        },
+        "name": "--neon-background-color-image-carousel-expanded-button",
+        "value": "var(--neon-color-neutral-d4)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonImageCarousel"
+          },
+          "text": "Color of the image label in expanded mode."
+        },
+        "name": "--neon-color-image-carousel-expanded-label",
+        "value": "var(--neon-color-text-tertiary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonImageCarousel"
+          },
+          "text": "Text shadow in expanded mode. This is necessary to make the text readable on top of the image in all cases."
+        },
+        "name": "--neon-text-shadow-image-carousel-expanded",
+        "value": "none"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Color of the tree menu section text."
+        },
+        "name": "--neon-color-tree-menu-section",
+        "value": "var(--neon-color-text-primary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Color of the tree menu item text."
+        },
+        "name": "--neon-color-tree-menu-item",
+        "value": "var(--neon-color-text-secondary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonTreeMenu"
+          },
+          "text": "Color of the tree menu sub item text."
+        },
+        "name": "--neon-color-tree-menu-sub-menu-item",
+        "value": "var(--neon-color-text-secondary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonStickyButtons"
+          },
+          "text": "Background color of the sticky button container."
+        },
+        "name": "--neon-background-color-sticky-buttons",
+        "value": "var(--neon-background-color)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonHeader,NeonBasicLayout"
+          },
+          "text": "Color of the header component subtitle"
+        },
+        "name": "--neon-color-header-subtitle",
+        "value": "var(--neon-color-text-secondary)"
+      },
+      {
+        "comment": {
+          "annotations": {
+            "component": "NeonCardList,NeonDraggableCard"
+          },
+          "text": "Background color of the hover state of the draggable card"
+        },
+        "name": "--neon-background-color-draggable-card-hover",
+        "value": "var(--neon-color-brand-d5)"
+      }
+    ]
+  }
+]

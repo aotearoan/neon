@@ -1,0 +1,19 @@
+import{n as C,o as k,t as y}from"./NeonCardBody-wkjXwSMo.js";import{A as _,Ct as p,D as d,Jt as o,O as n,ht as V,t as v,v as a,y as S,yn as i}from"./_plugin-vue_export-helper-Dl-1MJI-.js";import{t as h}from"./NeonAnchor-BdKyRGVb.js";import{t as B}from"./NeonStack-DDf5iFl_.js";import{t as A}from"./NeonCardHeader-7ALve56N.js";import{t as E}from"./Editor-Bq_VCZji.js";var b=_({name:"GettingStarted",components:{NeonAnchor:h,NeonCard:C,NeonCardBody:y,NeonCardHeader:A,NeonLink:k,NeonStack:B,Editor:E},setup(){return{darkModeExample:i('<html class="app neon neon-mode--dark">'),appClassExample:i('<div id="app" class="neon-app">'),importComponents:i(`import { NeonButton } from '@aotearoan/neon';
+
+export default defineComponent({
+  name: 'SomeComponent',
+  components: {
+    NeonButton,
+  },
+  ...
+});`),allTheSass:i(`@use '@aotearoan/neon/theme' with (
+  $neon-components: (
+      NeonAlert,
+      NeonButton,
+      NeonCard,
+      NeonCardBody,
+      NeonCardFooter,
+      NeonCardHeader,
+      NeonDrawer,
+  ),
+);`)}}});function T(l,e,w,M,H,$){const g=p("neon-card-header"),f=p("neon-card"),u=p("neon-anchor"),s=p("editor"),t=p("neon-stack"),m=p("neon-card-body"),N=p("neon-link");return V(),S(t,null,{default:o(()=>[n(f,null,{default:o(()=>[n(g,null,{default:o(()=>[...e[4]||(e[4]=[a("h1",null,"Getting Started",-1)])]),_:1})]),_:1}),n(f,null,{default:o(()=>[n(m,null,{default:o(()=>[n(u,{id:"installation"}),e[7]||(e[7]=a("h2",{class:"neon-h4"},"Installation",-1)),n(t,{gap:"l"},{default:o(()=>[n(t,{gap:"s"},{default:o(()=>[e[5]||(e[5]=a("p",null,"Install with NPM:",-1)),n(s,{language:"bash","model-value":"npm install @aotearoan/neon"})]),_:1}),n(t,{gap:"s"},{default:o(()=>[e[6]||(e[6]=a("p",null,"or yarn:",-1)),n(s,{language:"bash","model-value":"yarn add @aotearoan/neon"})]),_:1})]),_:1})]),_:1}),n(m,null,{default:o(()=>[n(u,{id:"typescript"}),e[9]||(e[9]=a("h2",{class:"neon-h4"},"Javascript/Typescript",-1)),n(t,{gap:"s"},{default:o(()=>[e[8]||(e[8]=a("p",null,"Import components and supporting classes like so:",-1)),n(s,{modelValue:l.importComponents,"onUpdate:modelValue":e[0]||(e[0]=r=>l.importComponents=r),language:"typescript"},null,8,["modelValue"])]),_:1})]),_:1}),n(m,null,{default:o(()=>[n(u,{id:"sass"}),e[12]||(e[12]=a("h2",{class:"neon-h4"},"SASS",-1)),n(t,{gap:"l"},{default:o(()=>[n(t,{gap:"s"},{default:o(()=>[e[10]||(e[10]=a("p",null,"Import the theme:",-1)),n(s,{language:"scss","model-value":"@use '@aotearoan/neon/theme';"})]),_:1}),n(t,{gap:"s"},{default:o(()=>[e[11]||(e[11]=a("p",null," Alternatively the theme can be imported with a list of used components to minimise the final package size: ",-1)),n(s,{modelValue:l.allTheSass,"onUpdate:modelValue":e[1]||(e[1]=r=>l.allTheSass=r),language:"scss"},null,8,["modelValue"])]),_:1})]),_:1})]),_:1}),n(m,null,{default:o(()=>[n(u,{id:"html"}),e[18]||(e[18]=a("h2",{class:"neon-h4"},"HTML",-1)),n(t,{gap:"l"},{default:o(()=>[n(t,{gap:"s"},{default:o(()=>[e[13]||(e[13]=a("p",null,[d(" Add the necessary "),a("em",null,"app"),d(" & "),a("em",null,"neon"),d(" styles to the HTML element as well as the light/dark mode, e.g. to set dark mode by default: ")],-1)),n(s,{modelValue:l.darkModeExample,"onUpdate:modelValue":e[2]||(e[2]=r=>l.darkModeExample=r),language:"html"},null,8,["modelValue"]),e[14]||(e[14]=a("p",null,[d("Add the "),a("em",null,"neon-app"),d(" class to the Vue app binding div:")],-1)),n(s,{modelValue:l.appClassExample,"onUpdate:modelValue":e[3]||(e[3]=r=>l.appClassExample=r),language:"html"},null,8,["modelValue"])]),_:1}),a("p",null,[e[16]||(e[16]=d(" For more information on dynamically changing the mode see ",-1)),n(N,{href:"/design/theming#dark-mode"},{default:o(()=>[...e[15]||(e[15]=[d("Dark mode",-1)])]),_:1}),e[17]||(e[17]=d(" . ",-1))])]),_:1})]),_:1})]),_:1})]),_:1})}var F=v(b,[["render",T]]);export{F as default};

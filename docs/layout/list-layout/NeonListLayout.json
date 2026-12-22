@@ -1,0 +1,203 @@
+{
+  "displayName": "NeonListLayout",
+  "description": "A page level layout component for displaying a list with a page header, filter bar, card list, pagination & an empty\nstate. Use this component directly inside the NeonPage <em>contents</em> slot.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "title",
+      "description": "The title of the header.",
+      "type": {
+        "name": "string"
+      },
+      "required": true
+    },
+    {
+      "name": "subtitle",
+      "description": "The subtitle of the header.",
+      "type": {
+        "name": "string"
+      }
+    },
+    {
+      "name": "breadcrumbs",
+      "description": "Breadcrumbs to display above the header.",
+      "type": {
+        "name": "Array as () => NeonBreadcrumbLink[]"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => []"
+      }
+    },
+    {
+      "name": "backButton",
+      "description": "Whether to display a back button",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "true"
+      }
+    },
+    {
+      "name": "backLabel",
+      "description": "Override the label for the back button",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Back'"
+      }
+    },
+    {
+      "name": "items",
+      "description": "Items to display as cards. Each item should be a NeonCardListModel.",
+      "type": {
+        "name": "Array as () => NeonCardListModel<NeonIdentifiable | (NeonIdentifiable & NeonSelectable)>[]"
+      },
+      "required": true
+    },
+    {
+      "name": "initializing",
+      "description": "Loading state for the initial load.",
+      "type": {
+        "name": "boolean"
+      }
+    },
+    {
+      "name": "loading",
+      "description": "Loading state for pagination, set when loading a new page.",
+      "type": {
+        "name": "boolean"
+      }
+    },
+    {
+      "name": "color",
+      "description": "Specify a selection/loading/hover color for the cards.",
+      "type": {
+        "name": "String as () => NeonCardListColor"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => NeonCardListColor.Brand"
+      }
+    },
+    {
+      "name": "selectable",
+      "description": "Make cards selectable.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "listStyle",
+      "description": "Specify the card list layout, either a 'List' of cards with 100% width or a responsive 'Grid' of cards.",
+      "type": {
+        "name": "String as () => NeonCardListStyle"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => NeonCardListStyle.List"
+      }
+    },
+    {
+      "name": "loadOnDemand",
+      "description": "Model for configuring the on demand loading layout.",
+      "type": {
+        "name": "Object as () => NeonLoadOnDemandModel"
+      }
+    },
+    {
+      "name": "pagination",
+      "description": "Model for configuring pagination, either pagination or loadOnDemand should be provided.",
+      "type": {
+        "name": "Object as () => NeonPaginationModel"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "page-change",
+      "description": "Emitted when the user clicks on a pagination link (useful for paginated lists which are not the main focus of the page,\ni.e. should not be deep linked).",
+      "type": {
+        "names": [
+          "number"
+        ]
+      }
+    },
+    {
+      "name": "show-more",
+      "description": "Emitted when the 'Load more' button is clicked in \"on demand\" mode.",
+      "type": {
+        "names": [
+          "void"
+        ]
+      }
+    },
+    {
+      "name": "toggle-selected",
+      "description": "Emitted when in selectable mode and the selected state of a card is toggled.",
+      "type": {
+        "names": [
+          "string, boolean"
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "labels",
+      "description": "a slot for adding labels/info popovers next to the title"
+    },
+    {
+      "name": "actions",
+      "description": "a slot for adding contextual action buttons to the header. The wrapper is provided, just add the"
+    },
+    {
+      "name": "note",
+      "description": "the insert a note into the page"
+    },
+    {
+      "name": "filters",
+      "description": "the insert a filter bar above the list"
+    },
+    {
+      "name": "header",
+      "description": "the list header"
+    },
+    {
+      "name": "card",
+      "scoped": true,
+      "description": "slot for rendering card contents, two parameters are available:",
+      "bindings": [
+        {
+          "title": "binding",
+          "type": {
+            "name": "T"
+          },
+          "name": "model",
+          "description": "the model item to be rendered"
+        },
+        {
+          "title": "binding",
+          "type": {
+            "name": "number"
+          },
+          "name": "index",
+          "description": "the index of the item in the list"
+        }
+      ]
+    },
+    {
+      "name": "emptyState",
+      "description": "page empty state rendered when there are no list items"
+    }
+  ]
+}

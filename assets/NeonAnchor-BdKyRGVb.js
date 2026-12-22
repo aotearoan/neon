@@ -1,0 +1,1 @@
+import{A as r,ht as n,t,x as o}from"./_plugin-vue_export-helper-Dl-1MJI-.js";var a=r({name:"NeonAnchor",props:{id:{type:String,required:!0}}}),_=["id"];function p(e,s,c,d,i,u){return n(),o("a",{id:e.id,class:"neon-anchor"},null,8,_)}var h=t(a,[["render",p]]);export{h as t};
