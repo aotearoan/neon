@@ -100,9 +100,9 @@ exports[`NeonCardList > renders single selectable cards 1`] = `
   <!-- @slot slot for providing a filter bar component -->
   <!--v-if-->
   <transition-group-stub tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
-    <div class="neon-toggle--table neon-toggle--null neon-toggle--vertical neon-toggle--m neon-toggle neon-card-list__card neon-card-list__card--selectable" role="radiogroup"><label aria-checked="true" aria-disabled="false" class="neon-toggle__label--checked neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input checked="" name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="1">
-        <div class="neon-toggle__radio-button">
-          <div class="neon-toggle__radio-button-indicator"></div>
+    <div data-v-bb22fa63="" class="neon-toggle--table neon-toggle--null neon-toggle--vertical neon-toggle--m neon-toggle neon-card-list__card neon-card-list__card--selectable" role="radiogroup"><label data-v-bb22fa63="" aria-checked="true" aria-disabled="false" class="neon-toggle__label--checked neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input data-v-bb22fa63="" checked="" name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="1">
+        <div data-v-bb22fa63="" class="neon-toggle__radio-button">
+          <div data-v-bb22fa63="" class="neon-toggle__radio-button-indicator"></div>
         </div>
         <!-- @slot This slot is for overriding the option rendering, it is passed two arguments:
   @binding {NeonToggleModel} option - the option for which to render additional content.
@@ -114,8 +114,8 @@ exports[`NeonCardList > renders single selectable cards 1`] = `
       <!-- @slot slot for rendering additional option content:
   @binding {NeonToggleModel} option - the option for which to render additional content.
   @binding {number} index - the index of the option in the list. -->
-      <!--v-if--><label aria-checked="false" aria-disabled="false" class="neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="2">
-        <div class="neon-toggle__radio-button">
+      <!--v-if--><label data-v-bb22fa63="" aria-checked="false" aria-disabled="false" class="neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input data-v-bb22fa63="" name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="2">
+        <div data-v-bb22fa63="" class="neon-toggle__radio-button">
           <!--v-if-->
         </div>
         <!-- @slot This slot is for overriding the option rendering, it is passed two arguments:
@@ -128,8 +128,8 @@ exports[`NeonCardList > renders single selectable cards 1`] = `
       <!-- @slot slot for rendering additional option content:
   @binding {NeonToggleModel} option - the option for which to render additional content.
   @binding {number} index - the index of the option in the list. -->
-      <!--v-if--><label aria-checked="false" aria-disabled="false" class="neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="3">
-        <div class="neon-toggle__radio-button">
+      <!--v-if--><label data-v-bb22fa63="" aria-checked="false" aria-disabled="false" class="neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input data-v-bb22fa63="" name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="3">
+        <div data-v-bb22fa63="" class="neon-toggle__radio-button">
           <!--v-if-->
         </div>
         <!-- @slot This slot is for overriding the option rendering, it is passed two arguments:
@@ -142,8 +142,8 @@ exports[`NeonCardList > renders single selectable cards 1`] = `
       <!-- @slot slot for rendering additional option content:
   @binding {NeonToggleModel} option - the option for which to render additional content.
   @binding {number} index - the index of the option in the list. -->
-      <!--v-if--><label aria-checked="false" aria-disabled="false" class="neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="4">
-        <div class="neon-toggle__radio-button">
+      <!--v-if--><label data-v-bb22fa63="" aria-checked="false" aria-disabled="false" class="neon-toggle__label--with-slot-override neon-toggle__label no-style" tabindex="0" role="radio"><input data-v-bb22fa63="" name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="4">
+        <div data-v-bb22fa63="" class="neon-toggle__radio-button">
           <!--v-if-->
         </div>
         <!-- @slot This slot is for overriding the option rendering, it is passed two arguments:
@@ -156,8 +156,8 @@ exports[`NeonCardList > renders single selectable cards 1`] = `
       <!-- @slot slot for rendering additional option content:
   @binding {NeonToggleModel} option - the option for which to render additional content.
   @binding {number} index - the index of the option in the list. -->
-      <!--v-if--><label aria-checked="false" aria-disabled="true" class="neon-toggle__label--disabled neon-toggle__label--with-slot-override neon-toggle__label no-style" role="radio"><input disabled="" name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="5">
-        <div class="neon-toggle__radio-button">
+      <!--v-if--><label data-v-bb22fa63="" aria-checked="false" aria-disabled="true" class="neon-toggle__label--disabled neon-toggle__label--with-slot-override neon-toggle__label no-style" role="radio"><input data-v-bb22fa63="" disabled="" name="neonCardListToggle" tabindex="-1" class="neon-toggle__input" type="radio" value="5">
+        <div data-v-bb22fa63="" class="neon-toggle__radio-button">
           <!--v-if-->
         </div>
         <!-- @slot This slot is for overriding the option rendering, it is passed two arguments:
