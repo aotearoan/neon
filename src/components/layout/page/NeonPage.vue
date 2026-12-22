@@ -54,6 +54,29 @@
 
   &--with-top-nav .neon-page__container {
     @include layout.min-height(100, 'var(--neon-top-nav-height)');
+
+    :deep(.neon-grid) {
+      @include responsive.responsive(larger-than-tablet) {
+        @include layout.min-height(
+          100,
+          'var(--neon-top-nav-height) + var(--neon-border-width-top-nav) + var(--neon-footer-height)'
+        );
+      }
+
+      @include responsive.responsive(tablet) {
+        @include layout.min-height(
+          100,
+          'var(--neon-top-nav-height) + var(--neon-border-width-top-nav) + var(--neon-footer-height)'
+        );
+      }
+
+      @include responsive.responsive(mobile-large) {
+        @include layout.min-height(
+          100,
+          'var(--neon-top-nav-height) + var(--neon-border-width-top-nav) + var(--neon-footer-height)'
+        );
+      }
+    }
   }
 
   &.neon-page--center {
