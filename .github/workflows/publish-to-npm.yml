@@ -22,6 +22,9 @@ jobs:
   publish-npm:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@v3
       - uses: actions/setup-node@v4
@@ -39,9 +42,7 @@ jobs:
       - run: pnpm pack
       - run: |
           VERSION=$(jq -r .version package.json)
-          pnpm publish aotearoan-neon-${VERSION}.tgz --access public
-        env:
-          NODE_AUTH_TOKEN: ${{secrets.NPM_AUTH_TOKEN}}
+          npm publish aotearoan-neon-${VERSION}.tgz --access public --provenance
   publish-gpr:
     needs: build
     runs-on: ubuntu-latest
