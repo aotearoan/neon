@@ -36,4 +36,25 @@
       color: var(--neon-color-selection);
     }
   }
+
+  .neon-button-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--neon-gap-button-group);
+
+    @include responsive.responsive(mobile-large) {
+      flex-direction: column-reverse;
+
+      & > .neon-button {
+        width: 100%;
+        justify-content: center;
+
+        .neon-button__label {
+          text-align: center;
+        }
+      }
+    }
+  }
 }
