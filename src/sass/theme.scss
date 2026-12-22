@@ -51,7 +51,6 @@ $neon-components: null !default;
   @include components.note;
   @include components.link;
   @include components.tree-menu;
-  @include components.action-menu;
   @include components.field-group;
   @include components.drawer;
   @include components.modal;
