@@ -55,6 +55,15 @@
   &--with-top-nav .neon-page__container {
     @include layout.min-height(100, 'var(--neon-top-nav-height)');
 
+    :deep(.neon-side-nav) {
+      top: var(--neon-top-nav-height);
+
+      @include responsive.responsive(larger-than-tablet) {
+        @include layout.min-height(100, 'var(--neon-top-nav-height-desktop)');
+        @include layout.height(100, 'var(--neon-top-nav-height-desktop)');
+      }
+    }
+
     :deep(.neon-grid) {
       @include responsive.responsive(larger-than-tablet) {
         @include layout.min-height(
