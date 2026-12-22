@@ -320,7 +320,7 @@
       text-align: left;
     }
 
-    &:active:not(.neon-button--disabled) {
+    &:active:not(.neon-button--disabled).neon-button--ready {
       .neon-button__label,
       .neon-icon {
         position: relative;
