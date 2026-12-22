@@ -101,6 +101,37 @@
         margin: 0 auto;
       }
     }
+
+    :deep(.neon-footer) {
+      max-width: calc(var(--neon-max-width-page) + 2 * var(--neon-gutter));
+      margin: 0 auto;
+      padding-left: var(--neon-gutter);
+      padding-right: var(--neon-gutter);
+      width: 100%;
+
+      .neon-footer__container {
+        margin: 0 auto;
+        padding: 0;
+        border-top: var(--neon-border-top-footer);
+
+        @include responsive.responsive(larger-than-tablet) {
+          max-width: 100%;
+        }
+      }
+    }
+  }
+
+  &.neon-page--left {
+    &.neon-page--with-side-nav {
+      :deep(.neon-footer) {
+        margin: 0;
+        position: relative;
+
+        .neon-footer__container {
+          z-index: var(--neon-z-index-above);
+        }
+      }
+    }
   }
 }
 </style>
