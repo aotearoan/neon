@@ -47,5 +47,9 @@
         max-width: var(--neon-max-paragraph-width);
       }
     }
+
+    & + :deep(.neon-switch) {
+      margin-top: calc(var(--neon-font-size-xs) + var(--neon-space-16));
+    }
   }
 }

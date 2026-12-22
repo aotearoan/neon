@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.switch;
   @include components.side-nav;
   @include components.button;
   @include components.label;
