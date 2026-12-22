@@ -1,5 +1,12 @@
 # Changelog
 
+## [31.0.2](https://github.com/aotearoan/neon/compare/v31.0.1...v31.0.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* npm publishing fix ([#441](https://github.com/aotearoan/neon/issues/441)) ([67c5afd](https://github.com/aotearoan/neon/commit/67c5afd20494aa074b687bd506e173bf70c54e7b))
+
 ## [31.0.1](https://github.com/aotearoan/neon/compare/v31.0.0...v31.0.1) (2026-12-22)
 
 
