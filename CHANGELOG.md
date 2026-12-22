@@ -1,5 +1,16 @@
 # Changelog
 
+## [31.0.0](https://github.com/aotearoan/neon/compare/v30.0.0...v31.0.0) (2026-12-22)
+
+
+### ⚠ BREAKING CHANGES
+
+* separate color enums ([#436](https://github.com/aotearoan/neon/issues/436))
+
+### Code Refactoring
+
+* separate color enums ([#436](https://github.com/aotearoan/neon/issues/436)) ([d9ded13](https://github.com/aotearoan/neon/commit/d9ded13bf488d10fd8beb9cabb0f69b2bc084b06))
+
 ## [30.0.0](https://github.com/aotearoan/neon/compare/v29.0.0...v30.0.0) (2026-12-21)
 
 
