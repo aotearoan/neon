@@ -31,7 +31,7 @@
 @use '../../../sass/includes/palettes';
 
 .neon-action-menu {
-  .neon-action-menu__link {
+  .neon-link.neon-action-menu__link {
     display: flex;
     flex: 1 0 auto;
     letter-spacing: var(--neon-letter-spacing-s);
@@ -91,7 +91,7 @@
       cursor: not-allowed;
     }
 
-    &-count {
+    .neon-action-menu__link-count {
       font-variant: tabular-nums;
       font-weight: var(--neon-font-weight-semi-bold);
     }
