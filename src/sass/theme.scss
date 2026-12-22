@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.label;
   @include components.badge;
   @include components.note;
   @include components.link;

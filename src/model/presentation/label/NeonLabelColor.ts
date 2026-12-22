@@ -4,8 +4,6 @@
  * @enum
  */
 export enum NeonLabelColor {
-  /** Low contrast is a more subtle neutral palette which can be used for secondary actions & supporting text. */
-  LowContrast = 'low-contrast',
   /**
    * High contrast is a higher contrast palette than can be used for increased accessibility or for a stronger black &
    * white application.
