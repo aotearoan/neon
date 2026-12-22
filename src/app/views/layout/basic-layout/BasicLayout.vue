@@ -12,8 +12,8 @@
       </neon-card-header>
       <neon-card-body>
         <neon-inline class="basic-layout__example-images" gap="l">
-          <img alt="basic layout example" src="/images/page-container.jpg" />
-          <img alt="basic layout example desktop" src="/images/page-container-desktop.jpg" />
+          <img alt="basic layout example" src="/images/basic-layout.jpg" />
+          <img alt="basic layout example desktop" src="/images/basic-layout-desktop.jpg" />
         </neon-inline>
       </neon-card-body>
       <neon-card-body>
