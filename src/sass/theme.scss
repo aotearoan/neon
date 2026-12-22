@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.top-nav;
   @include components.page;
   @include components.footer;
   @include components.grid;

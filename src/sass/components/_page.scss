@@ -47,6 +47,29 @@
           --neon-gutter: var(--neon-space-16);
         }
       }
+
+      :deep(.neon-top-nav) {
+        .neon-top-nav__container {
+          @include responsive.responsive(larger-than-tablet) {
+            --neon-gutter: var(--neon-space-80);
+          }
+
+          @include responsive.responsive(tablet) {
+            --neon-gutter: var(--neon-space-48);
+          }
+
+          @include responsive.responsive(mobile-large) {
+            --neon-gutter: var(--neon-space-32);
+          }
+
+          @include responsive.responsive(mobile) {
+            --neon-gutter: var(--neon-space-16);
+          }
+
+          max-width: calc(var(--neon-max-width-page) + 2 * var(--neon-gutter));
+          margin: 0 auto;
+        }
+      }
     }
   }
 }
