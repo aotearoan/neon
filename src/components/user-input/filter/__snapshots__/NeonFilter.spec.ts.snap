@@ -4,7 +4,7 @@ exports[`NeonFilter > filters list 1`] = `
 "<div class="neon-dropdown--with-indicator neon-dropdown--open neon-dropdown--m neon-dropdown--low-contrast neon-dropdown neon-filter">
   <div>
     <!-- @slot optionally replace the dropdown button with a custom control -->
-    <div class="neon-field-group--external neon-field-group--primary neon-field-group">
+    <div data-v-25d5d643="" class="neon-field-group--external neon-field-group--primary neon-field-group">
       <!-- @slot The slot for the inputs, buttons and input indicators to compose into a single component --><button data-v-4c90cd9e="" class="neon-button--s neon-button--high-contrast neon-button--solid neon-button--state-ready neon-button" tabindex="0" type="button" title="Edit">
         <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Item 5</span>
         <!--v-if-->

@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.field-group;
   @include components.drawer;
   @include components.modal;
   @include components.input;
