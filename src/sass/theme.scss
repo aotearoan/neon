@@ -41,7 +41,6 @@ $neon-components: null !default;
   @include components.chip;
   @include components.chip-input;
   @include components.toast-container;
-  @include components.splash-loader;
   @include components.select;
   @include components.toggle-chip;
   @include components.tooltip;
