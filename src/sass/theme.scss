@@ -38,7 +38,6 @@ $neon-components: null !default;
   * Theme components
   ************************/
   @include components.alert-container;
-  @include components.notification-counter;
   @include components.expansion-indicator;
   @include components.dropdown;
   @include components.dropdown-menu;
