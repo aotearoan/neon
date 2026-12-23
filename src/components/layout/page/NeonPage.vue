@@ -52,38 +52,70 @@
     width: 100%;
   }
 
-  &--with-top-nav .neon-page__container {
-    @include layout.min-height(100, 'var(--neon-top-nav-height)');
+  &--with-top-nav {
+    .neon-page__container {
+      @include layout.min-height(100, 'var(--neon-top-nav-height)');
 
-    :deep(.neon-side-nav) {
-      top: var(--neon-top-nav-height);
+      :deep(.neon-side-nav) {
+        top: var(--neon-top-nav-height);
 
-      @include responsive.responsive(larger-than-tablet) {
-        @include layout.min-height(100, 'var(--neon-top-nav-height-desktop)');
-        @include layout.height(100, 'var(--neon-top-nav-height-desktop)');
+        @include responsive.responsive(larger-than-tablet) {
+          @include layout.min-height(100, 'var(--neon-top-nav-height-desktop)');
+          @include layout.height(100, 'var(--neon-top-nav-height-desktop)');
+        }
+      }
+
+      :deep(.neon-grid) {
+        @include responsive.responsive(larger-than-tablet) {
+          @include layout.min-height(
+            100,
+            'var(--neon-top-nav-height) + var(--neon-border-width-top-nav) + var(--neon-footer-height)'
+          );
+        }
+
+        @include responsive.responsive(tablet) {
+          @include layout.min-height(
+            100,
+            'var(--neon-top-nav-height) + var(--neon-border-width-top-nav) + var(--neon-footer-height)'
+          );
+        }
+
+        @include responsive.responsive(mobile-large) {
+          @include layout.min-height(
+            100,
+            'var(--neon-top-nav-height) + var(--neon-border-width-top-nav) + var(--neon-footer-height)'
+          );
+        }
       }
     }
 
-    :deep(.neon-grid) {
-      @include responsive.responsive(larger-than-tablet) {
-        @include layout.min-height(
-          100,
-          'var(--neon-top-nav-height) + var(--neon-border-width-top-nav) + var(--neon-footer-height)'
-        );
+    :deep(.neon-drawer--top) {
+      .neon-drawer__overlay {
+        z-index: var(--neon-z-index-above-2);
       }
 
-      @include responsive.responsive(tablet) {
-        @include layout.min-height(
-          100,
-          'var(--neon-top-nav-height) + var(--neon-border-width-top-nav) + var(--neon-footer-height)'
-        );
+      .neon-drawer__container {
+        z-index: var(--neon-z-index-above-2);
+      }
+    }
+
+    :deep(.neon-drawer--top) {
+      .neon-drawer__container {
+        @include responsive.responsive(larger-than-tablet) {
+          margin-top: var(--neon-top-nav-height-desktop);
+        }
+
+        @include responsive.responsive(tablet) {
+          margin-top: var(--neon-top-nav-height-tablet);
+        }
+
+        @include responsive.responsive(mobile-large) {
+          margin-top: var(--neon-top-nav-height-mobile);
+        }
       }
 
-      @include responsive.responsive(mobile-large) {
-        @include layout.min-height(
-          100,
-          'var(--neon-top-nav-height) + var(--neon-border-width-top-nav) + var(--neon-footer-height)'
-        );
+      &:not(.neon-drawer--open) .neon-drawer__container {
+        margin-top: -200%;
       }
     }
   }

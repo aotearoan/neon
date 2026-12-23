@@ -1,6 +1,7 @@
 // This structure allows you to not only use the theme and light/dark modes,
 // but to also use the defined variables, mixins and functions in your own components and pages.
 @use '../sass/includes/responsive';
+@use '../sass/includes/scrollbars';
 @use '../sass/theme';
 @use './sass/fonts';
 @use './sass/global';
@@ -54,6 +55,17 @@
           margin-left: var(--neon-space-8);
         }
       }
+    }
+
+    .app__drawer-menu,
+    .app__drawer-filter {
+      padding: var(--neon-space-16);
+    }
+
+    .app__drawer-menu {
+      overflow-x: hidden;
+      overflow-y: auto;
+      @include scrollbars.scrollbars;
     }
 
     .homepage-logo {

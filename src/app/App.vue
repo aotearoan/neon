@@ -14,28 +14,26 @@
               @click="menuOpen = true"
             />
             <neon-drawer :full-width="true" :open="menuOpen" class="app-side-nav" @close="menuOpen = false">
-              <div class="neon-side-nav__sticky">
+              <div class="app__drawer-filter">
                 <label class="menu-filter" for="menuFilterDrawer">Filter menu</label>
                 <neon-input id="menuFilterDrawer" v-model="indexFilter" placeholder="Filter" type="text" />
               </div>
-              <div class="neon-side-nav__scrolling">
-                <div class="neon-side-nav__scrolling-container">
-                  <neon-expansion-panel
-                    v-for="section in filteredModel"
-                    :key="section.group"
-                    v-model="section.expanded"
-                    :full-width="true"
-                    :label="section.group"
-                    class="menu-expansion-panel"
-                  >
-                    <neon-tree-menu
-                      :id="`sideNavMenu${section.group}`"
-                      v-model="section.children"
-                      :exact-highlighting="true"
-                      :expand-all="expandAll"
-                    />
-                  </neon-expansion-panel>
-                </div>
+              <div class="app__drawer-menu">
+                <neon-expansion-panel
+                  v-for="section in filteredModel"
+                  :key="section.group"
+                  v-model="section.expanded"
+                  :full-width="true"
+                  :label="section.group"
+                  class="menu-expansion-panel"
+                >
+                  <neon-tree-menu
+                    :id="`sideNavMenu${section.group}`"
+                    v-model="section.children"
+                    :exact-highlighting="true"
+                    :expand-all="expandAll"
+                  />
+                </neon-expansion-panel>
               </div>
             </neon-drawer>
             <neon-link aria-label="home" class="homepage-link" href="/" no-style outline-style="none">
