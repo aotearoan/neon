@@ -152,7 +152,7 @@ export default defineComponent({
       if (child.anchors) {
         return child.anchors.map((anchor) => ({
           label: anchor || '',
-          href: `/${path}/${child.path}#${anchor.toLowerCase().replace(/\\s/g, '-')}`,
+          href: `/${path}/${child.path}#${anchor.toLowerCase().replace(/\s+/g, '-')}`,
         }));
       } else if (child.children) {
         return child.children.map((subMenuItem) => ({

@@ -88,7 +88,7 @@
         }
       }
 
-      .neon-anchor {
+      :deep(.neon-anchor) {
         position: absolute;
         @include responsive.responsive(larger-than-tablet) {
           top: calc(-1 * var(--neon-top-nav-height-desktop));
