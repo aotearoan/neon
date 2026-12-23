@@ -38,7 +38,7 @@ exports[`NeonMenu > renders menu 1`] = `
         </div>
       </a></li>
     <li class="neon-menu__item" role="menuitem">
-      <div data-v-94647a3d="" class="neon-dropdown--open-on-hover neon-dropdown--l neon-dropdown--brand neon-dropdown neon-dropdown-menu--brand neon-dropdown-menu">
+      <div data-v-94647a3d="" data-v-38c88113="" class="neon-dropdown--open-on-hover neon-dropdown--l neon-dropdown--brand neon-dropdown neon-dropdown-menu--brand neon-dropdown-menu">
         <div data-v-94647a3d="">
           <!-- @slot optionally replace the dropdown button with a custom control -->
           <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--l neon-button--brand neon-button--text neon-button--state-ready neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="false" aria-haspopup="true">
@@ -49,25 +49,25 @@ exports[`NeonMenu > renders menu 1`] = `
         <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
         <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content">
           <!-- @slot The content of the open dropdown -->
-          <ul class="no-style neon-dropdown-menu__items" role="menu">
-            <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
+          <ul data-v-38c88113="" class="no-style neon-dropdown-menu__items" role="menu">
+            <li data-v-38c88113="" class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" data-v-38c88113="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-dropdown-menu__item-link" tabindex="0" role="menuitem">
                 <!-- @slot the content of the link -->
-                <!--v-if--><span class="neon-dropdown-menu__item-label">Description</span>
+                <!--v-if--><span data-v-38c88113="" class="neon-dropdown-menu__item-label">Description</span>
               </a></li>
-            <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
+            <li data-v-38c88113="" class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" data-v-38c88113="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-dropdown-menu__item-link" tabindex="0" role="menuitem">
                 <!-- @slot the content of the link -->
-                <!--v-if--><span class="neon-dropdown-menu__item-label">API</span>
+                <!--v-if--><span data-v-38c88113="" class="neon-dropdown-menu__item-label">API</span>
               </a></li>
-            <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
+            <li data-v-38c88113="" class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" data-v-38c88113="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-dropdown-menu__item-link" tabindex="0" role="menuitem">
                 <!-- @slot the content of the link -->
-                <!--v-if--><span class="neon-dropdown-menu__item-label">Examples</span>
+                <!--v-if--><span data-v-38c88113="" class="neon-dropdown-menu__item-label">Examples</span>
               </a></li>
           </ul>
         </div>
       </div>
     </li>
   </ul>
-  <div data-v-94647a3d="" class="neon-dropdown--open-on-hover neon-dropdown--icon-only neon-dropdown--l neon-dropdown--brand neon-dropdown neon-dropdown-menu--brand neon-dropdown-menu neon-menu__responsive-menu--hidden neon-menu__responsive-menu neon-menu__responsive-menu--hidden neon-menu__responsive-menu" hidden="">
+  <div data-v-94647a3d="" data-v-38c88113="" class="neon-dropdown--open-on-hover neon-dropdown--icon-only neon-dropdown--l neon-dropdown--brand neon-dropdown neon-dropdown-menu--brand neon-dropdown-menu neon-menu__responsive-menu--hidden neon-menu__responsive-menu neon-menu__responsive-menu--hidden neon-menu__responsive-menu" hidden="">
     <div data-v-94647a3d="">
       <!-- @slot optionally replace the dropdown button with a custom control -->
       <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--l neon-button--brand neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="false" aria-haspopup="true">
@@ -82,7 +82,7 @@ exports[`NeonMenu > renders menu 1`] = `
     <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
     <div data-v-94647a3d="" class="neon-dropdown__content--bottom-right neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
-      <ul class="no-style neon-dropdown-menu__items" role="menu"></ul>
+      <ul data-v-38c88113="" class="no-style neon-dropdown-menu__items" role="menu"></ul>
     </div>
   </div>
 </nav>"
