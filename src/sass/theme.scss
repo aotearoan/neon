@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.tooltip;
   @include components.menu;
   @include components.list;
   @include components.filter-list;
