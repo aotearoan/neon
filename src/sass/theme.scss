@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.expansion-panel;
   @include components.input-indicator;
   @include components.skeleton-loader;
   @include components.chip;
