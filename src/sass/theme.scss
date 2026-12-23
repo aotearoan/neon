@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.input-indicator;
   @include components.chip;
   @include components.chip-input;
   @include components.toast-container;

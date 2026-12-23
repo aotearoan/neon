@@ -90,6 +90,7 @@
 
     :deep(.neon-input-indicator) {
       background-color: var(--neon-background-color-input);
+      border: none;
 
       &:not(:last-child) {
         .neon-input-indicator__label {
