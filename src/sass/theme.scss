@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.modal;
   @include components.input;
   @include components.drop-zone;
   @include components.file;
