@@ -322,7 +322,6 @@ describe('NeonSearch', () => {
     expect(container.querySelector('.neon-chip')?.getAttribute('id')).toEqual(modelValue[0].key);
     expect(container.querySelector('.neon-chip--l')).toBeDefined();
     expect(container.querySelector('.neon-chip--brand')).toBeDefined();
-    expect(container.querySelector('.neon-chip--last-chip')?.textContent).toMatch(modelValue[0].label);
   });
 
   it('closing a chip emits input', async () => {

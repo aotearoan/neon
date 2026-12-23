@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.chip-input;
   @include components.toast-container;
   @include components.select;
   @include components.toggle-chip;
@@ -45,7 +44,6 @@ $neon-components: null !default;
   @include components.menu;
   @include components.list;
   @include components.filter-list;
-  @include components.search;
   @include components.color;
   @include components.number;
   @include components.slider;
