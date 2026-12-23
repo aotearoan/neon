@@ -37,8 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.alert-container;
-  @include components.expansion-indicator;
   @include components.dropdown;
   @include components.dropdown-menu;
   @include components.anchor;
@@ -90,4 +88,5 @@ $neon-components: null !default;
   @include components.focus-layout;
   @include components.image-loader;
   @include components.form;
+  @include components.alert-container;
 }
