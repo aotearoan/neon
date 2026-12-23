@@ -3,25 +3,25 @@
 exports[`NeonMenu > renders menu 1`] = `
 "<nav class="neon-menu__wrapper">
   <ul class="neon-menu--brand neon-menu--l neon-menu no-style" role="menubar">
-    <li class="neon-menu__item" role="menuitem"><a href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0">
+    <li class="neon-menu__item" role="menuitem"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0">
         <!-- @slot the content of the link -->
         <div class="neon-menu__link-container" tabindex="-1">
           <!--v-if--><span class="neon-menu__item-label">Action Menu</span>
         </div>
       </a></li>
-    <li class="neon-menu__item" role="menuitem"><a href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0">
+    <li class="neon-menu__item" role="menuitem"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0">
         <!-- @slot the content of the link -->
         <div class="neon-menu__link-container" tabindex="-1">
           <!--v-if--><span class="neon-menu__item-label">Link</span>
         </div>
       </a></li>
-    <li class="neon-menu__item" role="menuitem"><a href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0">
+    <li class="neon-menu__item" role="menuitem"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0">
         <!-- @slot the content of the link -->
         <div class="neon-menu__link-container" tabindex="-1">
           <!--v-if--><span class="neon-menu__item-label">Menu</span>
         </div>
       </a></li>
-    <li class="neon-menu__item" role="menuitem"><a class="neon-link--no-style neon-link--outline-none neon-link" tabindex="0">
+    <li class="neon-menu__item" role="menuitem"><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link" tabindex="0">
         <!-- @slot the content of the link -->
         <div class="neon-menu__link-container" tabindex="-1">
           <div data-v-1e93cb2e="" class="neon-icon--name-contrast neon-icon--high-contrast neon-icon neon-menu__item-icon"><svg id="click-linkMenuIcon" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 512 512">
@@ -31,7 +31,7 @@ exports[`NeonMenu > renders menu 1`] = `
           </div><span class="neon-menu__item-label">Click link</span>
         </div>
       </a></li>
-    <li class="neon-menu__item--disabled neon-menu__item" role="menuitem"><a class="neon-link--no-style neon-link--outline-none neon-link" tabindex="-1">
+    <li class="neon-menu__item--disabled neon-menu__item" role="menuitem"><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link" tabindex="-1">
         <!-- @slot the content of the link -->
         <div class="neon-menu__link-container" tabindex="-1">
           <!--v-if--><span class="neon-menu__item-label">Disabled</span>
@@ -50,15 +50,15 @@ exports[`NeonMenu > renders menu 1`] = `
         <div class="neon-dropdown__content--bottom-left neon-dropdown__content">
           <!-- @slot The content of the open dropdown -->
           <ul class="no-style neon-dropdown-menu__items" role="menu">
-            <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
+            <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
                 <!-- @slot the content of the link -->
                 <!--v-if--><span class="neon-dropdown-menu__item-label">Description</span>
               </a></li>
-            <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
+            <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
                 <!-- @slot the content of the link -->
                 <!--v-if--><span class="neon-dropdown-menu__item-label">API</span>
               </a></li>
-            <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
+            <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
                 <!-- @slot the content of the link -->
                 <!--v-if--><span class="neon-dropdown-menu__item-label">Examples</span>
               </a></li>

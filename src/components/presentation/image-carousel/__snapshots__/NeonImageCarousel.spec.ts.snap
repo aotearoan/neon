@@ -39,22 +39,22 @@ exports[`NeonImageCarousel > renders carousel 1`] = `
     <div class="neon-stack--gap-s neon-stack neon-image-carousel__nav-container">
       <!-- @slot stack contents -->
       <div class="neon-inline--gap-s neon-inline neon-image-carousel__nav" tabindex="-1">
-        <!-- @slot inline contents --><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 1" role="button">
+        <!-- @slot inline contents --><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 1" role="button">
           <!-- @slot the content of the link -->
           <div class="neon-image-carousel__nav-item--active neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>
           </div>
-        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 2" role="button">
+        </a><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 2" role="button">
           <!-- @slot the content of the link -->
           <div class="neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>
           </div>
-        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 3" role="button">
+        </a><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 3" role="button">
           <!-- @slot the content of the link -->
           <div class="neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>
           </div>
-        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 4" role="button">
+        </a><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 4" role="button">
           <!-- @slot the content of the link -->
           <div class="neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>
@@ -105,22 +105,22 @@ exports[`NeonImageCarousel > renders carousel without label 1`] = `
     <div class="neon-stack--gap-s neon-stack neon-image-carousel__nav-container">
       <!-- @slot stack contents -->
       <div class="neon-inline--gap-s neon-inline neon-image-carousel__nav" tabindex="-1">
-        <!-- @slot inline contents --><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 1" role="button">
+        <!-- @slot inline contents --><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 1" role="button">
           <!-- @slot the content of the link -->
           <div class="neon-image-carousel__nav-item--active neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>
           </div>
-        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 2" role="button">
+        </a><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 2" role="button">
           <!-- @slot the content of the link -->
           <div class="neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>
           </div>
-        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 3" role="button">
+        </a><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 3" role="button">
           <!-- @slot the content of the link -->
           <div class="neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>
           </div>
-        </a><a class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 4" role="button">
+        </a><a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-image-carousel__nav-item-link" tabindex="0" aria-label="Display image 4" role="button">
           <!-- @slot the content of the link -->
           <div class="neon-image-carousel__nav-item" tabindex="-1">
             <div class="neon-image-carousel__nav-item-indicator"></div>

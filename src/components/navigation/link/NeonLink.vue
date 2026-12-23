@@ -44,7 +44,7 @@
       v-if="externalIndicator"
       class="neon-link__external-indicator"
       color="low-contrast"
-      name="share-external-link-1"
+      name="link-external"
     />
   </a>
   <a
@@ -64,3 +64,32 @@
 </template>
 
 <script lang="ts" src="./NeonLink.ts" />
+
+<style lang="scss" scoped>
+@use '../../../sass/includes/outline';
+@use '../../../sass/includes/link';
+
+.neon-link {
+  @include link.neon-link-style;
+
+  &__external-indicator {
+    width: var(--neon-font-size-s);
+    height: var(--neon-font-size-s);
+    margin-left: var(--neon-space-8);
+    vertical-align: -2rem;
+  }
+
+  &.neon-link--outline-text.neon-link--with-external-indicator {
+    &:after {
+      width: calc(100% - 4.5 * var(--neon-space-4));
+    }
+
+    &:hover,
+    &:focus-visible {
+      &:after {
+        width: calc(100% - 4.5 * var(--neon-space-4));
+      }
+    }
+  }
+}
+</style>

@@ -1,4 +1,4 @@
-@use '../includes/outline';
+@use './outline';
 
 @mixin neon-link-style {
   cursor: pointer;
@@ -8,7 +8,6 @@
   &:not(.neon-button) {
     display: inline-flex;
     width: fit-content;
-
     color: var(--neon-color-link);
     transition: color ease-in-out var(--neon-animation-speed-fast);
     text-decoration: underline;
@@ -41,49 +40,17 @@
       pointer-events: none;
       touch-action: none;
     }
-  }
 
-  &.neon-link--no-style:not(.neon-button) {
-    text-decoration: none;
-
-    &,
-    &:visited,
-    &:active,
-    &:hover {
-      color: inherit;
-    }
-
-    &.neon-link {
+    &.neon-link--no-style {
       @include outline.focus-outline-styles(var(--neon-rgb-link));
-    }
-  }
-}
 
-a[href] {
-  @include neon-link-style;
-}
+      text-decoration: none;
 
-@mixin link {
-  .neon-link {
-    @include neon-link-style;
-
-    &__external-indicator {
-      width: var(--neon-font-size-s);
-      height: var(--neon-font-size-s);
-      margin-left: var(--neon-space-8);
-      vertical-align: -2rem;
-    }
-
-    &.neon-link--outline-text.neon-link--with-external-indicator {
-      &:after {
-        width: calc(100% - 4.5 * var(--neon-space-4));
-      }
-
-      &:hover,
-      &:focus-visible {
-        &:after {
-          width: calc(100% - 4.5 * var(--neon-space-4));
-        }
+      &,
+      &:visited,
+      &:active,
+      &:hover {
+        color: inherit;
       }
     }
   }

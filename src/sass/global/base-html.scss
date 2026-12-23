@@ -1,5 +1,6 @@
 @use '../includes/scrollbars';
 @use '../includes/layout';
+@use '../includes/link';
 @use '../includes/responsive';
 
 // base HTML & body styles required for initialising Neon.
@@ -80,5 +81,9 @@
     @include responsive.responsive(mobile-large) {
       font-size: var(--neon-font-size-note-text-mobile);
     }
+  }
+
+  a[href] {
+    @include link.neon-link-style;
   }
 }
