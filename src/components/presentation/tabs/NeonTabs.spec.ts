@@ -104,17 +104,21 @@ describe('NeonTabs', () => {
   it('renders tabindex selected', () => {
     const { html } = harness;
     expect(html()).toMatch(
-      '<a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-tabs__menu-item--selected neon-tabs__menu-item" tabindex="-1" id="tab2Button" aria-controls="tab2" aria-selected="true" role="tab">',
+      '<a data-v-a3ef7415="" data-v-631d936c="" class="neon-link--no-style neon-link--outline-none neon-link neon-tabs__menu-item--selected neon-tabs__menu-item" tabindex="-1" id="tab2Button" aria-controls="tab2" aria-selected="true" role="tab">',
     );
-    expect(html()).toMatch('<div id="tab2ButtonContainer" tabindex="0" class="neon-tabs__menu-item-container">');
+    expect(html()).toMatch(
+      '<div data-v-631d936c="" id="tab2ButtonContainer" tabindex="0" class="neon-tabs__menu-item-container">',
+    );
   });
 
   it('renders tabindex unselected', () => {
     const { html } = harness;
     expect(html()).toMatch(
-      '<a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-tabs__menu-item" tabindex="-1" id="tab1Button" aria-controls="tab1" aria-selected="false" role="tab">',
+      '<a data-v-a3ef7415="" data-v-631d936c="" class="neon-link--no-style neon-link--outline-none neon-link neon-tabs__menu-item" tabindex="-1" id="tab1Button" aria-controls="tab1" aria-selected="false" role="tab">',
     );
-    expect(html()).toMatch('<div id="tab1ButtonContainer" tabindex="-1" class="neon-tabs__menu-item-container">');
+    expect(html()).toMatch(
+      '<div data-v-631d936c="" id="tab1ButtonContainer" tabindex="-1" class="neon-tabs__menu-item-container">',
+    );
   });
 
   it('renders tab label', () => {
@@ -130,7 +134,7 @@ describe('NeonTabs', () => {
   it('renders tab icon selected', () => {
     const { html } = harness;
     expect(html()).toMatch(
-      '<a data-v-a3ef7415="" class="neon-link--no-style neon-link--outline-none neon-link neon-tabs__menu-item--selected neon-tabs__menu-item" tabindex="-1" id="tab2Button" aria-controls="tab2" aria-selected="true" role="tab">',
+      '<a data-v-a3ef7415="" data-v-631d936c="" class="neon-link--no-style neon-link--outline-none neon-link neon-tabs__menu-item--selected neon-tabs__menu-item" tabindex="-1" id="tab2Button" aria-controls="tab2" aria-selected="true" role="tab">',
     );
   });
 
