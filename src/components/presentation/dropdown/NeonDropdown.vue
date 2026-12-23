@@ -26,7 +26,6 @@
             :disabled="disabled"
             :icon="icon"
             :icon-aria-label="iconAriaLabel"
-            :icon-position="dropdownStyle === 'input' ? 'right' : 'left'"
             :indicator="indicator"
             :indicator-expanded="modelValue"
             :label="label"

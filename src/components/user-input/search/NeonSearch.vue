@@ -115,11 +115,11 @@
     &--#{$color} {
       .neon-search__option {
         &--selected {
-          background-color: rgba(var(--neon-rgb-#{$color}), 0.2);
+          background-color: var(--neon-color-hover-#{$color}-2);
         }
 
         &--highlighted:not(.neon-search__option--selected) {
-          background-color: rgba(var(--neon-rgb-#{$color}), 0.05);
+          background-color: var(--neon-color-hover-#{$color}-2);
         }
       }
     }

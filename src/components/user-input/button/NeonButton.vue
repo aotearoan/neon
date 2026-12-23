@@ -19,7 +19,7 @@
         buttonStyle === NeonButtonStyle.Solid
           ? NeonButtonColor.Inverse
           : buttonStyle === NeonButtonStyle.Input
-            ? NeonButtonColor.LowContrast
+            ? NeonButtonColor.HighContrast
             : color
       "
       :disabled="disabled"
@@ -47,7 +47,7 @@
             ? NeonButtonColor.HighContrast
             : NeonButtonColor.Inverse
           : buttonStyle === NeonButtonStyle.Input
-            ? NeonButtonColor.LowContrast
+            ? NeonButtonColor.HighContrast
             : color
       "
       :disabled="disabled"
@@ -63,7 +63,9 @@
           ? color
           : buttonStyle === NeonButtonStyle.Solid && color === NeonButtonColor.LowContrast
             ? NeonButtonColor.HighContrast
-            : NeonButtonColor.Inverse
+            : buttonStyle === NeonButtonStyle.Input
+              ? NeonButtonColor.LowContrast
+              : NeonButtonColor.Inverse
       "
       :disabled="disabled"
       :expanded="indicatorExpanded"

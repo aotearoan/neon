@@ -37,8 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.toast-container;
-  @include components.select;
   @include components.toggle-chip;
   @include components.tooltip;
   @include components.menu;
@@ -78,4 +76,5 @@ $neon-components: null !default;
   @include components.image-loader;
   @include components.form;
   @include components.alert-container;
+  @include components.toast-container;
 }
