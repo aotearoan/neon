@@ -38,16 +38,16 @@ exports[`NeonMenu > renders menu 1`] = `
         </div>
       </a></li>
     <li class="neon-menu__item" role="menuitem">
-      <div class="neon-dropdown--open-on-hover neon-dropdown--l neon-dropdown--brand neon-dropdown neon-dropdown-menu--brand neon-dropdown-menu">
-        <div>
+      <div data-v-94647a3d="" class="neon-dropdown--open-on-hover neon-dropdown--l neon-dropdown--brand neon-dropdown neon-dropdown-menu--brand neon-dropdown-menu">
+        <div data-v-94647a3d="">
           <!-- @slot optionally replace the dropdown button with a custom control -->
-          <div class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" class="neon-button--l neon-button--brand neon-button--text neon-button--state-ready neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="false" aria-haspopup="true">
+          <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--l neon-button--brand neon-button--text neon-button--state-ready neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="false" aria-haspopup="true">
               <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Tree Menu</span>
               <!--v-if-->
             </button></div>
         </div>
-        <div class="neon-dropdown__click-blocker"></div>
-        <div class="neon-dropdown__content--bottom-left neon-dropdown__content">
+        <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
+        <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content">
           <!-- @slot The content of the open dropdown -->
           <ul class="no-style neon-dropdown-menu__items" role="menu">
             <li class="neon-dropdown-menu__item--l neon-dropdown-menu__item" tabindex="0"><a data-v-a3ef7415="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link" tabindex="0" role="menuitem">
@@ -67,10 +67,10 @@ exports[`NeonMenu > renders menu 1`] = `
       </div>
     </li>
   </ul>
-  <div class="neon-dropdown--open-on-hover neon-dropdown--icon-only neon-dropdown--l neon-dropdown--brand neon-dropdown neon-dropdown-menu--brand neon-dropdown-menu neon-menu__responsive-menu--hidden neon-menu__responsive-menu neon-menu__responsive-menu--hidden neon-menu__responsive-menu" hidden="">
-    <div>
+  <div data-v-94647a3d="" class="neon-dropdown--open-on-hover neon-dropdown--icon-only neon-dropdown--l neon-dropdown--brand neon-dropdown neon-dropdown-menu--brand neon-dropdown-menu neon-menu__responsive-menu--hidden neon-menu__responsive-menu neon-menu__responsive-menu--hidden neon-menu__responsive-menu" hidden="">
+    <div data-v-94647a3d="">
       <!-- @slot optionally replace the dropdown button with a custom control -->
-      <div class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" class="neon-button--l neon-button--brand neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="false" aria-haspopup="true">
+      <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--l neon-button--brand neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="false" aria-haspopup="true">
           <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-ellipsis neon-icon--brand neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="100%" height="100%">
               <path fill="currentColor" d="M8 9a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM1.5 9a1.5 1.5 0 100-3 1.5 1.5 0 000 3zm13 0a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"></path>
             </svg>
@@ -79,8 +79,8 @@ exports[`NeonMenu > renders menu 1`] = `
           <!--v-if-->
         </button></div>
     </div>
-    <div class="neon-dropdown__click-blocker"></div>
-    <div class="neon-dropdown__content--bottom-right neon-dropdown__content">
+    <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
+    <div data-v-94647a3d="" class="neon-dropdown__content--bottom-right neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
       <ul class="no-style neon-dropdown-menu__items" role="menu"></ul>
     </div>

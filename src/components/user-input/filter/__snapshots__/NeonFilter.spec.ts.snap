@@ -1,8 +1,8 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonFilter > filters list 1`] = `
-"<div class="neon-dropdown--with-indicator neon-dropdown--open neon-dropdown--m neon-dropdown--low-contrast neon-dropdown neon-filter">
-  <div>
+"<div data-v-94647a3d="" class="neon-dropdown--with-indicator neon-dropdown--open neon-dropdown--m neon-dropdown--low-contrast neon-dropdown neon-filter">
+  <div data-v-94647a3d="">
     <!-- @slot optionally replace the dropdown button with a custom control -->
     <div data-v-25d5d643="" class="neon-field-group--external neon-field-group--primary neon-field-group">
       <!-- @slot The slot for the inputs, buttons and input indicators to compose into a single component --><button data-v-4c90cd9e="" class="neon-button--s neon-button--high-contrast neon-button--solid neon-button--state-ready neon-button" tabindex="0" type="button" title="Edit">
@@ -18,8 +18,8 @@ exports[`NeonFilter > filters list 1`] = `
       </button>
     </div>
   </div>
-  <div class="neon-dropdown__click-blocker"></div>
-  <div class="neon-dropdown__content--bottom-left neon-dropdown__content">
+  <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
+  <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content">
     <!-- @slot The content of the open dropdown -->
     <div class="neon-stack--gap-l neon-stack neon-filter__content">
       <!-- @slot stack contents -->

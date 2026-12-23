@@ -138,8 +138,8 @@ describe('NeonDropdown', () => {
       props: { modelValue: false, label, indicator: true, dropdownStyle },
     });
     // when / then
-    expect(container.getElementsByClassName('neon-dropdown__badge')[0].getAttribute('tabindex')).toEqual('0');
-    expect(container.getElementsByClassName('neon-dropdown__badge.neon-badge--disabled')[0]).toBeUndefined();
+    expect(container.getElementsByClassName('neon-dropdown__badge-wrapper')[0].getAttribute('tabindex')).toEqual('0');
+    expect(container.getElementsByClassName('neon-dropdown__badge-wrapper.neon-badge--disabled')[0]).toBeUndefined();
     expect(container.getElementsByClassName('neon-expansion-indicator--disabled')[0]).toBeUndefined();
   });
 
@@ -382,7 +382,7 @@ describe('NeonDropdown', () => {
       props: { modelValue: false, label, dropdownStyle: NeonDropdownStyle.SquareBadge },
     });
     // when
-    const button = container.getElementsByClassName('neon-dropdown__badge')[0];
+    const button = container.getElementsByClassName('neon-dropdown__badge-wrapper')[0];
     await fireEvent.click(button);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([true]);
@@ -394,7 +394,7 @@ describe('NeonDropdown', () => {
       props: { modelValue: false, label, dropdownStyle: NeonDropdownStyle.SquareBadge },
     });
     // when
-    const button = container.getElementsByClassName('neon-dropdown__badge')[0];
+    const button = container.getElementsByClassName('neon-dropdown__badge-wrapper')[0];
     await fireEvent.keyDown(button, { key: 'Space', code: 'Space' });
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([true]);
@@ -406,7 +406,7 @@ describe('NeonDropdown', () => {
       props: { modelValue: false, label, dropdownStyle: NeonDropdownStyle.SquareBadge },
     });
     // when
-    const button = container.getElementsByClassName('neon-dropdown__badge')[0];
+    const button = container.getElementsByClassName('neon-dropdown__badge-wrapper')[0];
     await fireEvent.keyDown(button, { key: 'Enter', code: 'Enter' });
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([true]);
@@ -418,7 +418,7 @@ describe('NeonDropdown', () => {
       props: { modelValue: true, label, dropdownStyle: NeonDropdownStyle.SquareBadge },
     });
     // when
-    const button = container.getElementsByClassName('neon-dropdown__badge')[0];
+    const button = container.getElementsByClassName('neon-dropdown__badge-wrapper')[0];
     await fireEvent.click(button);
     // then
     expect(emitted()['update:modelValue'][0]).toEqual([false]);
@@ -430,7 +430,7 @@ describe('NeonDropdown', () => {
       props: { modelValue: false, label, dropdownStyle: NeonDropdownStyle.SquareBadge, disabled: true },
     });
     // when
-    const button = container.getElementsByClassName('neon-dropdown__badge')[0];
+    const button = container.getElementsByClassName('neon-dropdown__badge-wrapper')[0];
     await fireEvent.click(button);
     // then
     expect(emitted()['update:modelValue']).toBeUndefined();
