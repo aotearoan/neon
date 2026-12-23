@@ -34,7 +34,7 @@
 
 <script lang="ts" src="./NeonTooltip.ts"></script>
 
-<style lang="scss">
+<style lang="scss" scoped>
 @use '../../../sass/includes/palettes';
 @use '../../../sass/includes/outline';
 

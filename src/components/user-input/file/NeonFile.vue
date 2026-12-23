@@ -58,7 +58,7 @@
 
 <script lang="ts" src="./NeonFile.ts" />
 
-<style lang="scss">
+<style lang="scss" scoped>
 @use '../../../sass/includes/layout';
 
 @mixin single-file-size($size) {
