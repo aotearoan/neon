@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.anchor;
   @include components.tabs;
   @include components.expansion-panel;
   @include components.input-indicator;

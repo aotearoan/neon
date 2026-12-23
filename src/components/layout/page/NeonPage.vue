@@ -87,6 +87,21 @@
           );
         }
       }
+
+      .neon-anchor {
+        position: absolute;
+        @include responsive.responsive(larger-than-tablet) {
+          top: calc(-1 * var(--neon-top-nav-height-desktop));
+        }
+
+        @include responsive.responsive(tablet) {
+          top: calc(-1 * var(--neon-top-nav-height-tablet));
+        }
+
+        @include responsive.responsive(mobile-large) {
+          top: calc(-1 * var(--neon-top-nav-height-mobile));
+        }
+      }
     }
 
     :deep(.neon-drawer--top) {
