@@ -153,9 +153,15 @@
   &:hover:not(.neon-button--disabled),
   &:active:not(.neon-button--disabled) {
     @if ($color == 'inverse') {
-      color: var(--neon-color-text-primary);
+      &,
+      :deep(.neon-icon) {
+        color: var(--neon-color-text-primary);
+      }
     } @else {
-      color: var(--neon-color-inverse);
+      &,
+      :deep(.neon-icon) {
+        color: var(--neon-color-inverse);
+      }
     }
   }
 
