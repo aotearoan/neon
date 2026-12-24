@@ -690,22 +690,82 @@
    * @component NeonList
    * High contrast background color
    */
-  --neon-background-color-list-high-contrast: var(--neon-color-neutral-d3);
+  --neon-background-color-list-high-contrast: var(--neon-color-neutral-d4);
   /**
    * @component NeonList
    * High contrast background hover color
    */
-  --neon-background-color-list-high-contrast-hover: var(--neon-color-neutral-d2);
+  --neon-color-hover-list-high-contrast: var(--neon-color-neutral-d3);
   /**
    * @component NeonList
-   * Low contrast background color
+   * Brand background color
    */
-  --neon-background-color-list-low-contrast: var(--neon-color-neutral-d4);
+  --neon-background-color-list-brand: var(--neon-color-brand-d5);
   /**
    * @component NeonList
-   * Low contrast background hover color
+   * Brand background hover color
    */
-  --neon-background-color-list-low-contrast-hover: var(--neon-color-neutral-d3);
+  --neon-color-hover-list-brand: var(--neon-color-brand-d4);
+  /**
+   * @component NeonList
+   * Accent background color
+   */
+  --neon-background-color-list-accent: var(--neon-color-accent-d5);
+  /**
+   * @component NeonList
+   * Accent background hover color
+   */
+  --neon-color-hover-list-accent: var(--neon-color-accent-d4);
+  /**
+   * @component NeonList
+   * Primary background color
+   */
+  --neon-background-color-list-primary: var(--neon-color-primary-d5);
+  /**
+   * @component NeonList
+   * Primary background hover color
+   */
+  --neon-color-hover-list-primary: var(--neon-color-primary-d4);
+  /**
+   * @component NeonList
+   * Info background color
+   */
+  --neon-background-color-list-info: var(--neon-color-info-d5);
+  /**
+   * @component NeonList
+   * Info background hover color
+   */
+  --neon-color-hover-list-info: var(--neon-color-info-d4);
+  /**
+   * @component NeonList
+   * Success background color
+   */
+  --neon-background-color-list-success: var(--neon-color-success-d5);
+  /**
+   * @component NeonList
+   * Success background hover color
+   */
+  --neon-color-hover-list-success: var(--neon-color-success-d4);
+  /**
+   * @component NeonList
+   * Warn background color
+   */
+  --neon-background-color-list-warn: var(--neon-color-warn-d5);
+  /**
+   * @component NeonList
+   * Warn background hover color
+   */
+  --neon-color-hover-list-warn: var(--neon-color-warn-d4);
+  /**
+   * @component NeonList
+   * Error background color
+   */
+  --neon-background-color-list-error: var(--neon-color-error-d5);
+  /**
+   * @component NeonList
+   * Error background hover color
+   */
+  --neon-color-hover-list-error: var(--neon-color-error-d4);
 
 
   /* action menu */

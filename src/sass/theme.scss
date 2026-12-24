@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.filter-list;
   @include components.color;
   @include components.number;
   @include components.slider;

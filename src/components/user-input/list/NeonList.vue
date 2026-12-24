@@ -35,40 +35,14 @@
 
   @each $color in palettes.$neon-input-colors {
     &--#{$color} {
-      $list-color-rgb: var(--neon-rgb-#{$color});
-
       .neon-list__item {
-        background-color: rgba($list-color-rgb, 0.125);
+        background-color: var(--neon-background-color-list-#{$color});
         color: var(--neon-color-#{$color});
 
         &:hover,
         &:focus {
-          background-color: rgba($list-color-rgb, 0.25);
+          background-color: var(--neon-color-hover-list-#{$color});
         }
-      }
-    }
-  }
-
-  &--high-contrast {
-    .neon-list__item {
-      background-color: var(--neon-background-color-list-high-contrast);
-      color: var(--neon-color-text-primary);
-
-      &:hover,
-      &:focus {
-        background-color: var(--neon-background-color-list-high-contrast-hover);
-      }
-    }
-  }
-
-  &--low-contrast {
-    .neon-list__item {
-      background-color: var(--neon-background-color-list-low-contrast);
-      color: var(--neon-color-text-tertiary);
-
-      &:hover,
-      &:focus {
-        background-color: var(--neon-background-color-list-low-contrast-hover);
       }
     }
   }
