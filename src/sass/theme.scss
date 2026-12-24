@@ -41,7 +41,6 @@ $neon-components: null !default;
   @include components.number;
   @include components.dialog;
   @include components.linear-progress;
-  @include components.stepper;
   @include components.selectable-card;
   @include components.date-picker;
   @include components.field;
