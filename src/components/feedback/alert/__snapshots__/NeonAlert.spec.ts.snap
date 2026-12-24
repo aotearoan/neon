@@ -21,21 +21,21 @@ exports[`NeonAlert > matches snapshot 1`] = `
     <transition-group-stub name="neon-alert-transition" appear="false" persisted="false" css="true"></transition-group-stub>
   </div>
   <div class="neon-dialog">
-    <div data-v-22e15476="" class="neon-modal--breakpoint-mobile neon-modal neon-dialog" role="dialog">
+    <div data-v-22e15476="" data-v-d82e430a="" class="neon-modal--breakpoint-mobile neon-modal neon-dialog" role="dialog">
       <div data-v-22e15476="" class="neon-modal__container">
         <!-- @slot modal contents -->
-        <div data-v-d46eebfc="" class="neon-card--vertical neon-card--m neon-card--horizontal-breakpoint-mobile-large neon-card">
+        <div data-v-d46eebfc="" data-v-d82e430a="" class="neon-card--vertical neon-card--m neon-card--horizontal-breakpoint-mobile-large neon-card neon-dialog__card neon-dialog__card">
           <!-- @slot card contents -->
-          <div data-v-15637d5a="" class="neon-card-body">
+          <div data-v-15637d5a="" data-v-d82e430a="" class="neon-card-body neon-dialog__card-body">
             <!-- @slot card body content -->
-            <div>
-              <h6 class="neon-dialog__title"></h6>
-              <div class="neon-dialog__question"></div>
+            <div data-v-d82e430a="">
+              <h6 data-v-d82e430a="" class="neon-dialog__title"></h6>
+              <div data-v-d82e430a="" class="neon-dialog__question"></div>
             </div>
-            <div><button data-v-4c90cd9e="" class="neon-button--s neon-button--low-contrast neon-button--solid neon-button--state-ready neon-button--full-width neon-button" tabindex="0" type="button" aria-label="Cancel">
+            <div data-v-d82e430a=""><button data-v-4c90cd9e="" data-v-d82e430a="" class="neon-button--s neon-button--low-contrast neon-button--solid neon-button--state-ready neon-button--full-width neon-button neon-dialog__button neon-dialog__cancel-button" tabindex="0" type="button" aria-label="Cancel">
                 <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Cancel</span>
                 <!--v-if-->
-              </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--solid neon-button--state-ready neon-button--full-width neon-button neon-dialog__confirm-button" tabindex="0" type="button" aria-label="Confirm">
+              </button><button data-v-4c90cd9e="" data-v-d82e430a="" class="neon-button--s neon-button--primary neon-button--solid neon-button--state-ready neon-button--full-width neon-button neon-dialog__button neon-dialog__confirm-button" tabindex="0" type="button" aria-label="Confirm">
                 <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Confirm</span>
                 <!--v-if-->
               </button></div>
