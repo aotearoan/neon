@@ -1,17 +1,17 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonEmptyState > renders content 1`] = `
-"<div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-empty-state--empty-state neon-empty-state">
+"<div data-v-234e1656="" data-v-f38a3a1e="" class="neon-stack--gap-l neon-stack neon-empty-state--empty-state neon-empty-state">
   <!-- @slot stack contents -->
   <!--v-if-->
-  <h1 class="neon-empty-state__title">Empty State</h1>
+  <h1 data-v-f38a3a1e="" class="neon-empty-state__title">Empty State</h1>
   <!--v-if-->
-  <div class="neon-empty-state__description">
+  <div data-v-f38a3a1e="" class="neon-empty-state__description">
     <!-- @slot description rendered between the empty state title & any CTAs -->
     <p>No items found</p>
   </div>
-  <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-empty-state__ctas">
-    <!-- @slot inline contents --><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--primary neon-button--solid neon-button--state-ready neon-button neon-empty-state__cta" tabindex="0" disabled="false" role="button">
+  <div data-v-e96e2c6f="" data-v-f38a3a1e="" class="neon-inline--gap-m neon-inline neon-empty-state__ctas">
+    <!-- @slot inline contents --><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-f38a3a1e="" href="/test" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--primary neon-button--solid neon-button--state-ready neon-button neon-empty-state__cta" tabindex="0" disabled="false" role="button">
       <!-- @slot the content of the link -->
       <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Add something</span>
     </a>

@@ -40,7 +40,6 @@ $neon-components: null !default;
   @include components.filter;
   @include components.search-filter;
   @include components.filter-bar;
-  @include components.empty-state;
   @include components.list-layout;
   @include components.loading-state-card;
   @include components.basic-layout;
