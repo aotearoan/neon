@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.labelled-content;
   @include components.sticky-buttons;
   @include components.breadcrumbs;
   @include components.header;
