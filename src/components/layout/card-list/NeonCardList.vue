@@ -134,17 +134,17 @@
                   </div>
 
                   <div class="neon-card-list__tree-children">
-                    <div v-if="(item.model?.children?.length ?? 0) > 0" class="tree-line-column">
-                      <div class="tree-vertical-line"></div>
+                    <div v-if="(item.model?.children?.length ?? 0) > 0" class="neon-card-list__tree-line-column">
+                      <div class="neon-card-list__tree-vertical-line"></div>
                     </div>
 
-                    <div class="tree-children-content">
+                    <div class="neon-card-list__tree-children-content">
                       <div
                         v-for="(child, cIndex) in item.model?.children || []"
                         :key="`${child.model.id ?? cIndex}-child`"
-                        class="tree-child-item"
+                        class="neon-card-list__tree-child-item"
                       >
-                        <div class="neon-card-list__card tree-child">
+                        <div class="neon-card-list__card neon-card-list__tree-child">
                           <neon-link
                             v-if="child.href"
                             :href="child.href"
@@ -214,3 +214,232 @@
 </template>
 
 <script lang="ts" src="./NeonCardList.ts"></script>
+
+<style lang="scss" scoped>
+@use '../../../sass/includes/palettes';
+@use '../../../sass/includes/responsive';
+@use '../../../sass/includes/scrollbars';
+
+.neon-card-list {
+  &__result-count-label {
+    align-self: center;
+    user-select: none;
+    font-size: var(--neon-font-size-xs);
+    color: var(--neon-color-text-secondary);
+    margin-top: var(--neon-space-32);
+  }
+
+  &__show-more {
+    align-self: center;
+    user-select: none;
+    margin-top: calc(4 * var(--neon-base-space));
+    font-size: var(--neon-font-size-s);
+    color: var(--neon-color-text-tertiary);
+  }
+
+  &__header {
+    align-items: center;
+    user-select: none;
+    margin-bottom: var(--neon-space-8);
+    font-size: var(--neon-font-size-xs);
+    color: var(--neon-color-text-primary);
+    @include responsive.responsive(mobile-large) {
+      display: none;
+    }
+  }
+
+  &__total {
+    white-space: nowrap;
+    user-select: none;
+    font-size: var(--neon-font-size-l);
+    font-weight: var(--neon-font-weight-medium);
+    width: 30%;
+    text-align: right;
+    margin-left: auto;
+  }
+
+  &__cards {
+    @include scrollbars.scrollbars;
+    overflow-y: auto;
+    border-top: var(--neon-border);
+    position: relative;
+  }
+
+  .neon-card-list__card {
+    padding: var(--neon-space-16);
+    user-select: none;
+    width: 100%;
+
+    &:not(:focus-visible) {
+      border: none;
+      border-bottom: var(--neon-border);
+    }
+
+    &.neon-card-list__card--selectable {
+      padding-left: var(--neon-space-12);
+      box-shadow: none;
+
+      :deep(.neon-card-header) {
+        padding: 0;
+      }
+    }
+
+    &--disabled {
+      cursor: not-allowed;
+    }
+
+    @include responsive.responsive(mobile-large) {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  .neon-card-list__link {
+    width: 100%;
+    min-width: 100%;
+
+    @each $color in palettes.$neon-card-list-colors {
+      &--#{$color} {
+        &:hover {
+          background-color: rgba(var(--neon-rgb-#{$color}), 0.03125);
+        }
+      }
+    }
+  }
+
+  &.neon-card-list--single-select {
+    .neon-card-list__card {
+      padding: 0;
+      border-bottom: none;
+
+      :deep(.neon-toggle__label) {
+        justify-content: flex-start;
+      }
+    }
+  }
+
+  &.neon-card-list--grid {
+    .neon-card-list__cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(var(--neon-min-width-card-list-grid-card), 1fr));
+      gap: var(--neon-space-32);
+      margin-top: var(--neon-space-32);
+      border-top: none;
+    }
+
+    .neon-card-list__link {
+      width: 100%;
+      display: inline-flex;
+      align-items: flex-start;
+    }
+
+    .neon-card-list__card {
+      width: 100%;
+      padding: 0 0 var(--neon-space-24) 0;
+    }
+  }
+
+  &.neon-card-list--tree {
+    .neon-card-list__cards {
+      border: none;
+
+      &:not(:focus-visible) {
+        border: none;
+      }
+
+      & > .neon-card-list__card {
+        padding: 0;
+        border: none;
+      }
+    }
+
+    .neon-card-list__show-more {
+      margin-top: 0;
+      border-radius: var(--neon-border-radius);
+      border: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color-input);
+      background: var(--neon-background-color-light);
+    }
+
+    .neon-card-list__show-more-button {
+      margin: var(--neon-space-16) 0;
+      align-self: start;
+    }
+
+    .neon-card-list__tree-parent {
+      position: relative;
+      padding: var(--neon-space-16);
+    }
+
+    .neon-card-list__tree-children {
+      display: flex;
+      flex-direction: row;
+      position: relative;
+      width: 100%;
+      margin-bottom: var(--neon-space-16);
+
+      .neon-card-list__tree-child-item {
+        &:first-of-type .neon-card-list__tree-child {
+          border-top: var(--neon-border-width) var(--neon-border-style) var(--neon-border-color-input);
+        }
+
+        .neon-card-list__tree-child {
+          border-bottom: var(--neon-border);
+          transition: background-color 0.2s ease;
+          cursor: pointer;
+
+          &:hover {
+            background-color: rgba(var(--neon-rgb-brand), 0.03125);
+          }
+
+          .neon-card-list__tree-card__title {
+            color: var(--neon-color-text-primary);
+            font-size: var(--neon-base-font-size);
+            font-weight: var(--neon-font-weight-semi-bold);
+            line-height: var(--neon-line-height-one);
+          }
+
+          a.neon-card-list__link:first-of-type {
+            display: block;
+          }
+
+          @include responsive.responsive(mobile-large) {
+            padding-top: 0;
+          }
+        }
+      }
+
+      .neon-card-list__tree-children-content {
+        width: 100%;
+        max-width: inherit;
+      }
+
+      .neon-card-list__tree-line-column {
+        width: 74rem;
+        position: relative;
+      }
+
+      .neon-card-list__tree-vertical-line {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 57%;
+        transform: translateX(-50%);
+        width: 2px;
+        background-color: var(--neon-border-color);
+
+        &::after {
+          content: '';
+          position: absolute;
+          bottom: 0;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 10px;
+          height: 10px;
+          border-radius: 50%;
+          background-color: var(--neon-border-color);
+        }
+      }
+    }
+  }
+}
+</style>

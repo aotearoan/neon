@@ -34,34 +34,34 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
       </div>
     </div>
   </div><!-- @slot the insert a note into the page -->
-  <div class="neon-card-list--list neon-card-list">
+  <div data-v-0ec00170="" class="neon-card-list--list neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
-    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-card-list__header">
+    <div data-v-e96e2c6f="" data-v-0ec00170="" class="neon-inline--gap-l neon-inline neon-card-list__header">
       <!-- @slot inline contents -->
     </div>
-    <transition-group-stub tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
-      <div class="neon-card-list__card">
+    <transition-group-stub data-v-0ec00170="" tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card--disabled neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card--disabled neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
     </transition-group-stub>
-    <div class="neon-pagination--brand neon-pagination"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__first" disabled="" tabindex="-1" type="button">
+    <div data-v-0ec00170="" class="neon-pagination--brand neon-pagination"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__first" disabled="" tabindex="-1" type="button">
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-first-page neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none" stroke-linecap="round" height="100%" width="100%">
             <path d="M12.75 13.799999999999999L6.45 7.5L12.75 1.2" stroke="currentColor"></path>
             <path d="M2.25 1.2V13.799999999999999" stroke="currentColor"></path>
@@ -165,34 +165,34 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
       </div>
     </div>
   </div><!-- @slot the insert a note into the page -->
-  <div class="neon-card-list--list neon-card-list">
+  <div data-v-0ec00170="" class="neon-card-list--list neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
-    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-card-list__header">
+    <div data-v-e96e2c6f="" data-v-0ec00170="" class="neon-inline--gap-l neon-inline neon-card-list__header">
       <!-- @slot inline contents -->
     </div>
-    <transition-group-stub tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
-      <div class="neon-card-list__card">
+    <transition-group-stub data-v-0ec00170="" tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card--disabled neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card--disabled neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
     </transition-group-stub>
-    <div class="neon-pagination--brand neon-pagination"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__first" disabled="" tabindex="-1" type="button">
+    <div data-v-0ec00170="" class="neon-pagination--brand neon-pagination"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__first" disabled="" tabindex="-1" type="button">
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-first-page neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none" stroke-linecap="round" height="100%" width="100%">
             <path d="M12.75 13.799999999999999L6.45 7.5L12.75 1.2" stroke="currentColor"></path>
             <path d="M2.25 1.2V13.799999999999999" stroke="currentColor"></path>
@@ -280,33 +280,33 @@ exports[`NeonListLayout > renders load on demand pagination 1`] = `
       </div>
     </div>
   </div><!-- @slot the insert a note into the page -->
-  <div class="neon-card-list--list neon-card-list">
+  <div data-v-0ec00170="" class="neon-card-list--list neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
-    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-card-list__header">
+    <div data-v-e96e2c6f="" data-v-0ec00170="" class="neon-inline--gap-l neon-inline neon-card-list__header">
       <!-- @slot inline contents -->
     </div>
-    <transition-group-stub tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
-      <div class="neon-card-list__card">
+    <transition-group-stub data-v-0ec00170="" tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-      <div class="neon-card-list__card--disabled neon-card-list__card">
+      <div data-v-0ec00170="" class="neon-card-list__card--disabled neon-card-list__card">
         <!-- @slot override the default loading state card -->
-        <transition-stub mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
+        <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
-    </transition-group-stub><span class="neon-card-list__result-count-label">Zeigt 5 von 1,000</span><button data-v-4c90cd9e="" class="neon-button--l neon-button--primary neon-button--solid neon-button--state-ready neon-button neon-card-list__show-more" tabindex="0" type="button">
+    </transition-group-stub><span data-v-0ec00170="" class="neon-card-list__result-count-label">Zeigt 5 von 1,000</span><button data-v-4c90cd9e="" data-v-0ec00170="" class="neon-button--l neon-button--primary neon-button--solid neon-button--state-ready neon-button neon-card-list__show-more" tabindex="0" type="button">
       <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Mehr anzeigen</span>
       <!--v-if-->
     </button>

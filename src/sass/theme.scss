@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.card-list;
   @include components.image-carousel;
   @include components.mobile-menu;
   @include components.banner;
