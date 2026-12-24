@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.breadcrumbs;
   @include components.header;
   @include components.filter;
   @include components.search-filter;
