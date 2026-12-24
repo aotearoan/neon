@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonHeader > renders breadcrumb 1`] = `
-"<div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+"<div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
   <!-- @slot stack contents -->
   <div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
     <div class="neon-swiper__container">
@@ -31,11 +31,11 @@ exports[`NeonHeader > renders breadcrumb 1`] = `
     </div>
     <div class="neon-swiper__fade-out"></div>
   </div>
-  <div class="neon-inline--gap-l neon-inline neon-header__content">
+  <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
     <!-- @slot inline contents -->
-    <div class="neon-stack--gap-s neon-stack neon-header__content-copy">
+    <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
       <!-- @slot stack contents -->
-      <div class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+      <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
         <!-- @slot inline contents -->
         <h1 class="neon-header__title">Page title</h1>
         <!--v-if-->
@@ -48,14 +48,14 @@ exports[`NeonHeader > renders breadcrumb 1`] = `
 `;
 
 exports[`NeonHeader > renders page header 1`] = `
-"<div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+"<div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
   <!-- @slot stack contents -->
   <!--v-if-->
-  <div class="neon-inline--gap-l neon-inline neon-header__content">
+  <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
     <!-- @slot inline contents -->
-    <div class="neon-stack--gap-s neon-stack neon-header__content-copy">
+    <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
       <!-- @slot stack contents -->
-      <div class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+      <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
         <!-- @slot inline contents -->
         <h1 class="neon-header__title">Page title</h1>
         <!--v-if-->
@@ -67,14 +67,14 @@ exports[`NeonHeader > renders page header 1`] = `
 `;
 
 exports[`NeonHeader > renders page header by default 1`] = `
-"<div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+"<div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
   <!-- @slot stack contents -->
   <!--v-if-->
-  <div class="neon-inline--gap-l neon-inline neon-header__content">
+  <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
     <!-- @slot inline contents -->
-    <div class="neon-stack--gap-s neon-stack neon-header__content-copy">
+    <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
       <!-- @slot stack contents -->
-      <div class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+      <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
         <!-- @slot inline contents -->
         <h1 class="neon-header__title">Page title</h1>
         <!--v-if-->
@@ -86,14 +86,14 @@ exports[`NeonHeader > renders page header by default 1`] = `
 `;
 
 exports[`NeonHeader > renders section header 1`] = `
-"<div class="neon-stack--gap-l neon-stack neon-header--section neon-header">
+"<div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--section neon-header">
   <!-- @slot stack contents -->
   <!--v-if-->
-  <div class="neon-inline--gap-l neon-inline neon-header__content">
+  <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
     <!-- @slot inline contents -->
-    <div class="neon-stack--gap-s neon-stack neon-header__content-copy">
+    <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
       <!-- @slot stack contents -->
-      <div class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+      <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
         <!-- @slot inline contents -->
         <h2 class="neon-header__title">Page title</h2>
         <!--v-if-->
@@ -105,14 +105,14 @@ exports[`NeonHeader > renders section header 1`] = `
 `;
 
 exports[`NeonHeader > renders sub section header 1`] = `
-"<div class="neon-stack--gap-l neon-stack neon-header--sub-section neon-header">
+"<div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--sub-section neon-header">
   <!-- @slot stack contents -->
   <!--v-if-->
-  <div class="neon-inline--gap-l neon-inline neon-header__content">
+  <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
     <!-- @slot inline contents -->
-    <div class="neon-stack--gap-s neon-stack neon-header__content-copy">
+    <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
       <!-- @slot stack contents -->
-      <div class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+      <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
         <!-- @slot inline contents -->
         <h3 class="neon-header__title">Page title</h3>
         <!--v-if-->

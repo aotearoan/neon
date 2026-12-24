@@ -2,9 +2,9 @@
 
 exports[`NeonLoadingStateCard > renders card 1`] = `
 "<transition-stub mode="in-out" name="neon-fade-transition" appear="false" persisted="false" css="true">
-  <div class="neon-inline--gap-m neon-inline--breakpoint-mobile-large neon-inline neon-loading-state-card">
+  <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline--breakpoint-mobile-large neon-inline neon-loading-state-card">
     <!-- @slot inline contents -->
-    <div class="neon-inline--gap-s neon-inline neon-loading-state-card__main-content">
+    <div data-v-e96e2c6f="" class="neon-inline--gap-s neon-inline neon-loading-state-card__main-content">
       <!-- @slot inline contents -->
       <div data-v-7ae26c2d="" aria-busy="true" class="neon-skeleton-loader neon-loading-state-card__thumbnail" role="status">
         <div data-v-7ae26c2d="" class="neon-skeleton-loader__item"></div>

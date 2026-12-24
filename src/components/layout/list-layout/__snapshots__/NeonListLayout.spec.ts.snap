@@ -2,7 +2,7 @@
 
 exports[`NeonListLayout > renders basic layout with pagination 1`] = `
 "<div class="neon-list-layout">
-  <div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+  <div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
     <!-- @slot stack contents -->
     <div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
       <div class="neon-swiper__container">
@@ -16,27 +16,27 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
       </div>
       <div class="neon-swiper__fade-out"></div>
     </div>
-    <div class="neon-inline--gap-l neon-inline neon-header__content">
+    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
       <!-- @slot inline contents -->
-      <div class="neon-stack--gap-s neon-stack neon-header__content-copy">
+      <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
         <!-- @slot stack contents -->
-        <div class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+        <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
           <!-- @slot inline contents -->
           <h1 class="neon-header__title">test title</h1>
-          <div class="neon-inline--gap-m neon-inline neon-header__labels">
+          <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__labels">
             <!-- @slot inline contents -->
           </div>
         </div>
         <!--v-if-->
       </div>
-      <div class="neon-inline--gap-s neon-inline neon-header__actions">
+      <div data-v-e96e2c6f="" class="neon-inline--gap-s neon-inline neon-header__actions">
         <!-- @slot inline contents -->
       </div>
     </div>
   </div><!-- @slot the insert a note into the page -->
   <div class="neon-card-list--list neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
-    <div class="neon-inline--gap-l neon-inline neon-card-list__header">
+    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-card-list__header">
       <!-- @slot inline contents -->
     </div>
     <transition-group-stub tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
@@ -117,7 +117,7 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
 
 exports[`NeonListLayout > renders breadcrumbs 1`] = `
 "<div class="neon-list-layout">
-  <div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+  <div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
     <!-- @slot stack contents -->
     <div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
       <div class="neon-swiper__container">
@@ -147,27 +147,27 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
       </div>
       <div class="neon-swiper__fade-out"></div>
     </div>
-    <div class="neon-inline--gap-l neon-inline neon-header__content">
+    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
       <!-- @slot inline contents -->
-      <div class="neon-stack--gap-s neon-stack neon-header__content-copy">
+      <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
         <!-- @slot stack contents -->
-        <div class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+        <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
           <!-- @slot inline contents -->
           <h1 class="neon-header__title">test title</h1>
-          <div class="neon-inline--gap-m neon-inline neon-header__labels">
+          <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__labels">
             <!-- @slot inline contents -->
           </div>
         </div>
         <!--v-if-->
       </div>
-      <div class="neon-inline--gap-s neon-inline neon-header__actions">
+      <div data-v-e96e2c6f="" class="neon-inline--gap-s neon-inline neon-header__actions">
         <!-- @slot inline contents -->
       </div>
     </div>
   </div><!-- @slot the insert a note into the page -->
   <div class="neon-card-list--list neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
-    <div class="neon-inline--gap-l neon-inline neon-card-list__header">
+    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-card-list__header">
       <!-- @slot inline contents -->
     </div>
     <transition-group-stub tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">
@@ -248,7 +248,7 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
 
 exports[`NeonListLayout > renders load on demand pagination 1`] = `
 "<div class="neon-list-layout">
-  <div class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+  <div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
     <!-- @slot stack contents -->
     <div class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
       <div class="neon-swiper__container">
@@ -262,27 +262,27 @@ exports[`NeonListLayout > renders load on demand pagination 1`] = `
       </div>
       <div class="neon-swiper__fade-out"></div>
     </div>
-    <div class="neon-inline--gap-l neon-inline neon-header__content">
+    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
       <!-- @slot inline contents -->
-      <div class="neon-stack--gap-s neon-stack neon-header__content-copy">
+      <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
         <!-- @slot stack contents -->
-        <div class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+        <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
           <!-- @slot inline contents -->
           <h1 class="neon-header__title">test title</h1>
-          <div class="neon-inline--gap-m neon-inline neon-header__labels">
+          <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__labels">
             <!-- @slot inline contents -->
           </div>
         </div>
         <!--v-if-->
       </div>
-      <div class="neon-inline--gap-s neon-inline neon-header__actions">
+      <div data-v-e96e2c6f="" class="neon-inline--gap-s neon-inline neon-header__actions">
         <!-- @slot inline contents -->
       </div>
     </div>
   </div><!-- @slot the insert a note into the page -->
   <div class="neon-card-list--list neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
-    <div class="neon-inline--gap-l neon-inline neon-card-list__header">
+    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-card-list__header">
       <!-- @slot inline contents -->
     </div>
     <transition-group-stub tag="div" appear="false" persisted="false" css="true" class="neon-card-list__cards">

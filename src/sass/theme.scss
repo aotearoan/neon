@@ -39,16 +39,12 @@ $neon-components: null !default;
   ************************/
   @include components.color;
   @include components.number;
-  @include components.slider;
-  @include components.range-slider;
   @include components.dialog;
   @include components.linear-progress;
   @include components.stepper;
   @include components.selectable-card;
   @include components.date-picker;
   @include components.field;
-  @include components.stack;
-  @include components.inline;
   @include components.card-list;
   @include components.image-carousel;
   @include components.swiper;
@@ -70,6 +66,8 @@ $neon-components: null !default;
   @include components.focus-layout;
   @include components.image-loader;
   @include components.form;
+  @include components.slider;
+  @include components.range-slider;
   @include components.alert-container;
   @include components.toast-container;
 }

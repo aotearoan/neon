@@ -4,7 +4,7 @@ exports[`NeonBanner > matches snapshot 1`] = `
 "<div class="neon-banner__wrapper">
   <div data-v-55b8e753="" class="neon-note--info neon-note neon-banner" role="note" icon="false">
     <div data-v-55b8e753="" class="neon-note__container">
-      <div data-v-55b8e753="" class="neon-stack--gap-s neon-stack">
+      <div data-v-234e1656="" data-v-55b8e753="" class="neon-stack--gap-s neon-stack">
         <!-- @slot stack contents -->
         <!--v-if-->
         <!-- @slot the contents of the note description --><span class="neon-banner__message">test message</span><button data-v-4c90cd9e="" class="neon-button--s neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button neon-banner__action" tabindex="0" type="button">
