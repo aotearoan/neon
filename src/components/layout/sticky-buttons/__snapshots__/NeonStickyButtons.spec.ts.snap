@@ -1,8 +1,8 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonStickyButtons > renders NeonStickyButtons 1`] = `
-"<div class="neon-sticky-buttons">
-  <div class="neon-sticky-buttons__container">
+"<div data-v-0fba2f81="" class="neon-sticky-buttons">
+  <div data-v-0fba2f81="" class="neon-sticky-buttons__container">
     <!-- @slot slot for adding buttons -->
     <p>Test</p>
   </div>
