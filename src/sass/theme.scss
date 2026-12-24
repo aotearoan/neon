@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.date-picker;
   @include components.field;
   @include components.card-list;
   @include components.image-carousel;

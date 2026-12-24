@@ -1,8 +1,8 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonDatePicker > renders change decade replacement strings 1`] = `
-"<div class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
-  <div data-v-94647a3d="" class="neon-dropdown--open neon-dropdown--icon-only neon-dropdown--m neon-dropdown--primary neon-dropdown">
+"<div data-v-c4ffa7df="" class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
+  <div data-v-94647a3d="" data-v-c4ffa7df="" class="neon-dropdown--open neon-dropdown--icon-only neon-dropdown--m neon-dropdown--primary neon-dropdown">
     <div data-v-94647a3d="">
       <!-- @slot optionally replace the dropdown button with a custom control -->
       <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--m neon-button--primary neon-button--input neon-button--state-ready neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="true" aria-haspopup="true">
@@ -16,16 +16,16 @@ exports[`NeonDatePicker > renders change decade replacement strings 1`] = `
     <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
     <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
-      <div class="neon-date-picker__calendar">
-        <div class="neon-date-picker__calendar-header"><span class="neon-date-picker__calendar-title-readonly">2020–2029</span>
-          <div class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="string 10">
+      <div data-v-c4ffa7df="" class="neon-date-picker__calendar">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header"><span data-v-c4ffa7df="" class="neon-date-picker__calendar-title-readonly">2020–2029</span>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="string 10">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-left neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
                 </svg>
               </div>
               <!--v-if-->
               <!--v-if-->
-            </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="string 11">
+            </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="string 11">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-right neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
                 </svg>
@@ -34,58 +34,58 @@ exports[`NeonDatePicker > renders change decade replacement strings 1`] = `
               <!--v-if-->
             </button></div>
         </div>
-        <hr>
-        <div class="neon-date-picker__calendar-options"><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-options"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2020</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2021</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2022</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option--selected neon-date-picker__calendar-option--today neon-date-picker__calendar-option" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option--selected neon-date-picker__calendar-option--today neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2023</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2024</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2025</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2026</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2027</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2028</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2029</span>
             <!--v-if-->
           </button></div>
-        <hr>
-        <div class="neon-button-group"><button data-v-4c90cd9e="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-button-group"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Clear</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Done</span>
             <!--v-if-->
           </button></div>
       </div>
     </div>
   </div>
-  <div data-v-575ba3be="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text">
+  <div data-v-575ba3be="" data-v-c4ffa7df="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text">
     <!--v-if-->
   </div>
 </div>"
 `;
 
 exports[`NeonDatePicker > renders change month replacement strings 1`] = `
-"<div class="neon-date-picker--m neon-date-picker--primary neon-date-picker">
-  <div data-v-94647a3d="" class="neon-dropdown--icon-only neon-dropdown--m neon-dropdown--primary neon-dropdown">
+"<div data-v-c4ffa7df="" class="neon-date-picker--m neon-date-picker--primary neon-date-picker">
+  <div data-v-94647a3d="" data-v-c4ffa7df="" class="neon-dropdown--icon-only neon-dropdown--m neon-dropdown--primary neon-dropdown">
     <div data-v-94647a3d="">
       <!-- @slot optionally replace the dropdown button with a custom control -->
       <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--m neon-button--primary neon-button--input neon-button--state-ready neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="false" aria-haspopup="true">
@@ -99,19 +99,19 @@ exports[`NeonDatePicker > renders change month replacement strings 1`] = `
     <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
     <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content" style="display: none;">
       <!-- @slot The content of the open dropdown -->
-      <div class="neon-date-picker__calendar">
-        <div class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="string 4">
+      <div data-v-c4ffa7df="" class="neon-date-picker__calendar">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="string 4">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">March 2023</span>
             <!--v-if-->
           </button>
-          <div class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="string 5">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="string 5">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-left neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
                 </svg>
               </div>
               <!--v-if-->
               <!--v-if-->
-            </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="string 6">
+            </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="string 6">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-right neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
                 </svg>
@@ -120,132 +120,132 @@ exports[`NeonDatePicker > renders change month replacement strings 1`] = `
               <!--v-if-->
             </button></div>
         </div>
-        <div class="neon-date-picker__calendar-dows"><abbr title="Monday" class="neon-date-picker__calendar-dow">Mon</abbr><abbr title="Tuesday" class="neon-date-picker__calendar-dow">Tue</abbr><abbr title="Wednesday" class="neon-date-picker__calendar-dow">Wed</abbr><abbr title="Thursday" class="neon-date-picker__calendar-dow">Thu</abbr><abbr title="Friday" class="neon-date-picker__calendar-dow">Fri</abbr><abbr title="Saturday" class="neon-date-picker__calendar-dow">Sat</abbr><abbr title="Sunday" class="neon-date-picker__calendar-dow">Sun</abbr></div>
-        <hr>
-        <div class="neon-date-picker__calendar-dates">
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dows"><abbr data-v-c4ffa7df="" title="Monday" class="neon-date-picker__calendar-dow">Mon</abbr><abbr data-v-c4ffa7df="" title="Tuesday" class="neon-date-picker__calendar-dow">Tue</abbr><abbr data-v-c4ffa7df="" title="Wednesday" class="neon-date-picker__calendar-dow">Wed</abbr><abbr data-v-c4ffa7df="" title="Thursday" class="neon-date-picker__calendar-dow">Thu</abbr><abbr data-v-c4ffa7df="" title="Friday" class="neon-date-picker__calendar-dow">Fri</abbr><abbr data-v-c4ffa7df="" title="Saturday" class="neon-date-picker__calendar-dow">Sat</abbr><abbr data-v-c4ffa7df="" title="Sunday" class="neon-date-picker__calendar-dow">Sun</abbr></div>
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">1</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">3</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">4</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">5</span>
             <!--v-if-->
           </button>
         </div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">6</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">7</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">8</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">9</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">10</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">11</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">12</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">13</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">14</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">15</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--today neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--today neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">16</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">17</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">18</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">19</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">20</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">21</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">22</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">23</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">24</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">25</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">26</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">27</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">28</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">29</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">30</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">31</span>
             <!--v-if-->
           </button>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
         </div>
-        <hr>
-        <div class="neon-button-group"><button data-v-4c90cd9e="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-button-group"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">string 3</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">string 2</span>
             <!--v-if-->
           </button></div>
       </div>
     </div>
   </div>
-  <div data-v-575ba3be="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text">
+  <div data-v-575ba3be="" data-v-c4ffa7df="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text">
     <!--v-if-->
   </div>
 </div>"
 `;
 
 exports[`NeonDatePicker > renders change year replacement strings 1`] = `
-"<div class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
-  <div data-v-94647a3d="" class="neon-dropdown--open neon-dropdown--icon-only neon-dropdown--m neon-dropdown--primary neon-dropdown">
+"<div data-v-c4ffa7df="" class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
+  <div data-v-94647a3d="" data-v-c4ffa7df="" class="neon-dropdown--open neon-dropdown--icon-only neon-dropdown--m neon-dropdown--primary neon-dropdown">
     <div data-v-94647a3d="">
       <!-- @slot optionally replace the dropdown button with a custom control -->
       <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--m neon-button--primary neon-button--input neon-button--state-ready neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="true" aria-haspopup="true">
@@ -259,19 +259,19 @@ exports[`NeonDatePicker > renders change year replacement strings 1`] = `
     <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
     <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
-      <div class="neon-date-picker__calendar">
-        <div class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="string 7">
+      <div data-v-c4ffa7df="" class="neon-date-picker__calendar">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="string 7">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2023</span>
             <!--v-if-->
           </button>
-          <div class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="string 8">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="string 8">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-left neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
                 </svg>
               </div>
               <!--v-if-->
               <!--v-if-->
-            </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="string 9">
+            </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="string 9">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-right neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
                 </svg>
@@ -280,64 +280,64 @@ exports[`NeonDatePicker > renders change year replacement strings 1`] = `
               <!--v-if-->
             </button></div>
         </div>
-        <hr>
-        <div class="neon-date-picker__calendar-options"><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="January">
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-options"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="January">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Jan</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="February">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="February">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Feb</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option--selected neon-date-picker__calendar-option--today neon-date-picker__calendar-option" tabindex="0" type="button" title="March">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option--selected neon-date-picker__calendar-option--today neon-date-picker__calendar-option" tabindex="0" type="button" title="March">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Mar</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="April">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="April">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Apr</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="May">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="May">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">May</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="June">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="June">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Jun</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="July">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="July">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Jul</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="August">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="August">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Aug</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="September">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="September">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Sep</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="October">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="October">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Oct</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="November">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="November">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Nov</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="December">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button--full-width neon-button neon-date-picker__calendar-option" tabindex="0" type="button" title="December">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Dec</span>
             <!--v-if-->
           </button></div>
-        <hr>
-        <div class="neon-button-group"><button data-v-4c90cd9e="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-button-group"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Clear</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Done</span>
             <!--v-if-->
           </button></div>
       </div>
     </div>
   </div>
-  <div data-v-575ba3be="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text">
+  <div data-v-575ba3be="" data-v-c4ffa7df="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text">
     <!--v-if-->
   </div>
 </div>"
 `;
 
 exports[`NeonDatePicker > renders closed 1`] = `
-"<div class="neon-date-picker--m neon-date-picker--primary neon-date-picker">
-  <div data-v-94647a3d="" class="neon-dropdown--m neon-dropdown--primary neon-dropdown">
+"<div data-v-c4ffa7df="" class="neon-date-picker--m neon-date-picker--primary neon-date-picker">
+  <div data-v-94647a3d="" data-v-c4ffa7df="" class="neon-dropdown--m neon-dropdown--primary neon-dropdown">
     <div data-v-94647a3d="">
       <!-- @slot optionally replace the dropdown button with a custom control -->
       <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--m neon-button--primary neon-button--input neon-button--state-ready neon-button--with-icon neon-button--icon-left neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="false" aria-haspopup="true">
@@ -351,19 +351,19 @@ exports[`NeonDatePicker > renders closed 1`] = `
     <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
     <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content" style="display: none;">
       <!-- @slot The content of the open dropdown -->
-      <div class="neon-date-picker__calendar">
-        <div class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
+      <div data-v-c4ffa7df="" class="neon-date-picker__calendar">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">April 2023</span>
             <!--v-if-->
           </button>
-          <div class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="Previous month">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="Previous month">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-left neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
                 </svg>
               </div>
               <!--v-if-->
               <!--v-if-->
-            </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="Next month">
+            </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="Next month">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-right neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
                 </svg>
@@ -372,129 +372,129 @@ exports[`NeonDatePicker > renders closed 1`] = `
               <!--v-if-->
             </button></div>
         </div>
-        <div class="neon-date-picker__calendar-dows"><abbr title="Monday" class="neon-date-picker__calendar-dow">Mon</abbr><abbr title="Tuesday" class="neon-date-picker__calendar-dow">Tue</abbr><abbr title="Wednesday" class="neon-date-picker__calendar-dow">Wed</abbr><abbr title="Thursday" class="neon-date-picker__calendar-dow">Thu</abbr><abbr title="Friday" class="neon-date-picker__calendar-dow">Fri</abbr><abbr title="Saturday" class="neon-date-picker__calendar-dow">Sat</abbr><abbr title="Sunday" class="neon-date-picker__calendar-dow">Sun</abbr></div>
-        <hr>
-        <div class="neon-date-picker__calendar-dates">
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dows"><abbr data-v-c4ffa7df="" title="Monday" class="neon-date-picker__calendar-dow">Mon</abbr><abbr data-v-c4ffa7df="" title="Tuesday" class="neon-date-picker__calendar-dow">Tue</abbr><abbr data-v-c4ffa7df="" title="Wednesday" class="neon-date-picker__calendar-dow">Wed</abbr><abbr data-v-c4ffa7df="" title="Thursday" class="neon-date-picker__calendar-dow">Thu</abbr><abbr data-v-c4ffa7df="" title="Friday" class="neon-date-picker__calendar-dow">Fri</abbr><abbr data-v-c4ffa7df="" title="Saturday" class="neon-date-picker__calendar-dow">Sat</abbr><abbr data-v-c4ffa7df="" title="Sunday" class="neon-date-picker__calendar-dow">Sun</abbr></div>
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">1</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2</span>
             <!--v-if-->
           </button>
         </div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">3</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">4</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">5</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">6</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">7</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">8</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">9</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">10</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">11</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">12</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">13</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">14</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">15</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--selected neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--selected neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">16</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">17</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">18</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">19</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">20</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">21</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">22</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">23</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">24</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">25</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">26</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">27</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">28</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">29</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">30</span>
             <!--v-if-->
           </button></div>
-        <hr>
-        <div class="neon-button-group"><button data-v-4c90cd9e="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-button-group"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Clear</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Done</span>
             <!--v-if-->
           </button></div>
       </div>
     </div>
   </div>
-  <div data-v-575ba3be="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text" value="2023-04-16">
+  <div data-v-575ba3be="" data-v-c4ffa7df="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text" value="2023-04-16">
     <!--v-if-->
   </div>
 </div>"
 `;
 
 exports[`NeonDatePicker > renders open 1`] = `
-"<div class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
-  <div data-v-94647a3d="" class="neon-dropdown--open neon-dropdown--m neon-dropdown--primary neon-dropdown">
+"<div data-v-c4ffa7df="" class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
+  <div data-v-94647a3d="" data-v-c4ffa7df="" class="neon-dropdown--open neon-dropdown--m neon-dropdown--primary neon-dropdown">
     <div data-v-94647a3d="">
       <!-- @slot optionally replace the dropdown button with a custom control -->
       <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--m neon-button--primary neon-button--input neon-button--state-ready neon-button--with-icon neon-button--icon-left neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="true" aria-haspopup="true">
@@ -508,19 +508,19 @@ exports[`NeonDatePicker > renders open 1`] = `
     <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
     <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
-      <div class="neon-date-picker__calendar">
-        <div class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
+      <div data-v-c4ffa7df="" class="neon-date-picker__calendar">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">April 2023</span>
             <!--v-if-->
           </button>
-          <div class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="Previous month">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="Previous month">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-left neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
                 </svg>
               </div>
               <!--v-if-->
               <!--v-if-->
-            </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="Next month">
+            </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="Next month">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-right neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
                 </svg>
@@ -529,129 +529,129 @@ exports[`NeonDatePicker > renders open 1`] = `
               <!--v-if-->
             </button></div>
         </div>
-        <div class="neon-date-picker__calendar-dows"><abbr title="Monday" class="neon-date-picker__calendar-dow">Mon</abbr><abbr title="Tuesday" class="neon-date-picker__calendar-dow">Tue</abbr><abbr title="Wednesday" class="neon-date-picker__calendar-dow">Wed</abbr><abbr title="Thursday" class="neon-date-picker__calendar-dow">Thu</abbr><abbr title="Friday" class="neon-date-picker__calendar-dow">Fri</abbr><abbr title="Saturday" class="neon-date-picker__calendar-dow">Sat</abbr><abbr title="Sunday" class="neon-date-picker__calendar-dow">Sun</abbr></div>
-        <hr>
-        <div class="neon-date-picker__calendar-dates">
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dows"><abbr data-v-c4ffa7df="" title="Monday" class="neon-date-picker__calendar-dow">Mon</abbr><abbr data-v-c4ffa7df="" title="Tuesday" class="neon-date-picker__calendar-dow">Tue</abbr><abbr data-v-c4ffa7df="" title="Wednesday" class="neon-date-picker__calendar-dow">Wed</abbr><abbr data-v-c4ffa7df="" title="Thursday" class="neon-date-picker__calendar-dow">Thu</abbr><abbr data-v-c4ffa7df="" title="Friday" class="neon-date-picker__calendar-dow">Fri</abbr><abbr data-v-c4ffa7df="" title="Saturday" class="neon-date-picker__calendar-dow">Sat</abbr><abbr data-v-c4ffa7df="" title="Sunday" class="neon-date-picker__calendar-dow">Sun</abbr></div>
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">1</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2</span>
             <!--v-if-->
           </button>
         </div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">3</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">4</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">5</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">6</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">7</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">8</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">9</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">10</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">11</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">12</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">13</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">14</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">15</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--selected neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--selected neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">16</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">17</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">18</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">19</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">20</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">21</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">22</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">23</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">24</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">25</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">26</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">27</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">28</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">29</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">30</span>
             <!--v-if-->
           </button></div>
-        <hr>
-        <div class="neon-button-group"><button data-v-4c90cd9e="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-button-group"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Clear</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Done</span>
             <!--v-if-->
           </button></div>
       </div>
     </div>
   </div>
-  <div data-v-575ba3be="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text" value="2023-04-16">
+  <div data-v-575ba3be="" data-v-c4ffa7df="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text" value="2023-04-16">
     <!--v-if-->
   </div>
 </div>"
 `;
 
 exports[`NeonDatePicker > renders with defaults of today 1`] = `
-"<div class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
-  <div data-v-94647a3d="" class="neon-dropdown--open neon-dropdown--icon-only neon-dropdown--m neon-dropdown--primary neon-dropdown">
+"<div data-v-c4ffa7df="" class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
+  <div data-v-94647a3d="" data-v-c4ffa7df="" class="neon-dropdown--open neon-dropdown--icon-only neon-dropdown--m neon-dropdown--primary neon-dropdown">
     <div data-v-94647a3d="">
       <!-- @slot optionally replace the dropdown button with a custom control -->
       <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--m neon-button--primary neon-button--input neon-button--state-ready neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="true" aria-haspopup="true">
@@ -665,19 +665,19 @@ exports[`NeonDatePicker > renders with defaults of today 1`] = `
     <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
     <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
-      <div class="neon-date-picker__calendar">
-        <div class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
+      <div data-v-c4ffa7df="" class="neon-date-picker__calendar">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">March 2023</span>
             <!--v-if-->
           </button>
-          <div class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="Previous month">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="Previous month">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-left neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
                 </svg>
               </div>
               <!--v-if-->
               <!--v-if-->
-            </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="Next month">
+            </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="Next month">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-right neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
                 </svg>
@@ -686,132 +686,132 @@ exports[`NeonDatePicker > renders with defaults of today 1`] = `
               <!--v-if-->
             </button></div>
         </div>
-        <div class="neon-date-picker__calendar-dows"><abbr title="Monday" class="neon-date-picker__calendar-dow">Mon</abbr><abbr title="Tuesday" class="neon-date-picker__calendar-dow">Tue</abbr><abbr title="Wednesday" class="neon-date-picker__calendar-dow">Wed</abbr><abbr title="Thursday" class="neon-date-picker__calendar-dow">Thu</abbr><abbr title="Friday" class="neon-date-picker__calendar-dow">Fri</abbr><abbr title="Saturday" class="neon-date-picker__calendar-dow">Sat</abbr><abbr title="Sunday" class="neon-date-picker__calendar-dow">Sun</abbr></div>
-        <hr>
-        <div class="neon-date-picker__calendar-dates">
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dows"><abbr data-v-c4ffa7df="" title="Monday" class="neon-date-picker__calendar-dow">Mon</abbr><abbr data-v-c4ffa7df="" title="Tuesday" class="neon-date-picker__calendar-dow">Tue</abbr><abbr data-v-c4ffa7df="" title="Wednesday" class="neon-date-picker__calendar-dow">Wed</abbr><abbr data-v-c4ffa7df="" title="Thursday" class="neon-date-picker__calendar-dow">Thu</abbr><abbr data-v-c4ffa7df="" title="Friday" class="neon-date-picker__calendar-dow">Fri</abbr><abbr data-v-c4ffa7df="" title="Saturday" class="neon-date-picker__calendar-dow">Sat</abbr><abbr data-v-c4ffa7df="" title="Sunday" class="neon-date-picker__calendar-dow">Sun</abbr></div>
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">1</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">3</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">4</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">5</span>
             <!--v-if-->
           </button>
         </div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">6</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">7</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">8</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">9</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">10</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">11</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">12</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">13</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">14</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">15</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--today neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--today neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">16</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">17</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">18</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">19</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">20</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">21</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">22</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">23</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">24</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">25</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">26</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">27</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">28</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">29</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">30</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">31</span>
             <!--v-if-->
           </button>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
         </div>
-        <hr>
-        <div class="neon-button-group"><button data-v-4c90cd9e="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-button-group"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Clear</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Done</span>
             <!--v-if-->
           </button></div>
       </div>
     </div>
   </div>
-  <div data-v-575ba3be="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text">
+  <div data-v-575ba3be="" data-v-c4ffa7df="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text">
     <!--v-if-->
   </div>
 </div>"
 `;
 
 exports[`NeonDatePicker > renders with locale 1`] = `
-"<div class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
-  <div data-v-94647a3d="" class="neon-dropdown--open neon-dropdown--m neon-dropdown--primary neon-dropdown">
+"<div data-v-c4ffa7df="" class="neon-date-picker--m neon-date-picker--primary neon-date-picker--open neon-date-picker">
+  <div data-v-94647a3d="" data-v-c4ffa7df="" class="neon-dropdown--open neon-dropdown--m neon-dropdown--primary neon-dropdown">
     <div data-v-94647a3d="">
       <!-- @slot optionally replace the dropdown button with a custom control -->
       <div data-v-94647a3d="" class="neon-dropdown__button-wrapper"><button data-v-4c90cd9e="" data-v-94647a3d="" class="neon-button--m neon-button--primary neon-button--input neon-button--state-ready neon-button--with-icon neon-button--icon-left neon-button neon-dropdown__button" tabindex="0" type="button" aria-expanded="true" aria-haspopup="true">
@@ -825,19 +825,19 @@ exports[`NeonDatePicker > renders with locale 1`] = `
     <div data-v-94647a3d="" class="neon-dropdown__click-blocker"></div>
     <div data-v-94647a3d="" class="neon-dropdown__content--bottom-left neon-dropdown__content">
       <!-- @slot The content of the open dropdown -->
-      <div class="neon-date-picker__calendar">
-        <div class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
+      <div data-v-c4ffa7df="" class="neon-date-picker__calendar">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--with-icon neon-button--icon-right neon-button neon-date-picker__calendar-header-title" tabindex="0" type="button" aria-label="Change month">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">April 2023</span>
             <!--v-if-->
           </button>
-          <div class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="Previous month">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-header-actions"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__previous-button" tabindex="0" type="button" aria-label="Previous month">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-left neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
                 </svg>
               </div>
               <!--v-if-->
               <!--v-if-->
-            </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="Next month">
+            </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--circular neon-button--with-icon neon-button--icon-only neon-button neon-date-picker__next-button" tabindex="0" type="button" aria-label="Next month">
               <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-right neon-icon--primary neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
                   <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
                 </svg>
@@ -846,121 +846,121 @@ exports[`NeonDatePicker > renders with locale 1`] = `
               <!--v-if-->
             </button></div>
         </div>
-        <div class="neon-date-picker__calendar-dows"><abbr title="Montag" class="neon-date-picker__calendar-dow">Mo</abbr><abbr title="Dienstag" class="neon-date-picker__calendar-dow">Di</abbr><abbr title="Mittwoch" class="neon-date-picker__calendar-dow">Mi</abbr><abbr title="Donnerstag" class="neon-date-picker__calendar-dow">Do</abbr><abbr title="Freitag" class="neon-date-picker__calendar-dow">Fr</abbr><abbr title="Samstag" class="neon-date-picker__calendar-dow">Sa</abbr><abbr title="Sonntag" class="neon-date-picker__calendar-dow">So</abbr></div>
-        <hr>
-        <div class="neon-date-picker__calendar-dates">
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
-          <div class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dows"><abbr data-v-c4ffa7df="" title="Montag" class="neon-date-picker__calendar-dow">Mo</abbr><abbr data-v-c4ffa7df="" title="Dienstag" class="neon-date-picker__calendar-dow">Di</abbr><abbr data-v-c4ffa7df="" title="Mittwoch" class="neon-date-picker__calendar-dow">Mi</abbr><abbr data-v-c4ffa7df="" title="Donnerstag" class="neon-date-picker__calendar-dow">Do</abbr><abbr data-v-c4ffa7df="" title="Freitag" class="neon-date-picker__calendar-dow">Fr</abbr><abbr data-v-c4ffa7df="" title="Samstag" class="neon-date-picker__calendar-dow">Sa</abbr><abbr data-v-c4ffa7df="" title="Sonntag" class="neon-date-picker__calendar-dow">So</abbr></div>
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates">
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div>
+          <div data-v-c4ffa7df="" class="neon-date-picker__calendar-date neon-date-picker__calendar-date--empty"></div><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">1</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2</span>
             <!--v-if-->
           </button>
         </div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">3</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">4</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">5</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">6</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">7</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">8</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">9</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">10</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">11</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">12</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">13</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">14</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">15</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--selected neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date--selected neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">16</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">17</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">18</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">19</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">20</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">21</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">22</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">23</span>
             <!--v-if-->
           </button></div>
-        <div class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+        <div data-v-c4ffa7df="" class="neon-date-picker__calendar-dates"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">24</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">25</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">26</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">27</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">28</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">29</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--m neon-button--primary neon-button--text neon-button--state-ready neon-button--text-transparent neon-button--circular neon-button neon-date-picker__calendar-date" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">30</span>
             <!--v-if-->
           </button></div>
-        <hr>
-        <div class="neon-button-group"><button data-v-4c90cd9e="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
+        <hr data-v-c4ffa7df="">
+        <div data-v-c4ffa7df="" class="neon-button-group"><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--low-contrast neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-clear-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Clear</span>
             <!--v-if-->
-          </button><button data-v-4c90cd9e="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
+          </button><button data-v-4c90cd9e="" data-v-c4ffa7df="" class="neon-button--s neon-button--primary neon-button--text neon-button--state-ready neon-button neon-date-picker__calendar-done-button" tabindex="0" type="button">
             <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">Done</span>
             <!--v-if-->
           </button></div>
       </div>
     </div>
   </div>
-  <div data-v-575ba3be="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text" value="2023-04-16">
+  <div data-v-575ba3be="" data-v-c4ffa7df="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-date-picker__native-input"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="date" class="neon-input__textfield neon-input__text" value="2023-04-16">
     <!--v-if-->
   </div>
 </div>"
