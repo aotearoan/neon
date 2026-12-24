@@ -61,7 +61,7 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
         <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
     </transition-group-stub>
-    <div data-v-0ec00170="" class="neon-pagination--brand neon-pagination"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__first" disabled="" tabindex="-1" type="button">
+    <div data-v-6d2742a1="" data-v-0ec00170="" class="neon-pagination--brand neon-pagination"><button data-v-4c90cd9e="" data-v-6d2742a1="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__first" disabled="" tabindex="-1" type="button">
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-first-page neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none" stroke-linecap="round" height="100%" width="100%">
             <path d="M12.75 13.799999999999999L6.45 7.5L12.75 1.2" stroke="currentColor"></path>
             <path d="M2.25 1.2V13.799999999999999" stroke="currentColor"></path>
@@ -69,7 +69,7 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
         </div>
         <!--v-if-->
         <!--v-if-->
-      </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__previous" disabled="" tabindex="-1" type="button">
+      </button><button data-v-4c90cd9e="" data-v-6d2742a1="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__previous" disabled="" tabindex="-1" type="button">
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-left neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
             <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
           </svg>
@@ -77,31 +77,31 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
         <!--v-if-->
         <!--v-if-->
       </button>
-      <div class="neon-pagination__page-links">
+      <div data-v-6d2742a1="" class="neon-pagination__page-links">
         <!--v-if-->
         <!--v-if-->
-        <!-- eslint-disable-next-line --><span class="neon-pagination__link--selected">1</span><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=2" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
+        <!-- eslint-disable-next-line --><span data-v-6d2742a1="" class="neon-pagination__link--selected">1</span><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=2" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
           <!-- @slot the content of the link -->
           <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2</span>
-        </a><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=3" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
+        </a><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=3" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
           <!-- @slot the content of the link -->
           <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">3</span>
         </a>
-        <div data-v-1e93cb2e="" class="neon-icon--name-ellipsis neon-icon--low-contrast neon-icon neon-pagination__more"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="100%" height="100%">
+        <div data-v-1e93cb2e="" data-v-6d2742a1="" class="neon-icon--name-ellipsis neon-icon--low-contrast neon-icon neon-pagination__more"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="100%" height="100%">
             <path fill="currentColor" d="M8 9a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM1.5 9a1.5 1.5 0 100-3 1.5 1.5 0 000 3zm13 0a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"></path>
           </svg>
-        </div><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=100" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
+        </div><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=100" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
           <!-- @slot the content of the link -->
           <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">100</span>
         </a>
-      </div><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=2" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__next" tabindex="0" disabled="false" role="button">
+      </div><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=2" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__next" tabindex="0" disabled="false" role="button">
         <!-- @slot the content of the link -->
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-right neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
             <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
           </svg>
         </div>
         <!--v-if-->
-      </a><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=100" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__last" tabindex="0" disabled="false" role="button">
+      </a><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=100" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__last" tabindex="0" disabled="false" role="button">
         <!-- @slot the content of the link -->
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-last-page neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none" stroke-linecap="round" stroke-linejoin="round" height="100%" width="100%">
             <path d="M2.25 13.799999999999999L8.55 7.5L2.25 1.2" stroke="currentColor"></path>
@@ -192,7 +192,7 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
         <transition-stub data-v-0ec00170="" mode="out-in" name="neon-fade-transition" appear="false" persisted="false" css="true"></transition-stub>
       </div>
     </transition-group-stub>
-    <div data-v-0ec00170="" class="neon-pagination--brand neon-pagination"><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__first" disabled="" tabindex="-1" type="button">
+    <div data-v-6d2742a1="" data-v-0ec00170="" class="neon-pagination--brand neon-pagination"><button data-v-4c90cd9e="" data-v-6d2742a1="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__first" disabled="" tabindex="-1" type="button">
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-first-page neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none" stroke-linecap="round" height="100%" width="100%">
             <path d="M12.75 13.799999999999999L6.45 7.5L12.75 1.2" stroke="currentColor"></path>
             <path d="M2.25 1.2V13.799999999999999" stroke="currentColor"></path>
@@ -200,7 +200,7 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
         </div>
         <!--v-if-->
         <!--v-if-->
-      </button><button data-v-4c90cd9e="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__previous" disabled="" tabindex="-1" type="button">
+      </button><button data-v-4c90cd9e="" data-v-6d2742a1="" class="neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--disabled neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__previous" disabled="" tabindex="-1" type="button">
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-left neon-icon--high-contrast neon-icon--disabled neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
             <path fill="currentColor" d="M15.28 5.22a.75.75 0 0 1 0 1.06L9.56 12l5.72 5.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.75.75 0 0 1 1.06 0Z"></path>
           </svg>
@@ -208,31 +208,31 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
         <!--v-if-->
         <!--v-if-->
       </button>
-      <div class="neon-pagination__page-links">
+      <div data-v-6d2742a1="" class="neon-pagination__page-links">
         <!--v-if-->
         <!--v-if-->
-        <!-- eslint-disable-next-line --><span class="neon-pagination__link--selected">1</span><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=2" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
+        <!-- eslint-disable-next-line --><span data-v-6d2742a1="" class="neon-pagination__link--selected">1</span><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=2" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
           <!-- @slot the content of the link -->
           <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">2</span>
-        </a><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=3" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
+        </a><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=3" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
           <!-- @slot the content of the link -->
           <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">3</span>
         </a>
-        <div data-v-1e93cb2e="" class="neon-icon--name-ellipsis neon-icon--low-contrast neon-icon neon-pagination__more"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="100%" height="100%">
+        <div data-v-1e93cb2e="" data-v-6d2742a1="" class="neon-icon--name-ellipsis neon-icon--low-contrast neon-icon neon-pagination__more"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="100%" height="100%">
             <path fill="currentColor" d="M8 9a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM1.5 9a1.5 1.5 0 100-3 1.5 1.5 0 000 3zm13 0a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"></path>
           </svg>
-        </div><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=100" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
+        </div><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=100" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--text neon-button--state-ready neon-button--text-transparent neon-button neon-pagination__link" tabindex="0" disabled="false" role="button">
           <!-- @slot the content of the link -->
           <!--v-if--><span data-v-4c90cd9e="" class="neon-button__label">100</span>
         </a>
-      </div><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=2" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__next" tabindex="0" disabled="false" role="button">
+      </div><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=2" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__next" tabindex="0" disabled="false" role="button">
         <!-- @slot the content of the link -->
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-chevron-right neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
             <path fill="currentColor" fill-rule="evenodd" d="M8.72 18.78a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06L9.78 5.22a.75.75 0 00-1.06 1.06L14.44 12l-5.72 5.72a.75.75 0 000 1.06z"></path>
           </svg>
         </div>
         <!--v-if-->
-      </a><a data-v-a3ef7415="" data-v-4c90cd9e="" href="/test?page=100" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__last" tabindex="0" disabled="false" role="button">
+      </a><a data-v-a3ef7415="" data-v-4c90cd9e="" data-v-6d2742a1="" href="/test?page=100" class="neon-link--no-style neon-link--outline-none neon-link neon-link--router-link neon-button--m neon-button--high-contrast neon-button--outline neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button neon-pagination__nav-link neon-pagination__last" tabindex="0" disabled="false" role="button">
         <!-- @slot the content of the link -->
         <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-last-page neon-icon--high-contrast neon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none" stroke-linecap="round" stroke-linejoin="round" height="100%" width="100%">
             <path d="M2.25 13.799999999999999L8.55 7.5L2.25 1.2" stroke="currentColor"></path>
