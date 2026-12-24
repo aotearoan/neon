@@ -46,7 +46,6 @@ $neon-components: null !default;
   @include components.field;
   @include components.card-list;
   @include components.image-carousel;
-  @include components.swiper;
   @include components.mobile-menu;
   @include components.banner;
   @include components.pagination;
