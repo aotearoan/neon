@@ -2,9 +2,9 @@
 
 exports[`NeonListLayout > renders basic layout with pagination 1`] = `
 "<div class="neon-list-layout">
-  <div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+  <div data-v-234e1656="" data-v-a82434fb="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
     <!-- @slot stack contents -->
-    <div data-v-944c1e6d="" data-v-6ebd2064="" class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
+    <div data-v-944c1e6d="" data-v-6ebd2064="" data-v-a82434fb="" class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
       <div data-v-944c1e6d="" class="neon-swiper__container">
         <!-- @slot contents of swiper with which to apply overflow scrolling. -->
         <div data-v-6ebd2064="" class="neon-breadcrumbs__container"><a data-v-a3ef7415="" data-v-6ebd2064="" class="neon-link--no-style neon-link--outline-none neon-link neon-breadcrumbs__back" tabindex="0">
@@ -19,20 +19,20 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
       </div>
       <div data-v-944c1e6d="" class="neon-swiper__fade-out"></div>
     </div>
-    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
+    <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-l neon-inline neon-header__content">
       <!-- @slot inline contents -->
-      <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
+      <div data-v-234e1656="" data-v-a82434fb="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
         <!-- @slot stack contents -->
-        <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+        <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
           <!-- @slot inline contents -->
-          <h1 class="neon-header__title">test title</h1>
-          <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__labels">
+          <h1 data-v-a82434fb="" class="neon-header__title">test title</h1>
+          <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-m neon-inline neon-header__labels">
             <!-- @slot inline contents -->
           </div>
         </div>
         <!--v-if-->
       </div>
-      <div data-v-e96e2c6f="" class="neon-inline--gap-s neon-inline neon-header__actions">
+      <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-s neon-inline neon-header__actions">
         <!-- @slot inline contents -->
       </div>
     </div>
@@ -120,9 +120,9 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
 
 exports[`NeonListLayout > renders breadcrumbs 1`] = `
 "<div class="neon-list-layout">
-  <div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+  <div data-v-234e1656="" data-v-a82434fb="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
     <!-- @slot stack contents -->
-    <div data-v-944c1e6d="" data-v-6ebd2064="" class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
+    <div data-v-944c1e6d="" data-v-6ebd2064="" data-v-a82434fb="" class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
       <div data-v-944c1e6d="" class="neon-swiper__container">
         <!-- @slot contents of swiper with which to apply overflow scrolling. -->
         <div data-v-6ebd2064="" class="neon-breadcrumbs__container"><a data-v-a3ef7415="" data-v-6ebd2064="" class="neon-link--no-style neon-link--outline-none neon-link neon-breadcrumbs__back" tabindex="0">
@@ -153,20 +153,20 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
       </div>
       <div data-v-944c1e6d="" class="neon-swiper__fade-out"></div>
     </div>
-    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
+    <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-l neon-inline neon-header__content">
       <!-- @slot inline contents -->
-      <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
+      <div data-v-234e1656="" data-v-a82434fb="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
         <!-- @slot stack contents -->
-        <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+        <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
           <!-- @slot inline contents -->
-          <h1 class="neon-header__title">test title</h1>
-          <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__labels">
+          <h1 data-v-a82434fb="" class="neon-header__title">test title</h1>
+          <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-m neon-inline neon-header__labels">
             <!-- @slot inline contents -->
           </div>
         </div>
         <!--v-if-->
       </div>
-      <div data-v-e96e2c6f="" class="neon-inline--gap-s neon-inline neon-header__actions">
+      <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-s neon-inline neon-header__actions">
         <!-- @slot inline contents -->
       </div>
     </div>
@@ -254,9 +254,9 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
 
 exports[`NeonListLayout > renders load on demand pagination 1`] = `
 "<div class="neon-list-layout">
-  <div data-v-234e1656="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+  <div data-v-234e1656="" data-v-a82434fb="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
     <!-- @slot stack contents -->
-    <div data-v-944c1e6d="" data-v-6ebd2064="" class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
+    <div data-v-944c1e6d="" data-v-6ebd2064="" data-v-a82434fb="" class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
       <div data-v-944c1e6d="" class="neon-swiper__container">
         <!-- @slot contents of swiper with which to apply overflow scrolling. -->
         <div data-v-6ebd2064="" class="neon-breadcrumbs__container"><a data-v-a3ef7415="" data-v-6ebd2064="" class="neon-link--no-style neon-link--outline-none neon-link neon-breadcrumbs__back" tabindex="0">
@@ -271,20 +271,20 @@ exports[`NeonListLayout > renders load on demand pagination 1`] = `
       </div>
       <div data-v-944c1e6d="" class="neon-swiper__fade-out"></div>
     </div>
-    <div data-v-e96e2c6f="" class="neon-inline--gap-l neon-inline neon-header__content">
+    <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-l neon-inline neon-header__content">
       <!-- @slot inline contents -->
-      <div data-v-234e1656="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
+      <div data-v-234e1656="" data-v-a82434fb="" class="neon-stack--gap-s neon-stack neon-header__content-copy">
         <!-- @slot stack contents -->
-        <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
+        <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-m neon-inline neon-header__title-wrapper">
           <!-- @slot inline contents -->
-          <h1 class="neon-header__title">test title</h1>
-          <div data-v-e96e2c6f="" class="neon-inline--gap-m neon-inline neon-header__labels">
+          <h1 data-v-a82434fb="" class="neon-header__title">test title</h1>
+          <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-m neon-inline neon-header__labels">
             <!-- @slot inline contents -->
           </div>
         </div>
         <!--v-if-->
       </div>
-      <div data-v-e96e2c6f="" class="neon-inline--gap-s neon-inline neon-header__actions">
+      <div data-v-e96e2c6f="" data-v-a82434fb="" class="neon-inline--gap-s neon-inline neon-header__actions">
         <!-- @slot inline contents -->
       </div>
     </div>

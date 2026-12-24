@@ -311,12 +311,6 @@ export class Menu {
                 component: 'NeonPage',
               },
               {
-                path: 'page-header',
-                page: 'PageHeader',
-                name: 'Page Header',
-                component: 'NeonPageHeader',
-              },
-              {
                 path: 'page-section',
                 page: 'PageSection',
                 name: 'Page Section',
