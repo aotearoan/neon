@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.slider;
   @include components.range-slider;
   @include components.alert-container;
   @include components.toast-container;
