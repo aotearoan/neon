@@ -7,20 +7,21 @@
       },
       `neon-slider--${color}`,
     ]"
-    :style="'--min: ' + min + ';--max: ' + computedMax + ';--val: ' + modelValue"
+    :style="'--min: ' + min + ';--max: ' + computedMax + ';--val: ' + rendered"
     class="neon-slider"
   >
     <output v-if="output" :for="id" class="neon-slider__output">{{ formattedValue }}</output>
     <input
       :id="id"
+      ref="slider"
       :aria-valuemax="computedMax"
       :aria-valuemin="min"
-      :aria-valuenow="modelValue"
+      :aria-valuenow="rendered"
       :disabled="disabled"
       :max="computedMax"
       :min="min"
       :step="computedStep"
-      :value="modelValue"
+      :value="rendered"
       class="neon-slider__input"
       type="range"
       v-bind="sanitizedAttributes"
@@ -65,6 +66,8 @@ $neon-width-slider-tooltip: 201rem;
   background: var(--neon-color-slider-thumb);
   box-shadow: var(--neon-box-shadow-slider);
   border: var(--neon-border-slider-thumb);
+  z-index: var(--neon-z-index-above);
+  position: relative;
 }
 
 /* from https://css-tricks.com/sliding-nightmare-understanding-range-input/ */

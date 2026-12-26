@@ -1,14 +1,14 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonRangeSlider > matches snapshot 1`] = `
-"<div class="neon-range-slider" lowerbound="2000" upperbound="49000"><output class="neon-slider__output"><span class="neon-range-slider__output-range"><span>$5,000.00</span><span class="neon-range-slider__output-range-separator"> : </span><span>$10,000.00</span></span></output>
-  <div data-v-04b67f93="" class="neon-slider--primary neon-slider neon-range-slider__lower" style="--min: 1000; --max: 50000; --val: 5000;" aria-label="Lower bound">
+"<div data-v-e2a7a8c6="" class="neon-range-slider" lowerbound="2000" upperbound="49000"><output data-v-e2a7a8c6="" class="neon-slider__output"><span data-v-e2a7a8c6="" class="neon-range-slider__output-range"><span data-v-e2a7a8c6="">$5,000.00</span><span data-v-e2a7a8c6="" class="neon-range-slider__output-range-separator"> : </span><span data-v-e2a7a8c6="">$10,000.00</span></span></output>
+  <div data-v-04b67f93="" data-v-e2a7a8c6="" class="neon-slider--primary neon-slider neon-range-slider__lower" style="--min: 1000; --max: 50000; --val: 5000;" aria-label="Lower bound">
     <!--v-if--><input data-v-04b67f93="" aria-valuemax="50000" aria-valuemin="1000" aria-valuenow="5000" max="50000" min="1000" step="100" class="neon-slider__input" type="range" aria-label="Lower bound" value="5000">
     <div data-v-04b67f93="" class="neon-slider__legend"><span data-v-04b67f93="" class="neon-slider__legend-item">$1,000.00</span><span data-v-04b67f93="" class="neon-slider__legend-item">$50,000.00</span></div><output data-v-04b67f93="" class="neon-slider__tooltip">
       <div data-v-04b67f93="" class="neon-slider__tooltip-content"><span data-v-04b67f93="" class="neon-slider__tooltip-value">$5,000.00</span></div>
     </output>
   </div>
-  <div data-v-04b67f93="" class="neon-slider--no-legend neon-slider--primary neon-slider neon-range-slider__upper" style="--min: 1000; --max: 50000; --val: 10000;" aria-label="Upper bound">
+  <div data-v-04b67f93="" data-v-e2a7a8c6="" class="neon-slider--no-legend neon-slider--primary neon-slider neon-range-slider__upper" style="--min: 1000; --max: 50000; --val: 10000;" aria-label="Upper bound">
     <!--v-if--><input data-v-04b67f93="" aria-valuemax="50000" aria-valuemin="1000" aria-valuenow="10000" max="50000" min="1000" step="100" class="neon-slider__input" type="range" aria-label="Upper bound" value="10000">
     <!--v-if--><output data-v-04b67f93="" class="neon-slider__tooltip">
       <div data-v-04b67f93="" class="neon-slider__tooltip-content"><span data-v-04b67f93="" class="neon-slider__tooltip-value">$10,000.00</span></div>

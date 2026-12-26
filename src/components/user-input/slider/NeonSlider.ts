@@ -1,4 +1,4 @@
-import { computed, defineComponent, useAttrs } from 'vue';
+import { computed, defineComponent, ref, useAttrs, watch } from 'vue';
 import { NeonInputColor } from '@/model/user-input/input/NeonInputColor';
 import { NeonNumberUtils } from '@/utils/common/number/NeonNumberUtils';
 
@@ -96,6 +96,7 @@ export default defineComponent({
   ],
   setup(props, { emit }) {
     const attrs = useAttrs();
+    const slider = ref<HTMLInputElement>();
 
     const sanitizedAttributes = computed(() => {
       const { class: _unused, ...sanitized } = attrs;
@@ -116,14 +117,25 @@ export default defineComponent({
         : value;
     };
 
+    const rendered = ref(props.modelValue);
     const formattedMin = computed(() => formatNumber(props.min));
     const computedMax = computed(() => (props.max !== undefined ? props.max : props.percentage ? 1 : 100));
     const formattedMax = computed(() => formatNumber(computedMax.value));
-    const formattedValue = computed(() => formatNumber(props.modelValue));
+    const formattedValue = computed(() => formatNumber(rendered.value));
     const computedStep = computed(() => (props.step !== undefined ? props.step : props.percentage ? 0.01 : 1));
+    watch(
+      () => props.modelValue,
+      (v) => {
+        rendered.value = v;
+        if (slider?.value) {
+          slider.value.value = `${rendered.value}`;
+        }
+      },
+      { flush: 'post' },
+    );
 
     const changeValue = (event: Event) => {
-      const input = event.target as HTMLInputElement;
+      const input = event.target as unknown as HTMLInputElement;
       let newValue = +input.value;
       // adjust for bounds if set
       if (props.lowerBound !== undefined && newValue < props.lowerBound) {
@@ -132,6 +144,11 @@ export default defineComponent({
         newValue = props.upperBound;
       }
       emit('update:modelValue', newValue);
+      rendered.value = props.modelValue;
+
+      if (input?.value) {
+        input.value = `${rendered.value}`;
+      }
     };
 
     return {
@@ -142,6 +159,8 @@ export default defineComponent({
       computedMax,
       computedStep,
       changeValue,
+      rendered,
+      slider,
     };
   },
 });
