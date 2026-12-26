@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonInline > renders slot contents 1`] = `
-"<div class="neon-inline--gap-none neon-inline">
+"<div data-v-e96e2c6f="" class="neon-inline--gap-none neon-inline">
   <!-- @slot inline contents -->
   <p>test</p>
 </div>"

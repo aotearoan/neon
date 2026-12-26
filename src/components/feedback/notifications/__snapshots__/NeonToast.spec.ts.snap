@@ -1,0 +1,7 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NeonToast > removes message programmatically 1`] = `
+"<div data-v-5512efe3="" class="neon-toast--top neon-toast">
+  <transition-group-stub data-v-5512efe3="" name="neon-toast-transition" appear="false" persisted="false" css="true"></transition-group-stub>
+</div>"
+`;

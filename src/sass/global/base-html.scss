@@ -1,5 +1,6 @@
 @use '../includes/scrollbars';
 @use '../includes/layout';
+@use '../includes/link';
 @use '../includes/responsive';
 
 // base HTML & body styles required for initialising Neon.
@@ -35,5 +36,54 @@
       background-color: rgba(var(--neon-background-rgb-selection), 0.99);
       color: var(--neon-color-selection);
     }
+  }
+
+  .neon-button-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--neon-gap-button-group);
+
+    @include responsive.responsive(mobile-large) {
+      flex-direction: column-reverse;
+
+      & > .neon-button {
+        width: 100%;
+        justify-content: center;
+
+        .neon-button__label {
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  blockquote {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: var(--neon-max-width-note);
+    margin: 0;
+    border-radius: 0 var(--neon-border-radius) var(--neon-border-radius) 0;
+    padding: var(--neon-padding-note);
+    color: var(--neon-color-note);
+    background-color: var(--neon-background-color-note);
+    border-left: var(--neon-border-width-note) var(--neon-border-style) var(--neon-color-primary);
+    justify-content: space-between;
+    font-size: var(--neon-font-size-note-text);
+    font-weight: var(--neon-font-weight-note-text);
+
+    span {
+      display: inline;
+    }
+
+    @include responsive.responsive(mobile-large) {
+      font-size: var(--neon-font-size-note-text-mobile);
+    }
+  }
+
+  a[href] {
+    @include link.neon-link-style;
   }
 }

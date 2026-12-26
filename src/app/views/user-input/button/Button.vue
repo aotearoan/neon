@@ -82,7 +82,7 @@
         <neon-stack gap="l">
           <neon-stack gap="l">
             <neon-button button-style="solid" label="Solid button" />
-            <neon-button button-style="outline" color="high-contrast" label="Outline button" />
+            <neon-button button-style="outline" color="high-contrast" icon="times" label="Outline button" />
             <neon-button button-style="text" icon="moon" label="Text button" />
             <neon-note color="info">
               <span><strong>Note:</strong> add an <em>href</em> to buttons and they will be rendered as links</span>

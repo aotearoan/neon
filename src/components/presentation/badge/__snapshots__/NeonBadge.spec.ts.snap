@@ -1,15 +1,15 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonBadge > renders editable 1`] = `
-"<div class="neon-badge--primary neon-badge--m neon-badge--with-image neon-badge--editable neon-badge--square neon-badge"><img alt="Badge" src="/test.jpg" class="neon-badge__image">
-  <div aria-disabled="false" class="neon-file--primary neon-file--m neon-file--single neon-file--direct-upload neon-file neon-badge__upload">
+"<div data-v-6ac95bdb="" class="neon-badge--primary neon-badge--m neon-badge--with-image neon-badge--editable neon-badge--square neon-badge"><img data-v-6ac95bdb="" alt="Badge" src="/test.jpg" class="neon-badge__image">
+  <div data-v-9435d353="" data-v-6ac95bdb="" aria-disabled="false" class="neon-file--primary neon-file--m neon-file--single neon-file--direct-upload neon-file neon-badge__upload">
     <!--v-if-->
-    <div class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-file__input" accept="image/*" multiple="false"><input aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="file" class="neon-input__textfield neon-input__text" accept="image/*" value="">
+    <div data-v-575ba3be="" data-v-9435d353="" class="neon-input--with-state-highlight neon-input--with-state-icon neon-input--m neon-input--primary neon-input--state-ready neon-input neon-file__input" accept="image/*" multiple="false"><input data-v-575ba3be="" aria-placeholder="" autocomplete="on" inputmode="text" placeholder="" tabindex="-1" type="file" class="neon-input__textfield neon-input__text" accept="image/*" value="">
       <!--v-if-->
     </div>
-    <div class="neon-button-group neon-file__actions">
-      <!--v-if--><button class="neon-button--m neon-button--primary neon-button--solid neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button" tabindex="0" type="button" title="Edit">
-        <div data-v-1e93cb2e="" class="neon-icon--name-pencil neon-icon--inverse neon-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" height="100%" width="100%">
+    <div data-v-9435d353="" class="neon-button-group neon-file__actions">
+      <!--v-if--><button data-v-4c90cd9e="" data-v-9435d353="" class="neon-button--m neon-button--primary neon-button--solid neon-button--state-ready neon-button--with-icon neon-button--icon-only neon-button" tabindex="0" type="button" title="Edit">
+        <div data-v-1e93cb2e="" data-v-4c90cd9e="" class="neon-icon--name-pencil neon-icon--inverse neon-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" height="100%" width="100%">
             <path d="M22.19,1.81a3.639,3.639,0,0,0-5.17.035l-14.5,14.5L.75,23.25l6.905-1.771,14.5-14.5A3.637,3.637,0,0,0,22.19,1.81Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>
             <path d="M16.606 2.26L21.74 7.394" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>
             <path d="M2.521 16.344L7.66 21.474" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -24,8 +24,8 @@ exports[`NeonBadge > renders editable 1`] = `
 `;
 
 exports[`NeonBadge > renders jazzicon 1`] = `
-"<div class="neon-badge--primary neon-badge--m neon-badge--square neon-badge">
-  <div class="neon-badge__image"><svg xmlns="http://www.w3.org/2000/svg" x="0" y="0" width="40" height="40">
+"<div data-v-6ac95bdb="" class="neon-badge--primary neon-badge--m neon-badge--square neon-badge">
+  <div data-v-6ac95bdb="" class="neon-badge__image"><svg xmlns="http://www.w3.org/2000/svg" x="0" y="0" width="40" height="40">
       <rect x="0" y="0" width="40" height="40" transform="translate(0 0) rotate(0.0 20 20)" fill="#000000"></rect>
       <rect x="0" y="0" width="40" height="40" transform="translate(2.650148400696 8.247754092555605) rotate(190.1 20 20)" fill="#000000"></rect>
       <rect x="0" y="0" width="40" height="40" transform="translate(-14.763630954718767 9.149803696525677) rotate(248.4 20 20)" fill="#000000"></rect>

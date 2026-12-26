@@ -1,6 +1,6 @@
 import { defineComponent, onMounted, onUnmounted } from 'vue';
 import { NeonPageAlignment } from '@/model/layout/page/NeonPageAlignment';
-import NeonAlert from '@/components/feedback/alert/NeonAlert.vue';
+import NeonNotifications from '@/components/feedback/notifications/NeonNotifications.vue';
 import NeonBanner from '@/components/feedback/banner/NeonBanner.vue';
 
 /**
@@ -10,7 +10,7 @@ import NeonBanner from '@/components/feedback/banner/NeonBanner.vue';
 export default defineComponent({
   name: 'NeonPage',
   components: {
-    NeonAlert,
+    NeonNotifications,
     NeonBanner,
   },
   props: {

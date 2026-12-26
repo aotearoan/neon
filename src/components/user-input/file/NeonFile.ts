@@ -66,6 +66,10 @@ export default defineComponent({
      */
     label: { type: String, default: null },
     /**
+     * The label of the clear all button
+     */
+    clearLabel: { type: String, default: 'Clear all' },
+    /**
      * The icon of the file component button
      */
     icon: { type: String, default: null },

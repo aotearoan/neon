@@ -35,3 +35,27 @@
 </template>
 
 <script lang="ts" src="./NeonBasicLayout.ts" />
+
+<style lang="scss" scoped>
+@use '../../../sass/includes/responsive';
+
+.neon-basic-layout {
+  position: relative;
+  padding-bottom: calc(var(--neon-space-20) + var(--neon-height-mobile-menu) + var(--neon-border-width));
+  width: 100%;
+  max-width: var(--neon-max-width-page);
+  margin: 0 auto;
+  flex: 1 0 auto;
+
+  &.neon-basic-layout--with-sticky-buttons {
+    padding-bottom: calc(
+      var(--neon-height-basic-layout-sticky-buttons) + var(--neon-space-20) + var(--neon-height-mobile-menu) +
+        var(--neon-height-mobile-menu-indicator)
+    );
+  }
+
+  @include responsive.responsive(mobile-large) {
+    min-height: 100%;
+  }
+}
+</style>

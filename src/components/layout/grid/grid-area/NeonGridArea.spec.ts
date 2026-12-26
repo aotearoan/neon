@@ -25,6 +25,6 @@ describe('NeonGridArea', () => {
     // given
     const { html } = harness;
     // when / then
-    expect(html()).toMatch(`class="neon-grid-area ${id}"`);
+    expect(html()).toMatch(`class="${id} neon-grid-area"`);
   });
 });

@@ -26,22 +26,9 @@ export default defineComponent({
   ...
 });`);
 
-    const allTheSass = ref(`@use '@aotearoan/neon/theme' with (
-  $neon-components: (
-      NeonAlert,
-      NeonButton,
-      NeonCard,
-      NeonCardBody,
-      NeonCardFooter,
-      NeonCardHeader,
-      NeonDrawer,
-  ),
-);`);
-
     return {
       darkModeExample,
       importComponents,
-      allTheSass,
     };
   },
 });

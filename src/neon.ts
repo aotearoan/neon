@@ -1,7 +1,6 @@
 /* components */
 export { default as NeonActionMenu } from './components/navigation/action-menu/NeonActionMenu.vue';
-export { default as NeonAlert } from './components/feedback/alert/NeonAlert.vue';
-export { default as NeonAlertContainer } from './components/feedback/alert/container/NeonAlertContainer.vue';
+export { default as NeonAlert } from 'src/components/feedback/notifications/NeonAlert.vue';
 export { default as NeonAnchor } from './components/navigation/anchor/NeonAnchor.vue';
 export { default as NeonAvatar } from './components/presentation/avatar/NeonAvatar.vue';
 export { default as NeonBadge } from './components/presentation/badge/NeonBadge.vue';
@@ -19,7 +18,6 @@ export { default as NeonChipInput } from './components/user-input/chip-input/Neo
 export { default as NeonColor } from './components/user-input/color/NeonColor.vue';
 export { default as NeonDatePicker } from './components/user-input/date-picker/NeonDatePicker.vue';
 export { default as NeonDialog } from './components/feedback/dialog/NeonDialog.vue';
-export { default as NeonDialogContainer } from './components/feedback/alert/container/NeonDialogContainer.vue';
 export { default as NeonDrawer } from './components/layout/drawer/NeonDrawer.vue';
 export { default as NeonDropdown } from './components/presentation/dropdown/NeonDropdown.vue';
 export { default as NeonDropdownMenu } from './components/navigation/dropdown-menu/NeonDropdownMenu.vue';
@@ -56,6 +54,7 @@ export { default as NeonMenu } from './components/navigation/menu/NeonMenu.vue';
 export { default as NeonMobileMenu } from './components/navigation/mobile-menu/NeonMobileMenu.vue';
 export { default as NeonModal } from './components/layout/modal/NeonModal.vue';
 export { default as NeonNote } from './components/feedback/note/NeonNote.vue';
+export { default as NeonNotifications } from './components/feedback/notifications/NeonNotifications.vue';
 export { default as NeonNotificationCounter } from './components/feedback/notification-counter/NeonNotificationCounter.vue';
 export { default as NeonNumber } from './components/user-input/number/NeonNumber.vue';
 export { default as NeonPage } from './components/layout/page/NeonPage.vue';
@@ -77,7 +76,7 @@ export { default as NeonSwiper } from './components/layout/swiper/NeonSwiper.vue
 export { default as NeonSwitch } from './components/user-input/switch/NeonSwitch.vue';
 export { default as NeonTab } from './components/presentation/tabs/tab/NeonTab.vue';
 export { default as NeonTabs } from './components/presentation/tabs/NeonTabs.vue';
-export { default as NeonToastContainer } from './components/feedback/alert/container/NeonToastContainer.vue';
+export { default as NeonToast } from 'src/components/feedback/notifications/NeonToast.vue';
 export { default as NeonToggle } from './components/user-input/toggle/NeonToggle.vue';
 export { default as NeonToggleChip } from './components/user-input/toggle-chip/NeonToggleChip.vue';
 export { default as NeonTooltip } from './components/feedback/tooltip/NeonTooltip.vue';
@@ -114,7 +113,6 @@ export type { NeonChipInputMessages } from '@/model/user-input/chip-input/NeonCh
 export { NeonDefaultChipInputMessages } from '@/model/user-input/chip-input/NeonDefaultChipInputMessages';
 export type { NeonContrastAccessibility } from '@/model/common/color/NeonContrastAccessibility';
 export type { NeonDate } from '@/model/common/date/NeonDate';
-export type { NeonDialogMessage } from '@/model/feedback/dialog/NeonDialogMessage';
 export type { NeonDropdownMenuItem } from '@/model/presentation/dropdown/NeonDropdownMenuItem';
 export { NeonDropdownPlacement } from '@/model/presentation/dropdown/NeonDropdownPlacement';
 export type { NeonDropdownPlacementObject } from '@/model/presentation/dropdown/NeonDropdownPlacementObject';
@@ -185,7 +183,6 @@ export { NeonClipboardService, NeonClipboardSupport } from '@/utils/common/clipb
 export { NeonClosableUtils } from '@/utils/common/closable/NeonClosableUtils';
 export { NeonDateUtils } from '@/utils/common/date/NeonDateUtils';
 export { NeonDebounceUtils } from '@/utils/common/debounce/NeonDebounceUtils';
-export { NeonDialogService } from './utils/feedback/dialog/NeonDialogService';
 export { NeonDropdownPlacementUtils } from '@/utils/presentation/dropdown/NeonDropdownPlacementUtils';
 export { NeonEventBus } from '@/utils/common/event/NeonEventBus';
 export { fileToDataURL } from '@/utils/user-input/file/NeonFileUtils';

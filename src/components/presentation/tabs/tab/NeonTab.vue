@@ -16,3 +16,22 @@
 </template>
 
 <script lang="ts" src="./NeonTab.ts"></script>
+
+<style lang="scss" scoped>
+@use '../../../../sass/includes/layout';
+
+.neon-tab {
+  position: relative;
+  display: none;
+  border-radius: var(--neon-border-radius);
+  @include layout.padding-vertical;
+
+  &--selected {
+    display: flex;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+</style>

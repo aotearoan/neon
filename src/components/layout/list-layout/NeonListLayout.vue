@@ -59,3 +59,21 @@
 </template>
 
 <script lang="ts" src="./NeonListLayout.ts" />
+
+<style lang="scss" scoped>
+@use '../../../sass/includes/responsive';
+
+.neon-list-layout {
+  position: relative;
+  padding-bottom: calc(var(--neon-space-20) + var(--neon-height-mobile-menu) + var(--neon-border-width));
+  gap: 0;
+  width: 100%;
+  max-width: var(--neon-max-width-page);
+  margin: 0 auto;
+  flex: 1 0 auto;
+
+  @include responsive.responsive(tablet) {
+    max-width: 100%;
+  }
+}
+</style>

@@ -4,7 +4,6 @@
 @use './includes/typography';
 @use './core/core-neon';
 @use './global/base-html';
-@use './components/components';
 
 @use './variables';
 
@@ -33,83 +32,4 @@ $neon-components: null !default;
   * Base HTML styles
   ************************/
   @include base-html.base-html;
-
-  /***********************
-  * Theme components
-  ************************/
-  @include components.toggle;
-  @include components.top-nav;
-  @include components.page;
-  @include components.footer;
-  @include components.grid;
-  @include components.card;
-  @include components.switch;
-  @include components.side-nav;
-  @include components.button;
-  @include components.label;
-  @include components.badge;
-  @include components.note;
-  @include components.link;
-  @include components.tree-menu;
-  @include components.action-menu;
-  @include components.field-group;
-  @include components.drawer;
-  @include components.modal;
-  @include components.input;
-  @include components.drop-zone;
-  @include components.file;
-  @include components.alert-container;
-  @include components.notification-counter;
-  @include components.expansion-indicator;
-  @include components.dropdown;
-  @include components.dropdown-menu;
-  @include components.anchor;
-  @include components.tabs;
-  @include components.expansion-panel;
-  @include components.input-indicator;
-  @include components.skeleton-loader;
-  @include components.chip;
-  @include components.chip-input;
-  @include components.toast-container;
-  @include components.splash-loader;
-  @include components.select;
-  @include components.toggle-chip;
-  @include components.tooltip;
-  @include components.menu;
-  @include components.list;
-  @include components.filter-list;
-  @include components.search;
-  @include components.color;
-  @include components.number;
-  @include components.slider;
-  @include components.range-slider;
-  @include components.dialog;
-  @include components.linear-progress;
-  @include components.stepper;
-  @include components.selectable-card;
-  @include components.date-picker;
-  @include components.field;
-  @include components.stack;
-  @include components.inline;
-  @include components.card-list;
-  @include components.image-carousel;
-  @include components.swiper;
-  @include components.mobile-menu;
-  @include components.banner;
-  @include components.pagination;
-  @include components.labelled-content;
-  @include components.sticky-buttons;
-  @include components.breadcrumbs;
-  @include components.header;
-  @include components.filter;
-  @include components.search-filter;
-  @include components.filter-bar;
-  @include components.empty-state;
-  @include components.list-layout;
-  @include components.loading-state-card;
-  @include components.basic-layout;
-  @include components.draggable-card;
-  @include components.focus-layout;
-  @include components.image-loader;
-  @include components.form;
 }

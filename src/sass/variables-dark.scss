@@ -122,35 +122,109 @@
   /**
    * background high contrast color variable
    */
-  --neon-background-color-high-contrast: var(--neon-color-neutral-d5);
+  --neon-background-color-high-contrast: var(--neon-color-neutral-d3);
   /**
    * background brand color variable
    */
-  --neon-background-color-brand: var(--neon-color-brand-d5);
+  --neon-background-color-brand: var(--neon-color-brand-d4);
   /**
    * background accent color variable
    */
-  --neon-background-color-accent: var(--neon-color-accent-d5);
+  --neon-background-color-accent: var(--neon-color-accent-d4);
   /**
    * background primary color variable
    */
-  --neon-background-color-primary: var(--neon-color-primary-d5);
+  --neon-background-color-primary: var(--neon-color-primary-d4);
   /**
    * background info color variable
    */
-  --neon-background-color-info: var(--neon-color-info-d5);
+  --neon-background-color-info: var(--neon-color-info-d4);
   /**
    * background success color variable
    */
-  --neon-background-color-success: var(--neon-color-success-d5);
+  --neon-background-color-success: var(--neon-color-success-d4);
   /**
    * background warning color variable
    */
-  --neon-background-color-warn: var(--neon-color-warn-d5);
+  --neon-background-color-warn: var(--neon-color-warn-d4);
   /**
    * background error color variable
    */
-  --neon-background-color-error: var(--neon-color-error-d5);
+  --neon-background-color-error: var(--neon-color-error-d4);
+
+  /**
+   * hover low contrast color variable
+   */
+  --neon-color-hover-low-contrast: var(--neon-color-neutral-d2);
+  /**
+   * hover high contrast color variable
+   */
+  --neon-color-hover-high-contrast: var(--neon-color-neutral-d2);
+  /**
+   * hover brand color variable
+   */
+  --neon-color-hover-brand: var(--neon-color-brand-d3);
+  /**
+   * hover accent color variable
+   */
+  --neon-color-hover-accent: var(--neon-color-accent-d3);
+  /**
+   * hover primary color variable
+   */
+  --neon-color-hover-primary: var(--neon-color-primary-d3);
+  /**
+   * hover info color variable
+   */
+  --neon-color-hover-info: var(--neon-color-info-d3);
+  /**
+   * hover success color variable
+   */
+  --neon-color-hover-success: var(--neon-color-success-d3);
+  /**
+   * hover warning color variable
+   */
+  --neon-color-hover-warn: var(--neon-color-warn-d3);
+  /**
+   * hover error color variable
+   */
+  --neon-color-hover-error: var(--neon-color-error-d3);
+
+  /**
+   * hover 2 low contrast color variable
+   */
+  --neon-color-hover-low-contrast-2: var(--neon-color-neutral-d4);
+  /**
+   * hover 2 high contrast color variable
+   */
+  --neon-color-hover-high-contrast-2: var(--neon-color-neutral-d4);
+  /**
+   * hover 2 brand color variable
+   */
+  --neon-color-hover-brand-2: var(--neon-color-brand-d5);
+  /**
+   * hover 2 accent color variable
+   */
+  --neon-color-hover-accent-2: var(--neon-color-accent-d5);
+  /**
+   * hover 2 primary color variable
+   */
+  --neon-color-hover-primary-2: var(--neon-color-primary-d5);
+  /**
+   * hover 2 info color variable
+   */
+  --neon-color-hover-info-2: var(--neon-color-info-d5);
+  /**
+   * hover 2 success color variable
+   */
+  --neon-color-hover-success-2: var(--neon-color-success-d5);
+  /**
+   * hover 2 warning color variable
+   */
+  --neon-color-hover-warn-2: var(--neon-color-warn-d5);
+  /**
+   * hover 2 error color variable
+   */
+  --neon-color-hover-error-2: var(--neon-color-error-d5);
 
   /*
    * Outline colors
@@ -616,22 +690,82 @@
    * @component NeonList
    * High contrast background color
    */
-  --neon-background-color-list-high-contrast: var(--neon-color-neutral-d3);
+  --neon-background-color-list-high-contrast: var(--neon-color-neutral-d4);
   /**
    * @component NeonList
    * High contrast background hover color
    */
-  --neon-background-color-list-high-contrast-hover: var(--neon-color-neutral-d2);
+  --neon-color-hover-list-high-contrast: var(--neon-color-neutral-d3);
   /**
    * @component NeonList
-   * Low contrast background color
+   * Brand background color
    */
-  --neon-background-color-list-low-contrast: var(--neon-color-neutral-d4);
+  --neon-background-color-list-brand: var(--neon-color-brand-d5);
   /**
    * @component NeonList
-   * Low contrast background hover color
+   * Brand background hover color
    */
-  --neon-background-color-list-low-contrast-hover: var(--neon-color-neutral-d3);
+  --neon-color-hover-list-brand: var(--neon-color-brand-d4);
+  /**
+   * @component NeonList
+   * Accent background color
+   */
+  --neon-background-color-list-accent: var(--neon-color-accent-d5);
+  /**
+   * @component NeonList
+   * Accent background hover color
+   */
+  --neon-color-hover-list-accent: var(--neon-color-accent-d4);
+  /**
+   * @component NeonList
+   * Primary background color
+   */
+  --neon-background-color-list-primary: var(--neon-color-primary-d5);
+  /**
+   * @component NeonList
+   * Primary background hover color
+   */
+  --neon-color-hover-list-primary: var(--neon-color-primary-d4);
+  /**
+   * @component NeonList
+   * Info background color
+   */
+  --neon-background-color-list-info: var(--neon-color-info-d5);
+  /**
+   * @component NeonList
+   * Info background hover color
+   */
+  --neon-color-hover-list-info: var(--neon-color-info-d4);
+  /**
+   * @component NeonList
+   * Success background color
+   */
+  --neon-background-color-list-success: var(--neon-color-success-d5);
+  /**
+   * @component NeonList
+   * Success background hover color
+   */
+  --neon-color-hover-list-success: var(--neon-color-success-d4);
+  /**
+   * @component NeonList
+   * Warn background color
+   */
+  --neon-background-color-list-warn: var(--neon-color-warn-d5);
+  /**
+   * @component NeonList
+   * Warn background hover color
+   */
+  --neon-color-hover-list-warn: var(--neon-color-warn-d4);
+  /**
+   * @component NeonList
+   * Error background color
+   */
+  --neon-background-color-list-error: var(--neon-color-error-d5);
+  /**
+   * @component NeonList
+   * Error background hover color
+   */
+  --neon-color-hover-list-error: var(--neon-color-error-d4);
 
 
   /* action menu */
@@ -797,97 +931,97 @@
   --neon-border-drop-zone: 1rem dashed var(--neon-border-color);
 
 
-  /* alerts */
+  /* notifications */
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert and toast box shadow.
    */
   --neon-box-shadow-alert: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d4);
 
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * info alert background color.
    */
   --neon-background-color-alert-info: var(--neon-color-info);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * success alert background color.
    */
   --neon-background-color-alert-success: var(--neon-color-success);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * warn alert background color.
    */
   --neon-background-color-alert-warn: var(--neon-color-warn);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * error alert background color.
    */
   --neon-background-color-alert-error: var(--neon-color-error);
 
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * info alert color.
    */
   --neon-color-alert-info: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * success alert color.
    */
   --neon-color-alert-success: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * warn alert color.
    */
   --neon-color-alert-warn: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * error alert color.
    */
   --neon-color-alert-error: var(--neon-color-inverse);
 
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * info toast background color.
    */
   --neon-background-color-toast-info: var(--neon-color-info);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * success toast background color.
    */
   --neon-background-color-toast-success: var(--neon-color-success);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * warn toast background color.
    */
   --neon-background-color-toast-warn: var(--neon-color-warn);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * error toast background color.
    */
   --neon-background-color-toast-error: var(--neon-color-error);
 
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * info toast color.
    */
   --neon-color-toast-info: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * success toast color.
    */
   --neon-color-toast-success: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * warn toast color.
    */
   --neon-color-toast-warn: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * error toast color.
    */
   --neon-color-toast-error: var(--neon-color-inverse);
@@ -1119,143 +1253,45 @@
   --neon-color-high-contrast-chip: var(--neon-color-text-primary);
   /**
   * @component NeonChip
-  * High contrast chip background color
-  */
-  --neon-background-color-high-contrast-chip: var(--neon-color-neutral-d4);
-  /**
-  * @component NeonChip
-  * High contrast chip hover background color
-  */
-  --neon-background-color-high-contrast-chip-hover: var(--neon-color-neutral-d3);
-
-  /**
-  * @component NeonChip
-  * Low contrast chip background color
+  * Low contrast chip color
   */
   --neon-color-low-contrast-chip: var(--neon-color-text-tertiary);
   /**
   * @component NeonChip
-  * Low contrast chip background color
-  */
-  --neon-background-color-low-contrast-chip: var(--neon-color-neutral-d3);
-  /**
-  * @component NeonChip
-  * Low contrast chip hover background color
-  */
-  --neon-background-color-low-contrast-chip-hover: var(--neon-color-neutral-d2);
-
-  /**
-  * @component NeonChip
-  * Brand chip background color
+  * Brand chip color
   */
   --neon-color-brand-chip: var(--neon-color-brand);
-  /**
-  * @component NeonChip
-  * Brand chip background color
-  */
-  --neon-background-color-brand-chip: var(--neon-color-brand-d4);
-  /**
-  * @component NeonChip
-  * Brand chip hover background color
-  */
-  --neon-background-color-brand-chip-hover: var(--neon-color-brand-d3);
 
   /**
   * @component NeonChip
-  * Accent chip background color
+  * Accent chip color
   */
   --neon-color-accent-chip: var(--neon-color-accent);
   /**
   * @component NeonChip
-  * Accent chip background color
-  */
-  --neon-background-color-accent-chip: var(--neon-color-accent-d4);
-  /**
-  * @component NeonChip
-  * Accent chip hover background color
-  */
-  --neon-background-color-accent-chip-hover: var(--neon-color-accent-d3);
-
-  /**
-  * @component NeonChip
-  * Primary chip background color
+  * Primary chip color
   */
   --neon-color-primary-chip: var(--neon-color-primary);
   /**
   * @component NeonChip
-  * Primary chip background color
-  */
-  --neon-background-color-primary-chip: var(--neon-color-primary-d4);
-  /**
-  * @component NeonChip
-  * Primary chip hover background color
-  */
-  --neon-background-color-primary-chip-hover: var(--neon-color-primary-d3);
-
-  /**
-  * @component NeonChip
-  * Info chip background color
+  * Info chip color
   */
   --neon-color-info-chip: var(--neon-color-info);
   /**
   * @component NeonChip
-  * Info chip background color
-  */
-  --neon-background-color-info-chip: var(--neon-color-info-d4);
-  /**
-  * @component NeonChip
-  * Info chip hover background color
-  */
-  --neon-background-color-info-chip-hover: var(--neon-color-info-d3);
-
-  /**
-  * @component NeonChip
-  * Success chip background color
+  * Success chip color
   */
   --neon-color-success-chip: var(--neon-color-success);
   /**
   * @component NeonChip
-  * Success chip background color
-  */
-  --neon-background-color-success-chip: var(--neon-color-success-d4);
-  /**
-  * @component NeonChip
-  * Success chip hover background color
-  */
-  --neon-background-color-success-chip-hover: var(--neon-color-success-d3);
-
-  /**
-  * @component NeonChip
-  * Warn chip background color
+  * Warn chip color
   */
   --neon-color-warn-chip: var(--neon-color-warn);
   /**
   * @component NeonChip
-  * Warn chip background color
-  */
-  --neon-background-color-warn-chip: var(--neon-color-warn-d4);
-  /**
-  * @component NeonChip
-  * Warn chip hover background color
-  */
-  --neon-background-color-warn-chip-hover: var(--neon-color-warn-d3);
-
-  /**
-  * @component NeonChip
-  * Error chip background color
+  * Error chip color
   */
   --neon-color-error-chip: var(--neon-color-error);
-  /**
-  * @component NeonChip
-  * Error chip background color
-  */
-  --neon-background-color-error-chip: var(--neon-color-error-d4);
-  /**
-  * @component NeonChip
-  * Error chip hover background color
-  */
-  --neon-background-color-error-chip-hover: var(--neon-color-error-d3);
-
 
   /* toggle chips */
   /**

@@ -60,4 +60,31 @@
     </template>
   </neon-dropdown>
 </template>
+
 <script lang="ts" src="./NeonSearchFilter.ts" />
+
+<style lang="scss" scoped>
+@use '../../../sass/includes/responsive';
+
+.neon-search-filter {
+  .neon-search-filter__content {
+    flex: 1;
+    padding: var(--neon-space-16);
+    width: var(--neon-width-filter-content);
+
+    @include responsive.responsive(mobile-large) {
+      flex: 1 0 auto;
+    }
+
+    .neon-search-filter__title {
+      user-select: none;
+      font-size: var(--neon-font-size-xl);
+      font-weight: var(--neon-font-weight-medium);
+    }
+
+    &__cta {
+      margin-top: auto;
+    }
+  }
+}
+</style>
