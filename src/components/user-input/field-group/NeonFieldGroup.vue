@@ -113,7 +113,7 @@
     @each $color in palettes.$neon-input-colors {
       &.neon-field-group--#{$color} {
         &:focus-within {
-          border-color: var(--neon-color- #{$color});
+          border-color: var(--neon-color-#{$color});
 
           :deep(.neon-input-indicator) {
             background-color: rgba(var(--neon-rgb- #{$color}), var(--neon-opacity-input-background-active));
