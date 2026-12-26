@@ -116,7 +116,7 @@
           border-color: var(--neon-color-#{$color});
 
           :deep(.neon-input-indicator) {
-            background-color: rgba(var(--neon-rgb- #{$color}), var(--neon-opacity-input-background-active));
+            background-color: rgba(var(--neon-rgb-#{$color}), var(--neon-opacity-input-background-active));
           }
         }
       }
