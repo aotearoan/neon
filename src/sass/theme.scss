@@ -4,7 +4,6 @@
 @use './includes/typography';
 @use './core/core-neon';
 @use './global/base-html';
-@use './components/components';
 
 @use './variables';
 
@@ -33,10 +32,4 @@ $neon-components: null !default;
   * Base HTML styles
   ************************/
   @include base-html.base-html;
-
-  /***********************
-  * Theme components
-  ************************/
-  @include components.alert-container;
-  @include components.toast-container;
 }

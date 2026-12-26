@@ -933,95 +933,95 @@
 
   /* alerts */
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert and toast box shadow.
    */
   --neon-box-shadow-alert: calc(0.5 * var(--neon-base-space)) calc(0.5 * var(--neon-base-space)) calc(2 * var(--neon-base-space)) var(--neon-color-neutral-d1);
 
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * info alert background color.
    */
   --neon-background-color-alert-info: var(--neon-color-info);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * success alert background color.
    */
   --neon-background-color-alert-success: var(--neon-color-success);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * warn alert background color.
    */
   --neon-background-color-alert-warn: var(--neon-color-warn);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * error alert background color.
    */
   --neon-background-color-alert-error: var(--neon-color-error);
 
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * info alert color.
    */
   --neon-color-alert-info: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * success alert color.
    */
   --neon-color-alert-success: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * warn alert color.
    */
   --neon-color-alert-warn: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * error alert color.
    */
   --neon-color-alert-error: var(--neon-color-inverse);
 
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * info toast background color.
    */
   --neon-background-color-toast-info: var(--neon-color-info);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * success toast background color.
    */
   --neon-background-color-toast-success: var(--neon-color-success);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * warn toast background color.
    */
   --neon-background-color-toast-warn: var(--neon-color-warn);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * error toast background color.
    */
   --neon-background-color-toast-error: var(--neon-color-error);
 
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * info toast color.
    */
   --neon-color-toast-info: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * success toast color.
    */
   --neon-color-toast-success: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * warn toast color.
    */
   --neon-color-toast-warn: var(--neon-color-inverse);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * error toast color.
    */
   --neon-color-toast-error: var(--neon-color-inverse);

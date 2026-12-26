@@ -615,153 +615,153 @@
 
   /* alerts */
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert width
    */
   --neon-width-alert: 415rem;
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert padding
    */
   --neon-padding-alert: var(--neon-space-20);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert gap
    */
   --neon-gap-alert: var(--neon-space-16);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert border radius
    */
   --neon-border-radius-alert: var(--neon-border-radius-0);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert icon size
    */
   --neon-size-alert-icon: 24rem;
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert close icon size
    */
   --neon-size-alert-close-icon: 24rem;
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert title line height
    */
   --neon-line-height-alert-title: var(--neon-line-height-one);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert title font size
    */
   --neon-font-size-alert-title: var(--neon-font-size-m);
   /**
-  * @component NeonAlert
+  * @component NeonNotifications
   * Alert title font weight
   */
-  --neon-font-weight-alert-title: var(--neon-font-weight-normal);
+  --neon-font-weight-alert-title: var(--neon-font-weight-semi-bold);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert title font family
    */
   --neon-font-family-alert-title: var(--neon-font-family-body);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert title letter spacing
    */
   --neon-letter-spacing-alert-title: var(--neon-letter-spacing-s);
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert body line height
    */
   --neon-line-height-alert-body: var(--neon-line-height-one);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert body font size
    */
   --neon-font-size-alert-body: var(--neon-font-size-s);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert body font weight
    */
   --neon-font-weight-alert-body: var(--neon-font-weight-normal);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert body font family
    */
   --neon-font-family-alert-body: var(--neon-font-family-body);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert body letter spacing
    */
   --neon-letter-spacing-alert-body: var(--neon-letter-spacing-s);
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert action font size
    */
   --neon-font-size-alert-action: var(--neon-font-size-m);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert action font weight
    */
   --neon-font-weight-alert-action: var(--neon-font-weight-bold);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Alert action letter spacing
    */
   --neon-letter-spacing-alert-action: var(--neon-letter-spacing-m);
 
   /* toast */
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast display width
    */
   --neon-width-toast: 250rem;
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast padding
    */
   --neon-padding-toast: var(--neon-space-16);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast gap
    */
   --neon-gap-toast: var(--neon-space-8);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast border radius
    */
   --neon-border-radius-toast: 0;
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast close icon size
    */
   --neon-size-toast-close-icon: 24rem;
 
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast line height
    */
   --neon-line-height-toast: var(--neon-line-height-one);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast font size
    */
   --neon-font-size-toast: var(--neon-font-size-m);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast font weight
    */
   --neon-font-weight-toast: var(--neon-font-weight-normal);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast font family
    */
   --neon-font-family-toast: var(--neon-font-family-body);
   /**
-   * @component NeonAlert
+   * @component NeonNotifications
    * Toast letter spacing
    */
   --neon-letter-spacing-toast: var(--neon-letter-spacing-s);

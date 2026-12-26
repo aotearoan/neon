@@ -3,28 +3,25 @@ import { NeonEventBus } from '@/utils/common/event/NeonEventBus';
 import type { NeonAlertMessage } from '@/model/feedback/alert/NeonAlertMessage';
 import { NeonAlertLevel } from '@/model/feedback/alert/NeonAlertLevel';
 import { NeonAlertService } from '@/utils/feedback/alert/NeonAlertService';
-import NeonAlertContainer from './container/NeonAlertContainer.vue';
-import NeonToastContainer from './container/NeonToastContainer.vue';
+import NeonAlert from './NeonAlert.vue';
+import NeonToast from './NeonToast.vue';
 import type { NeonAlertModel } from '@/model/feedback/alert/NeonAlertModel';
 import type { NeonToastModel } from '@/model/feedback/toast/NeonToastModel';
 import type { NeonToastMessage } from '@/model/feedback/toast/NeonToastMessage';
 import { NeonToastService } from '@/utils/feedback/toast/NeonToastService';
 import { NeonAlertPlacement } from '@/model/feedback/alert/NeonAlertPlacement';
 import { NeonVerticalPosition } from '@/model/common/position/NeonVerticalPosition';
-import NeonDialogContainer from '@/components/feedback/alert/container/NeonDialogContainer.vue';
-import { NeonDialogService } from '@/utils/feedback/dialog/NeonDialogService';
-import type { NeonDialogMessage } from '@/model/feedback/dialog/NeonDialogMessage';
 
 /**
- * NeonAlert is a component for presenting temporary notifications to the user. Place the component once inside your app
- * and use <strong>NeonAlertService</strong> to send events to the component.
+ * NeonNotifications is a component for presenting temporary notifications to the user. Place the component once inside
+ * your app and use <strong>NeonAlertService, NeonToastService</strong> to send events to the
+ * component.
  */
 export default defineComponent({
-  name: 'NeonAlert',
+  name: 'NeonNotifications',
   components: {
-    NeonAlertContainer,
-    NeonToastContainer,
-    NeonDialogContainer,
+    NeonAlert,
+    NeonToast,
   },
   props: {
     /**
@@ -46,13 +43,6 @@ export default defineComponent({
     // toasts
     const top = ref<NeonToastModel[]>([]);
     const bottom = ref<NeonToastModel[]>([]);
-
-    // dialogs
-    const dialog = ref<NeonDialogMessage>({
-      question: '',
-      title: '',
-      open: false,
-    });
 
     const internalId = ref(1);
 
@@ -194,13 +184,6 @@ export default defineComponent({
       });
     };
 
-    const onShowDialog = (message: NeonDialogMessage) => {
-      dialog.value = {
-        ...message,
-        open: true,
-      };
-    };
-
     onMounted(() => {
       // alerts
       NeonEventBus.on(NeonAlertService.generateEventKey(NeonAlertLevel.Info), onInfoAlert);
@@ -214,8 +197,6 @@ export default defineComponent({
       NeonEventBus.on(NeonToastService.generateEventKey(NeonAlertLevel.Warn), onWarnToast);
       NeonEventBus.on(NeonToastService.generateEventKey(NeonAlertLevel.Error), onErrorToast);
       NeonEventBus.on(NeonToastService.removeEventKey, onRemoveToast);
-      // dialog
-      NeonEventBus.on(NeonDialogService.generateEventKey(), onShowDialog);
     });
 
     onUnmounted(() => {
@@ -231,8 +212,6 @@ export default defineComponent({
       NeonEventBus.off(NeonToastService.generateEventKey(NeonAlertLevel.Warn), onWarnToast);
       NeonEventBus.off(NeonToastService.generateEventKey(NeonAlertLevel.Error), onErrorToast);
       NeonEventBus.off(NeonToastService.removeEventKey, onRemoveToast);
-      // dialog
-      NeonEventBus.off(NeonDialogService.generateEventKey(), onShowDialog);
     });
 
     return {
@@ -242,7 +221,6 @@ export default defineComponent({
       bottomRight,
       top,
       bottom,
-      dialog,
     };
   },
 });

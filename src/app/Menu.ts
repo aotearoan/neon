@@ -132,14 +132,6 @@ export class Menu {
             name: 'Feedback',
             children: [
               {
-                path: 'alert',
-                page: 'Alert',
-                name: 'Alert / Toast / Dialog',
-                keywords: 'notifications info error warning success banner',
-                component: 'NeonAlert',
-                anchors: ['Examples', 'Description', 'API'],
-              },
-              {
                 path: 'banner',
                 page: 'Banner',
                 keywords: 'notifications info error warning success alert toast',
@@ -171,6 +163,14 @@ export class Menu {
                 path: 'note',
                 page: 'Note',
                 component: 'NeonNote',
+              },
+              {
+                path: 'notifications',
+                page: 'Notifications',
+                name: 'Notifications',
+                keywords: 'alert toast dialog info error warning success banner',
+                component: 'NeonNotifications',
+                anchors: ['Examples', 'Description', 'API'],
               },
               {
                 path: 'notification-counter',

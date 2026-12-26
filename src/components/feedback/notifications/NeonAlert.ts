@@ -9,7 +9,7 @@ import type { NeonAlertModel } from '@/model/feedback/alert/NeonAlertModel';
  * This is an internal component for rendering alerts.
  */
 export default defineComponent({
-  name: 'NeonAlertContainer',
+  name: 'NeonAlert',
   components: {
     NeonIcon,
     NeonLink,

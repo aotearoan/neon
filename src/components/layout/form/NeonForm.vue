@@ -21,7 +21,7 @@
 
 <script lang="ts" src="./NeonForm.ts"></script>
 
-<style lang="scss">
+<style lang="scss" scoped>
 @use '../../../sass/includes/scrollbars';
 
 .neon-form {

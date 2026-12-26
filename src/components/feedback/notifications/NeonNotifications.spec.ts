@@ -1,13 +1,13 @@
 import type { RenderResult } from '@testing-library/vue';
 import { render } from '@testing-library/vue';
-import NeonAlert from './NeonAlert.vue';
+import NeonNotifications from './NeonNotifications.vue';
 import { beforeEach, describe, expect, it } from 'vitest';
 
-describe('NeonAlert', () => {
+describe('NeonNotifications', () => {
   let harness: RenderResult;
 
   beforeEach(() => {
-    harness = render(NeonAlert, {
+    harness = render(NeonNotifications, {
       props: { dismissible: true, duration: 1000 },
     });
   });

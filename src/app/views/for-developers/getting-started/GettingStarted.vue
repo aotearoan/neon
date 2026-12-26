@@ -36,12 +36,6 @@
             <p>Import the theme:</p>
             <editor language="scss" model-value="@use '@aotearoan/neon/theme';" />
           </neon-stack>
-          <neon-stack gap="s">
-            <p>
-              Alternatively the theme can be imported with a list of used components to minimise the final package size:
-            </p>
-            <editor v-model="allTheSass" language="scss" />
-          </neon-stack>
         </neon-stack>
       </neon-card-body>
       <neon-card-body>

@@ -1,5 +1,5 @@
 import { fireEvent, render } from '@testing-library/vue';
-import NeonAlertContainer from './NeonAlertContainer.vue';
+import NeonAlert from './NeonAlert.vue';
 import { NeonAlertLevel } from '@/model/feedback/alert/NeonAlertLevel';
 import { NeonAlertPlacement } from '@/model/feedback/alert/NeonAlertPlacement';
 import { NeonAlertService } from '@/utils/feedback/alert/NeonAlertService';
@@ -7,11 +7,11 @@ import { nextTick } from 'vue';
 import { router } from '@/../test/unit/test-router';
 import { describe, expect, it } from 'vitest';
 
-describe('NeonAlertContainer', () => {
+describe('NeonAlert', () => {
   it('removes alert on close info', async () => {
     // given
     const msg = { id: 42, level: NeonAlertLevel.Info, title: 'test', dismissible: true, showIcon: true };
-    const { emitted, getByText } = render(NeonAlertContainer, {
+    const { emitted, getByText } = render(NeonAlert, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
       global: { plugins: [router] },
     });
@@ -24,7 +24,7 @@ describe('NeonAlertContainer', () => {
   it('removes alert on close success', async () => {
     // given
     const msg = { id: 42, level: NeonAlertLevel.Success, title: 'test', dismissible: true, showIcon: true };
-    const { emitted, getByText } = render(NeonAlertContainer, {
+    const { emitted, getByText } = render(NeonAlert, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
       global: { plugins: [router] },
     });
@@ -37,7 +37,7 @@ describe('NeonAlertContainer', () => {
   it('removes alert on close warn', async () => {
     // given
     const msg = { id: 42, level: NeonAlertLevel.Warn, title: 'test', dismissible: true, showIcon: true };
-    const { emitted, getByText } = render(NeonAlertContainer, {
+    const { emitted, getByText } = render(NeonAlert, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
       global: { plugins: [router] },
     });
@@ -50,7 +50,7 @@ describe('NeonAlertContainer', () => {
   it('removes alert on close error', async () => {
     // given
     const msg = { id: 42, level: NeonAlertLevel.Error, title: 'test', dismissible: true, showIcon: true };
-    const { emitted, getByText } = render(NeonAlertContainer, {
+    const { emitted, getByText } = render(NeonAlert, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
       global: { plugins: [router] },
     });
@@ -68,7 +68,7 @@ describe('NeonAlertContainer', () => {
       title: 'test',
       dismissible: false,
     };
-    const { container } = render(NeonAlertContainer, {
+    const { container } = render(NeonAlert, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
       global: { plugins: [router] },
     });
@@ -86,7 +86,7 @@ describe('NeonAlertContainer', () => {
       dismissible: false,
       showIcon: true,
     };
-    const { container } = render(NeonAlertContainer, {
+    const { container } = render(NeonAlert, {
       props: { modelValue: [msg], placement: NeonAlertPlacement.TopLeft },
       global: { plugins: [router] },
     });
@@ -102,7 +102,7 @@ describe('NeonAlertContainer', () => {
     NeonAlertService.remove('test');
     await nextTick();
 
-    const { html } = render(NeonAlertContainer, {
+    const { html } = render(NeonAlert, {
       props: { modelValue: [], placement: NeonAlertPlacement.TopLeft },
       global: { plugins: [router] },
     });

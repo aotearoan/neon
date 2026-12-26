@@ -23,7 +23,7 @@
         <slot name="footer"></slot>
       </div>
     </div>
-    <neon-alert />
+    <neon-notifications />
   </div>
 </template>
 

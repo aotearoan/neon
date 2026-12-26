@@ -4,10 +4,10 @@ import type { NeonToastModel } from '@/model/feedback/toast/NeonToastModel';
 import type { NeonVerticalPosition } from '@/model/common/position/NeonVerticalPosition';
 
 /**
- * This is an internal component for rendering alerts.
+ * This is an internal component for rendering toasts.
  */
 export default defineComponent({
-  name: 'NeonToastContainer',
+  name: 'NeonToast',
   components: {
     NeonIcon,
   },
