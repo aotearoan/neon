@@ -137,6 +137,7 @@
 
   &--with-footer {
     @include responsive.responsive(larger-than-mobile-large) {
+      :deep(.neon-basic-layout),
       :deep(.neon-list-layout) {
         min-height: calc(
           100% - (var(--neon-footer-height) + var(--neon-border-width-footer) + var(--neon-top-nav-height))
