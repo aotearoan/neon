@@ -1,5 +1,12 @@
 # Changelog
 
+## [31.0.4](https://github.com/aotearoan/neon/compare/v31.0.3...v31.0.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* deploy error fix ([#445](https://github.com/aotearoan/neon/issues/445)) ([b77b77c](https://github.com/aotearoan/neon/commit/b77b77c23074bab6dbc5b134506702c36eb67b3b))
+
 ## [31.0.3](https://github.com/aotearoan/neon/compare/v31.0.2...v31.0.3) (2026-12-22)
 
 
