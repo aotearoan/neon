@@ -135,6 +135,16 @@
     }
   }
 
+  &--with-footer {
+    @include responsive.responsive(larger-than-mobile-large) {
+      :deep(.neon-list-layout) {
+        min-height: calc(
+          100% - (var(--neon-footer-height) + var(--neon-border-width-footer) + var(--neon-top-nav-height))
+        );
+      }
+    }
+  }
+
   &.neon-page--center {
     .neon-page__container {
       padding-left: 0;

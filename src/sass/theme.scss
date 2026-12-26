@@ -37,7 +37,6 @@ $neon-components: null !default;
   /***********************
   * Theme components
   ************************/
-  @include components.list-layout;
   @include components.basic-layout;
   @include components.focus-layout;
   @include components.form;

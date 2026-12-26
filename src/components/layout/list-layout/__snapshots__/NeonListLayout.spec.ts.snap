@@ -1,8 +1,8 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`NeonListLayout > renders basic layout with pagination 1`] = `
-"<div class="neon-list-layout">
-  <div data-v-234e1656="" data-v-a82434fb="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+"<div data-v-927b3e81="" class="neon-list-layout">
+  <div data-v-234e1656="" data-v-a82434fb="" data-v-927b3e81="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
     <!-- @slot stack contents -->
     <div data-v-944c1e6d="" data-v-6ebd2064="" data-v-a82434fb="" class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
       <div data-v-944c1e6d="" class="neon-swiper__container">
@@ -37,7 +37,7 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
       </div>
     </div>
   </div><!-- @slot the insert a note into the page -->
-  <div data-v-0ec00170="" class="neon-card-list--list neon-card-list">
+  <div data-v-0ec00170="" data-v-927b3e81="" class="neon-card-list--list neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
     <div data-v-e96e2c6f="" data-v-0ec00170="" class="neon-inline--gap-l neon-inline neon-card-list__header">
       <!-- @slot inline contents -->
@@ -119,8 +119,8 @@ exports[`NeonListLayout > renders basic layout with pagination 1`] = `
 `;
 
 exports[`NeonListLayout > renders breadcrumbs 1`] = `
-"<div class="neon-list-layout">
-  <div data-v-234e1656="" data-v-a82434fb="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+"<div data-v-927b3e81="" class="neon-list-layout">
+  <div data-v-234e1656="" data-v-a82434fb="" data-v-927b3e81="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
     <!-- @slot stack contents -->
     <div data-v-944c1e6d="" data-v-6ebd2064="" data-v-a82434fb="" class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
       <div data-v-944c1e6d="" class="neon-swiper__container">
@@ -171,7 +171,7 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
       </div>
     </div>
   </div><!-- @slot the insert a note into the page -->
-  <div data-v-0ec00170="" class="neon-card-list--list neon-card-list">
+  <div data-v-0ec00170="" data-v-927b3e81="" class="neon-card-list--list neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
     <div data-v-e96e2c6f="" data-v-0ec00170="" class="neon-inline--gap-l neon-inline neon-card-list__header">
       <!-- @slot inline contents -->
@@ -253,8 +253,8 @@ exports[`NeonListLayout > renders breadcrumbs 1`] = `
 `;
 
 exports[`NeonListLayout > renders load on demand pagination 1`] = `
-"<div class="neon-list-layout">
-  <div data-v-234e1656="" data-v-a82434fb="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
+"<div data-v-927b3e81="" class="neon-list-layout">
+  <div data-v-234e1656="" data-v-a82434fb="" data-v-927b3e81="" class="neon-stack--gap-l neon-stack neon-header--page neon-header">
     <!-- @slot stack contents -->
     <div data-v-944c1e6d="" data-v-6ebd2064="" data-v-a82434fb="" class="neon-swiper--horizontal neon-swiper--fade neon-swiper neon-breadcrumbs--responsive-swiper neon-breadcrumbs">
       <div data-v-944c1e6d="" class="neon-swiper__container">
@@ -289,7 +289,7 @@ exports[`NeonListLayout > renders load on demand pagination 1`] = `
       </div>
     </div>
   </div><!-- @slot the insert a note into the page -->
-  <div data-v-0ec00170="" class="neon-card-list--list neon-card-list">
+  <div data-v-0ec00170="" data-v-927b3e81="" class="neon-card-list--list neon-card-list">
     <!-- @slot slot for providing a filter bar component -->
     <div data-v-e96e2c6f="" data-v-0ec00170="" class="neon-inline--gap-l neon-inline neon-card-list__header">
       <!-- @slot inline contents -->
