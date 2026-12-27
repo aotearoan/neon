@@ -31,7 +31,7 @@ export default defineConfig({
     minify: 'esbuild',
     sourcemap: false,
     emptyOutDir: true,
-    rollupOptions: {
+    rolldownOptions: {
       output: {
         entryFileNames: ({ name: fileName }) => {
           return `${fileName}.js`;
@@ -40,6 +40,7 @@ export default defineConfig({
           vue: 'Vue',
           'vue-router': 'VueRouter',
         },
+        strictExecutionOrder: true,
       },
     },
   },
