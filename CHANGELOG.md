@@ -1,5 +1,12 @@
 # Changelog
 
+## [33.0.3](https://github.com/aotearoan/neon/compare/v33.0.2...v33.0.3) (2026-12-27)
+
+
+### Bug Fixes
+
+* issue 431 resolve type exports ([#455](https://github.com/aotearoan/neon/issues/455)) ([35d47fc](https://github.com/aotearoan/neon/commit/35d47fcd729ea8d3dd7240cc11299fe0547ee772))
+
 ## [33.0.2](https://github.com/aotearoan/neon/compare/v33.0.1...v33.0.2) (2026-12-27)
 
 
