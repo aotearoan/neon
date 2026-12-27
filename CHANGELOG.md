@@ -1,5 +1,16 @@
 # Changelog
 
+## [33.0.0](https://github.com/aotearoan/neon/compare/v32.0.0...v33.0.0) (2026-12-27)
+
+
+### ⚠ BREAKING CHANGES
+
+* app SFCs ([#449](https://github.com/aotearoan/neon/issues/449))
+
+### Code Refactoring
+
+* app SFCs ([#449](https://github.com/aotearoan/neon/issues/449)) ([1f615e7](https://github.com/aotearoan/neon/commit/1f615e71e0e21adde75bc85dbe8cf5b3c87784b8))
+
 ## [32.0.0](https://github.com/aotearoan/neon/compare/v31.0.4...v32.0.0) (2026-12-26)
 
 
