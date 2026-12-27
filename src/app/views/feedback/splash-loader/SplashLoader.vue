@@ -53,7 +53,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSplashLoader')))
               :size="NeonSplashLoaderSize.ExtraLarge"
             />
           </neon-stack>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

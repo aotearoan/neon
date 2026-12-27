@@ -31,7 +31,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonPassword')));
           <neon-stack :gap="NeonLayoutSize.Medium">
             <neon-password v-model="value" />
           </neon-stack>
-          <editor v-model="passwordExample" />
+          <editor :model-value="passwordExample" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

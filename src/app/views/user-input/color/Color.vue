@@ -47,7 +47,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonColor')));
             <neon-color v-model="colorMedium" :size="NeonSize.Medium" placeholder="Choose a color" />
             <neon-color v-model="colorLarge" :size="NeonSize.Large" placeholder="Choose a color" />
           </neon-stack>
-          <editor v-model="colorSizeExamples" />
+          <editor :model-value="colorSizeExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

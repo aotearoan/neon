@@ -66,7 +66,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFilter')));
             <h4>Large</h4>
             <neon-filter v-model="items" :label="label" :size="NeonSize.Large" />
           </neon-stack>
-          <editor v-model="sizeExamples" />
+          <editor :model-value="sizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -80,7 +80,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFilter')));
             <h4>Primary</h4>
             <neon-filter v-model="items" :color="NeonInputColor.Primary" :label="label" />
           </neon-stack>
-          <editor v-model="colorExamples" />
+          <editor :model-value="colorExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

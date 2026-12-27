@@ -29,7 +29,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSkeletonLoader')
           <neon-stack :gap="NeonLayoutSize.Large">
             <neon-skeleton-loader :count="5" />
           </neon-stack>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

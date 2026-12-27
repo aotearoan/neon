@@ -168,7 +168,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFieldGroup')));
               </neon-field-group>
             </neon-field>
           </neon-stack>
-          <editor v-model="inputIndicatorInternalExamples" />
+          <editor :model-value="inputIndicatorInternalExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -212,7 +212,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFieldGroup')));
               <neon-button :color="NeonButtonColor.LowContrast" :size="NeonButtonSize.Large" label="Submit" />
             </neon-field-group>
           </neon-stack>
-          <editor v-model="inputIndicatorExternalExamples" />
+          <editor :model-value="inputIndicatorExternalExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

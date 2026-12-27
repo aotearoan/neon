@@ -85,7 +85,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonPage')));
         </div>
       </neon-card-body>
       <neon-card-body>
-        <editor v-model="template" />
+        <editor :model-value="template" />
       </neon-card-body>
     </neon-card>
   </component-documentation>

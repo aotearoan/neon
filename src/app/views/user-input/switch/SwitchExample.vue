@@ -84,7 +84,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSwitch')));
             <neon-switch v-model="checked2" label="Medium" />
             <neon-switch v-model="checked3" :size="NeonSize.Large" label="Large" />
           </div>
-          <editor v-model="sizeTemplate" />
+          <editor :model-value="sizeTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -94,7 +94,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSwitch')));
             <neon-switch v-model="checked4" :color="NeonInputColor.Primary" :size="NeonSize.Medium" label="Primary" />
             <neon-switch v-model="checked5" :color="NeonInputColor.Info" :size="NeonSize.Medium" label="Info" />
           </div>
-          <editor v-model="colorTemplate" />
+          <editor :model-value="colorTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -115,7 +115,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSwitch')));
               label="Left label"
             />
           </div>
-          <editor v-model="labelTemplate" />
+          <editor :model-value="labelTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -130,7 +130,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSwitch')));
               label="Disabled"
             />
           </div>
-          <editor v-model="stateTemplate" />
+          <editor :model-value="stateTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -170,7 +170,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSwitch')));
               label="Disabled checkbox"
             />
           </div>
-          <editor v-model="checkboxTemplate" />
+          <editor :model-value="checkboxTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

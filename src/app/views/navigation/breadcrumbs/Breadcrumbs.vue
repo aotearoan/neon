@@ -38,22 +38,22 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBreadcrumbs')));
         <neon-stack :gap="NeonLayoutSize.Large">
           <h2 class="neon-h3">With both back and breadcrumbs</h2>
           <neon-breadcrumbs :breadcrumbs="breadcrumbsFixture()" />
-          <editor v-model="exampleAll" language="html" />
+          <editor :model-value="exampleAll" language="html" />
           <h2 class="neon-h3">Without link, just text</h2>
           <neon-breadcrumbs :breadcrumbs="breadcrumbsTextOnlyFixture()" />
-          <editor v-model="exampleText" language="html" />
+          <editor :model-value="exampleText" language="html" />
           <h2 class="neon-h3">Back button only</h2>
           <neon-breadcrumbs />
-          <editor v-model="exampleBack" language="html" />
+          <editor :model-value="exampleBack" language="html" />
           <h2 class="neon-h3">Breadcrumbs only</h2>
           <neon-breadcrumbs :back-button="false" :breadcrumbs="breadcrumbsFixture()" />
-          <editor v-model="exampleBreadcrumbs" language="html" />
+          <editor :model-value="exampleBreadcrumbs" language="html" />
           <h2 class="neon-h3">Responsive BackOnly</h2>
           <neon-breadcrumbs
             :breadcrumbs="breadcrumbsFixture()"
             :responsive-style="NeonBreadcrumbResponsiveStyle.BackOnly"
           />
-          <editor v-model="exampleBackOnly" language="html" />
+          <editor :model-value="exampleBackOnly" language="html" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

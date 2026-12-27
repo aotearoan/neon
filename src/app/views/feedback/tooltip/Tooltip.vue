@@ -165,7 +165,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonTooltip')));
               </template>
             </neon-tooltip>
           </div>
-          <editor v-model="styleTemplate" />
+          <editor :model-value="styleTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -225,7 +225,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonTooltip')));
               .
             </p>
           </div>
-          <editor v-model="placementTemplate" />
+          <editor :model-value="placementTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -29,17 +29,17 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLabelledContent'
       <neon-card-body>
         <h2 class="neon-h3">Label + Value</h2>
         <neon-labelled-content label="Label" value="Value" />
-        <editor v-model="labelValueTemplate" />
+        <editor :model-value="labelValueTemplate" />
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Important label</h2>
         <neon-labelled-content important label="Label" value="Value" />
-        <editor v-model="importantTemplate" />
+        <editor :model-value="importantTemplate" />
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Numeric value</h2>
         <neon-labelled-content label="Label" numeric value="12,000.55" />
-        <editor v-model="numericTemplate" />
+        <editor :model-value="numericTemplate" />
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Value slot</h2>
@@ -47,7 +47,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLabelledContent'
           <p>Paragraph 1</p>
           <p>Paragraph 2</p>
         </neon-labelled-content>
-        <editor v-model="slotTemplate" />
+        <editor :model-value="slotTemplate" />
       </neon-card-body>
     </neon-card>
   </component-documentation>

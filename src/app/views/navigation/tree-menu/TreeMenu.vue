@@ -109,7 +109,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonTreeMenu')));
         <h2 class="neon-h3">Example</h2>
         <neon-stack :gap="NeonLayoutSize.Large">
           <neon-tree-menu id="treeMenu" v-model="modelValue" class="tree-menu__example" />
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -141,7 +141,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSwiper')));
         </neon-inline>
       </neon-card-body>
       <neon-card-body>
-        <editor v-model="template" />
+        <editor :model-value="template" />
       </neon-card-body>
       <neon-card-header>
         <h2 class="neon-h3">Vertical example</h2>
@@ -171,7 +171,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSwiper')));
         </neon-swiper>
       </neon-card-body>
       <neon-card-body>
-        <editor v-model="templateVertical" />
+        <editor :model-value="templateVertical" />
       </neon-card-body>
     </neon-card>
   </component-documentation>

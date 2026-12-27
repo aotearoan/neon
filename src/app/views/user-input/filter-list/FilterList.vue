@@ -159,7 +159,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFilterList')));
             <h4>Large</h4>
             <neon-filter-list v-model="largeModel" :items="items" :size="NeonSize.Large" />
           </neon-stack>
-          <editor v-model="sizeExamples" />
+          <editor :model-value="sizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -175,7 +175,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFilterList')));
             <h4>Primary</h4>
             <neon-filter-list v-model="primaryModel" :color="NeonInputColor.Primary" :items="items" />
           </neon-stack>
-          <editor v-model="colorExamples" />
+          <editor :model-value="colorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -187,7 +187,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFilterList')));
             <h4>Multi select</h4>
             <neon-filter-list v-model="multipleModel" :items="items" />
           </neon-stack>
-          <editor v-model="typeExamples" />
+          <editor :model-value="typeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -204,7 +204,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFilterList')));
               :items="longItemList"
             />
           </neon-stack>
-          <editor v-model="limitExamples" />
+          <editor :model-value="limitExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

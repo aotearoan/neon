@@ -87,7 +87,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDatePicker')));
             <neon-date-picker v-model="dateMedium" :size="NeonSize.Medium" />
             <neon-date-picker v-model="dateLarge" :size="NeonSize.Large" />
           </neon-stack>
-          <editor v-model="dateSizeExamples" />
+          <editor :model-value="dateSizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -97,7 +97,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDatePicker')));
             <neon-date-picker v-model="dateSmall" :color="NeonInputColor.Brand" />
             <neon-date-picker v-model="dateLarge" :color="NeonInputColor.Info" />
           </neon-stack>
-          <editor v-model="dateColorExamples" />
+          <editor :model-value="dateColorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -111,21 +111,21 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDatePicker')));
             <h3 class="neon-h6">Specified date range<br />(min={{ minDate }}, max={{ maxDate }})</h3>
             <neon-date-picker v-model="dateValidRange" :max="maxDate" :min="minDate" />
           </neon-stack>
-          <editor v-model="dateDisabledExamples" />
+          <editor :model-value="dateDisabledExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Locale example</h2>
         <neon-stack :gap="NeonLayoutSize.Large">
           <neon-date-picker v-model="dateLocale" locale="ja-JP" />
-          <editor v-model="dateLocaleExample" />
+          <editor :model-value="dateLocaleExample" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Placement example</h2>
         <neon-stack :gap="NeonLayoutSize.Large">
           <neon-date-picker v-model="datePlacement" :placement="NeonDropdownPlacement.TopLeft" />
-          <editor v-model="datePlacementExample" />
+          <editor :model-value="datePlacementExample" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

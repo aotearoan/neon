@@ -67,7 +67,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonInline')));
         </neon-inline>
       </neon-card-body>
       <neon-card-body>
-        <editor v-model="template" />
+        <editor :model-value="template" />
       </neon-card-body>
     </neon-card>
   </component-documentation>

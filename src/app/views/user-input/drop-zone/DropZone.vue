@@ -39,7 +39,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropZone')));
               <span>Circular drop zone</span>
             </neon-drop-zone>
           </neon-inline>
-          <editor v-model="dropZoneExamples" />
+          <editor :model-value="dropZoneExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

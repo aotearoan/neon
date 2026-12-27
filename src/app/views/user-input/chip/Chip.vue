@@ -71,7 +71,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonChip')));
             <neon-chip :size="NeonChipSize.Medium" label="Medium" />
             <neon-chip :size="NeonChipSize.Large" label="Large" />
           </neon-stack>
-          <editor v-model="chipSizes" />
+          <editor :model-value="chipSizes" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -86,7 +86,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonChip')));
             <neon-chip :color="NeonChipColor.Warn" label="Warning" />
             <neon-chip :color="NeonChipColor.Error" label="Error" />
           </neon-stack>
-          <editor v-model="chipColors" />
+          <editor :model-value="chipColors" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -97,7 +97,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonChip')));
             <neon-chip :action="NeonChipAction.Remove" :color="NeonChipColor.Info" label="Removable" @close="remove" />
             <neon-chip :action="NeonChipAction.Remove" :color="NeonChipColor.Info" :disabled="true" label="Disabled" />
           </neon-stack>
-          <editor v-model="chipActions" />
+          <editor :model-value="chipActions" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -106,7 +106,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonChip')));
           <neon-stack :gap="NeonLayoutSize.Medium">
             <neon-chip icon="moon" label="With icon" />
           </neon-stack>
-          <editor v-model="chipIcons" />
+          <editor :model-value="chipIcons" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

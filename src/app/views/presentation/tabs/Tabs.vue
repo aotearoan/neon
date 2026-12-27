@@ -70,7 +70,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonTabs')));
               <p>{{ tabContent }}</p>
             </neon-tab>
           </neon-tabs>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

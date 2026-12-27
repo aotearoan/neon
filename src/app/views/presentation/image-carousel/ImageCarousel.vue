@@ -81,7 +81,7 @@ const images = [
             <h2 class="neon-h3">Neon Image Carousel</h2>
             <neon-image-carousel :images="images" class="image-carousel__wrapper" />
             <br />
-            <editor v-model="template" />
+            <editor :model-value="template" />
           </neon-stack>
         </neon-card-body>
       </neon-card>

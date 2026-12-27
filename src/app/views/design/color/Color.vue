@@ -79,7 +79,7 @@ const colorPalette = `  --neon-rgb-brand-l5: 251, 240, 255; // #fbf0ff
               Colors can be overridden using CSS variables, you will find all CSS base color variables in the
               src/sass/colors.scss file, e.g. to override the <em>brand</em> palette:
             </p>
-            <editor v-model="colorPalette" language="scss" />
+            <editor :model-value="colorPalette" language="scss" />
           </neon-stack>
         </neon-stack>
       </neon-card-body>
@@ -326,7 +326,7 @@ const colorPalette = `  --neon-rgb-brand-l5: 251, 240, 255; // #fbf0ff
               <div class="neon-color-warn">This is the warn text color</div>
               <div class="neon-color-error">This is the error text color</div>
             </div>
-            <editor v-model="example" />
+            <editor :model-value="example" />
           </neon-stack>
         </neon-stack>
       </neon-card-body>

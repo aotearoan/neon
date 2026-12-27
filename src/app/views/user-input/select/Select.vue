@@ -287,7 +287,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSelect')));
             <neon-select v-model="selectMedium" :options="model" placeholder="Select item" size="m" />
             <neon-select v-model="selectLarge" :options="model" placeholder="Select item" size="l" />
           </neon-stack>
-          <editor v-model="sizesTemplate" />
+          <editor :model-value="sizesTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -326,7 +326,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSelect')));
               placeholder="Select item(s)"
             />
           </neon-stack>
-          <editor v-model="colorsTemplate" />
+          <editor :model-value="colorsTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -354,7 +354,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSelect')));
               placeholder="Select item"
             />
           </neon-stack>
-          <editor v-model="solidTemplate" />
+          <editor :model-value="solidTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -368,7 +368,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSelect')));
               placeholder="Select item(s)"
             />
           </neon-stack>
-          <editor v-model="multiSelectTemplate" />
+          <editor :model-value="multiSelectTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -383,7 +383,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSelect')));
               placeholder="Select item(s)"
             />
           </neon-stack>
-          <editor v-model="groupedTemplate" />
+          <editor :model-value="groupedTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

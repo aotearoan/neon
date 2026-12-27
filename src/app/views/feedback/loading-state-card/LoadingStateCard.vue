@@ -28,7 +28,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLoadingStateCard
           <neon-stack :gap="NeonLayoutSize.Large">
             <neon-loading-state-card />
           </neon-stack>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -187,7 +187,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggle')));
             <neon-toggle v-model="selected2" :model="model" :size="NeonSize.Medium" name="toggle-2" />
             <neon-toggle v-model="selected3" :model="model" :size="NeonSize.Large" name="toggle-3" />
           </neon-stack>
-          <editor v-model="toggleSizes" />
+          <editor :model-value="toggleSizes" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -198,14 +198,14 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggle')));
             <neon-toggle v-model="selected5" :color="NeonInputColor.Info" :model="model" name="toggle-5" />
             <neon-toggle v-model="selected6" :color="NeonInputColor.Success" :model="model" name="toggle-6" />
           </neon-stack>
-          <editor v-model="toggleColors" />
+          <editor :model-value="toggleColors" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Toggle with icons</h2>
         <neon-stack :gap="NeonLayoutSize.Large">
           <neon-toggle v-model="selected7" :model="iconModel" name="toggle-7" />
-          <editor v-model="toggleIcons" />
+          <editor :model-value="toggleIcons" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -227,7 +227,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggle')));
               name="toggle-9"
             />
           </neon-stack>
-          <editor v-model="radioButtons" />
+          <editor :model-value="radioButtons" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -250,7 +250,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggle')));
               </template>
             </neon-toggle>
           </neon-stack>
-          <editor v-model="radioButtonsWithDescriptions" />
+          <editor :model-value="radioButtonsWithDescriptions" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -277,7 +277,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggle')));
               </template>
             </neon-toggle>
           </neon-stack>
-          <editor v-model="radioButtonsWithAdditionalContent" />
+          <editor :model-value="radioButtonsWithAdditionalContent" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -295,7 +295,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggle')));
               </template>
             </neon-toggle>
           </neon-stack>
-          <editor v-model="cardRadioButtons" />
+          <editor :model-value="cardRadioButtons" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -313,7 +313,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggle')));
               </template>
             </neon-toggle>
           </neon-stack>
-          <editor v-model="tableRadioButtons" />
+          <editor :model-value="tableRadioButtons" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

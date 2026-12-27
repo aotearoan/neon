@@ -100,7 +100,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNumber')));
             <neon-number v-model="mediumNumber" :size="NeonSize.Medium" placeholder="Value" />
             <neon-number v-model="largeNumber" :size="NeonSize.Large" placeholder="Value" />
           </neon-stack>
-          <editor v-model="numberSizeExamples" />
+          <editor :model-value="numberSizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -150,7 +150,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNumber')));
             <neon-number v-model="disabledNumber" :disabled="true" placeholder="Value" />
             <neon-number v-model="disabledNumber" :disabled="true" :spin-buttons="true" placeholder="Value" />
           </neon-stack>
-          <editor v-model="numberValueExamples" />
+          <editor :model-value="numberValueExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -167,7 +167,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNumber')));
               placeholder="Value"
             />
           </neon-stack>
-          <editor v-model="numberColorExamples" />
+          <editor :model-value="numberColorExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

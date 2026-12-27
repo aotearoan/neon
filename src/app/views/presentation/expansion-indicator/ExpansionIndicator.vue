@@ -50,7 +50,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonExpansionIndicat
             </div>
             <neon-expansion-indicator :disabled="true" />
           </neon-inline>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -189,7 +189,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNotifications'))
           </neon-inline>
         </neon-card-body>
         <neon-card-body>
-          <editor v-model="typesTemplate" />
+          <editor :model-value="typesTemplate" />
         </neon-card-body>
         <neon-card-header>
           <h2 class="neon-h3">Alert placement</h2>
@@ -219,7 +219,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNotifications'))
           </neon-inline>
         </neon-card-body>
         <neon-card-body>
-          <editor v-model="alertPlacementTemplate" />
+          <editor :model-value="alertPlacementTemplate" />
         </neon-card-body>
         <neon-card-header>
           <h2 class="neon-h3">Alerts with actions</h2>
@@ -231,7 +231,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNotifications'))
           </neon-inline>
         </neon-card-body>
         <neon-card-body>
-          <editor v-model="withActionsTemplate" />
+          <editor :model-value="withActionsTemplate" />
         </neon-card-body>
         <!-- toasts -->
         <neon-card-header>
@@ -257,7 +257,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNotifications'))
           </neon-stack>
         </neon-card-body>
         <neon-card-body>
-          <editor v-model="toastTemplate" />
+          <editor :model-value="toastTemplate" />
         </neon-card-body>
       </neon-card>
     </template>
@@ -280,10 +280,10 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNotifications'))
                 Use the following static methods on <strong>NeonAlertService</strong> to display alert style messages:
               </p>
             </neon-stack>
-            <editor v-model="infoExample" language="typescript" />
-            <editor v-model="successExample" language="typescript" />
-            <editor v-model="warnExample" language="typescript" />
-            <editor v-model="errorExample" language="typescript" />
+            <editor :model-value="infoExample" language="typescript" />
+            <editor :model-value="successExample" language="typescript" />
+            <editor :model-value="warnExample" language="typescript" />
+            <editor :model-value="errorExample" language="typescript" />
             <p>
               By default alerts have a duration of 2500ms until they disappear, they can be dismissed by clicking on
               them and they are placed in the top right corner of the screen. Duration and dismissability can be
@@ -299,7 +299,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNotifications'))
                 Use the following static method on <strong>NeonAlertService</strong> to remove an alert style messages:
               </p>
             </neon-stack>
-            <editor v-model="removeAlertExample" language="typescript" />
+            <editor :model-value="removeAlertExample" language="typescript" />
             <!--  toasts -->
             <h2 class="neon-h3">Displaying toasts</h2>
             <neon-stack :gap="NeonLayoutSize.Small">
@@ -307,10 +307,10 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNotifications'))
                 Use the following static methods on <strong>NeonToastService</strong> to display toast style messages:
               </p>
             </neon-stack>
-            <editor v-model="infoToast" language="typescript" />
-            <editor v-model="successToast" language="typescript" />
-            <editor v-model="warnToast" language="typescript" />
-            <editor v-model="errorToast" language="typescript" />
+            <editor :model-value="infoToast" language="typescript" />
+            <editor :model-value="successToast" language="typescript" />
+            <editor :model-value="warnToast" language="typescript" />
+            <editor :model-value="errorToast" language="typescript" />
             <p>
               By default toasts have a duration of 2500ms until they disappear, they can be dismissed by clicking on
               them and they are displayed centered at the top of the screen. Duration and dismissability can be
@@ -326,7 +326,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNotifications'))
                 Use the following static method on <strong>NeonToastService</strong> to remove a toast style messages:
               </p>
             </neon-stack>
-            <editor v-model="removeToastExample" language="typescript" />
+            <editor :model-value="removeToastExample" language="typescript" />
           </neon-stack>
         </neon-card-body>
       </neon-card>

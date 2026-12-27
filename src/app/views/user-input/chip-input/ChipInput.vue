@@ -64,7 +64,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonChipInput')));
           <neon-stack :gap="NeonLayoutSize.Medium">
             <neon-chip-input v-model="basicExample" placeholder="Enter values separated by comma" />
           </neon-stack>
-          <editor v-model="basicTemplate" />
+          <editor :model-value="basicTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -77,7 +77,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonChipInput')));
               placeholder="Enter email addresses"
             />
           </neon-stack>
-          <editor v-model="emailTemplate" />
+          <editor :model-value="emailTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -91,7 +91,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonChipInput')));
               placeholder="Enter values (validation example)"
             />
           </neon-stack>
-          <editor v-model="validationTemplate" />
+          <editor :model-value="validationTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

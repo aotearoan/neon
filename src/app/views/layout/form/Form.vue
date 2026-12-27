@@ -88,7 +88,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonForm')));
           </neon-form>
           <br />
 
-          <editor v-model="template" />
+          <editor :model-value="template" />
           <br />
 
           <h2 class="neon-h3">Example (Fixed Height)</h2>
@@ -113,7 +113,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonForm')));
           </neon-form>
           <br />
 
-          <editor v-model="templateFixedHeight" />
+          <editor :model-value="templateFixedHeight" />
         </neon-card-body>
       </neon-card>
     </template>

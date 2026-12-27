@@ -39,7 +39,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBasicLayout')));
         </neon-inline>
       </neon-card-body>
       <neon-card-body>
-        <editor v-model="templateBasic" />
+        <editor :model-value="templateBasic" />
       </neon-card-body>
     </neon-card>
   </component-documentation>

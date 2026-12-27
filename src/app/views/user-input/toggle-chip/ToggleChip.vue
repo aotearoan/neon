@@ -83,7 +83,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggleChip')));
             <neon-toggle-chip v-model="checked3" label="Medium" />
             <neon-toggle-chip v-model="checked4" :size="NeonToggleChipSize.Large" label="Large" />
           </neon-stack>
-          <editor v-model="sizeTemplate" />
+          <editor :model-value="sizeTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -100,7 +100,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggleChip')));
             <neon-toggle-chip v-model="checked7" :show-check="false" :size="NeonToggleChipSize.Medium" label="Medium" />
             <neon-toggle-chip v-model="checked8" :show-check="false" :size="NeonToggleChipSize.Large" label="Large" />
           </neon-stack>
-          <editor v-model="noCheckTemplate" />
+          <editor :model-value="noCheckTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -112,7 +112,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggleChip')));
             <neon-toggle-chip v-model="checked11" :color="NeonInputColor.Info" label="Info" />
             <neon-toggle-chip v-model="checked12" :color="NeonInputColor.Warn" label="Warning" />
           </neon-stack>
-          <editor v-model="colorTemplate" />
+          <editor :model-value="colorTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -139,7 +139,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggleChip')));
               label="Mushrooms"
             />
           </neon-inline>
-          <editor v-model="fewOptionsTemplate" />
+          <editor :model-value="fewOptionsTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -152,7 +152,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonToggleChip')));
             :size="NeonToggleChipSize.Medium"
             label="Disabled"
           />
-          <editor v-model="stateTemplate" />
+          <editor :model-value="stateTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>
