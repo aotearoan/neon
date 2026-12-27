@@ -1,5 +1,9 @@
+<script lang="ts" setup>
+import { NeonAnchor, NeonCard, NeonCardBody, NeonCardHeader, NeonLayoutSize, NeonLink, NeonStack } from '@/neon';
+</script>
+
 <template>
-  <neon-stack gap="l">
+  <neon-stack :gap="NeonLayoutSize.Large">
     <neon-card>
       <neon-card-header>
         <h1>Layout</h1>
@@ -9,7 +13,7 @@
       <neon-card-body>
         <neon-anchor id="units-&-spacing" />
         <h2 class="neon-h4">Units & Spacing</h2>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             Neon uses <strong>rems</strong> as the units of measurement across the entire component library. By default,
             Neon will set the rems:px ratio to 1:1 in the document HTML element. This means 24px = 24rems which makes
@@ -24,14 +28,14 @@
       <neon-card-body>
         <neon-anchor id="desktop-layout" />
         <h2 class="neon-h4">Desktop layout</h2>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             Neon provides a default page layout. Adhering to this structure ensures the provided responsive behaviour is
             preserved. Most of the layout is structured using component slots with the exception of the NeonPage
             #content slot. This is left open for any content, however if you choose to use NeonGrid and NeonFooter
             providing these directly in the NeonPage #content slot will preserve the responsiveness of the page.
           </p>
-          <neon-stack gap="s">
+          <neon-stack :gap="NeonLayoutSize.Small">
             <p>The recommended desktop (i.e. larger-than-tablet size) component/slot layout is as follows:</p>
             <div class="layout-example">
               <neon-link class="layout-example__label" href="/layout/page">NeonPage</neon-link>
@@ -90,7 +94,7 @@
       <neon-card-body>
         <neon-anchor id="responsive-layout" />
         <h2 class="neon-h4">Responsive layout</h2>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             The <em>responsive</em> layout is the same as the desktop layout with the exception of the Side Nav being
             removed due to the narrower width. Instead of displaying the Side Nav at smaller screen sizes it is
@@ -141,7 +145,7 @@
       <neon-card-body>
         <neon-anchor id="page-content" />
         <h2 class="neon-h4">Page content</h2>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             Neon's approach to page <strong>content</strong> layout is to use CSS Grid to create the top level layout
             and use flexbox for the layout at lower levels. CSS Grid layout is achieved via the
@@ -166,4 +170,43 @@
   </neon-stack>
 </template>
 
-<script lang="ts" src="./Layout.ts"></script>
+<style lang="scss">
+.layout-example {
+  border: 2rem solid var(--neon-border-color);
+  border-radius: var(--neon-border-radius);
+  padding: var(--neon-space-16);
+  margin: var(--neon-space-8);
+  user-select: none;
+
+  .layout-example__label,
+  .layout-example__link {
+    color: var(--neon-color-text-tertiary) !important;
+  }
+
+  .layout-example__label {
+    font-size: var(--neon-font-size-s);
+    margin-left: var(--neon-space-8);
+  }
+
+  .layout-example__content {
+    flex-direction: row;
+  }
+
+  .layout-example__with-footer {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .layout-example__side-nav {
+    width: 25%;
+
+    &-section {
+      height: 100%;
+    }
+  }
+
+  .layout-example__grid-wrapper {
+    flex: 1 1 auto;
+  }
+}
+</style>

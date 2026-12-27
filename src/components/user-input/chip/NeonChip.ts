@@ -1,5 +1,5 @@
 import { computed, defineComponent, ref, useAttrs } from 'vue';
-import { NeonSize } from '@/model/common/size/NeonSize';
+import { NeonChipSize } from '@/model/user-input/chip/NeonChipSize';
 import { NeonChipColor } from '@/model/user-input/chip/NeonChipColor';
 import NeonIcon from '@/components/presentation/icon/NeonIcon.vue';
 import { NeonChipAction } from '@/model/user-input/chip/NeonChipAction';
@@ -29,7 +29,7 @@ export default defineComponent({
     /**
      * The size of the chip.
      */
-    size: { type: String as () => NeonSize, default: NeonSize.Medium },
+    size: { type: String as () => NeonChipSize, default: NeonChipSize.Medium },
     /**
      * The chip color.
      */

@@ -1,3 +1,38 @@
+<script lang="ts" setup>
+import { computed, ref } from 'vue';
+import {
+  NeonCard,
+  NeonCardBody,
+  NeonCardHeader,
+  NeonIcon,
+  NeonIconColor,
+  NeonIconRegistry,
+  NeonInline,
+  NeonInput,
+  NeonLayoutSize,
+  NeonSelect,
+  type NeonSelectOption,
+  NeonStack,
+  NeonSwitch,
+} from '@/neon';
+
+const icons = NeonIconRegistry.list();
+
+const filter = ref<string>('');
+
+const selectedPalette = ref<NeonIconColor>(NeonIconColor.HighContrast);
+const paletteOptions: NeonSelectOption[] = Object.entries(NeonIconColor).map(([label, key]) => ({
+  key,
+  label: label === 'LowContrast' ? 'Low contrast' : label === 'HighContrast' ? 'High contrast' : label,
+}));
+paletteOptions.unshift({ key: 'text', label: 'Text color (default)' });
+
+const disabled = ref<boolean>(false);
+const filteredIcons = computed(() =>
+  icons.filter((icon) => icon.toLowerCase().includes(filter.value.toLowerCase())).sort(),
+);
+</script>
+
 <template>
   <div>
     <neon-card>
@@ -10,16 +45,15 @@
           intentionally kept small so that it is easier to replace this set with custom icons.
         </p>
         <br />
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <neon-input v-model="filter" placeholder="Filter..." />
 
-          <neon-inline class="icon-options" gap="l">
+          <neon-inline :gap="NeonLayoutSize.Large" class="icon-options">
             <neon-select
               v-model="selectedPalette"
               :options="paletteOptions"
               class="icon-select"
               placeholder="Select palette"
-              size="m"
             />
             <neon-switch v-model="disabled" class="icon-disabled" label="Disabled" />
           </neon-inline>
@@ -36,8 +70,8 @@
     </neon-card>
   </div>
 </template>
-<script lang="ts" src="./Icons.ts"></script>
-<style lang="scss" scoped>
+
+<style lang="scss">
 .icon-options {
   .icon-select {
     width: 200rem;

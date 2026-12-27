@@ -2,13 +2,13 @@ export enum NeonImageObjectFit {
   /**
    * CSS cover object fit
    */
-  COVER = 'cover',
+  Cover = 'cover',
   /**
    * CSS contain object fit
    */
-  CONTAIN = 'contain',
+  Contain = 'contain',
   /**
    * Do not apply any object fit (the default behavior)
    */
-  NONE = 'none',
+  None = 'none',
 }

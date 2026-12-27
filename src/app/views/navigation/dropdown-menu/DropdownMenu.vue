@@ -1,8 +1,100 @@
+<script lang="ts" setup>
+import { onMounted, ref } from 'vue';
+import {
+  NeonButtonColor,
+  NeonCard,
+  NeonCardBody,
+  NeonDropdownMenu,
+  NeonLayoutSize,
+  NeonLink,
+  NeonSize,
+  NeonStack,
+} from '@/neon';
+import type { MenuModel } from '@/app/Menu';
+import { Menu } from '@/app/Menu';
+import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
+import Editor from '@/app/components/editor/Editor.vue';
+
+const menuModel = ref<MenuModel | null>(null);
+const headline = ref('Display navigation and actions in a dropdown');
+
+const model = ref([
+  {
+    key: 'k1',
+    label: 'Clickable option',
+    separatorBefore: true,
+  },
+  {
+    key: 'k2',
+    label: 'External link',
+    href: 'http://getskeleton.com',
+    separatorBefore: true,
+  },
+  {
+    key: 'k3',
+    label: 'Internal link',
+    href: '/presentation/dropdown',
+    separatorBefore: true,
+  },
+  {
+    key: 'k4',
+    label: 'Disabled link',
+    href: '/presentation/dropdown',
+    separatorBefore: true,
+    disabled: true,
+  },
+]);
+
+const modelWithIcons = ref([
+  {
+    key: 'k1',
+    label: 'Clickable option',
+    icon: 'user',
+    separatorBefore: true,
+  },
+  {
+    key: 'k2',
+    label: 'External link',
+    href: 'http://getskeleton.com',
+    icon: 'download',
+    separatorBefore: true,
+  },
+  {
+    key: 'k3',
+    label: 'Internal link',
+    href: '/presentation/dropdown',
+    icon: 'images',
+    separatorBefore: true,
+  },
+  {
+    key: 'k4',
+    label: 'Disabled link',
+    href: '/presentation/dropdown',
+    icon: 'lock',
+    separatorBefore: true,
+    disabled: true,
+  },
+]);
+
+const sizeTemplate = `<neon-dropdown-menu size="s" label="Small menu" :model="model" />
+<neon-dropdown-menu size="m" label="Medium menu" :model="model" />
+<neon-dropdown-menu size="l" label="Large menu" :model="model" />`;
+
+const colorTemplate = `<neon-dropdown-menu color="brand" label="Brand" :model="modelWithIcons" />
+<neon-dropdown-menu color="primary" label="Primary" :model="modelWithIcons" />
+<neon-dropdown-menu color="info" label="Info" :model="modelWithIcons" />
+<neon-dropdown-menu color="success" label="Success" :model="modelWithIcons" />
+<neon-dropdown-menu color="warn" label="Warning" :model="modelWithIcons" />
+<neon-dropdown-menu color="error" label="Error" :model="modelWithIcons" />`;
+
+onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdownMenu')));
+</script>
+
 <template>
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
       <neon-card-body>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             The <strong>NeonDropdownMenu</strong> is designed to display a list of clickable options which can either
             trigger a callback or open a URL.
@@ -20,25 +112,25 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdown sizes</h2>
-        <neon-stack gap="l">
-          <neon-stack gap="m">
-            <neon-dropdown-menu :model="model" label="Small menu" size="s" />
-            <neon-dropdown-menu :model="model" label="Medium menu" size="m" />
-            <neon-dropdown-menu :model="model" label="Large menu" size="l" />
+        <neon-stack :gap="NeonLayoutSize.Large">
+          <neon-stack :gap="NeonLayoutSize.Medium">
+            <neon-dropdown-menu :model="model" :size="NeonSize.Small" label="Small menu" />
+            <neon-dropdown-menu :model="model" :size="NeonSize.Medium" label="Medium menu" />
+            <neon-dropdown-menu :model="model" :size="NeonSize.Large" label="Large menu" />
           </neon-stack>
           <editor v-model="sizeTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Dropdowns with colors and icons</h2>
-        <neon-stack gap="l">
-          <neon-stack gap="m">
-            <neon-dropdown-menu :model="modelWithIcons" color="brand" label="Brand" />
-            <neon-dropdown-menu :model="modelWithIcons" color="primary" label="Primary" />
-            <neon-dropdown-menu :model="modelWithIcons" color="info" label="Info" />
-            <neon-dropdown-menu :model="modelWithIcons" color="success" label="Success" />
-            <neon-dropdown-menu :model="modelWithIcons" color="warn" label="Warning" />
-            <neon-dropdown-menu :model="modelWithIcons" color="error" label="Error" />
+        <neon-stack :gap="NeonLayoutSize.Large">
+          <neon-stack :gap="NeonLayoutSize.Medium">
+            <neon-dropdown-menu :color="NeonButtonColor.Brand" :model="modelWithIcons" label="Brand" />
+            <neon-dropdown-menu :color="NeonButtonColor.Primary" :model="modelWithIcons" label="Primary" />
+            <neon-dropdown-menu :color="NeonButtonColor.Info" :model="modelWithIcons" label="Info" />
+            <neon-dropdown-menu :color="NeonButtonColor.Success" :model="modelWithIcons" label="Success" />
+            <neon-dropdown-menu :color="NeonButtonColor.Warn" :model="modelWithIcons" label="Warning" />
+            <neon-dropdown-menu :color="NeonButtonColor.Error" :model="modelWithIcons" label="Error" />
           </neon-stack>
           <editor v-model="colorTemplate" />
         </neon-stack>
@@ -46,5 +138,3 @@
     </neon-card>
   </component-documentation>
 </template>
-
-<script lang="ts" src="./DropdownMenu.ts"></script>

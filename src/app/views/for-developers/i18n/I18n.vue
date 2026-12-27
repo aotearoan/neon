@@ -1,5 +1,9 @@
+<script lang="ts" setup>
+import { NeonAnchor, NeonCard, NeonCardBody, NeonCardHeader, NeonLayoutSize, NeonLink, NeonStack } from '@/neon';
+</script>
+
 <template>
-  <neon-stack gap="l">
+  <neon-stack :gap="NeonLayoutSize.Large">
     <neon-card>
       <neon-card-header>
         <h1>i18n Internationalization</h1>
@@ -9,7 +13,7 @@
       <neon-card-body>
         <neon-anchor id="text-strings" />
         <h2 class="neon-h4">Text Strings</h2>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             Neon does not support i18n implicitly but rather adopts the approach of providing default English strings as
             component parameters where text is necessary. This means Neon works out of the box with English and can
@@ -37,5 +41,3 @@
     </neon-card>
   </neon-stack>
 </template>
-
-<script lang="ts" src="./I18n.ts"></script>

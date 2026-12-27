@@ -1,3 +1,29 @@
+<script lang="ts" setup>
+import { onMounted, ref } from 'vue';
+import { NeonCard, NeonCardBody, NeonCardHeader, NeonLayoutSize, NeonStack } from '@/neon';
+import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
+import Editor from '@/app/components/editor/Editor.vue';
+import type { MenuModel } from '@/app/Menu';
+import { Menu } from '@/app/Menu';
+
+const menuModel = ref<MenuModel | null>(null);
+const headline = ref('Display evenly spaced vertical content');
+
+const template = `<neon-stack>
+  <div>Spicy jalapeno bacon ipsum dolor</div>
+  <div>Flank turkey cupim chuck pastrami</div>
+  <div>Kielbasa salami flank cow, beef sausage biltong</div>
+</neon-stack>
+
+<neon-stack gap="l">
+  <div>Spicy jalapeno bacon ipsum dolor</div>
+  <div>Flank turkey cupim chuck pastrami</div>
+  <div>Kielbasa salami flank cow, beef sausage biltong</div>
+</neon-stack>`;
+
+onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonStack')));
+</script>
+
 <template>
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
@@ -21,7 +47,7 @@
       </neon-card-body>
       <neon-card-body>
         <h3 class="neon-h4">With a large gap</h3>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <div>Spicy jalapeno bacon ipsum dolor</div>
           <div>Flank turkey cupim chuck pastrami</div>
           <div>Kielbasa salami flank cow, beef sausage biltong</div>
@@ -33,5 +59,3 @@
     </neon-card>
   </component-documentation>
 </template>
-
-<script lang="ts" src="./Stack.ts"></script>
