@@ -1,3 +1,30 @@
+<script lang="ts" setup>
+import {
+  NeonBreadcrumbResponsiveStyle,
+  NeonBreadcrumbs,
+  NeonCard,
+  NeonCardBody,
+  NeonLayoutSize,
+  NeonStack,
+} from '@/neon';
+import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
+import Editor from '@/app/components/editor/Editor.vue';
+import type { MenuModel } from '@/app/Menu';
+import { Menu } from '@/app/Menu';
+import { onMounted, ref } from 'vue';
+import { breadcrumbsFixture, breadcrumbsTextOnlyFixture } from '@/fixtures/navigation/breadcrumbs/BreadcrumbsFixture';
+
+const menuModel = ref<MenuModel | null>(null);
+const headline = ref('Breadcrumb navigation with a back button');
+const exampleAll = ref('<neon-breadcrumbs :breadcrumbs="breadcrumbs" />');
+const exampleText = ref('<neon-breadcrumbs :breadcrumbs="breadcrumbsText" />');
+const exampleBack = ref('<neon-breadcrumbs />');
+const exampleBackOnly = ref('<neon-breadcrumbs :breadcrumbs="breadcrumbs" responsive-style="back-only" />');
+const exampleBreadcrumbs = ref('<neon-breadcrumbs :back-button="false" :breadcrumbs="breadcrumbs" />');
+
+onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBreadcrumbs')));
+</script>
+
 <template>
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
@@ -8,26 +35,27 @@
         </p>
       </neon-card-body>
       <neon-card-body>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <h2 class="neon-h3">With both back and breadcrumbs</h2>
-          <neon-breadcrumbs :breadcrumbs="breadcrumbs" />
+          <neon-breadcrumbs :breadcrumbs="breadcrumbsFixture()" />
           <editor v-model="exampleAll" language="html" />
           <h2 class="neon-h3">Without link, just text</h2>
-          <neon-breadcrumbs :breadcrumbs="breadcrumbsText" />
+          <neon-breadcrumbs :breadcrumbs="breadcrumbsTextOnlyFixture()" />
           <editor v-model="exampleText" language="html" />
           <h2 class="neon-h3">Back button only</h2>
           <neon-breadcrumbs />
           <editor v-model="exampleBack" language="html" />
           <h2 class="neon-h3">Breadcrumbs only</h2>
-          <neon-breadcrumbs :back-button="false" :breadcrumbs="breadcrumbs" />
+          <neon-breadcrumbs :back-button="false" :breadcrumbs="breadcrumbsFixture()" />
           <editor v-model="exampleBreadcrumbs" language="html" />
           <h2 class="neon-h3">Responsive BackOnly</h2>
-          <neon-breadcrumbs :breadcrumbs="breadcrumbs" responsive-style="back-only" />
+          <neon-breadcrumbs
+            :breadcrumbs="breadcrumbsFixture()"
+            :responsive-style="NeonBreadcrumbResponsiveStyle.BackOnly"
+          />
           <editor v-model="exampleBackOnly" language="html" />
         </neon-stack>
       </neon-card-body>
     </neon-card>
   </component-documentation>
 </template>
-
-<script lang="ts" src="./Breadcrumbs.ts"></script>

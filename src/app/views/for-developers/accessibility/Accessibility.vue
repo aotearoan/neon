@@ -1,5 +1,9 @@
+<script lang="ts" setup>
+import { NeonCard, NeonCardBody, NeonCardHeader, NeonLayoutSize, NeonStack } from '@/neon';
+</script>
+
 <template>
-  <neon-stack gap="l">
+  <neon-stack :gap="NeonLayoutSize.Large">
     <neon-card>
       <neon-card-header>
         <h1>Accessibility</h1>
@@ -7,7 +11,7 @@
     </neon-card>
     <neon-card>
       <neon-card-body>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             As much as possible Neon tries to use semantic HTML for creating components. This means most interactive
             components are implicitly accessible. Where semantic HTML is either not possible or unavailable Neon
@@ -22,5 +26,3 @@
     </neon-card>
   </neon-stack>
 </template>
-
-<script lang="ts" src="./Accessibility.ts"></script>

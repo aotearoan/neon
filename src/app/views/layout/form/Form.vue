@@ -1,3 +1,66 @@
+<script lang="ts" setup>
+import { onMounted, ref } from 'vue';
+import {
+  NeonButton,
+  NeonButtonColor,
+  NeonCard,
+  NeonCardBody,
+  NeonForm,
+  NeonFormButtonPositionType,
+  NeonInline,
+  NeonInput,
+  NeonLayoutSize,
+  NeonStack,
+} from '@/neon';
+import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
+import Editor from '@/app/components/editor/Editor.vue';
+import type { MenuModel } from '@/app/Menu';
+import { Menu } from '@/app/Menu';
+
+const menuModel = ref<MenuModel | null>(null);
+const headline = ref('Build forms with content and action slots that can switch to sticky actions');
+
+const template = `<neon-form gap="m" button-position-type="${NeonFormButtonPositionType.Auto}">
+  <template #content>
+    <neon-stack gap="m">
+      <p>Use the content slot for fields and supporting copy.</p>
+      <neon-input placeholder="First name" />
+      <neon-input placeholder="Last name" />
+      <neon-input placeholder="Email" />
+      <neon-input placeholder="Company" />
+      <neon-input placeholder="Job title" />
+    </neon-stack>
+  </template>
+  <template #actions>
+    <neon-inline gap="m">
+      <neon-button color="low-contrast" label="Cancel" />
+      <neon-button label="Save" />
+    </neon-inline>
+  </template>
+</neon-form>`;
+
+const templateFixedHeight = `<neon-form gap="l" button-position-type="${NeonFormButtonPositionType.Auto}" style="height: 200rem">
+  <template #content>
+    <neon-stack gap="m">
+      <p>Use the content slot for fields and supporting copy.</p>
+      <neon-input placeholder="First name" />
+      <neon-input placeholder="Last name" />
+      <neon-input placeholder="Email" />
+      <neon-input placeholder="Company" />
+      <neon-input placeholder="Job title" />
+    </neon-stack>
+  </template>
+  <template #actions>
+    <neon-inline gap="l">
+      <neon-button color="low-contrast" label="Cancel" />
+      <neon-button label="Save" />
+    </neon-inline>
+  </template>
+</neon-form>`;
+
+onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonForm')));
+</script>
+
 <template>
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <template #default>
@@ -5,9 +68,9 @@
         <neon-card-body>
           <h2 class="neon-h3">Example</h2>
           <p>Reduce the viewport height to see the action area switch to sticky positioning automatically.</p>
-          <neon-form gap="l">
+          <neon-form :gap="NeonLayoutSize.Large">
             <template #content>
-              <neon-stack gap="m">
+              <neon-stack :gap="NeonLayoutSize.Medium">
                 <p>Use the content slot for fields and explanatory copy.</p>
                 <neon-input placeholder="First name" />
                 <neon-input placeholder="Last name" />
@@ -17,8 +80,8 @@
               </neon-stack>
             </template>
             <template #actions>
-              <neon-inline gap="l">
-                <neon-button color="low-contrast" label="Cancel" />
+              <neon-inline :gap="NeonLayoutSize.Large">
+                <neon-button :color="NeonButtonColor.LowContrast" label="Cancel" />
                 <neon-button label="Save" />
               </neon-inline>
             </template>
@@ -30,9 +93,9 @@
 
           <h2 class="neon-h3">Example (Fixed Height)</h2>
           <p>This example forces the form height to <em>200rem</em> using the style attribute.</p>
-          <neon-form gap="l" style="height: 200rem">
+          <neon-form :gap="NeonLayoutSize.Large" style="height: 200rem">
             <template #content>
-              <neon-stack gap="m">
+              <neon-stack :gap="NeonLayoutSize.Medium">
                 <p>Use the content slot for fields and explanatory copy.</p>
                 <neon-input placeholder="First name" />
                 <neon-input placeholder="Last name" />
@@ -42,8 +105,8 @@
               </neon-stack>
             </template>
             <template #actions>
-              <neon-inline gap="l">
-                <neon-button color="low-contrast" label="Cancel" />
+              <neon-inline :gap="NeonLayoutSize.Large">
+                <neon-button :color="NeonButtonColor.LowContrast" label="Cancel" />
                 <neon-button label="Save" />
               </neon-inline>
             </template>
@@ -57,7 +120,7 @@
     <template #description>
       <neon-card>
         <neon-card-body>
-          <neon-stack gap="l">
+          <neon-stack :gap="NeonLayoutSize.Large">
             <p>
               A form wrapper with named <em>content</em> and <em>actions</em> slots. The actions container becomes
               sticky based on the <em>button-position-type</em> prop.
@@ -85,5 +148,3 @@
     </template>
   </component-documentation>
 </template>
-
-<script lang="ts" src="./Form.ts"></script>

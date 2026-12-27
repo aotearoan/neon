@@ -29,7 +29,7 @@ export default defineComponent({
     /**
      * The object fit to use for the image.
      */
-    objectFit: { type: String as () => NeonImageObjectFit, default: NeonImageObjectFit.NONE },
+    objectFit: { type: String as () => NeonImageObjectFit, default: NeonImageObjectFit.None },
     /**
      * The actual width of the image. NOTE: This is only used to calculate the aspect ratio of the image.
      */

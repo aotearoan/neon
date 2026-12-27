@@ -1,3 +1,24 @@
+<script lang="ts" setup>
+import { onMounted, ref } from 'vue';
+import { NeonCard, NeonCardBody, NeonFile, NeonInputColor, NeonLayoutSize, NeonStack } from '@/neon';
+import type { MenuModel } from '@/app/Menu';
+import { Menu } from '@/app/Menu';
+import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
+import Editor from '@/app/components/editor/Editor.vue';
+
+const menuModel = ref<MenuModel | null>(null);
+const headline = ref('HTML file upload input');
+
+const files = ref([]);
+
+const fileExamples = `<neon-file @update:modelValue="files = $event" label="Select file" />
+<neon-file @update:modelValue="files = $event" color="brand" :multiple="true" label="Add files" icon="plus" />
+<neon-file @update:modelValue="files = $event" :multiple="true" label="Add SVG files" />
+<neon-file @update:modelValue="files = $event" :direct-upload="true" :multiple="true" label="Direct upload" />`;
+
+onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFile')));
+</script>
+
 <template>
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
@@ -11,12 +32,12 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">File examples</h2>
-        <neon-stack gap="l">
-          <neon-stack gap="m">
+        <neon-stack :gap="NeonLayoutSize.Large">
+          <neon-stack :gap="NeonLayoutSize.Medium">
             <neon-file label="Select file" @update:model-value="files = $event" />
             <neon-file
+              :color="NeonInputColor.Brand"
               :multiple="true"
-              color="brand"
               icon="plus"
               label="Add files"
               @update:model-value="files = $event"
@@ -40,5 +61,3 @@
     </neon-card>
   </component-documentation>
 </template>
-
-<script lang="ts" src="./File.ts"></script>

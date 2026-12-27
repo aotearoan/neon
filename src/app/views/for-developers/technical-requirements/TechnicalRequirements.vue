@@ -1,5 +1,9 @@
+<script lang="ts" setup>
+import { NeonAnchor, NeonCard, NeonCardBody, NeonCardHeader, NeonLayoutSize, NeonStack } from '@/neon';
+</script>
+
 <template>
-  <neon-stack gap="l">
+  <neon-stack :gap="NeonLayoutSize.Large">
     <neon-card>
       <neon-card-header>
         <h1>Technical Requirements</h1>
@@ -9,7 +13,7 @@
       <neon-card-body>
         <neon-anchor id="browser-support" />
         <h2 class="neon-h4">Browser Support</h2>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             Neon aims to support all popular modern browsers. However, based on Microsoft's recommendations, it must be
             pointed out the legacy Microsoft browsers
@@ -35,5 +39,3 @@
     </neon-card>
   </neon-stack>
 </template>
-
-<script lang="ts" src="./TechnicalRequirements.ts"></script>

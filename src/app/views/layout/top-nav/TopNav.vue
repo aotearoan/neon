@@ -1,3 +1,21 @@
+<script lang="ts" setup>
+import { onMounted, ref } from 'vue';
+import { NeonCard, NeonCardBody, NeonCardHeader, NeonTopNav } from '@/neon';
+import type { MenuModel } from '@/app/Menu';
+import { Menu } from '@/app/Menu';
+import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
+import Editor from '@/app/components/editor/Editor.vue';
+
+const menuModel = ref<MenuModel | null>(null);
+const headline = ref('Display fixed content at the top of the page');
+
+const template = `<neon-top-nav>
+  <span>Top navigation content</span>
+</neon-top-nav>`;
+
+onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonTopNav')));
+</script>
+
 <template>
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
@@ -23,5 +41,3 @@
     </neon-card>
   </component-documentation>
 </template>
-
-<script lang="ts" src="./TopNav.ts"></script>

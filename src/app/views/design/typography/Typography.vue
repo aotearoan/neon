@@ -1,5 +1,19 @@
+<script lang="ts" setup>
+import {
+  NeonAnchor,
+  NeonCard,
+  NeonCardBody,
+  NeonCardHeader,
+  NeonLayoutSize,
+  NeonLink,
+  NeonNote,
+  NeonNoteColor,
+  NeonStack,
+} from '@/neon';
+</script>
+
 <template>
-  <neon-stack gap="l">
+  <neon-stack :gap="NeonLayoutSize.Large">
     <neon-card>
       <neon-card-header>
         <h1>Typography</h1>
@@ -9,13 +23,13 @@
       <neon-card-body>
         <neon-anchor id="headings" />
         <h2 class="neon-h4">Headings</h2>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             By default, Neon uses the system font stack. This is customizable by overriding the values in the
             <em>theme.scss</em> file. As well as the standard H1 - H6 sizes there is also an H0 text size defined for
             cases when a much larger size is required, e.g. landing page marketing text.
           </p>
-          <neon-note color="info">
+          <neon-note :color="NeonNoteColor.Info">
             <span><strong>Note:</strong> use the class <em>neon-h0</em> to display H0 text.</span>
           </neon-note>
         </neon-stack>
@@ -30,7 +44,7 @@
           <h6 role="presentation">H6 heading</h6>
         </div>
         <h2 class="neon-h4 typography-scale">SASS Mixins and classes</h2>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             One of the issues with headings in HTML is handling a mismatch between the page structure and the styles.
             E.g. In a card component the title might semantically be an H1 but in the design it needs to look like an
@@ -49,10 +63,10 @@
       </neon-card-header>
       <neon-card-body>
         <neon-anchor id="body-text" />
-        <neon-stack gap="l">
-          <neon-stack gap="s">
+        <neon-stack :gap="NeonLayoutSize.Large">
+          <neon-stack :gap="NeonLayoutSize.Small">
             <h2 class="neon-h4">Paragraph text</h2>
-            <neon-note color="info">
+            <neon-note :color="NeonNoteColor.Info">
               <span
                 ><strong>Note:</strong> For improved readability, paragraph text is limited to a maximum width. The
                 default width is 70ch but this is customizable in SASS by overriding the variable
@@ -66,7 +80,7 @@
             Pug master cleanse hot chicken meggings succulents. Church-key helvetica scenester, palo santo four loko
             roof party pabst adaptogen plaid narwhal.
           </p>
-          <neon-stack gap="s">
+          <neon-stack :gap="NeonLayoutSize.Small">
             <h2 class="neon-h4">Emphasis text</h2>
             <p>
               <em
@@ -77,7 +91,7 @@
               >
             </p>
           </neon-stack>
-          <neon-stack gap="s">
+          <neon-stack :gap="NeonLayoutSize.Small">
             <h2 class="neon-h4">Strong text</h2>
             <p>
               <strong
@@ -88,7 +102,7 @@
               >
             </p>
           </neon-stack>
-          <neon-stack gap="s">
+          <neon-stack :gap="NeonLayoutSize.Small">
             <h2 class="neon-h4">Colored text</h2>
             <p>
               To find out how to adjust text colors, see
@@ -96,11 +110,11 @@
               .
             </p>
           </neon-stack>
-          <neon-stack gap="s">
+          <neon-stack :gap="NeonLayoutSize.Small">
             <h2 class="neon-h4">Monospaced text</h2>
             <p class="neon-monospaced">Use the class <em>neon-monospaced</em> to display text in monospace.</p>
           </neon-stack>
-          <neon-stack gap="s">
+          <neon-stack :gap="NeonLayoutSize.Small">
             <h2 class="neon-h4">Numbers</h2>
             <p>
               Use the <em>neon-number</em> class to represent numeric data as tabular nums so that the numbers align
@@ -115,4 +129,9 @@
   </neon-stack>
 </template>
 
-<script lang="ts" src="./Typography.ts"></script>
+<style lang="scss">
+.typography-scale {
+  margin-top: var(--neon-space-32) !important;
+  margin-bottom: var(--neon-space-12);
+}
+</style>

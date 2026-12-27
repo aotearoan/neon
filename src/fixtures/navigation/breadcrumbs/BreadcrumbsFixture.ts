@@ -1,4 +1,6 @@
-export const breadcrumbsFixture = () => [
+import type { NeonBreadcrumbLink } from '@/model/navigation/breadcrumbs/NeonBreadcrumbLink';
+
+export const breadcrumbsFixture = (): NeonBreadcrumbLink[] => [
   {
     label: 'Level 1',
     url: '/level-1',
@@ -13,7 +15,7 @@ export const breadcrumbsFixture = () => [
   },
 ];
 
-export const breadcrumbsTextOnlyFixture = () => [
+export const breadcrumbsTextOnlyFixture = (): NeonBreadcrumbLink[] => [
   {
     label: 'Level 1',
     url: '/level-1',

@@ -10,4 +10,6 @@ export enum NeonSize {
   Medium = 'm',
   /** A large component size, typically has a default of 48 rem. */
   Large = 'l',
+  /** An extra large component size, typically has a default of 64 rem. */
+  ExtraLarge = 'xl',
 }

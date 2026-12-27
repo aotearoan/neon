@@ -1,3 +1,19 @@
+<script lang="ts" setup>
+import { onMounted, ref } from 'vue';
+import { NeonCard, NeonCardBody, NeonLayoutSize, NeonSkeletonLoader, NeonStack } from '@/neon';
+import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
+import Editor from '@/app/components/editor/Editor.vue';
+import type { MenuModel } from '@/app/Menu';
+import { Menu } from '@/app/Menu';
+
+const menuModel = ref<MenuModel | null>(null);
+const headline = ref('Indicate loading in progress');
+
+const template = '<neon-skeleton-loader :count="5" />';
+
+onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSkeletonLoader')));
+</script>
+
 <template>
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
@@ -9,8 +25,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Skeleton loader with 5 rows</h2>
-        <neon-stack gap="l">
-          <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
+          <neon-stack :gap="NeonLayoutSize.Large">
             <neon-skeleton-loader :count="5" />
           </neon-stack>
           <editor v-model="template" />
@@ -19,5 +35,3 @@
     </neon-card>
   </component-documentation>
 </template>
-
-<script lang="ts" src="./SkeletonLoader.ts"></script>

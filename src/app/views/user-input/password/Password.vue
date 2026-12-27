@@ -1,3 +1,21 @@
+<script lang="ts" setup>
+import { onMounted, ref } from 'vue';
+import { NeonCard, NeonCardBody, NeonLayoutSize, NeonPassword, NeonStack } from '@/neon';
+import type { MenuModel } from '@/app/Menu';
+import { Menu } from '@/app/Menu';
+import ComponentDocumentation from '@/app/components/component-documentation/ComponentDocumentation.vue';
+import Editor from '@/app/components/editor/Editor.vue';
+
+const menuModel = ref<MenuModel | null>(null);
+const headline = ref('An HTML password input');
+
+const value = ref('1234567');
+
+const passwordExample = '<neon-password v-model="value" />';
+
+onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonPassword')));
+</script>
+
 <template>
   <component-documentation v-if="menuModel" :headline="headline" :model="menuModel">
     <neon-card>
@@ -9,8 +27,8 @@
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Example</h2>
-        <neon-stack gap="l">
-          <neon-stack gap="m">
+        <neon-stack :gap="NeonLayoutSize.Large">
+          <neon-stack :gap="NeonLayoutSize.Medium">
             <neon-password v-model="value" />
           </neon-stack>
           <editor v-model="passwordExample" />
@@ -19,5 +37,3 @@
     </neon-card>
   </component-documentation>
 </template>
-
-<script lang="ts" src="./Password.ts"></script>

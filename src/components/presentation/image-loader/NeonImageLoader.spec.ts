@@ -113,7 +113,7 @@ describe('NeonImageLoader', () => {
       props: {
         src: 'https://example.com/image.jpg',
         alt: 'Test Image',
-        objectFit: NeonImageObjectFit.COVER,
+        objectFit: NeonImageObjectFit.Cover,
       },
     });
 

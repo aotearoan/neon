@@ -1,3 +1,7 @@
+<script lang="ts" setup>
+import { NeonButton, NeonButtonColor, NeonButtonSize, NeonButtonStyle, NeonIcon, NeonLink } from '@/neon';
+</script>
+
 <template>
   <div class="homepage">
     <div class="homepage__content">
@@ -5,11 +9,11 @@
       <h1>What is Neon?</h1>
       <p>Neon is a super lightweight library of Vue 3 components for building performant Vue applications.</p>
       <neon-button
-        button-style="solid"
-        color="primary"
+        :button-style="NeonButtonStyle.Solid"
+        :color="NeonButtonColor.Primary"
+        :size="NeonButtonSize.ExtraLarge"
         href="/for-developers/getting-started"
         label="Get started"
-        size="xl"
       />
       <h1>Why Neon?</h1>
       <p>
@@ -26,11 +30,11 @@
             better performance, easier debugging and improved accessibility.
           </p>
           <neon-button
-            button-style="outline"
-            color="brand"
+            :button-style="NeonButtonStyle.Outline"
+            :color="NeonButtonColor.Brand"
+            :size="NeonButtonSize.Large"
             href="/for-developers/getting-started"
             label="Start using Components"
-            size="l"
           />
         </div>
         <div class="highlight">
@@ -42,11 +46,11 @@
             used, further reducing the package size.
           </p>
           <neon-button
-            button-style="outline"
-            color="brand"
+            :button-style="NeonButtonStyle.Outline"
+            :color="NeonButtonColor.Brand"
+            :size="NeonButtonSize.Large"
             href="/for-developers/getting-started"
             label="Get started now"
-            size="l"
           />
         </div>
       </div>
@@ -63,11 +67,11 @@
             , so if a class changes you'll know about it.
           </p>
           <neon-button
-            button-style="outline"
-            color="brand"
+            :button-style="NeonButtonStyle.Outline"
+            :color="NeonButtonColor.Brand"
+            :size="NeonButtonSize.Large"
             href="/for-developers/getting-started#sass"
             label="Find out about Customization"
-            size="l"
           />
         </div>
         <div class="highlight">
@@ -78,11 +82,11 @@
             Neon provides light and dark modes with support for overrides using CSS variables.
           </p>
           <neon-button
-            button-style="outline"
-            color="brand"
+            :button-style="NeonButtonStyle.Outline"
+            :color="NeonButtonColor.Brand"
+            :size="NeonButtonSize.Large"
             href="/design/theming#dark-mode"
             label="Find out more about dark mode"
-            size="l"
           />
         </div>
       </div>
@@ -98,11 +102,11 @@
             functional colors in both light and dark modes.
           </p>
           <neon-button
-            button-style="outline"
-            color="brand"
+            :button-style="NeonButtonStyle.Outline"
+            :color="NeonButtonColor.Brand"
+            :size="NeonButtonSize.Large"
             href="/presentation/icon#description"
             label="Learn more about Icons"
-            size="l"
           />
         </div>
         <div class="highlight">
@@ -116,11 +120,11 @@
             each responsive breakpoint.
           </p>
           <neon-button
-            button-style="outline"
-            color="brand"
+            :button-style="NeonButtonStyle.Outline"
+            :color="NeonButtonColor.Brand"
+            :size="NeonButtonSize.Large"
             href="/layout/grid#description"
             label="Show me how to use Grid"
-            size="l"
           />
         </div>
       </div>
@@ -132,4 +136,103 @@
   </div>
 </template>
 
-<script lang="ts" src="./Home.ts"></script>
+<style lang="scss">
+@use '../../../sass/includes/layout';
+@use '../../../sass/includes/responsive';
+@use '../../../sass/includes/typography';
+
+.homepage {
+  align-items: center;
+
+  &__content {
+    align-items: center;
+    @include layout.padding;
+  }
+
+  .neon-icon--name-neon-logo {
+    $logo-height: 200rem;
+    height: $logo-height;
+    width: $logo-height;
+    max-width: 100%;
+    align-self: center;
+    margin-top: var(--neon-space-64);
+    margin-bottom: var(--neon-space-20);
+
+    @include responsive.responsive(tablet) {
+      height: 0.75 * $logo-height;
+      width: 0.75 * $logo-height;
+    }
+  }
+
+  h1 {
+    @include typography.neon-h0;
+    text-align: center;
+    margin-top: var(--neon-space-64);
+
+    @include responsive.responsive(tablet) {
+      @include typography.neon-h1;
+      margin-top: var(--neon-space-64);
+    }
+  }
+
+  .powered-by {
+    font-weight: var(--neon-font-weight-extra-light);
+    margin-top: var(--neon-space-40);
+    text-align: center;
+    color: var(--neon-color-text-tertiary);
+  }
+
+  p {
+    font-size: var(--neon-h5-size);
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+
+    @include responsive.responsive(tablet) {
+      font-size: var(--neon-font-size-m);
+    }
+  }
+
+  .neon-button {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: var(--neon-space-32);
+  }
+
+  .highlights {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-left: auto;
+    margin-right: auto;
+
+    .highlight {
+      @include layout.padding;
+      align-items: center;
+      width: calc(100 * var(--neon-space-4));
+      @include layout.margin(1, true);
+
+      h2 {
+        font-size: var(--neon-h4-size);
+        font-weight: var(--neon-h4-weight);
+        text-align: center;
+      }
+
+      p {
+        font-size: var(--neon-font-size-m);
+      }
+
+      @include responsive.responsive(mobile-large) {
+        width: calc(82 * var(--neon-space-4));
+      }
+    }
+
+    .highlight-icon {
+      width: 96rem;
+      height: 96rem;
+      margin: var(--neon-space-16);
+    }
+  }
+}
+</style>

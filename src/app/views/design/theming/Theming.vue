@@ -1,5 +1,9 @@
+<script lang="ts" setup>
+import { NeonAnchor, NeonCard, NeonCardBody, NeonCardHeader, NeonLayoutSize, NeonLink, NeonStack } from '@/neon';
+</script>
+
 <template>
-  <neon-stack gap="l">
+  <neon-stack :gap="NeonLayoutSize.Large">
     <neon-card>
       <neon-card-header>
         <h1>Theming</h1>
@@ -18,7 +22,7 @@
       <neon-card-body>
         <neon-anchor id="dark-mode" />
         <h2 class="neon-h4">Dark mode</h2>
-        <neon-stack gap="l">
+        <neon-stack :gap="NeonLayoutSize.Large">
           <p>
             Neon supports both light and dark modes. These are supported by changing the mode class attached to the HTML
             root element of the page. The classes are <em>neon-mode--light</em> and <em>neon-mode--dark</em>.
@@ -33,5 +37,3 @@
     </neon-card>
   </neon-stack>
 </template>
-
-<script lang="ts" src="./Theming.ts"></script>
