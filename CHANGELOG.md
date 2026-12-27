@@ -1,5 +1,16 @@
 # Changelog
 
+## [32.0.0](https://github.com/aotearoan/neon/compare/v31.0.4...v32.0.0) (2026-12-26)
+
+
+### ⚠ BREAKING CHANGES
+
+* scoped SCSS ([#447](https://github.com/aotearoan/neon/issues/447))
+
+### Code Refactoring
+
+* scoped SCSS ([#447](https://github.com/aotearoan/neon/issues/447)) ([ffdbd1e](https://github.com/aotearoan/neon/commit/ffdbd1ee71bea4f4cc1b7b2e60902a0e3a3e8410))
+
 ## [31.0.4](https://github.com/aotearoan/neon/compare/v31.0.3...v31.0.4) (2026-12-22)
 
 
