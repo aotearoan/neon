@@ -1,5 +1,12 @@
 # Changelog
 
+## [33.0.2](https://github.com/aotearoan/neon/compare/v33.0.1...v33.0.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* github pages execution order bug fix ([#453](https://github.com/aotearoan/neon/issues/453)) ([f5805d3](https://github.com/aotearoan/neon/commit/f5805d33e54b8bb9e55cd667f011bc3253ec8c98))
+
 ## [33.0.1](https://github.com/aotearoan/neon/compare/v33.0.0...v33.0.1) (2026-12-27)
 
 
