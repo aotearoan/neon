@@ -70,7 +70,7 @@
     }
 
     & > :deep(.neon-input) {
-      & > :deep(input:focus) {
+      & > input:focus {
         max-width: 100%;
       }
     }
