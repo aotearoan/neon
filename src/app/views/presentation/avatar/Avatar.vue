@@ -68,7 +68,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonAvatar')));
             <neon-avatar name="John Doe" />
             <neon-avatar :image-url="baseUrl + 'images/doge.jpg'" />
           </neon-inline>
-          <editor v-model="baseExample" />
+          <editor :model-value="baseExample" />
         </neon-stack>
       </neon-card-body>
 
@@ -83,7 +83,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonAvatar')));
             <neon-avatar :size="NeonBadgeSize.ExtraExtraLarge" name="John Doe" />
             <neon-avatar :size="NeonBadgeSize.ExtraExtraExtraLarge" name="John Doe" />
           </neon-inline>
-          <editor v-model="sizesExample" />
+          <editor :model-value="sizesExample" />
         </neon-stack>
       </neon-card-body>
 
@@ -94,7 +94,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonAvatar')));
             <neon-avatar name="John Doe" />
             <neon-avatar :circular="false" name="John Doe" />
           </neon-inline>
-          <editor v-model="shapesExample" />
+          <editor :model-value="shapesExample" />
         </neon-stack>
       </neon-card-body>
 
@@ -106,7 +106,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonAvatar')));
             <neon-avatar name="John" />
             <neon-avatar name="Johann Sebastian Bach" />
           </neon-inline>
-          <editor v-model="initialsExample" />
+          <editor :model-value="initialsExample" />
         </neon-stack>
       </neon-card-body>
 
@@ -138,7 +138,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonAvatar')));
             <neon-avatar :color="NeonBadgeColor.Accent" name="John Doe" />
             <neon-avatar :color="NeonBadgeColor.Primary" name="John Doe" />
           </neon-inline>
-          <editor v-model="colorExample" />
+          <editor :model-value="colorExample" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

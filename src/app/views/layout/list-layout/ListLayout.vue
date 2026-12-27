@@ -57,7 +57,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonListLayout')));
         </neon-inline>
       </neon-card-body>
       <neon-card-body>
-        <editor v-model="templateAll" />
+        <editor :model-value="templateAll" />
       </neon-card-body>
     </neon-card>
   </component-documentation>

@@ -116,7 +116,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonCard')));
               <neon-button :color="NeonButtonColor.Primary" label="Accept" />
             </neon-card-footer>
           </neon-card>
-          <editor v-model="verticalExample" />
+          <editor :model-value="verticalExample" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -136,7 +136,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonCard')));
               <neon-button :color="NeonButtonColor.Primary" :size="NeonButtonSize.Small" label="Accept" />
             </neon-card-footer>
           </neon-card>
-          <editor v-model="horizontalExample" />
+          <editor :model-value="horizontalExample" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

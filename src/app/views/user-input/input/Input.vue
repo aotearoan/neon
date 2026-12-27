@@ -147,7 +147,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonInput')));
               placeholder="Type here"
             />
           </neon-stack>
-          <editor v-model="inputSizeExamples" />
+          <editor :model-value="inputSizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -174,7 +174,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonInput')));
             />
             <neon-input v-model="disabled" :disabled="true" :type="NeonInputType.Text" placeholder="Type here" />
           </neon-stack>
-          <editor v-model="inputColorExamples" />
+          <editor :model-value="inputColorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -189,7 +189,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonInput')));
               placeholder="Email mode"
             />
           </neon-stack>
-          <editor v-model="inputModeExamples" />
+          <editor :model-value="inputModeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -225,7 +225,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonInput')));
               placeholder="Type here"
             />
           </neon-stack>
-          <editor v-model="inputStateExamples" />
+          <editor :model-value="inputStateExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -248,7 +248,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonInput')));
               placeholder="Type here"
             />
           </neon-stack>
-          <editor v-model="textareaExamples" />
+          <editor :model-value="textareaExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

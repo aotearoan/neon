@@ -54,7 +54,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNotificationCoun
             /></span>
           </neon-inline>
           <neon-switch v-model="active" label="Activate notifications" />
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

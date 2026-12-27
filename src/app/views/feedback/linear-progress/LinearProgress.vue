@@ -114,7 +114,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLinearProgress')
               <neon-linear-progress :model-value="progressLabel" :total="55" label="Label goes here" />
             </neon-inline>
           </neon-stack>
-          <editor v-model="styleExamples" />
+          <editor :model-value="styleExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -139,7 +139,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLinearProgress')
               />
             </neon-inline>
           </neon-stack>
-          <editor v-model="sizeExamples" />
+          <editor :model-value="sizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -165,7 +165,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLinearProgress')
               />
             </neon-inline>
           </neon-stack>
-          <editor v-model="colorExamples" />
+          <editor :model-value="colorExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

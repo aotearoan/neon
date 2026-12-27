@@ -115,7 +115,7 @@ const errorImage = `${baseUrl}images/image-carousel/pic-01.jpg`;
                 />
               </neon-inline>
               <br />
-              <editor v-model="portraitTemplate" />
+              <editor :model-value="portraitTemplate" />
             </neon-stack>
             <neon-stack :gap="NeonLayoutSize.Small">
               <h3 class="neon-h3">Landscape</h3>
@@ -136,7 +136,7 @@ const errorImage = `${baseUrl}images/image-carousel/pic-01.jpg`;
                 />
               </neon-inline>
               <br />
-              <editor v-model="landscapeTemplate" />
+              <editor :model-value="landscapeTemplate" />
             </neon-stack>
             <neon-stack :gap="NeonLayoutSize.Small">
               <h3 class="neon-h3">Error state</h3>
@@ -176,7 +176,7 @@ const errorImage = `${baseUrl}images/image-carousel/pic-01.jpg`;
                 />
               </neon-inline>
               <br />
-              <editor v-model="containTemplate" />
+              <editor :model-value="containTemplate" />
             </neon-stack>
             <neon-stack :gap="NeonLayoutSize.Small">
               <h3 class="neon-h3">Object fit cover</h3>
@@ -197,7 +197,7 @@ const errorImage = `${baseUrl}images/image-carousel/pic-01.jpg`;
                 />
               </neon-inline>
               <br />
-              <editor v-model="coverTemplate" />
+              <editor :model-value="coverTemplate" />
             </neon-stack>
           </neon-stack>
         </neon-card-body>

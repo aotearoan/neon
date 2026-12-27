@@ -192,7 +192,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDrawer')));
               </neon-form>
             </neon-drawer>
           </neon-inline>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

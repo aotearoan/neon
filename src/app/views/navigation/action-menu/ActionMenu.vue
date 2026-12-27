@@ -74,14 +74,14 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonActionMenu')));
         <h2 class="neon-h3">Basic example</h2>
         <neon-stack :gap="NeonLayoutSize.Large">
           <neon-action-menu v-model="selected" :color="NeonMenuColor.Primary" :model="model" />
-          <editor v-model="basicTemplate" />
+          <editor :model-value="basicTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">With counts</h2>
         <neon-stack :gap="NeonLayoutSize.Large">
           <neon-action-menu v-model="selected2" :color="NeonMenuColor.Primary" :model="modelWithCounts" />
-          <editor v-model="withCountsTemplate" />
+          <editor :model-value="withCountsTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -56,7 +56,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonEmptyState')));
               <span>Manage your items.</span>
             </template>
           </neon-empty-state>
-          <editor v-model="templateEmptyState" />
+          <editor :model-value="templateEmptyState" />
         </neon-card-body>
         <neon-card-body>
           <h2 class="neon-h3">Error page example</h2>
@@ -65,7 +65,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonEmptyState')));
               <span>The page you're looking for does not exist, please check the url or click below.</span>
             </template>
           </neon-empty-state>
-          <editor v-model="templateError" />
+          <editor :model-value="templateError" />
         </neon-card-body>
       </neon-card>
     </template>

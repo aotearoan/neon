@@ -42,7 +42,7 @@ const colorTemplate = `<neon-stepper
             :model-value="2"
             :steps="['Step 1', 'Step 2', 'Step 3', 'Step 4', 'Step 5 with the long name']"
           />
-          <editor v-model="defaultTemplate" />
+          <editor :model-value="defaultTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -54,7 +54,7 @@ const colorTemplate = `<neon-stepper
             :model-value="3"
             :steps="['Step 1', 'Step 2', 'Step 3', 'Step 4', 'Step 5 with the long name']"
           />
-          <editor v-model="colorTemplate" />
+          <editor :model-value="colorTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -149,7 +149,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBanner')));
           </neon-inline>
         </neon-card-body>
         <neon-card-body>
-          <editor v-model="typesTemplate" />
+          <editor :model-value="typesTemplate" />
         </neon-card-body>
       </neon-card>
     </template>
@@ -170,10 +170,10 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBanner')));
               <h2 class="neon-h3">Displaying banner messages</h2>
               <p>Use the following static methods on <strong>NeonBannerService</strong> to display banner messages:</p>
             </neon-stack>
-            <editor v-model="infoExample" language="typescript" />
-            <editor v-model="successExample" language="typescript" />
-            <editor v-model="warnExample" language="typescript" />
-            <editor v-model="errorExample" language="typescript" />
+            <editor :model-value="infoExample" language="typescript" />
+            <editor :model-value="successExample" language="typescript" />
+            <editor :model-value="warnExample" language="typescript" />
+            <editor :model-value="errorExample" language="typescript" />
             <p>
               For a full range of banner message options see
               <neon-link href="/model/NeonBannerMessage">NeonBannerMessage</neon-link>
@@ -184,7 +184,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBanner')));
                 Use the following static method on <strong>NeonBannerService</strong> to remove a banner style messages:
               </p>
             </neon-stack>
-            <editor v-model="removeExample" language="typescript" />
+            <editor :model-value="removeExample" language="typescript" />
           </neon-stack>
         </neon-card-body>
       </neon-card>

@@ -116,7 +116,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonHeader')));
               <neon-button :size="NeonButtonSize.Medium" label="Save" />
             </template>
           </neon-header>
-          <editor v-model="examplePage" language="html" />
+          <editor :model-value="examplePage" language="html" />
           <br />
           <neon-header :level="NeonHeaderLevel.Section" subtitle="This is a subtitle" title="Section title">
             <template #labels>
@@ -139,7 +139,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonHeader')));
               <neon-button :size="NeonButtonSize.Small" label="Save" />
             </template>
           </neon-header>
-          <editor v-model="exampleSection" language="html" />
+          <editor :model-value="exampleSection" language="html" />
           <br />
           <neon-header :level="NeonHeaderLevel.SubSection" subtitle="This is a subtitle" title="Sub-section title">
             <template #labels>
@@ -162,7 +162,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonHeader')));
               <neon-button :size="NeonButtonSize.Small" label="Save" />
             </template>
           </neon-header>
-          <editor v-model="exampleSubsection" language="html" />
+          <editor :model-value="exampleSubsection" language="html" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

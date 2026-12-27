@@ -117,7 +117,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonExpansionPanel')
               <p>{{ content }}</p>
             </neon-expansion-panel>
           </neon-stack>
-          <editor v-model="sizesTemplate" />
+          <editor :model-value="sizesTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -150,7 +150,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonExpansionPanel')
               <p>{{ content }}</p>
             </neon-expansion-panel>
           </neon-stack>
-          <editor v-model="moreTemplate" />
+          <editor :model-value="moreTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

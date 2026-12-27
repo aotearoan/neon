@@ -68,7 +68,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSlider')));
             <h3 class="neon-h6">Disabled</h3>
             <neon-slider v-model="disabledSlider" :disabled="true" />
           </neon-stack>
-          <editor v-model="coreExamples" />
+          <editor :model-value="coreExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -84,7 +84,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSlider')));
             <h3 class="neon-h6">With template (e.g. currency)</h3>
             <neon-slider v-model="templateSlider" :decimals="2" :max="200.0" :step="0.5" value-template="${value}" />
           </neon-stack>
-          <editor v-model="formattingExamples" />
+          <editor :model-value="formattingExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -95,7 +95,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSlider')));
             <neon-slider v-model="brandSlider" :color="NeonInputColor.Brand" />
             <neon-slider v-model="warnSlider" :color="NeonInputColor.Warn" />
           </neon-stack>
-          <editor v-model="colorExamples" />
+          <editor :model-value="colorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -109,7 +109,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSlider')));
             <h3 class="neon-h6">Tooltip hidden</h3>
             <neon-slider v-model="tooltipSlider" :tooltip="false" />
           </neon-stack>
-          <editor v-model="displayExamples" />
+          <editor :model-value="displayExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

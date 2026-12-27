@@ -42,7 +42,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonIcon')));
               <neon-icon :color="NeonIconColor.Primary" name="contrast" />
               <neon-icon :disabled="true" name="contrast" />
             </div>
-            <editor v-model="template" />
+            <editor :model-value="template" />
           </neon-stack>
         </neon-card-body>
       </neon-card>

@@ -118,7 +118,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdownMenu')))
             <neon-dropdown-menu :model="model" :size="NeonSize.Medium" label="Medium menu" />
             <neon-dropdown-menu :model="model" :size="NeonSize.Large" label="Large menu" />
           </neon-stack>
-          <editor v-model="sizeTemplate" />
+          <editor :model-value="sizeTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -132,7 +132,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdownMenu')))
             <neon-dropdown-menu :color="NeonButtonColor.Warn" :model="modelWithIcons" label="Warning" />
             <neon-dropdown-menu :color="NeonButtonColor.Error" :model="modelWithIcons" label="Error" />
           </neon-stack>
-          <editor v-model="colorTemplate" />
+          <editor :model-value="colorTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -63,7 +63,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNote')));
               charcoal bicycle rights adaptogen.
             </p>
           </blockquote>
-          <editor v-model="blockQuoteTemplate" />
+          <editor :model-value="blockQuoteTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -75,7 +75,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNote')));
               charcoal bicycle rights adaptogen.
             </p>
           </neon-note>
-          <editor v-model="defaultNoteTemplate" />
+          <editor :model-value="defaultNoteTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -87,7 +87,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNote')));
               charcoal bicycle rights adaptogen.
             </p>
           </neon-note>
-          <editor v-model="withCloseTemplate" />
+          <editor :model-value="withCloseTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -106,7 +106,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonNote')));
             </p>
           </neon-note>
           <neon-note :color="NeonNoteColor.Brand" title="Note title only"></neon-note>
-          <editor v-model="coloredTemplate" />
+          <editor :model-value="coloredTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

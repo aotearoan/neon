@@ -55,7 +55,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFile')));
               @update:model-value="files = $event"
             />
           </neon-stack>
-          <editor v-model="fileExamples" />
+          <editor :model-value="fileExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

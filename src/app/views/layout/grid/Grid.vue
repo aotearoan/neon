@@ -75,7 +75,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonGrid')));
           </div>
         </neon-card-body>
         <neon-card-body>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-card-body>
       </neon-card>
     </template>
@@ -104,7 +104,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonGrid')));
               Here is an example layout for a grid with 4 NeonGridAreas with ids <em>area1</em>, <em>area2</em>,
               <em>area3</em>, <em>area4</em>:
             </p>
-            <editor v-model="layoutExample" language="typescript" />
+            <editor :model-value="layoutExample" language="typescript" />
             <p>
               This is a very simple example where the grid is a single row at larger sizes, wraps to a 2x3 grid on
               tablet (with area1 and area4 taking up two columns and area2 and area3 taking only one column), then a

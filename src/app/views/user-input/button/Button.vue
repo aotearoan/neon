@@ -121,7 +121,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
             <neon-button :size="NeonButtonSize.Large" label="Large button" />
             <neon-button :size="NeonButtonSize.ExtraLarge" label="Extra Large button" />
           </neon-inline>
-          <editor v-model="sizeExamples" />
+          <editor :model-value="sizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -134,7 +134,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
               <neon-button :color="NeonButtonColor.Inverse" label="Inverse" />
             </div>
           </neon-inline>
-          <editor v-model="neutralColorExamples" />
+          <editor :model-value="neutralColorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -144,7 +144,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
             <neon-button :color="NeonButtonColor.Brand" label="Brand" />
             <neon-button :color="NeonButtonColor.Primary" label="Primary" />
           </neon-inline>
-          <editor v-model="brandColorExamples" />
+          <editor :model-value="brandColorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -156,7 +156,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
             <neon-button :color="NeonButtonColor.Warn" label="Warn" />
             <neon-button :color="NeonButtonColor.Error" label="Error" />
           </neon-inline>
-          <editor v-model="functionalColorExamples" />
+          <editor :model-value="functionalColorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -185,7 +185,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
               />
             </neon-inline>
           </div>
-          <editor v-model="gradientExamples" />
+          <editor :model-value="gradientExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -206,7 +206,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
             <neon-button href="/" label="Link button" target="_blank" />
             <neon-button :button-style="NeonButtonStyle.Outline" :full-width="true" label="Full width button" />
           </neon-stack>
-          <editor v-model="styleExamples" />
+          <editor :model-value="styleExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -222,7 +222,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
             <neon-button :button-style="NeonButtonStyle.Text" :color="NeonButtonColor.Primary" label="Cancel" />
             <neon-button :color="NeonButtonColor.Primary" label="Accept" />
           </div>
-          <editor v-model="responsiveExample" />
+          <editor :model-value="responsiveExample" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -232,7 +232,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
             <neon-button icon="plus" label="With icon" />
             <neon-button :icon-position="NeonHorizontalPosition.Right" icon="plus" label="Positioned right" />
           </neon-inline>
-          <editor v-model="withIconExamples" />
+          <editor :model-value="withIconExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -242,7 +242,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
             <neon-button icon="plus" />
             <neon-button :circular="true" icon="plus" />
           </neon-inline>
-          <editor v-model="iconOnlyExamples" />
+          <editor :model-value="iconOnlyExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -287,7 +287,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonButton')));
               label="Error button with icon"
             />
           </neon-stack>
-          <editor v-model="stateExamples" />
+          <editor :model-value="stateExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

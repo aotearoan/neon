@@ -98,7 +98,7 @@ onMounted(() => (menuModel.value = MenuGlobal.getComponentConfig('NeonMenu')));
               <neon-menu :menu="menu" :size="NeonSize.Large" @click="onClick" />
             </div>
           </neon-stack>
-          <editor v-model="sizesTemplate" />
+          <editor :model-value="sizesTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -108,7 +108,7 @@ onMounted(() => (menuModel.value = MenuGlobal.getComponentConfig('NeonMenu')));
             <neon-menu :color="NeonMenuColor.Primary" :menu="menu" />
             <neon-menu :color="NeonMenuColor.Info" :menu="menu" />
           </neon-stack>
-          <editor v-model="colorsTemplate" />
+          <editor :model-value="colorsTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -61,7 +61,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLabel')));
             <neon-label :size="NeonLabelSize.Medium" label="Medium" />
             <neon-label :size="NeonLabelSize.Large" label="Large" />
           </neon-inline>
-          <editor v-model="sizesTemplate" />
+          <editor :model-value="sizesTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -73,7 +73,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLabel')));
             <neon-label :color="NeonLabelColor.Primary" label="Primary" />
             <neon-label :color="NeonLabelColor.Info" label="Info" />
           </neon-inline>
-          <editor v-model="colorsTemplate" />
+          <editor :model-value="colorsTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -85,7 +85,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLabel')));
             <neon-label :color="NeonLabelColor.Brand" alternate-:color="NeonLabelColor.Primary" label="Covfefe" />
             <neon-label :color="NeonLabelColor.Primary" alternate-:color="NeonLabelColor.Brand" label="Hamberders" />
           </neon-inline>
-          <editor v-model="gradientsTemplate" />
+          <editor :model-value="gradientsTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -106,7 +106,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLabel')));
               label="Icon right"
             />
           </neon-inline>
-          <editor v-model="withIconsTemplate" />
+          <editor :model-value="withIconsTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

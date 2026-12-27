@@ -65,7 +65,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSearchFilter')))
               @on-search="updateSearchCount"
             />
           </neon-stack>
-          <editor v-model="sizeExamples" />
+          <editor :model-value="sizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -89,7 +89,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSearchFilter')))
               @on-search="updateSearchCount"
             />
           </neon-stack>
-          <editor v-model="colorExamples" />
+          <editor :model-value="colorExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

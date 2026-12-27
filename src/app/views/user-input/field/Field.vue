@@ -57,7 +57,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonField')));
           <neon-field :disabled="true" label="Disabled label" label-for="input3">
             <neon-input id="input3" v-model="inputValue" :disabled="true" />
           </neon-field>
-          <editor v-model="example" />
+          <editor :model-value="example" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -75,7 +75,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonField')));
           >
             <neon-input id="input2" v-model="inputValue" />
           </neon-field>
-          <editor v-model="messagesExample" />
+          <editor :model-value="messagesExample" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

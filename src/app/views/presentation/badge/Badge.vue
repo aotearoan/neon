@@ -81,7 +81,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBadge')));
             <neon-badge :size="NeonBadgeSize.ExtraLarge" label="XL" />
             <neon-badge :size="NeonBadgeSize.ExtraExtraLarge" label="XX" />
           </neon-inline>
-          <editor v-model="sizesTemplate" />
+          <editor :model-value="sizesTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -91,7 +91,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBadge')));
             <neon-badge label="SQ" />
             <neon-badge :circular="true" label="CI" />
           </neon-inline>
-          <editor v-model="shapesTemplate" />
+          <editor :model-value="shapesTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -103,7 +103,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBadge')));
             <neon-badge :image="baseUrl + 'images/doge.jpg'" />
             <neon-badge :circular="true" jazzicon-id="Test user" />
           </neon-inline>
-          <editor v-model="stylesTemplate" />
+          <editor :model-value="stylesTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -119,7 +119,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBadge')));
               @change-image="updateImage"
             />
           </neon-inline>
-          <editor v-model="editableTemplate" />
+          <editor :model-value="editableTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -132,7 +132,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBadge')));
             </div>
             <neon-badge :color="NeonBadgeColor.Success" icon="user" />
           </neon-inline>
-          <editor v-model="colorsTemplate" />
+          <editor :model-value="colorsTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -142,7 +142,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonBadge')));
             <neon-badge :alternate-color="NeonBadgeColor.Warn" :color="NeonBadgeColor.Brand" icon="user" />
             <neon-badge :alternate-color="NeonBadgeColor.Brand" :color="NeonBadgeColor.Info" label="LB" />
           </neon-inline>
-          <editor v-model="gradientsTemplate" />
+          <editor :model-value="gradientsTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

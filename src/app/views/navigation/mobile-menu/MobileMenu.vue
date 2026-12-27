@@ -54,7 +54,7 @@ const template = `<neon-mobile-menu :menu="menu" color="primary"/>
             <neon-mobile-menu :color="NeonMenuColor.Primary" :menu="menu" />
             <neon-mobile-menu :color="NeonMenuColor.Primary" :menu="menuWithDisabledItem" />
           </neon-stack>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

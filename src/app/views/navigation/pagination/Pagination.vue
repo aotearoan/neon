@@ -98,14 +98,14 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonPagination')));
             display-first-and-last
             url-template="https://aotearoan.com?page={page}"
           />
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
         <h2 class="neon-h3">Click handler examples</h2>
         <neon-stack :gap="NeonLayoutSize.Large">
           <neon-pagination :page="page" :page-size="20" :total="77" @page-change="changePage" />
-          <editor v-model="templateClickable" />
+          <editor :model-value="templateClickable" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

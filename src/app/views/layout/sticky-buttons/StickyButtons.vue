@@ -32,7 +32,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonStickyButtons'))
           <neon-button label="Button 2" />
         </neon-sticky-buttons>
         <br />
-        <editor v-model="template" />
+        <editor :model-value="template" />
       </neon-card-body>
     </neon-card>
     <br />

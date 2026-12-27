@@ -276,7 +276,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSearch')));
               @filter-changed="updateFilter('filterMulti', $event)"
             />
           </neon-stack>
-          <editor v-model="multipleTemplate" />
+          <editor :model-value="multipleTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -291,7 +291,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSearch')));
               @filter-changed="filterColored = $event"
             />
           </neon-stack>
-          <editor v-model="coloredTemplate" />
+          <editor :model-value="coloredTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -320,7 +320,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSearch')));
               @filter-changed="filterLarge = $event"
             />
           </neon-stack>
-          <editor v-model="sizesTemplate" />
+          <editor :model-value="sizesTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -356,7 +356,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonSearch')));
               @filter-changed="filterWarning = $event"
             />
           </neon-stack>
-          <editor v-model="colorsTemplate" />
+          <editor :model-value="colorsTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

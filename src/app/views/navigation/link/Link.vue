@@ -57,7 +57,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonLink')));
             <neon-link aria-label="Link title" @click="toast()">Link with click handler</neon-link>
             <neon-link :no-style="true" aria-label="Link title" @click="toast()">Unstyled link</neon-link>
           </div>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

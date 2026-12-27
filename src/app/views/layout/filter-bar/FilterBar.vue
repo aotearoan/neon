@@ -99,7 +99,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonFilterBar')));
               />
             </template>
           </neon-filter-bar>
-          <editor v-model="template" />
+          <editor :model-value="template" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

@@ -44,7 +44,7 @@ export default defineComponent({
         <h2 class="neon-h4">Javascript/Typescript</h2>
         <neon-stack :gap="NeonLayoutSize.Small">
           <p>Import components and supporting classes like so:</p>
-          <editor v-model="importComponents" language="typescript" />
+          <editor :model-value="importComponents" language="typescript" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -66,9 +66,9 @@ export default defineComponent({
               Add the necessary <em>app</em> & <em>neon</em> styles to the HTML element as well as the light/dark mode,
               e.g. to set dark mode by default:
             </p>
-            <editor v-model="darkModeExample" language="html" />
+            <editor :model-value="darkModeExample" language="html" />
             <p>Add the <em>neon-app</em> class to the Vue app binding div:</p>
-            <editor v-model="appClassExample" language="html" />
+            <editor :model-value="appClassExample" language="html" />
           </neon-stack>
           <p>
             For more information on dynamically changing the mode see

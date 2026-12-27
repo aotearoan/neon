@@ -235,7 +235,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonCardList')));
               </div>
             </template>
           </neon-card-list>
-          <editor v-model="paginationTemplate" />
+          <editor :model-value="paginationTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -257,7 +257,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonCardList')));
               </div>
             </template>
           </neon-card-list>
-          <editor v-model="paginationClickHandlerTemplate" />
+          <editor :model-value="paginationClickHandlerTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -279,7 +279,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonCardList')));
               </div>
             </template>
           </neon-card-list>
-          <editor v-model="onDemandTemplate" />
+          <editor :model-value="onDemandTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -293,7 +293,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonCardList')));
               </div>
             </template>
           </neon-card-list>
-          <editor v-model="sortableTemplate" />
+          <editor :model-value="sortableTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -316,7 +316,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonCardList')));
               </div>
             </template>
           </neon-card-list>
-          <editor v-model="onDemandTemplate" />
+          <editor :model-value="onDemandTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -339,7 +339,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonCardList')));
               </div>
             </template>
           </neon-card-list>
-          <editor v-model="selectableTemplate" />
+          <editor :model-value="selectableTemplate" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -363,7 +363,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonCardList')));
               </div>
             </template>
           </neon-card-list>
-          <editor v-model="singleSelectableTemplate" />
+          <editor :model-value="singleSelectableTemplate" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

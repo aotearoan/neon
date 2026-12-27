@@ -201,7 +201,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdown')));
               </neon-card-body>
             </neon-dropdown>
           </neon-inline>
-          <editor v-model="sizeExamples" />
+          <editor :model-value="sizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -224,7 +224,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdown')));
               </neon-card-body>
             </neon-dropdown>
           </neon-inline>
-          <editor v-model="colorExamples" />
+          <editor :model-value="colorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -252,7 +252,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdown')));
               </neon-card-body>
             </neon-dropdown>
           </neon-inline>
-          <editor v-model="iconExamples" />
+          <editor :model-value="iconExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -270,7 +270,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdown')));
               </neon-card-body>
             </neon-dropdown>
           </neon-inline>
-          <editor v-model="buttonStyleExamples" />
+          <editor :model-value="buttonStyleExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -288,7 +288,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdown')));
               </neon-card-body>
             </neon-dropdown>
           </neon-inline>
-          <editor v-model="badgeStyleExamples" />
+          <editor :model-value="badgeStyleExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -306,7 +306,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdown')));
               </neon-card-body>
             </neon-dropdown>
           </neon-inline>
-          <editor v-model="positionExamples" />
+          <editor :model-value="positionExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -324,7 +324,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonDropdown')));
               </neon-card-body>
             </neon-dropdown>
           </neon-inline>
-          <editor v-model="openOnHoverExample" />
+          <editor :model-value="openOnHoverExample" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

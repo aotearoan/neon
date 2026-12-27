@@ -90,7 +90,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonInputIndicator')
               <neon-input-indicator :size="NeonSize.Large" label="@aol.com" />
             </neon-field-group>
           </neon-stack>
-          <editor v-model="internalInputIndicatorExamples" />
+          <editor :model-value="internalInputIndicatorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -111,7 +111,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonInputIndicator')
               <neon-input-indicator :size="NeonSize.Large" label="@aol.com" />
             </neon-field-group>
           </neon-stack>
-          <editor v-model="externalInputIndicatorExamples" />
+          <editor :model-value="externalInputIndicatorExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

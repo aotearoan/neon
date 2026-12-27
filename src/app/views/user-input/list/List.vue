@@ -97,7 +97,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonList')));
             <h4>Large</h4>
             <neon-list v-model="largeItems" :size="NeonSize.Large" @close="onClose" />
           </neon-stack>
-          <editor v-model="sizeExamples" />
+          <editor :model-value="sizeExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -111,7 +111,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonList')));
             <h4>Warn</h4>
             <neon-list v-model="warnItems" :color="NeonInputColor.Warn" @close="onClose" />
           </neon-stack>
-          <editor v-model="colorExamples" />
+          <editor :model-value="colorExamples" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -121,7 +121,7 @@ onMounted(() => (menuModel.value = Menu.getComponentConfig('NeonList')));
             <h4>Disabled</h4>
             <neon-list v-model="disabledItems" :disabled="true" />
           </neon-stack>
-          <editor v-model="stateExamples" />
+          <editor :model-value="stateExamples" />
         </neon-stack>
       </neon-card-body>
     </neon-card>

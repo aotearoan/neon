@@ -69,7 +69,7 @@ onUnmounted(() => {
         <h2 class="neon-h4">SASS Mixins</h2>
         <neon-stack :gap="NeonLayoutSize.Small">
           <p>A SASS mixin <strong>responsive(breakpoint)</strong> is provided for convenience, e.g.</p>
-          <editor v-model="sassExample" language="scss" />
+          <editor :model-value="sassExample" language="scss" />
         </neon-stack>
       </neon-card-body>
       <neon-card-body>
@@ -86,7 +86,7 @@ onUnmounted(() => {
               NeonResponsiveUtils.breakpoints in combination with a window resize listener to manage changes in the
               responsive breakpoints, e.g.
             </p>
-            <editor v-model="typescriptExample" language="typescript" />
+            <editor :model-value="typescriptExample" language="typescript" />
           </neon-stack>
         </neon-stack>
       </neon-card-body>
