@@ -1,0 +1,65 @@
+{
+  "displayName": "NeonNote",
+  "description": "NeonNote is a component for displaying important information to the user, such as - notes, hints or quotes.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "title",
+      "description": "An optional title to be displayed above the note description (aka slot contents).",
+      "type": {
+        "name": "string"
+      }
+    },
+    {
+      "name": "color",
+      "description": "The color of the note.",
+      "type": {
+        "name": "String as () => NeonNoteColor"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonNoteColor.Primary"
+      }
+    },
+    {
+      "name": "closable",
+      "description": "Whether the note has a close button",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "ariaLabelCloseNote",
+      "description": "Note close button aria label.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Close note'"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "close-note",
+      "description": "emitted when the user clicks the close button on the note",
+      "type": {
+        "names": [
+          "void"
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "the contents of the note description"
+    }
+  ]
+}

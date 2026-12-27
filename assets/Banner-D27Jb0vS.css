@@ -1,0 +1,1 @@
+.banner-buttons{flex-direction:row}.banner-buttons .neon-button:not(:last-child){margin-right:calc(4 * var(--neon-base-space))}

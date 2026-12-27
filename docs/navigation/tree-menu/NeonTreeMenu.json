@@ -1,0 +1,77 @@
+{
+  "displayName": "NeonTreeMenu",
+  "description": "Three level tree menu. This is useful for displaying a hierarchical navigation in NeonSideNav.The top level of the\nmenu is expandable on click but will not navigate to a page. The second level is links to pages and the third level\nis the fragments on that page.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "id",
+      "description": "Id for the tree menu. This is used specifically to namespace the menu icons so that icon paths are unique. A\ntypical scenario is the tree menu is used in a side nav and also a drawer which means icon ids will be duplicated\nunless they're namespaced.",
+      "type": {
+        "name": "string"
+      },
+      "required": true
+    },
+    {
+      "name": "modelValue",
+      "description": "The tree model defining the menu.",
+      "type": {
+        "name": "Array as () => NeonTreeMenuSectionModel[]"
+      },
+      "required": true
+    },
+    {
+      "name": "color",
+      "description": "The menu highlight color.",
+      "type": {
+        "name": "String as () => NeonMenuColor"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonMenuColor.Brand"
+      }
+    },
+    {
+      "name": "expandAll",
+      "description": "Expand all nodes in the tree, this is useful for providing filtering (e.g. the Neon showcase side navigation menu).",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "exactHighlighting",
+      "description": "Highlight menu items only if the route exactly matches a menu item. This is useful if every route is in the tree menu.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "Emitted when the user toggles expansion of a section or item",
+      "type": {
+        "names": [
+          "Array<NeonTreeMenuSectionModel>"
+        ]
+      }
+    },
+    {
+      "name": "click",
+      "description": "Emitted when the user clicks on a link to navigate to another page. This is useful to e.g. close a side-nav\ndrawer containing the menu when there is a navigation event.",
+      "type": {
+        "names": [
+          "string"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "displayName": "NeonSplashLoader",
+  "description": "Use <strong>NeonSplashLoader</strong> to indicate loading progress to the user. This can be used fullscreen for the\ninitial page loading as well as when updating data.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "color",
+      "description": "Color of the loading icon",
+      "type": {
+        "name": "String as () => NeonIconColor"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonIconColor.HighContrast"
+      }
+    },
+    {
+      "name": "size",
+      "description": "Loading icon size",
+      "type": {
+        "name": "String as () => NeonSplashLoaderSize"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonSplashLoaderSize.Large"
+      }
+    },
+    {
+      "name": "overlay",
+      "description": "Display the overlay over the page",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "true"
+      }
+    },
+    {
+      "name": "fullscreen",
+      "description": "Display fullscreen (position: fixed)",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    }
+  ]
+}

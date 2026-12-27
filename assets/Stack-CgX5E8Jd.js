@@ -1,0 +1,11 @@
+import{Bn as n,Fn as e,Gt as u,In as v,Kt as _,Ln as k,Mn as g,Nt as o,On as y,Pt as b,Un as S,Vn as N,Wn as C,Xn as s,Yn as t,Zn as l,jt as h,kn as w,t as j,tr as m,zn as d}from"../index.js";import{n as x,t as F}from"./Editor-Eocvtj6K.js";import{n as M,t as B}from"./ComponentDocumentation-BvhmfJwF.js";var r,c,p=m((()=>{g(),j(),M(),x(),w(),r=`<neon-stack>
+  <div>Spicy jalapeno bacon ipsum dolor</div>
+  <div>Flank turkey cupim chuck pastrami</div>
+  <div>Kielbasa salami flank cow, beef sausage biltong</div>
+</neon-stack>
+
+<neon-stack gap="l">
+  <div>Spicy jalapeno bacon ipsum dolor</div>
+  <div>Flank turkey cupim chuck pastrami</div>
+  <div>Kielbasa salami flank cow, beef sausage biltong</div>
+</neon-stack>`,c=N({__name:"Stack",setup(D){const i=s(null),f=s("Display evenly spaced vertical content");return S(()=>i.value=y.getComponentConfig("NeonStack")),(L,a)=>i.value?(C(),v(B,{key:0,headline:f.value,model:i.value},{default:t(()=>[n(l(b),null,{default:t(()=>[n(l(o),null,{default:t(()=>[...a[0]||(a[0]=[e("p",null,[d(" A vertical layout component. NeonStack provides a way of laying out it's contents with standard gaps at each breakpoint. For cases where the gap needs to be different it is recommended to just use a "),e("em",null,"div"),d(" & apply a gap using CSS. Alternatively, NeonStack could be used by also applying a gap in CSS. ")],-1)])]),_:1}),n(l(h),null,{default:t(()=>[...a[1]||(a[1]=[e("h2",{class:"neon-h3"},"Stack example",-1)])]),_:1}),n(l(o),null,{default:t(()=>[a[3]||(a[3]=e("h3",{class:"neon-h4"},"Default example (with default gap of 0)",-1)),n(l(u),null,{default:t(()=>[...a[2]||(a[2]=[e("div",null,"Spicy jalapeno bacon ipsum dolor",-1),e("div",null,"Flank turkey cupim chuck pastrami",-1),e("div",null,"Kielbasa salami flank cow, beef sausage biltong",-1)])]),_:1})]),_:1}),n(l(o),null,{default:t(()=>[a[5]||(a[5]=e("h3",{class:"neon-h4"},"With a large gap",-1)),n(l(u),{gap:l(_).Large},{default:t(()=>[...a[4]||(a[4]=[e("div",null,"Spicy jalapeno bacon ipsum dolor",-1),e("div",null,"Flank turkey cupim chuck pastrami",-1),e("div",null,"Kielbasa salami flank cow, beef sausage biltong",-1)])]),_:1},8,["gap"])]),_:1}),n(l(o),null,{default:t(()=>[n(F,{"model-value":r})]),_:1})]),_:1})]),_:1},8,["headline","model"])):k("",!0)}})})),K,V=m((()=>{p(),p(),K=c}));V();export{K as default};

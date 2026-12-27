@@ -1,0 +1,52 @@
+{
+  "displayName": "NeonBreadcrumbs",
+  "description": "The <em>NeonBreadcrumbs</em> component displays an optional list of breadcrumbs with an optional back button. This is\nused in the <em>NeonHeader</em> component to display the current page hierarchy.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "breadcrumbs",
+      "description": "The list of breadcrumbs to display.",
+      "type": {
+        "name": "Array as () => NeonBreadcrumbLink[]"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => []"
+      }
+    },
+    {
+      "name": "backButton",
+      "description": "Whether to display the back button.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "true"
+      }
+    },
+    {
+      "name": "backLabel",
+      "description": "The label override for the back button.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Back'"
+      }
+    },
+    {
+      "name": "responsiveStyle",
+      "description": "The responsive style (mobile-large breakpoint), either place in a swiper or display a larger back button & no\nbreadcrumbs.",
+      "type": {
+        "name": "String as () => NeonBreadcrumbResponsiveStyle"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonBreadcrumbResponsiveStyle.Swiper"
+      }
+    }
+  ]
+}

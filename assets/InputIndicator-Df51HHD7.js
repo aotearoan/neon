@@ -1,0 +1,25 @@
+import{Bn as n,Fn as o,Gt as m,In as T,Kt as f,L as u,Ln as h,Mn as C,Nt as z,On as M,Pt as E,Un as S,Vn as k,Wn as B,X as r,Xn as c,Yn as a,Z as x,Zn as e,kn as w,pn as i,rn as s,t as R,tn as p,tr as N,zn as d}from"../index.js";import{n as G,t as I}from"./Editor-Eocvtj6K.js";import{n as D,t as O}from"./ComponentDocumentation-BvhmfJwF.js";var b,V,L,U=N((()=>{C(),R(),w(),D(),G(),b=`<neon-field-group>
+  <neon-input v-model="field1" placeholder="Rate" size="s" type="text" />
+  <neon-input-indicator label="%" size="s" />
+</neon-field-group>
+<neon-field-group>
+  <neon-input-indicator aria-label="Username" for="userField" icon="single-neutral" />
+  <neon-input id="userField" v-model="field2" placeholder="Username" type="text" />
+</neon-field-group>
+<neon-field-group>
+  <neon-input-indicator icon="envelope" size="l" />
+  <neon-input v-model="field3" placeholder="Username" size="l" type="text" />
+  <neon-input-indicator label="@aol.com" size="l" />
+</neon-field-group>`,V=`<neon-field-group indicator-style="external">
+  <neon-input v-model="field1" placeholder="Rate" size="s" type="text"/>
+  <neon-input-indicator label="%" size="s"/>
+</neon-field-group>
+<neon-field-group indicator-style="external">
+  <neon-input-indicator aria-label="Username" for="userField" icon="single-neutral"/>
+  <neon-input id="userField" v-model="field2" placeholder="Username" type="text"/>
+</neon-field-group>
+<neon-field-group indicator-style="external">
+  <neon-input-indicator icon="envelope" size="l"/>
+  <neon-input v-model="field3" placeholder="Username" size="l" type="text"/>
+  <neon-input-indicator label="@aol.com" size="l"/>
+</neon-field-group>`,L=k({__name:"InputIndicator",setup(A){const v=c(null),F=c("Indicate read only information about an input"),g=c(""),y=c(""),_=c("");return S(()=>v.value=M.getComponentConfig("NeonInputIndicator")),(H,l)=>v.value?(B(),T(O,{key:0,headline:F.value,model:v.value},{default:a(()=>[n(e(E),null,{default:a(()=>[n(e(z),null,{default:a(()=>[n(e(m),{gap:e(f).Large},{default:a(()=>[...l[6]||(l[6]=[o("p",null,[d(" The "),o("strong",null,"NeonInputIndicator"),d(" component can be used to display non selectable information with input fields. This may be text or an icon denoting what the input is for, i.e. acting as a label. Or it may indicate the accepted units e.g. a unit of measure, currency code, % or $. ")],-1),o("p",null,[d(" Use "),o("strong",null,"NeonInputIndicator"),d(" in combination with "),o("strong",null,"NeonFieldGroup"),d(" to combine inputs, buttons and input indicators in any order. ")],-1),o("p",null,[d("An input indicator is an HTML "),o("em",null,"label"),d(" so attributes like, e.g. "),o("em",null,"for"),d(" are accepted.")],-1)])]),_:1},8,["gap"])]),_:1}),n(e(z),null,{default:a(()=>[l[7]||(l[7]=o("h2",{class:"neon-h3"},"Internal input indicator examples",-1)),n(e(m),{gap:e(f).Large},{default:a(()=>[n(e(m),{gap:e(f).Medium},{default:a(()=>[n(e(r),null,{default:a(()=>[n(e(p),{modelValue:g.value,"onUpdate:modelValue":l[0]||(l[0]=t=>g.value=t),size:e(i).Small,type:e(s).Text,placeholder:"Rate"},null,8,["modelValue","size","type"]),n(e(u),{size:e(i).Small,label:"%"},null,8,["size"])]),_:1}),n(e(r),null,{default:a(()=>[n(e(u),{"aria-label":"Username",for:"userField",icon:"user"}),n(e(p),{id:"userField",modelValue:y.value,"onUpdate:modelValue":l[1]||(l[1]=t=>y.value=t),type:e(s).Text,placeholder:"Username"},null,8,["modelValue","type"])]),_:1}),n(e(r),null,{default:a(()=>[n(e(u),{size:e(i).Large,icon:"envelope"},null,8,["size"]),n(e(p),{modelValue:_.value,"onUpdate:modelValue":l[2]||(l[2]=t=>_.value=t),size:e(i).Large,type:e(s).Text,placeholder:"Username"},null,8,["modelValue","size","type"]),n(e(u),{size:e(i).Large,label:"@aol.com"},null,8,["size"])]),_:1})]),_:1},8,["gap"]),n(I,{"model-value":b})]),_:1},8,["gap"])]),_:1}),n(e(z),null,{default:a(()=>[l[8]||(l[8]=o("h2",{class:"neon-h3"},"External input indicator examples",-1)),n(e(m),{gap:e(f).Large},{default:a(()=>[n(e(m),{gap:e(f).Medium},{default:a(()=>[n(e(r),{"indicator-style":e(x).External},{default:a(()=>[n(e(p),{modelValue:g.value,"onUpdate:modelValue":l[3]||(l[3]=t=>g.value=t),size:e(i).Small,type:e(s).Text,placeholder:"Rate"},null,8,["modelValue","size","type"]),n(e(u),{size:e(i).Small,label:"%"},null,8,["size"])]),_:1},8,["indicator-style"]),n(e(r),{"indicator-style":e(x).External},{default:a(()=>[n(e(u),{"aria-label":"Username",for:"userField",icon:"user"}),n(e(p),{id:"userField",modelValue:y.value,"onUpdate:modelValue":l[4]||(l[4]=t=>y.value=t),type:e(s).Text,placeholder:"Username"},null,8,["modelValue","type"])]),_:1},8,["indicator-style"]),n(e(r),{"indicator-style":e(x).External},{default:a(()=>[n(e(u),{size:e(i).Large,icon:"envelope"},null,8,["size"]),n(e(p),{modelValue:_.value,"onUpdate:modelValue":l[5]||(l[5]=t=>_.value=t),size:e(i).Large,type:e(s).Text,placeholder:"Username"},null,8,["modelValue","size","type"]),n(e(u),{size:e(i).Large,label:"@aol.com"},null,8,["size"])]),_:1},8,["indicator-style"])]),_:1},8,["gap"]),n(I,{"model-value":V})]),_:1},8,["gap"])]),_:1})]),_:1})]),_:1},8,["headline","model"])):h("",!0)}})})),X,Z=N((()=>{U(),U(),X=L}));Z();export{X as default};

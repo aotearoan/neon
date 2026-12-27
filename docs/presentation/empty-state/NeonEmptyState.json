@@ -1,0 +1,80 @@
+{
+  "displayName": "NeonEmptyState",
+  "description": "NeonEmptyState is a component for displaying an empty state message with an image and optional call-to-action buttons.\nIt can also be used to render error pages.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "image",
+      "description": "The image to display in the empty state. This is an icon name used by the NeonIcon component, typically an\nsvg illustration.",
+      "type": {
+        "name": "string"
+      }
+    },
+    {
+      "name": "type",
+      "description": "The type of empty state to render, either an empty state or an error.",
+      "type": {
+        "name": "String as () => NeonEmptyStateType"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => NeonEmptyStateType.EmptyState"
+      }
+    },
+    {
+      "name": "imageColor",
+      "description": "The accent color of the image. This is a functional color from the NeonEmptyStateColor enum.",
+      "type": {
+        "name": "String as () => NeonEmptyStateColor"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => NeonEmptyStateColor.Brand"
+      }
+    },
+    {
+      "name": "title",
+      "description": "The title of the empty state component.",
+      "type": {
+        "name": "string"
+      },
+      "required": true
+    },
+    {
+      "name": "subtitle",
+      "description": "A subtitle of the empty state component.",
+      "type": {
+        "name": "string"
+      }
+    },
+    {
+      "name": "ctas",
+      "description": "A list of CTA buttons to display in the empty state. These are\nNeonButtonModel objects.",
+      "type": {
+        "name": "Array as () => NeonButtonModel[]"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => []"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "cta-click",
+      "description": "Emitted when a CTA button is clicked. The index of the button in the ctas array is passed as the first argument.",
+      "type": {
+        "names": [
+          "number"
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "description",
+      "description": "description rendered between the empty state title & any CTAs"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "displayName": "NeonPagination",
+  "description": "A pagination component that displays a list of page numbers and allows the user to navigate between pages. Typically,\nthe component displays the first and last page numbers and 3 pages before and after the current page.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "page",
+      "description": "The current page number.",
+      "type": {
+        "name": "number"
+      },
+      "required": true
+    },
+    {
+      "name": "urlTemplate",
+      "description": "The URL template for the pagination links. The template should contain a '{page}' placeholder that will be\nsubstituted in links with the correct page number.",
+      "type": {
+        "name": "string"
+      }
+    },
+    {
+      "name": "pageSize",
+      "description": "The number of items per page.",
+      "type": {
+        "name": "number"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "20"
+      }
+    },
+    {
+      "name": "total",
+      "description": "The total number of items.",
+      "type": {
+        "name": "number"
+      },
+      "required": true
+    },
+    {
+      "name": "displayFirstAndLast",
+      "description": "Whether to display links to the first and last pages.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    },
+    {
+      "name": "color",
+      "description": "The accent color of the component.",
+      "type": {
+        "name": "String as () => NeonCardListColor"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => NeonCardListColor.Brand"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "page-change",
+      "description": "Emitted when the user clicks on a page link (useful for paginated lists which are not the main focus of the page,\ni.e. should not be deep linked).",
+      "type": {
+        "names": [
+          "number"
+        ]
+      }
+    }
+  ]
+}

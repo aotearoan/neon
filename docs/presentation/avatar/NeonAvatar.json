@@ -1,0 +1,63 @@
+{
+  "displayName": "NeonAvatar",
+  "description": "An avatar component that displays either an image or initials in a circular badge.\nWhen displaying initials, it generates a consistent color based on the provided name.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "imageUrl",
+      "description": "The URL of the avatar image to display",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "undefined"
+      }
+    },
+    {
+      "name": "name",
+      "description": "The name to generate initials from (takes first letter of first name and first letter of last name)",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "undefined"
+      }
+    },
+    {
+      "name": "size",
+      "description": "The size of the avatar",
+      "type": {
+        "name": "String as () => NeonBadgeSize"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonBadgeSize.Small"
+      }
+    },
+    {
+      "name": "circular",
+      "description": "If true, render the avatar as a circle, if false render as square",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "true"
+      }
+    },
+    {
+      "name": "color",
+      "description": "The color of the avatar",
+      "type": {
+        "name": "String as () => NeonBadgeColor"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "undefined"
+      }
+    }
+  ]
+}

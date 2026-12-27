@@ -1,0 +1,92 @@
+{
+  "displayName": "NeonBasicLayout",
+  "description": "NeonBasicLayout is a component for a basic page layout with a header (NeonHeader) followed by the page content.",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "title",
+      "description": "The page title",
+      "type": {
+        "name": "string"
+      }
+    },
+    {
+      "name": "subtitle",
+      "description": "The page subtitle",
+      "type": {
+        "name": "string"
+      }
+    },
+    {
+      "name": "breadcrumbs",
+      "description": "Breadcrumbs to display above the header.",
+      "type": {
+        "name": "Array as () => NeonBreadcrumbLink[]"
+      },
+      "defaultValue": {
+        "func": true,
+        "value": "() => []"
+      }
+    },
+    {
+      "name": "backButton",
+      "description": "Whether to display a back button.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "true"
+      }
+    },
+    {
+      "name": "backLabel",
+      "description": "Override the label for the back button.",
+      "type": {
+        "name": "string"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "'Back'"
+      }
+    },
+    {
+      "name": "stickyButtons",
+      "description": "Sticky button support on mobile",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "banner",
+      "description": "display a fixed banner above the page content (NOTE: this is not a parallax scrolling 'Hero' banner, for"
+    },
+    {
+      "name": "header",
+      "description": "override default header for richer content"
+    },
+    {
+      "name": "actions",
+      "description": "provide a list of action buttons to be placed in the header"
+    },
+    {
+      "name": "subtitle",
+      "description": "override the subtitle for richer content - for simple usage just provide the subtitle property"
+    },
+    {
+      "name": "labels",
+      "description": "provide one or more labels to be places beside the title"
+    },
+    {
+      "name": "default",
+      "description": "the page contents"
+    }
+  ]
+}

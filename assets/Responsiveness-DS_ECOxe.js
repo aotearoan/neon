@@ -1,0 +1,18 @@
+import{Bn as l,Fn as n,Gt as a,In as _,Kt as o,Mn as w,Nt as r,Pt as u,Vn as x,Wn as k,Xn as d,Yn as t,Zn as s,hn as p,jt as N,t as S,tr as g,vn as R,zn as i}from"../index.js";import{n as y,t as m}from"./Editor-Eocvtj6K.js";var f,v=g((()=>{w(),S(),y(),f=x({__name:"Responsiveness",setup(L){const b=d(`@use '@aotearoan/neon/sass/includes/responsive';
+
+@include responsive.responsive(larger-than-tablet) {
+  // add desired larger-than-tablet responsive styling here
+}`),h=d(`const responsiveView = ref<boolean>(false);
+
+const handleResize = () => {
+  responsiveView.value = window.matchMedia(NeonResponsiveUtils.breakpoints[NeonResponsive.MobileLarge]).matches;
+}
+
+onMounted(() => {
+  window.addEventListener('resize', handleResize, { passive: true });
+  handleResize();
+});
+
+onUnmounted(() => {
+  window.removeEventListener('resize', handleResize);
+});`);return(B,e)=>(k(),_(s(a),{gap:s(o).Large},{default:t(()=>[l(s(u),null,{default:t(()=>[l(s(N),null,{default:t(()=>[...e[0]||(e[0]=[n("h1",null,"Responsiveness",-1)])]),_:1})]),_:1}),l(s(u),null,{default:t(()=>[l(s(r),null,{default:t(()=>[l(s(p),{id:"breakpoints"}),e[4]||(e[4]=n("h2",{class:"neon-h4"},"Breakpoints",-1)),l(s(a),{gap:s(o).Large},{default:t(()=>[e[2]||(e[2]=n("p",null,[i(" Neon comes with a predefined set of breakpoints both in SASS and Typescript. Breakpoints are defined in both directions e.g. "),n("em",null,"tablet"),i(" and "),n("em",null,"larger-than-tablet"),i(". ")],-1)),l(s(a),{gap:s(o).Small},{default:t(()=>[...e[1]||(e[1]=[n("p",null,"Here are the defined breakpoints:",-1),n("ul",null,[n("li",null,"mobile (max-width: 414px)"),n("li",null,"larger-than-mobile (min-width: 415px)"),n("li",null,"mobile-large (max-width: 767px)"),n("li",null,"larger-than-mobile-large (min-width: 768px)"),n("li",null,"tablet (max-width: 1023px)"),n("li",null,"larger-than-tablet (min-width: 1024px)"),n("li",null,"desktop (max-width: 1439px)"),n("li",null,"desktop-large (min-width: 1440px)")],-1)])]),_:1},8,["gap"])]),_:1},8,["gap"]),e[5]||(e[5]=n("br",null,null,-1)),e[6]||(e[6]=n("h2",{class:"neon-h4"},"Minimum width",-1)),l(s(a),{gap:s(o).Large},{default:t(()=>[...e[3]||(e[3]=[n("p",null,[i(" The minimum content width supported on mobile is 360px AKA 360rem. This "),n("em",null,"includes"),i(" the 16px horizontal gutter. All components support this minimum size. ")],-1)])]),_:1},8,["gap"])]),_:1}),l(s(r),null,{default:t(()=>[l(s(p),{id:"sass-mixins"}),e[8]||(e[8]=n("h2",{class:"neon-h4"},"SASS Mixins",-1)),l(s(a),{gap:s(o).Small},{default:t(()=>[e[7]||(e[7]=n("p",null,[i("A SASS mixin "),n("strong",null,"responsive(breakpoint)"),i(" is provided for convenience, e.g.")],-1)),l(m,{"model-value":b.value,language:"scss"},null,8,["model-value"])]),_:1},8,["gap"])]),_:1}),l(s(r),null,{default:t(()=>[l(s(p),{id:"typescript"}),e[12]||(e[12]=n("h2",{class:"neon-h4"},"Typescript",-1)),l(s(a),{gap:s(o).Large},{default:t(()=>[n("p",null,[l(s(R),{href:"/utils/common/responsive/NeonResponsiveUtils"},{default:t(()=>[...e[9]||(e[9]=[i("NeonResponsiveUtils",-1)])]),_:1}),e[10]||(e[10]=i(" also defines the same breakpoints for use in Typescript/Javascript. ",-1))]),l(s(a),{gap:s(o).Small},{default:t(()=>[e[11]||(e[11]=n("p",null," Using SASS breakpoints should be preferred, however sometimes this is not enough. Use NeonResponsiveUtils.breakpoints in combination with a window resize listener to manage changes in the responsive breakpoints, e.g. ",-1)),l(m,{"model-value":h.value,language:"typescript"},null,8,["model-value"])]),_:1},8,["gap"])]),_:1},8,["gap"])]),_:1})]),_:1})]),_:1},8,["gap"]))}})})),z,A=g((()=>{v(),v(),z=f}));A();export{z as default};

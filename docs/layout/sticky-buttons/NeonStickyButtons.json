@@ -1,0 +1,12 @@
+{
+  "displayName": "NeonStickyButtons",
+  "description": "A container for placing buttons that becomes sticky at the bottom of the page\non mobile.",
+  "tags": {},
+  "exportName": "default",
+  "slots": [
+    {
+      "name": "default",
+      "description": "slot for adding buttons"
+    }
+  ]
+}

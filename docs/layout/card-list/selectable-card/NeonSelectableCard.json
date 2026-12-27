@@ -1,0 +1,55 @@
+{
+  "displayName": "NeonSelectableCard",
+  "description": "<p>\nINTERNAL USE ONLY: <strong>NeonSelectableCard</strong> is a horizontal card that is selectable by clicking on it.\nNOTE: do not use this component directly, prefer to use the <a href=\"/layout/card-list\">NeonCardList</a> setting\nselectable=true. NeonCardList uses NeonSelectableCard internally.\n</p>",
+  "tags": {},
+  "exportName": "default",
+  "props": [
+    {
+      "name": "modelValue",
+      "description": "The selected state of the card",
+      "type": {
+        "name": "boolean"
+      },
+      "required": true
+    },
+    {
+      "name": "color",
+      "description": "The selection color. This will be used for the checkbox as well as borders & the background color",
+      "type": {
+        "name": "String as () => NeonSelectableCardColor"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "NeonSelectableCardColor.Brand"
+      }
+    },
+    {
+      "name": "disabled",
+      "description": "The disabled state of the card.",
+      "type": {
+        "name": "boolean"
+      },
+      "defaultValue": {
+        "func": false,
+        "value": "false"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "Emitted when the user clicks on the card, toggling the selection state.",
+      "type": {
+        "names": [
+          "boolean"
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "the card sections to add to the card after the checkbox"
+    }
+  ]
+}
