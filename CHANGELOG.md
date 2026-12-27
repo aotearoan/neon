@@ -1,5 +1,12 @@
 # Changelog
 
+## [33.0.1](https://github.com/aotearoan/neon/compare/v33.0.0...v33.0.1) (2026-12-27)
+
+
+### Bug Fixes
+
+* editor v-model fix ([#451](https://github.com/aotearoan/neon/issues/451)) ([ef6bc13](https://github.com/aotearoan/neon/commit/ef6bc13249fd96f844a095033cb5006ab7adda96))
+
 ## [33.0.0](https://github.com/aotearoan/neon/compare/v32.0.0...v33.0.0) (2026-12-27)
 
 
